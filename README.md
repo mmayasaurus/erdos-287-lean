@@ -2,15 +2,23 @@
 
 Lean-checked partial results for Erdős Problem #287. The full conjecture remains open.
 
-## December 19 checkpoint: 50 overlapping windows
+## End-to-end Lean verification through window 50
 
-[Download the window 50 addendum](Erdos287-Lean-Window50-Verified.zip). Lean 4.27.0 checked the new exclusion window and its overlap. The staged bound on the largest denominator is now approximately **1.31330841916377 × 10^1075**. This addendum uses the window 49 sources below; a clean end-to-end replay remains pending.
+[Download the complete source and replay instructions](Erdos287-Lean-End-to-End-50.zip). Lean 4.27.0 checked `Erdos287.gap_at_least_three_through_50` in `CompleteThrough50.lean`, with no earlier range assumed. Every counterexample must have a largest denominator greater than the exact bound `173 * ((2 * (143822182550169 * 2^3522 + 1) - 1) / 64)`, with natural-number division, approximately **1.31330841916377 × 10^1075**.
+
+Unzip and run `bash replay-one.sh` with Lean 4.27.0 and Lake. The replay rebuilt 376 local modules in checkpoints using the pinned Mathlib cache. The final axiom audit lists only `propext`, `Classical.choice`, and `Quot.sound`. The complete conjecture remains open.
+
+Archive SHA-256: `ab2d8dab7c5c59a9aab950e3365d8f7cd412be987afbeb322c9735fa2e89dff0`.
+
+## Historical staged checkpoint: 50 overlapping windows
+
+[Download the window 50 addendum](Erdos287-Lean-Window50-Verified.zip). Lean 4.27.0 checked the new exclusion window and its overlap. The staged bound on the largest denominator is now approximately **1.31330841916377 × 10^1075**. This addendum uses the window 49 sources below; the complete replay above supersedes this addendum.
 
 Archive SHA-256: `7cde4a826726c127766f73f6c1470d61c769cb7352c38a045ac2077926b2c212`.
 
 ## Previous checkpoint: 49 overlapping windows
 
-[Download the window 47–49 addendum](Erdos287-Lean-Fortynine-Joined-Windows.zip). The staged Lean 4.27.0 checks extend the covered range through approximately **4.85848203004735 × 10^1074**, measured by the largest denominator. This is an incremental checkpoint, not a standalone replay. Its final theorem takes the coverage through window 46 as a premise. A clean end-to-end replay of the expanded chain is pending.
+[Download the window 47–49 addendum](Erdos287-Lean-Fortynine-Joined-Windows.zip). The staged Lean 4.27.0 checks extend the covered range through approximately **4.85848203004735 × 10^1074**, measured by the largest denominator. This is an incremental checkpoint, not a standalone replay. Its final theorem takes the coverage through window 46 as a premise. The complete replay above supersedes this addendum.
 
 Archive SHA-256: `a58ece729226f599bc7e491f8508c2a440b689f687aad13feacb49718dcf4195`.
 
