@@ -2,7 +2,15 @@
 
 Lean-checked partial results for Erdős Problem #287. The full conjecture remains open.
 
-## End-to-end Lean verification through window 51
+## End-to-end Lean verification through window 52
+
+[Download the complete source and replay instructions](Erdos287-Lean-End-to-End-52.zip). Lean 4.27.0 checked `Erdos287.gap_at_least_three_through_52` in `CompleteThrough52.lean`, with no incoming range assumption. The exact excluded upper endpoint is `173 * ((2 * (32840377889862 * 2^3527 + 1) - 1) / 64)` with natural-number division, approximately **9.596193078208808 × 10^1075**.
+
+Unzip and run `bash replay-one.sh` with Lean 4.27.0 and Lake. The checkpointed replay checked 382 local modules using the pinned Mathlib cache. The final axiom audit lists only `propext`, `Classical.choice`, and `Quot.sound`. The full conjecture remains open.
+
+Archive SHA-256: `2a16dd25fe5194bd792838d8c31c5d0747469efeee52e7a8d2ff99415c002289`.
+
+## Previous end-to-end replay: window 51
 
 [Download the complete source and replay instructions](Erdos287-Lean-End-to-End-51.zip). Lean 4.27.0 checked `Erdos287.gap_at_least_three_through_51` in `CompleteThrough51.lean`, with no incoming range assumption. The exact excluded upper endpoint is `173 * ((2 * (48596166953565 * 2^3525 + 1) - 1) / 64)` with natural-number division, approximately **3.55003680614803 × 10^1075**.
 
