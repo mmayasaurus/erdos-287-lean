@@ -2,7 +2,17 @@
 
 Lean-checked partial results for Erdős Problem #287. The full conjecture remains open.
 
-## End-to-end Lean verification through window 58
+## End-to-end Lean verification through window 59
+
+[Download the complete source and replay instructions](Erdos287-Lean-End-to-End-59.zip). Lean 4.27.0 checked `Erdos287.gap_at_least_three_through_59` in `CompleteThrough59.lean`, with no incoming range assumption. The exact upper bound is `173 * (cube59Cut / 64)` with natural-number division; the exact integer cut is defined in `CubeCandidate59.lean`. The bound is approximately **1.0119564289367038 × 10^1079**.
+
+A general cube-root primality criterion (Brillhart–Lehmer–Selfridge style) is proved in `CubePocklington.lean`. It permits independent prime-power factors in the certificates, demonstrated using the nonconsecutive cofactors 2 and 145, with factors 2^1194 and 3^753. The two primality certificates and adjacent exclusion are checked by Lean.
+
+The checkpoint-backed verification restored 401 previously checked local modules, rebuilt foundational modules and P287.Main, then checked three new modules. A stalled ProofWidgets JavaScript download was bypassed only in the cache downloader; pinned mathematical sources and Lean cache modules were unchanged. The archive documents the headless replay workaround. The final axiom audit lists only `propext`, `Classical.choice`, and `Quot.sound`. This is not a fresh clean rebuild of all modules or a complete proof of the conjecture.
+
+Archive SHA-256: `213d983ca75a34fce1f320eded7c99ab6fc9a67dd7bd839f65912ec9e64ef41b`.
+
+## Previous end-to-end replay: window 58
 
 [Download the complete source and replay instructions](Erdos287-Lean-End-to-End-58.zip). Lean 4.27.0 checked `Erdos287.gap_at_least_three_through_58` in `CompleteThrough58.lean`, with no incoming range assumption. The exact excluded upper endpoint is `173 * ((594 * (595 * 2375644068550498 * 2^3512 + 1)) / 64)` with natural-number division, approximately **3.7436538411531240 × 10^1078**. The alternative adjacent-prime family (cofactors 594 and 595) establishes this extension independently of a new reflected-prime pair.
 
