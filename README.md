@@ -2,7 +2,17 @@
 
 Lean-checked partial results for Erdős Problem #287. The full conjecture remains open.
 
-## End-to-end Lean verification through window 56
+## End-to-end Lean verification through window 57
+
+[Download the complete source and replay instructions](Erdos287-Lean-End-to-End-57.zip). Lean 4.27.0 checked `Erdos287.gap_at_least_three_through_57` in `CompleteThrough57.lean`, with no incoming range assumption. The exact excluded upper endpoint is `173 * ((2 * (303332327923495503 * 2^3521 + 1) - 1) / 64)` with natural-number division, approximately **1.3849355259488934 × 10^1078**.
+
+The same archive includes an alternative final-window certificate using the consecutive cofactors 60 and 61. `AdjacentFamily57.lean` proves continuous coverage from 2 through `173 * (60 * (61 * 2652085925957559 * 2^3517 + 1) / 64)` with natural-number division, about 1.3849355253001036 × 10^1078. `AdjacentFamily.lean` gives the reusable theorem. Both certificates reuse the earlier verified prefix.
+
+Unzip and run `bash replay-one.sh` with Lean 4.27.0 and Lake for a full source replay. This checkpoint-backed verification reused 394 previously checked local modules and checked five new modules after rebuilding the foundational modules and `P287.Main` against pinned Mathlib. Both final axiom audits list only `propext`, `Classical.choice`, and `Quot.sound`. This is not a fresh clean rebuild of every local module or a proof of the full conjecture.
+
+Archive SHA-256: `485fbf569fb746bb49eff98092c69bc2788c2818a23981f58e2e47da7804f2dd`.
+
+## Previous end-to-end replay: window 56
 
 [Download the complete source and replay instructions](Erdos287-Lean-End-to-End-56.zip). Lean 4.27.0 checked `Erdos287.gap_at_least_three_through_56` in `CompleteThrough56.lean`, with no incoming range assumption. The exact excluded upper endpoint is `173 * ((2 * (14026928458918473 * 2^3524 + 1) - 1) / 64)` with natural-number division, approximately **5.1234609052548737 × 10^1077**.
 
