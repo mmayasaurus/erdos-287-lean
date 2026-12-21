@@ -2,7 +2,17 @@
 
 Lean-checked partial results for Erdős Problem #287. The full conjecture remains open.
 
-## End-to-end Lean verification through window 59
+## End-to-end Lean verification through window 60
+
+[Download the complete source and replay instructions](Erdos287-Lean-End-to-End-60.zip). Lean 4.27.0 checked `Erdos287.gap_at_least_three_through_60` in `CompleteThrough60.lean`. The exact excluded upper endpoint is `173 * (6 * 18570715301^105 / 64)` with natural-number division, approximately **2.7354182999246087 × 10^1079**.
+
+`PowerFamily.lean` proves a reusable prime-power exclusion window and primality criterion for arbitrary admissible cofactor budgets. The new certificate uses the multiplier 6 with cofactor cap 16 and is motivated by [Wang's complementary multi-depth engine](https://github.com/Ethan-prog-netizen/erdos-835-287-progress/blob/e85c85bb0b028beef2fc51e3d43ea3c9468c4ccd/ErdosProgress/Erdos287.lean).
+
+Checkpoint-backed verification restored 404 previously checked local modules, rebuilt foundations and P287.Main, and checked all three new modules. As in window 59, the cache downloader skipped the ProofWidgets JavaScript fetch for headless verification; pinned mathematical sources and cache modules were unchanged. Final axioms: `propext`, `Classical.choice`, and `Quot.sound`. This is not a fresh clean rebuild or a complete proof of the conjecture.
+
+Archive SHA-256: `5fc3ec64371077f944e88392344a04295832b9bd57a5417de6bbcf5d64b4604b`.
+
+## Previous end-to-end replay: window 59
 
 [Download the complete source and replay instructions](Erdos287-Lean-End-to-End-59.zip). Lean 4.27.0 checked `Erdos287.gap_at_least_three_through_59` in `CompleteThrough59.lean`, with no incoming range assumption. The exact upper bound is `173 * (cube59Cut / 64)` with natural-number division; the exact integer cut is defined in `CubeCandidate59.lean`. The bound is approximately **1.0119564289367038 × 10^1079**.
 
