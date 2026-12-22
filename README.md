@@ -2,6 +2,10 @@
 
 Lean-checked partial results for Erdős Problem #287. The full conjecture remains open.
 
+## Verified through Window 108
+
+[Download full proof source and logs](Erdos287-Lean437-End-to-End-108.zip). Widening the new bitset certificate to allow two multiples of the neighboring prime, then four more independently found links, extends the continuous bound to **4.44162209072702371 × 10^1124**. The final theorem `Erdos287.gap_at_least_three_through_108` checks exact endpoint `16 * 1488559^182 - 1`, without an incoming range assumption and with standard axioms only. Lean 4.37.1 and pinned Mathlib; this is checkpoint-backed, not an independent clean replay. Archive SHA-256: `ed909f1611899e6cb42044ffb9814dcd72cb08e052d8665fa63fb5e743399960`. The fixed Window 81 Palomar submission remains separate; the full conjecture is open.
+
 ## Verified through Window 103
 
 [Download full proof source and logs](Erdos287-Lean437-End-to-End-103.zip). Three independently found links from the new exact bitset omission method extend Window 100. The theorem `Erdos287.gap_at_least_three_through_103` checks endpoint `20 * 462361^198 - 1`, approximately **9.27484111912008805 × 10^1122**. The full joined theorem has no incoming range assumption and only standard axioms. The new modules were checked on top of the W100 compiled checkpoint, not an independent clean replay. Source archive SHA-256: `e5e37b99aba15a99bab45d423443e28a9afa6a4fbc7dfaed186e11a6ffeebaa4`. The separate Window 81 Palomar review remains fixed; the full conjecture is open.
