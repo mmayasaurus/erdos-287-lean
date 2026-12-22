@@ -2,6 +2,10 @@
 
 Lean-checked partial results for Erdős Problem #287. The full conjecture remains open.
 
+## Residue-row compatibility experiment
+
+[Lean certificate](experiments/RosaBox.lean) adapts David Rosa's three-row example in his [fixed-row reduction](https://github.com/davidautentico/erdos_problems_from_jaen/blob/2f7a842e6d495d2dbb6ba097f39c830ca757d055/problems/287/proofs/closure.md). It excludes all gap-valid unit sums whose first denominator lies in [245,283] and last denominator in [427,792], a rectangle of 14,274 possible endpoint pairs. Lean 4.37.1 checked the theorem with standard axioms only. To reproduce, use the Window 100 project's dependencies and compiled modules. This experiment is within the previously verified range and does not advance the frontier nor establish Rosa's asymptotic result.
+
 ## Verified through Window 100
 
 [Download full upgraded proof source and logs](Erdos287-Lean437-End-to-End-100.zip). Ten additional independently found prime-power links extend Window 90. The theorem `Erdos287.gap_at_least_three_through_100` checks exact endpoint `1358 * ((6 * 60042066151^104) / 500)` in natural arithmetic, approximately **1.484111039605604300 × 10^1122**. All 20 new modules verified with Lean 4.37.1 and pinned Mathlib; final theorem has only standard axioms. The Window 81 external-review package remains fixed. The full conjecture remains open.
