@@ -1,0 +1,4 @@
+Small cases, trial primes, coverage and cofactor tests passed.
+Checking 20580 modular witnesses.
+Verified 10309 rows including the strengthened endpoint.
+Every B <= floor(1059 * 2^10835 / 1000) is excluded.

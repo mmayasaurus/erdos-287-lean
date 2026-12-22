@@ -2,6 +2,10 @@
 
 Lean-checked partial results for Erdős Problem #287. The full conjecture remains open.
 
+## Verified integration of the OMA certificate: rows 3210–3229
+
+Credit: [@sloan111 / Open Math Agents](https://github.com/lefttosolve2/open-math-agents/pull/333331) published a 10,309-row computational certificate reaching floor(1059 × 2^10835 / 1000). We retrieved their [certificate](https://erdos-287.crispchick8192.chatgpt.site/certificate.txt), matched its SHA-256, independently checked all exact overlaps and prime cofactor budgets, and ran their complete GMP verifier successfully. The original Lean reduction is conditional on finite coverage. Our first [20-row Lean integration](experiments/OMABatch3210.lean), starting at the W108 seam, now proves a contiguous bound through **2^3755 − 1 ≈ 2.33149086533326646 × 10^1130**. The final [theorem](experiments/OMAComplete3229.lean) has no incoming range assumption and only standard axioms. The remaining 7,080 rows are not yet part of the concrete Lean proof. This is a checkpoint-backed extension and explicitly credits the external certificate; the full conjecture remains open.
+
 ## Signed-interval omission shortcut
 
 [Lean theorem](experiments/SignedForcedRow.lean) bounds the signed, normalized sum of any subset containing prescribed cofactors. If that interval contains no multiple of the prime, the prescribed selection is impossible without subset enumeration or a large bitset. [Three checked examples](experiments/SignedForcedExamples.lean) include the actual omissions from W106 and W108 and a 24-term row at p=149939. The shortcut is not universal; several earlier windows still require the exact bitset checker. This is an alternative certificate technique, not a new bound.
