@@ -1,0 +1,2 @@
+'Erdos287.initial_reverse_window' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.initial_reverse_window25' depends on axioms: [propext, Classical.choice, Quot.sound]
