@@ -2,6 +2,10 @@
 
 Lean-checked partial results for Erdős Problem #287. The full conjecture remains open.
 
+## Verified through Window 100
+
+[Download full upgraded proof source and logs](Erdos287-Lean437-End-to-End-100.zip). Ten additional independently found prime-power links extend Window 90. The theorem `Erdos287.gap_at_least_three_through_100` checks exact endpoint `1358 * ((6 * 60042066151^104) / 500)` in natural arithmetic, approximately **1.484111039605604300 × 10^1122**. All 20 new modules verified with Lean 4.37.1 and pinned Mathlib; final theorem has only standard axioms. The Window 81 external-review package remains fixed. The full conjecture remains open.
+
 ## Verified through Window 90 on Lean 4.37.1
 
 [Download the upgraded proof source and logs](Erdos287-Lean437-End-to-End-90.zip). Five additional independently found prime-power links extend W85. The theorem `Erdos287.gap_at_least_three_through_90` checks the exact endpoint `1358 * ((6 * 43099979327^105) / 500)` in natural arithmetic, approximately **6.794734792215388152 × 10^1117**. Lean 4.37.1, pinned Mathlib v4.37.1, only standard axioms. The fixed [Window 81 external-review package](https://github.com/mmayasaurus/erdos-287-lean/tree/palomar-window81) is separate. This is a finite partial result, not a resolution of the conjecture.
