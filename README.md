@@ -2,6 +2,10 @@
 
 Lean-checked partial results for Erdős Problem #287. The full conjecture remains open.
 
+## Verified through Window 103
+
+[Download full proof source and logs](Erdos287-Lean437-End-to-End-103.zip). Three independently found links from the new exact bitset omission method extend Window 100. The theorem `Erdos287.gap_at_least_three_through_103` checks endpoint `20 * 462361^198 - 1`, approximately **9.27484111912008805 × 10^1122**. The full joined theorem has no incoming range assumption and only standard axioms. The new modules were checked on top of the W100 compiled checkpoint, not an independent clean replay. Source archive SHA-256: `e5e37b99aba15a99bab45d423443e28a9afa6a4fbc7dfaed186e11a6ffeebaa4`. The separate Window 81 Palomar review remains fixed; the full conjecture is open.
+
 ## Residue-row compatibility experiment
 
 [Lean certificate](experiments/RosaBox.lean) adapts David Rosa's three-row example in his [fixed-row reduction](https://github.com/davidautentico/erdos_problems_from_jaen/blob/2f7a842e6d495d2dbb6ba097f39c830ca757d055/problems/287/proofs/closure.md). It excludes all gap-valid unit sums whose first denominator lies in [245,283] and last denominator in [427,792], a rectangle of 14,274 possible endpoint pairs. Lean 4.37.1 checked the theorem with standard axioms only. To reproduce, use the Window 100 project's dependencies and compiled modules. This experiment is within the previously verified range and does not advance the frontier nor establish Rosa's asymptotic result.
