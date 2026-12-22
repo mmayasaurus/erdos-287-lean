@@ -2,6 +2,10 @@
 
 Lean-checked partial results for Erdős Problem #287. The full conjecture remains open.
 
+## Verified extension through Window 82
+
+[Download the full proof source and verification logs](Erdos287-Lean-End-to-End-82.zip). Lean 4.27.0 checked `Erdos287.gap_at_least_three_through_82` without an incoming range assumption. Exact endpoint: `1358 * ((6 * 135358852877^100) / 500)` (natural-number division), approximately **2.294814241133169441 × 10^1114**. Both new modules were checked against the clean Window 81 replay. The final axiom audit lists only `propext`, `Classical.choice`, and `Quot.sound`. Window 81 remains the fixed independent-review target; that review is pending. The unrestricted conjecture remains open.
+
 ## Clean source replay and verification through window 81
 
 [Download complete source, clean replay logs, and instructions](Erdos287-Lean-End-to-End-81.zip). Lean 4.27.0 checked `Erdos287.gap_at_least_three_through_81` in `CompleteThrough81.lean` without an incoming range assumption. Exact endpoint: `1358 * ((4 * 4756763419^115) / 500)` using natural-number division, approximately **8.449251518645527 × 10^1113**.
