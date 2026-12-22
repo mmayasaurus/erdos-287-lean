@@ -26,6 +26,8 @@ A [three-row maximum-denominator window](experiments/InitialReverseWindow.lean) 
 
 [Central-row boundary witnesses](experiments/CenterBoundary.lean) show why expanding fixed rank-four and rank-five obstructions indefinitely is not automatic: their central prime 1373 forbids the required requests on cofactors 9–26, but adding cofactor 8 or 27 permits all of them. Lean verified the explicit feasible subsets and the original forbidden tests. These are local row witnesses only, not counterexamples to the full conjecture.
 
+The [rank-four Lean certificate](experiments/RosaRank4Box.lean) adapts Rosa's four-cycle example using 123 rows and 101 pin clauses. It excludes first denominator 12200–12356 and last denominator 36429–36755 (51,339 endpoint pairs), widening the original selected certificate. Lean 4.37.1 checked the complete argument with standard axioms only.
+
 ## Verified through Window 100
 
 [Download full upgraded proof source and logs](Erdos287-Lean437-End-to-End-100.zip). Ten additional independently found prime-power links extend Window 90. The theorem `Erdos287.gap_at_least_three_through_100` checks exact endpoint `1358 * ((6 * 60042066151^104) / 500)` in natural arithmetic, approximately **1.484111039605604300 × 10^1122**. All 20 new modules verified with Lean 4.37.1 and pinned Mathlib; final theorem has only standard axioms. The Window 81 external-review package remains fixed. The full conjecture remains open.
