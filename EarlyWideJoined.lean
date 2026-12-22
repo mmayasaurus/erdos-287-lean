@@ -1,0 +1,15 @@
+module
+
+public import EarlyBaseJoined
+public import WideReplay339
+public import LowerAssembly
+
+@[expose] public section
+
+namespace Erdos287
+
+theorem verifiedBaseThroughWide339 : intervalExcluded 2 381185219244960776204622798194589878857417272332616682539469868641615417785666328820964948335432532885427126626573411739149117629379557737669727589422795325435 :=
+  intervalExcluded_join _ _ _ _ verifiedBaseThroughEarlyLadder widereplayChain338 earlyLadderSeam
+
+#print axioms verifiedBaseThroughWide339
+end Erdos287
