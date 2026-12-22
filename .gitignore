@@ -1,0 +1,11 @@
+.lake/
+.checked/
+.toolchain/
+.cache/
+*.olean
+*.olean.private
+*.olean.server
+*.ilean
+*.ir
+*.ndjson
+*.log

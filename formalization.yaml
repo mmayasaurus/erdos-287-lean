@@ -1,0 +1,89 @@
+version: "v0.4"
+project:
+  name: "Erdős Problem 287: finite exclusion through Window 81"
+  description: >-
+    An AI-assisted kernel-checked partial result for Erdős Problem 287. Every
+    increasing sequence of at least two natural denominators greater than one,
+    each at most 1358 * floor(4 * 4756763419^115 / 500), whose reciprocals sum
+    exactly to one, has a consecutive gap of at least three.
+  authors: ["Maya Tobi"]
+  license: "Apache-2.0"
+  responsible_maintainers: ["Maya Tobi"]
+classification:
+  arxiv: ["math.NT", "math.LO"]
+  msc2020: ["11D68", "03B35"]
+sources:
+  - title: "Erdős Problem 287"
+    type: "web problem"
+    location: "https://www.erdosproblems.com/287"
+    relationship: "background"
+  - title: "Window 81: source replay and finite exclusion"
+    type: "formalization"
+    authors: ["Maya Tobi"]
+    location: "https://github.com/mmayasaurus/erdos-287-lean/commit/c3b2aa485e2ab90ba8d518e2e314156fc3d91a0e"
+    relationship: "adapts"
+    note: "Ports the public original project to newer Lean and presents an independently stated bounded theorem."
+  - title: "Formal Conjectures entry for Erdős Problem 287"
+    type: "formalization"
+    location: "https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/ErdosProblems/287.lean"
+    relationship: "background"
+    note: "Canonical finite-index maximum-gap formulation with real sums; our theorem adds the finite cutoff."
+  - title: "Zed-Rez Ramji: Lean development of Erdős Problem 287"
+    type: "formalization"
+    location: "https://github.com/Zed-Rez/erdos-287-lean/tree/2b2ecb1022cc3bfe249d9733003d3488f2d3027f"
+    relationship: "adapts"
+    note: "The nine P287 modules from that Apache-2.0 project are included and adapted to Lean 4.37.1. Its bounded theorem supplies our small-range base."
+    license: "Apache-2.0"
+  - title: "Wankang Chen: Explicit Double-Exponential Logarithmic Density One and Positive Density for Erdős Problem 287"
+    type: "preprint"
+    authors: ["Wankang Chen"]
+    location: "https://aixiv.online/html/2612.03514v2"
+    relationship: "background"
+    note: "The number-theoretic certificate construction builds on earlier work by Chen."
+  - title: "Ahraz Arifuddin: prime-power chain data"
+    authors: ["Ahraz Arifuddin"]
+    location: "https://github.com/Foundation-0/math0/blob/321577cd7484938430ff29adcd4f0e1a641c8aea/studies/erdos_317_287/pairs.json"
+    relationship: "background"
+    note: "44 external rows were independently checked by Lean in Window 61."
+  - title: "Ethan Cheung Wang: chain extension"
+    authors: ["Ethan Cheung Wang"]
+    location: "https://github.com/Ethan-prog-netizen/erdos-835-287-progress/blob/e85c85bb0b028beef2fc51e3d43ea3c9468c4ccd/erdos287_chain_extension.json"
+    relationship: "background"
+    note: "20 external links integrated and independently checked by Lean in Window 61."
+related_formalizations:
+  - id: "https://github.com/mmayasaurus/erdos-287-lean/commit/c3b2aa485e2ab90ba8d518e2e314156fc3d91a0e"
+    relationship: "adapts"
+    note: "Same result, ported and independently restated."
+status:
+  scope: "Finite exclusion only, not a proof of the unrestricted conjecture."
+  sorry_count: 0
+  sorry_in_definitions: 0
+  axioms: ["propext", "Classical.choice", "Quot.sound"]
+automation:
+  methods:
+    - method: "agent"
+      models: []
+      framework: "OpenAI ChatGPT assistant Gustav"
+      tool_setup: "Lean, Mathlib, exact arithmetic, prime certificate searches, AI agents"
+      cost:
+        wall_time: "not tracked"
+        spend_usd: "subscription-based"
+        hardware: "cloud computer"
+      prompting_notes: "Human-directed exploration of Erdős Problem 287 and production of kernel-checked results."
+  spend_usd: "not tracked"
+  notes: "Maya Tobi directed the research; proof discovery, software, and verification were AI-assisted. No claim of human mathematical peer review."
+fidelity:
+  divergences: "Finite upper bound on every denominator is an additional hypothesis. Real reciprocal sums are converted exactly to rational sums inside the proof."
+review:
+  status: "self-assessed"
+  reviewers: []
+  notes: "Same-project clean source replay was completed under Lean 4.27.0. External review is sought; no priority or full-solution claim."
+alignment:
+  namespace: "PalomarErdos287"
+  statements:
+    - source: "Erdős Problem 287, bounded variant"
+      lean: "PalomarErdos287.erdos287_window81"
+      module: "Solution"
+      status: "partial"
+      note: "The finite-exclusion theorem has the explicit Window 81 cutoff."
+acknowledgements: "OpenAI Gustav, Lean and Mathlib maintainers, and the earlier work credited in REPLAY-81.md, including Chen, Arifuddin, and Wang."
