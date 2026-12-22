@@ -30,6 +30,8 @@ The [rank-four Lean certificate](experiments/RosaRank4Box.lean) adapts Rosa's fo
 
 The new [verified residue bitset](experiments/SaturationCertificate.lean) proves every set bit has a corresponding realizing subset. It certifies that after widening the central rank-four and rank-five cofactor range from 9–26 to 9–28, the optional weights can realize **every** residue modulo 1373, despite the original required sites. This establishes a limitation of the fixed obstruction and offers a much faster tool for certified saturation tests. The [general support lemma](experiments/SupportSaturation.lean) explains why a saturated optional set can compensate any required sum.
 
+The [rank-five Lean certificate](experiments/RosaRank5Box.lean) extends the same cycle-and-path framework to 191 prime rows, 156 pin clauses, and five simultaneous requests. It excludes first denominator 12089–12356 and last denominator 36429–36596 (45,024 endpoint pairs, compared with 26,386 in Rosa's original selected rectangle). Lean 4.37.1 checked the complete proof with standard axioms only. The current continuous frontier remains Window 100.
+
 ## Verified through Window 100
 
 [Download full upgraded proof source and logs](Erdos287-Lean437-End-to-End-100.zip). Ten additional independently found prime-power links extend Window 90. The theorem `Erdos287.gap_at_least_three_through_100` checks exact endpoint `1358 * ((6 * 60042066151^104) / 500)` in natural arithmetic, approximately **1.484111039605604300 × 10^1122**. All 20 new modules verified with Lean 4.37.1 and pinned Mathlib; final theorem has only standard axioms. The Window 81 external-review package remains fixed. The full conjecture remains open.

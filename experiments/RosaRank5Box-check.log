@@ -1,0 +1,1 @@
+'Erdos287.rank5_wider_box' depends on axioms: [propext, Classical.choice, Quot.sound]
