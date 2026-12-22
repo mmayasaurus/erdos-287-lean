@@ -1,0 +1,5 @@
+'Erdos287.bitReach_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.rank4_all_residues_after_expansion' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.rank5_all_residues_after_expansion' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.saturated_rank4_center' depends on axioms: [propext, Classical.choice]
+'Erdos287.saturated_rank5_center' depends on axioms: [propext, Classical.choice]
