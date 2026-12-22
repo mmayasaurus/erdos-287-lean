@@ -1,0 +1,1 @@
+'Erdos287.rosa_power_three_rows_box' depends on axioms: [propext, Classical.choice, Quot.sound]
