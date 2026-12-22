@@ -1,0 +1,2 @@
+'Erdos287.compact_reverse_family' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.compact_reverse_box37' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -16,6 +16,8 @@ The [reverse-constructed three-row certificate](experiments/ReversePowerBox.lean
 
 A [parametric Lean theorem](experiments/ReversePowerFamily.lean) now verifies the same argument for **every exponent** of 23, conditional on two neighboring prime factors and the explicit row budgets. This does not assert the required factors are prime at every exponent. A search of exponents 7,13,…,997 found only the existing simultaneous probable-prime pair at 13, so this one template alone is insufficient for all-scale coverage.
 
+A [second conditional family](experiments/CompactReverseBox.lean) uses H = 13^e with neighbors 4H+1 and 6H+1 prime. Their primality at e=37 is certified by just four compact prime certificates, giving a fully checked 40-digit-scale rectangle with approximately 8.11 × 10^82 endpoint pairs, and a theorem valid for every positive exponent meeting the prime hypotheses. This uses the same residue-row principle, and does not advance the existing continuous frontier.
+
 ## Verified through Window 100
 
 [Download full upgraded proof source and logs](Erdos287-Lean437-End-to-End-100.zip). Ten additional independently found prime-power links extend Window 90. The theorem `Erdos287.gap_at_least_three_through_100` checks exact endpoint `1358 * ((6 * 60042066151^104) / 500)` in natural arithmetic, approximately **1.484111039605604300 × 10^1122**. All 20 new modules verified with Lean 4.37.1 and pinned Mathlib; final theorem has only standard axioms. The Window 81 external-review package remains fixed. The full conjecture remains open.
