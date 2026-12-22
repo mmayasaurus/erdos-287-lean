@@ -1,0 +1,2 @@
+'Erdos287.confined_power_row_absent' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.reverse_three_rows_box' depends on axioms: [propext, Classical.choice, Quot.sound]
