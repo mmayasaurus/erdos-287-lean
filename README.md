@@ -2,7 +2,17 @@
 
 Lean-checked partial results for Erdős Problem #287. The full conjecture remains open.
 
-## End-to-end Lean integration through window 61
+## End-to-end Lean verification through window 63
+
+[Download complete source and replay instructions](Erdos287-Lean-End-to-End-63.zip). Lean 4.27.0 checked `Erdos287.gap_at_least_three_through_63` in `CompleteThrough63.lean` with no incoming range assumption. Exact endpoint: `1358 * ((4 * 68252906903^102) / 500)` with natural-number division, approximately **1.3072159576621628 × 10^1106**.
+
+Two independently found prime-power links extend the prior integrated chain. Window 62 uses (k,q,e)=(2,2060561,175); window 63 uses (4,68252906903,102). Both links, primality certificates and overlaps were verified in Lean. Earlier chain credit remains with Arifuddin, Wang and Chen, as below. This is a partial finite result only, not a proof of the complete conjecture or claim of priority.
+
+Restored 427 checked local modules, recompiled pinned P287.Main and foundational lemmas, then checked all four new proof modules. The optional ProofWidgets cache downloaded successfully in this run. Final axioms: `propext`, `Classical.choice`, `Quot.sound`. Checkpoint-backed replay, not a full independent clean rebuild.
+
+Archive SHA-256: `d770cf1a24973140c1278f00d92138592e69d1a9f3e84db0a590b8c3d529080a`.
+
+## Previous end-to-end Lean integration through window 61
 
 [Download source and replay instructions](Erdos287-Lean-End-to-End-61.zip). Lean 4.27.0 checked `Erdos287.gap_at_least_three_through_61` in `CompleteThrough61.lean`, with no incoming range assumption. Exact endpoint: `1358 * ((4 * 59748713^142) / 500)` with natural-number division, approximately **1.8821080677618324 × 10^1105**.
 
