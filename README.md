@@ -1,0 +1,8 @@
+# Erdős Problem #287 — Window 81 formal verification package
+
+This project is a port of the finite result published at [`c3b2aa4`](https://github.com/mmayasaurus/erdos-287-lean/commit/c3b2aa485e2ab90ba8d518e2e314156fc3d91a0e). It is not a solution of the unrestricted conjecture and makes no priority claim. The exact cutoff is `1358 * ((4 * 4756763419^115) / 500)` in natural arithmetic. The separate `Challenge.lean` states the theorem using the finite-index formulation and real sums; `Solution.lean` proves it from the existing list-based theorem. See `REPLAY-81.md` and `REPLAY-61.md` for prior source provenance. Lean 4.37.1 and Mathlib v4.37.1 are pinned for this port. Maya Tobi directed the work, with OpenAI assistant Gustav performing AI-assisted mathematical exploration and formalization.
+
+Port status: all 467 original local modules, nine upstream modules and the independently stated Solution theorem checked on Lean 4.37.1, with standard axioms only. Comparator statement and permitted-axiom checks passed locally from exported environments. The larger independent-kernel replay is pending; local sandbox/resource limits prevented full confirmation. This is not an external registry result or human review.
+
+## Attribution
+The nine P287 modules are adapted from Zed-Rez's Apache-2.0 Lean project at [2b2ecb1](https://github.com/Zed-Rez/erdos-287-lean/tree/2b2ecb1022cc3bfe249d9733003d3488f2d3027f). The exact original bytes matched our published Window 81 archive before porting. All files have been migrated to Lean's module syntax; proof-script edits are compatibility adjustments. Earlier number-theoretic data and ideas are credited in the replay notes and metadata. The source archive and this port are open for review, not a claim of human peer review.

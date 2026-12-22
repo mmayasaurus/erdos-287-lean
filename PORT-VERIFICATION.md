@@ -1,0 +1,3 @@
+# Migration verification
+Original immutable source: c3b2aa485e2ab90ba8d518e2e314156fc3d91a0e.
+477 proof modules (467 original, nine upstream, one new Solution) were compiled from source on Lean 4.37.1 / Mathlib v4.37.1. Challenge is independently specified. The Solution theorem matched the Challenge's exported statement and passed Comparator's allowed-axiom check. The local environment could not launch Comparator's required sandbox; direct additional-kernel checks were not confirmed (con-ron killed, including a serial retry). Do not treat this as a successful independent kernel replay or external registry certification. The hosted preflight is the next step.
