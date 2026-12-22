@@ -8,6 +8,8 @@ Lean-checked partial results for Erdős Problem #287. The full conjecture remain
 
 A [second Lean certificate](experiments/RosaLargeBox.lean) excludes a larger rectangle: first denominator 557–1042, last denominator 1192–1795 (293,544 endpoint pairs). Three prime rows (397, 149, 521) propagate forced omissions through adjacent sites 1191/1192 and 1042/1043. Lean 4.37.1 checked this with standard axioms only, using the earlier experiment as a dependency. It is still within the verified range.
 
+Two reusable lemmas now support the next experiments: [prime-power rows](experiments/PowerRowCompatibility.lean) allow the modular certificate to be applied at any prime-power level, and [omission chains](experiments/ImplicationChain.lean) formally compose an arbitrary finite number of alternating adjacency and row implications. Both passed Lean 4.37.1 with only the standard axioms. The [comparison script](experiments/power-row-search.py) found that all 1,362 sampled endpoint pairs through 6,000 were already excluded by direct omissions, so this test does not yet demonstrate stronger coverage.
+
 ## Verified through Window 100
 
 [Download full upgraded proof source and logs](Erdos287-Lean437-End-to-End-100.zip). Ten additional independently found prime-power links extend Window 90. The theorem `Erdos287.gap_at_least_three_through_100` checks exact endpoint `1358 * ((6 * 60042066151^104) / 500)` in natural arithmetic, approximately **1.484111039605604300 × 10^1122**. All 20 new modules verified with Lean 4.37.1 and pinned Mathlib; final theorem has only standard axioms. The Window 81 external-review package remains fixed. The full conjecture remains open.
