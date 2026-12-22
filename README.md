@@ -2,7 +2,17 @@
 
 Lean-checked partial results for Erdős Problem #287. The full conjecture remains open.
 
-## End-to-end Lean verification through window 71
+## Clean source replay and verification through window 81
+
+[Download complete source, clean replay logs, and instructions](Erdos287-Lean-End-to-End-81.zip). Lean 4.27.0 checked `Erdos287.gap_at_least_three_through_81` in `CompleteThrough81.lean` without an incoming range assumption. Exact endpoint: `1358 * ((4 * 4756763419^115) / 500)` using natural-number division, approximately **8.449251518645527 × 10^1113**.
+
+Ten independently searched prime-power links extend window 71. Every concrete prime certificate and overlap has checked. All local proof modules were built from source in the same run: first the 447-module published W71 archive from a fresh workspace (no local compiled project checkpoint), then 20 new modules, giving 467 checked local modules in total. Pinned Lean and Mathlib cache were freshly downloaded; the final axiom audit lists only `propext`, `Classical.choice`, and `Quot.sound`. This is a same-project clean replay, not external independent replication.
+
+Earlier chain attribution: Arifuddin, Wang and Chen (window 61). This remains a finite partial exclusion, not the full conjecture or a claim of priority.
+
+Archive SHA-256: `256b245a5ceb5b85e477aa49fd94d5bfa6f4c86072f5bd644be9ef869d56676a`.
+
+## Previous end-to-end Lean verification through window 71
 
 [Download complete source and replay instructions](Erdos287-Lean-End-to-End-71.zip). Lean 4.27.0 checked `Erdos287.gap_at_least_three_through_71` in `CompleteThrough71.lean` with no incoming range assumption. Exact endpoint: `1358 * ((6 * 57667146287^103) / 500)` with natural-number division, approximately **3.870013184212625 × 10^1109**.
 
