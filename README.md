@@ -2,6 +2,10 @@
 
 Lean-checked partial results for Erdős Problem #287. The full conjecture remains open.
 
+## Signed-interval omission shortcut
+
+[Lean theorem](experiments/SignedForcedRow.lean) bounds the signed, normalized sum of any subset containing prescribed cofactors. If that interval contains no multiple of the prime, the prescribed selection is impossible without subset enumeration or a large bitset. [Three checked examples](experiments/SignedForcedExamples.lean) include the actual omissions from W106 and W108 and a 24-term row at p=149939. The shortcut is not universal; several earlier windows still require the exact bitset checker. This is an alternative certificate technique, not a new bound.
+
 ## Verified through Window 108
 
 [Download full proof source and logs](Erdos287-Lean437-End-to-End-108.zip). Widening the new bitset certificate to allow two multiples of the neighboring prime, then four more independently found links, extends the continuous bound to **4.44162209072702371 × 10^1124**. The final theorem `Erdos287.gap_at_least_three_through_108` checks exact endpoint `16 * 1488559^182 - 1`, without an incoming range assumption and with standard axioms only. Lean 4.37.1 and pinned Mathlib; this is checkpoint-backed, not an independent clean replay. Archive SHA-256: `ed909f1611899e6cb42044ffb9814dcd72cb08e052d8665fa63fb5e743399960`. The fixed Window 81 Palomar submission remains separate; the full conjecture is open.
