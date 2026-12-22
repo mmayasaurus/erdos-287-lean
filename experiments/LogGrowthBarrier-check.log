@@ -1,0 +1,3 @@
+'Erdos287.no_optional24_sum98' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.saturation49279_not24' depends on axioms: [propext, Classical.choice]
+'Erdos287.saturation49279_at25' depends on axioms: [propext, Classical.choice]
