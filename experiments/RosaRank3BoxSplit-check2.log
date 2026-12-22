@@ -1,0 +1,5 @@
+arithmetic declarations passed
+row declarations started
+pins established
+row conflicts established
+'Erdos287.rank3_wider_box' depends on axioms: [propext, Classical.choice, Quot.sound]
