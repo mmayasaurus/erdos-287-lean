@@ -2,7 +2,17 @@
 
 Lean-checked partial results for Erdős Problem #287. The full conjecture remains open.
 
-## End-to-end Lean verification through window 60
+## End-to-end Lean integration through window 61
+
+[Download source and replay instructions](Erdos287-Lean-End-to-End-61.zip). Lean 4.27.0 checked `Erdos287.gap_at_least_three_through_61` in `CompleteThrough61.lean`, with no incoming range assumption. Exact endpoint: `1358 * ((4 * 59748713^142) / 500)` with natural-number division, approximately **1.8821080677618324 × 10^1105**.
+
+The chain integrates the last 44 power-pair links from [Arifuddin's published table](https://github.com/Foundation-0/math0/blob/321577cd7484938430ff29adcd4f0e1a641c8aea/studies/erdos_317_287/pairs.json) and all 20 links from [Wang's published continuation](https://github.com/Ethan-prog-netizen/erdos-835-287-progress/blob/e85c85bb0b028beef2fc51e3d43ea3c9468c4ccd/erdos287_chain_extension.json), building on Chen's underlying construction. The elementary harmonic block bound was widened to 1358/500 using a kernel-checked finite reciprocal sum. This is a formal integration of their work and a small refinement of the endpoint, not a claim of priority or a full solution.
+
+The checkpoint-backed run restored 407 previously checked W60 modules, recompiled foundational modules and pinned upstream P287.Main, and checked all 20 new modules, including 240 recursive seed certificates and all 64 primality/overlap links. Final axiom audit: `propext`, `Classical.choice`, `Quot.sound` only. The optional ProofWidgets JavaScript cache fetch was skipped for headless replay. This is not an independent clean rebuild of every module.
+
+Archive SHA-256: `bf69e5a97d4f64cd7c97006c4e8f5ca0fc8f51e25910aafc9b1cb9b5fdbd0686`.
+
+## Previous end-to-end replay through window 60
 
 [Download the complete source and replay instructions](Erdos287-Lean-End-to-End-60.zip). Lean 4.27.0 checked `Erdos287.gap_at_least_three_through_60` in `CompleteThrough60.lean`. The exact excluded upper endpoint is `173 * (6 * 18570715301^105 / 64)` with natural-number division, approximately **2.7354182999246087 × 10^1079**.
 
