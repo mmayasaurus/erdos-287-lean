@@ -1,0 +1,30 @@
+3 enum
+
+real	0m16.903s
+user	0m16.539s
+sys	0m0.865s
+3 bits
+
+real	0m0.446s
+user	0m0.448s
+sys	0m0.244s
+4 enum
+
+real	0m14.666s
+user	0m14.298s
+sys	0m1.319s
+4 bits
+
+real	0m0.628s
+user	0m0.816s
+sys	0m0.364s
+5 enum
+
+real	0m30.977s
+user	0m29.803s
+sys	0m3.010s
+5 bits
+
+real	0m0.902s
+user	0m1.010s
+sys	0m0.658s

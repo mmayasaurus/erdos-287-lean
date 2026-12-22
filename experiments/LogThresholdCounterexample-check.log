@@ -1,0 +1,2 @@
+'Erdos287.optional_log_bound_failure' depends on axioms: [propext, Classical.choice]
+'Erdos287.optional_full_at22' depends on axioms: [propext, Classical.choice]
