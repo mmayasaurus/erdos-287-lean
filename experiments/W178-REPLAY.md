@@ -1,0 +1,2 @@
+# W178
+Fresh wheel hub seed1 exponent10152 cofactors2622/2623, witnesses421/61, budgets7126/7129. U≈2.2475288452012531418 × 10^3277 (2.6310320170950824353× W177). Complete Lean 4.37.1 theorem gap_at_least_three_w178 and exact overlap verified with standard axioms. Replay python gen_w111.py w178_double_hit.json 178; stack131072. OMA chain credited to @sloan111, lefttosolve2/open-math-agents PR #333331. Conjecture remains open.
