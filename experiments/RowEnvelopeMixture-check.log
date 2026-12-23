@@ -1,0 +1,2 @@
+'Erdos287.row_affine_upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.row_affine_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
