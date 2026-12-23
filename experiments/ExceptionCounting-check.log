@@ -1,0 +1,5 @@
+'Erdos287.bad_prime_distinct_numerators' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.occupied_prime_rows_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.occupied_row_exception' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.unique_large_divisor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.bad_prime_count_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
