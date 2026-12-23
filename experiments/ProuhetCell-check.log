@@ -1,0 +1,5 @@
+'Erdos287.four_hole_difference' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.four_hole_difference_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.two_hole_difference' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.two_hole_difference_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.one_hole_step' depends on axioms: [propext, Classical.choice, Quot.sound]
