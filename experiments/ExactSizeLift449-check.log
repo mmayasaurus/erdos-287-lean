@@ -1,0 +1,3 @@
+'Erdos287.lifted449_count_total' depends on axioms: [propext, Classical.choice]
+'Erdos287.lifted449_counts' depends on axioms: [propext, Classical.choice]
+'Erdos287.lifted449_exact_counts' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,11 @@
+'Erdos287.subsetSumSize_sum' depends on axioms: [propext]
+'Erdos287.subsetSumSize_class' depends on axioms: [propext, Quot.sound]
+'Erdos287.product_mod_projects' depends on axioms: [propext]
+'Erdos287.sizeClass_unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+SizeClassLift.lean:60:30: warning: Variable name `r` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _r
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+'Erdos287.lifted_class_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
