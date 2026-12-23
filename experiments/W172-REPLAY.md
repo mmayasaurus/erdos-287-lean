@@ -1,0 +1,2 @@
+# W172
+Fresh delayed hub seed2 from W171-baseline search, exponent10150, adjacent cofactors2181/2180, witnesses419/109, budgets5927/5925. U≈1.0973715728477717166 × 10^3276 (2.6106241619415338509× W171). Exact overlap and complete Lean 4.37.1 theorem gap_at_least_three_w172 standard axioms. Replay python gen_w111.py w172_oldbaseline_hit.json 172; stack131072. OMA chain credited to @sloan111, lefttosolve2/open-math-agents PR #333331. Full conjecture remains open.
