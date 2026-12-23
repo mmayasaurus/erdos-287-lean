@@ -1,0 +1,2 @@
+# W154
+Reused W153 hub with cofactors 2291/2290, exponent10142, witnesses43/43, k6226/l6224. Exact endpoint U in w154_reuse_hit.json ≈6.7821202567214493342e3272 (1.109980620155039× W153). Full joined Lean theorem gap_at_least_three_w154 passes standard axioms. Full conjecture remains open. Underlying OMA chain @sloan111, lefttosolve2/open-math-agents PR #333331. Replay python gen_w111.py w154_reuse_hit.json 154; Lean 4.37.1 stack131072.
