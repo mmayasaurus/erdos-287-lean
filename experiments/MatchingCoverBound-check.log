@@ -1,0 +1,8 @@
+MatchingCoverBound.lean:11:5: warning: Variable name `hS` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hS
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+'Erdos287.maximal_matching_cover_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.matching_cover_survivor' depends on axioms: [propext, Classical.choice, Quot.sound]
