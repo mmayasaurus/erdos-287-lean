@@ -1,0 +1,2 @@
+'Erdos287.neighbor_plus_sieve' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.neighbor_minus_sieve' depends on axioms: [propext, Classical.choice, Quot.sound]

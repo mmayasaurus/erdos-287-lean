@@ -1,0 +1,15 @@
+100 2 {'tested': 12, 'zero': 12, 'all': 3}
+100 3 {'tested': 12, 'zero': 12, 'all': 3}
+100 4 {'tested': 12, 'zero': 12, 'all': 3}
+100 5 {}
+100 6 {}
+1000 2 {'tested': 12, 'zero': 12, 'all': 3}
+1000 3 {'tested': 12, 'zero': 12, 'all': 3}
+1000 4 {'tested': 12, 'zero': 12, 'all': 3}
+1000 5 {'tested': 12, 'zero': 12, 'all': 3}
+1000 6 {'tested': 12, 'zero': 12, 'all': 3}
+10000 2 {'tested': 12, 'zero': 12, 'all': 3}
+10000 3 {'tested': 12, 'zero': 12, 'all': 3}
+10000 4 {'tested': 12, 'zero': 12, 'all': 3}
+10000 5 {'tested': 12, 'zero': 12, 'all': 3}
+10000 6 {'tested': 12, 'zero': 12, 'all': 3}
