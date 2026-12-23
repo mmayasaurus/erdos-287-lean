@@ -1,0 +1,2 @@
+'Erdos287.coupled_row_17_23' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.propagated_three_row_17_100' depends on axioms: [propext, Classical.choice, Quot.sound]
