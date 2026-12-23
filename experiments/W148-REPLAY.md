@@ -1,0 +1,3 @@
+# W148
+The exact adjacent pair found by the wheel/Proth search uses cofactors 2326 and 2327 and exponent 10140. Both certificates and the overlap with W147 are checked in Lean 4.37.1; `Erdos287.gap_at_least_three_w148` excludes counterexamples through the exact natural endpoint U in w148_double_hit.json, approximately 6.5160848243125168041e3271 (2.5359380569955988156 times W147). This remains finite, not the full conjecture. The underlying OMA chain is credited to @sloan111, lefttosolve2/open-math-agents PR #333331.
+Replay: in the existing checked environment run `python gen_w111.py w148_double_hit.json 148` then `lake env lean --tstack=131072 -R . -o "$LEAN_PATH/W148.olean" W148.lean` with stack limit 131072. The log reports the three standard axioms.

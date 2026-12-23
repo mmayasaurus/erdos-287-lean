@@ -1,0 +1,9 @@
+ShiftedCycleObstruction.lean:13:5: warning: Variable name `hp` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hp
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+'Erdos287.directed_triangle_cofactor_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.signed_triangle_balance' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.no_reverse_shifted_pair' depends on axioms: [propext, Classical.choice, Quot.sound]
