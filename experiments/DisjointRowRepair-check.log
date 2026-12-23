@@ -1,0 +1,4 @@
+'Erdos287.simultaneous_prime_repair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.large_prime_rows_disjoint' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.disjoint_row_repair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.backbone_no_adjacent_omissions' depends on axioms: [propext, Classical.choice, Quot.sound]

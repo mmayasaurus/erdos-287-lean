@@ -1,0 +1,16 @@
+10000 2000 exact certified absolute error upper bound 0.000244722576188091633841547762
+10000 2000 rows 0 repaired 0 all-residue rows 0 failed 0 added 0 added mass 0
+10000 3700 exact certified absolute error upper bound 0.005562586267163068830905349163
+10000 3700 rows 0 repaired 0 all-residue rows 0 failed 0 added 0 added mass 0
+100000 20000 exact certified absolute error upper bound 0.000015792324099728944340093477
+100000 20000 rows 17 repaired 17 all-residue rows 17 failed 0 added 77 added mass 0.0033228267500907236
+100000 37000 exact certified absolute error upper bound 0.026609153157654196554996562882
+100000 37000 rows 17 repaired 17 all-residue rows 17 failed 0 added 79 added mass 0.0019635564299263697
+1000000 200000 exact certified absolute error upper bound 0.000001200701852405585048430441
+1000000 200000 rows 135 repaired 135 all-residue rows 135 failed 0 added 723 added mass 0.0033538444657317556
+1000000 370000 exact certified absolute error upper bound 0.050796997589111959076235388432
+1000000 370000 rows 135 repaired 135 all-residue rows 135 failed 0 added 718 added mass 0.001856527928359085
+4000000 800000 exact certified absolute error upper bound 4.09527225662728647802252E-7
+4000000 800000 rows 372 repaired 372 all-residue rows 372 failed 0 added 2247 added mass 0.0026656896375836596
+4000000 1480000 exact certified absolute error upper bound 0.060939553224417780631109187491
+4000000 1480000 rows 372 repaired 372 all-residue rows 372 failed 0 added 2203 added mass 0.0014459012290381967
