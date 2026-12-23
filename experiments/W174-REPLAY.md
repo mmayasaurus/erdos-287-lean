@@ -1,0 +1,2 @@
+# W174
+Fresh delayed hub seed13 from W173-baseline search, m10150 cofactors2630/2629, witnesses421/239, budgets7148/7145. U≈2.7353546455394641136 × 10^3276 (2.0038527632634812242× W173). Exact overlap and complete gap_at_least_three_w174 verified Lean 4.37.1 standard axioms only. Replay python gen_w111.py w174_oldbaseline_hit.json 174; stack131072. Underlying OMA chain credited to @sloan111, lefttosolve2/open-math-agents PR #333331. Full conjecture remains open.
