@@ -1,0 +1,2 @@
+# W164
+Fresh delayed hub from W163-baseline search seed10, exponent10146 cofactors2393/2392, witnesses461/23, budgets6504/6501. Exact U≈5.751333056906354408 × 10^3274 (2.1313839588368135583× W163). Exact overlap and complete gap_at_least_three_w164 checked Lean 4.37.1 standard axioms. Replay python gen_w111.py w164_oldbaseline_hit.json 164, stack131072. OMA chain credited to @sloan111, lefttosolve2/open-math-agents PR #333331. Full conjecture open.
