@@ -1,0 +1,1 @@
+'Erdos287.translated_cofactor_mod' depends on axioms: [propext, Classical.choice]
