@@ -1,0 +1,1 @@
+W193 joins W192, reaching 4.3622231308195789749e3280 (2.494915839 times W192). m10158, cofactors2614/2613, witnesses419/67, budgets7104/7102. End-to-end Lean 4.37.1 standard axioms only, full conjecture open. Chain includes @sloan111 OMA PR #333331. Generate `python gen_w111.py w193_double_hit.json 193` and replay W193.lean.
