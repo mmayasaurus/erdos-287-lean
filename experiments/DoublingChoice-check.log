@@ -1,0 +1,24 @@
+DoublingChoice.lean:16:69: warning: This simp argument is unused:
+  List.map_append
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [List.cons_append, allSubsetSums, ih, List.flatMap_append]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+DoublingChoice.lean:24:10: warning: This simp argument is unused:
+  Function.comp_def
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [Nat.add_assoc]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'Erdos287.allSubsetSums_append' depends on axioms: [propext, Quot.sound]
+DoublingChoice.lean:59:10: warning: This simp argument is unused:
+  Function.comp_def
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [Nat.mul_add, Nat.add_comm]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'Erdos287.doubling_multiset' depends on axioms: [propext, Quot.sound]
+'Erdos287.doubling_chains_even' depends on axioms: [propext, Classical.choice, Quot.sound]
