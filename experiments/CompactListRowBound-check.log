@@ -1,0 +1,3 @@
+'Erdos287.compact_list_unforced_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.compact_list_forced_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.compact_list_forced_impossible' depends on axioms: [propext, Classical.choice, Quot.sound]

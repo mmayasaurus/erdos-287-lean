@@ -1,0 +1,57 @@
+CompactListStep.lean:15:39: warning: This simp argument is unused:
+  List.getElem?_map
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [compactTable, compactListStep, List.getElem?_range, hr]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+CompactListStep.lean:15:57: warning: This simp argument is unused:
+  List.getElem?_range
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [compactTable, compactListStep, List.getElem?_map, hr]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+CompactListStep.lean:16:39: warning: This simp argument is unused:
+  List.getElem?_map
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [compactTable, compactListStep, List.getElem?_range, hr, compactStep]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+CompactListStep.lean:16:57: warning: This simp argument is unused:
+  List.getElem?_range
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [compactTable, compactListStep, List.getElem?_map, hr, compactStep]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+CompactListStep.lean:23:49: warning: This simp argument is unused:
+  List.getElem?_map
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [compactTable, compactList, compactMass, List.getElem?_range, hr]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+CompactListStep.lean:23:67: warning: This simp argument is unused:
+  List.getElem?_range
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [compactTable, compactList, compactMass, List.getElem?_map, hr]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+CompactListStep.lean:25:49: warning: This simp argument is unused:
+  List.getElem?_map
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [compactTable, compactList, compactMass, List.getElem?_range, hr, hn]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+CompactListStep.lean:25:67: warning: This simp argument is unused:
+  List.getElem?_range
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [compactTable, compactList, compactMass, List.getElem?_map, hr, hn]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'Erdos287.compact_list_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
