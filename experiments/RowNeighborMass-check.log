@@ -1,0 +1,1 @@
+'Erdos287.neighbor_mass_strict' depends on axioms: [propext, Classical.choice, Quot.sound]
