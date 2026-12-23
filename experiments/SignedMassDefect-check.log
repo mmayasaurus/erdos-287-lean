@@ -13,3 +13,10 @@ Hint: The binding can be removed (if unused) or named `_` (if used implicitly). 
 
 Note: This linter can be disabled with `set_option linter.unusedVariables false`
 'Erdos287.mass_lattice_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+SignedMassDefect.lean:73:63: warning: Variable name `hL` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hL
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+'Erdos287.residual_denominator_exact' depends on axioms: [propext, Classical.choice, Quot.sound]

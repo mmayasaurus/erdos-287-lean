@@ -66,3 +66,20 @@ theorem mass_lattice_count (S : Finset Nat) (a b R : Nat)
   rwa [Nat.card_Icc] at hh
 #print axioms mass_lattice_count
 end Erdos287
+namespace Erdos287
+/-- If D=C*L and the scaled error is smaller than 1/L in both
+directions, C-divisibility turns the approximation into equality.
+The hypotheses are written as cleared-denominator inequalities. -/
+theorem residual_denominator_exact (x D C L : Nat) (hC : 0<C) (hL : 0<L)
+    (hD : D=C*L) (hmod : x%C=D%C)
+    (hu : L*x<L*D+D) (hl : L*D<L*x+D) : x=D := by
+  have h1 : L*x<L*(D+C) := by
+    rw [Nat.mul_add,Nat.mul_comm L C,←hD]
+    exact hu
+  have h2 : L*D<L*(x+C) := by
+    rw [Nat.mul_add,Nat.mul_comm L C,←hD]
+    exact hl
+  exact integer_mass_separation x D C hC hmod
+    (Nat.lt_of_mul_lt_mul_left h1) (Nat.lt_of_mul_lt_mul_left h2)
+#print axioms residual_denominator_exact
+end Erdos287

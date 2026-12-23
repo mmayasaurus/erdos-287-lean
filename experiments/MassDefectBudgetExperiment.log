@@ -1,0 +1,12 @@
+1000 2 max residual threshold 16 log10 denominator 5.858
+1000 4 max residual threshold 28 log10 denominator 10.905
+1000 8 max residual threshold 58 log10 denominator 23.216
+1000 16 max residual threshold 108 log10 denominator 46.89
+10000 2 max residual threshold 18 log10 denominator 7.088
+10000 4 max residual threshold 40 log10 denominator 15.728
+10000 8 max residual threshold 72 log10 denominator 30.75
+10000 16 max residual threshold 150 log10 denominator 63.696
+100000 2 max residual threshold 24 log10 denominator 9.729
+100000 4 max residual threshold 46 log10 denominator 18.974
+100000 8 max residual threshold 96 log10 denominator 38.857
+100000 16 max residual threshold 180 log10 denominator 78.11
