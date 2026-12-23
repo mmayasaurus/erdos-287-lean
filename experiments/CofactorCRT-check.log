@@ -1,0 +1,4 @@
+'Erdos287.cofactor_linear_parameter' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.cofactor_quotient_parameter' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.adjacent_cofactor_same_residue' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.cofactor_progression_preserved' depends on axioms: [propext, Classical.choice, Quot.sound]

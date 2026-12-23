@@ -1,0 +1,1 @@
+'Erdos287.adjacent_cofactor_opposite_parity' depends on axioms: [propext, Classical.choice, Quot.sound]

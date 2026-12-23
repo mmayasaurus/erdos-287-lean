@@ -1,0 +1,2 @@
+'Erdos287.eligible_pair_window' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.local_pair_reduction' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,4 @@
+'Erdos287.unique_large_cofactor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.adjacent_cofactor_coprime' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.eligible_cofactor_pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.no_eligible_cross_relation' depends on axioms: [propext, Classical.choice, Quot.sound]
