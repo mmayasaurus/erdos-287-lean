@@ -1,0 +1,1 @@
+'Erdos287.anchored_negative_part_positive' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,1 @@
+'Erdos287.anchored_sumset_witness' depends on axioms: [propext, Classical.choice, Quot.sound]
