@@ -1,0 +1,4 @@
+'Erdos287.mass449_exact_table' depends on axioms: [propext, Classical.choice]
+'Erdos287.mass449_exact_envelope' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.mass449_size34_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.mass449_zero_row' depends on axioms: [propext, Classical.choice]

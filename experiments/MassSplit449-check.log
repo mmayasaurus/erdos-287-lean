@@ -1,0 +1,80 @@
+stage 0
+'Erdos287.m449E0' depends on axioms: [propext, Classical.choice]
+stage 1
+'Erdos287.m449E1' depends on axioms: [propext, Classical.choice]
+stage 2
+'Erdos287.m449E2' depends on axioms: [propext, Classical.choice]
+stage 3
+'Erdos287.m449E3' depends on axioms: [propext, Classical.choice]
+stage 4
+'Erdos287.m449E4' depends on axioms: [propext, Classical.choice]
+stage 5
+'Erdos287.m449E5' depends on axioms: [propext, Classical.choice]
+stage 6
+'Erdos287.m449E6' depends on axioms: [propext, Classical.choice]
+stage 7
+'Erdos287.m449E7' depends on axioms: [propext, Classical.choice]
+stage 8
+'Erdos287.m449E8' depends on axioms: [propext, Classical.choice]
+stage 9
+'Erdos287.m449E9' depends on axioms: [propext, Classical.choice]
+stage 10
+'Erdos287.m449E10' depends on axioms: [propext, Classical.choice]
+stage 11
+'Erdos287.m449E11' depends on axioms: [propext, Classical.choice]
+stage 12
+'Erdos287.m449E12' depends on axioms: [propext, Classical.choice]
+stage 13
+stage 13
+'Erdos287.m449E13' depends on axioms: [propext, Classical.choice]
+stage 14
+'Erdos287.m449E14' depends on axioms: [propext, Classical.choice]
+stage 15
+'Erdos287.m449E15' depends on axioms: [propext, Classical.choice]
+stage 16
+'Erdos287.m449E16' depends on axioms: [propext, Classical.choice]
+stage 17
+'Erdos287.m449E17' depends on axioms: [propext, Classical.choice]
+stage 18
+'Erdos287.m449E18' depends on axioms: [propext, Classical.choice]
+stage 19
+'Erdos287.m449E19' depends on axioms: [propext, Classical.choice]
+stage 20
+'Erdos287.m449E20' depends on axioms: [propext, Classical.choice]
+stage 21
+'Erdos287.m449E21' depends on axioms: [propext, Classical.choice]
+stage 22
+'Erdos287.m449E22' depends on axioms: [propext, Classical.choice]
+stage 23
+'Erdos287.m449E23' depends on axioms: [propext, Classical.choice]
+stage 24
+'Erdos287.m449E24' depends on axioms: [propext, Classical.choice]
+stage 25
+'Erdos287.m449E25' depends on axioms: [propext, Classical.choice]
+stage 26
+'Erdos287.m449E26' depends on axioms: [propext, Classical.choice]
+stage 27
+'Erdos287.m449E27' depends on axioms: [propext, Classical.choice]
+stage 28
+'Erdos287.m449E28' depends on axioms: [propext, Classical.choice]
+stage 29
+MassStage449_29.lean:7:4: error: maximum recursion depth has been reached
+use `set_option maxRecDepth <num>` to increase limit
+use `set_option diagnostics true` to get diagnostic information
+'Erdos287.m449E29' depends on axioms: [propext, Classical.choice]
+stage 29
+'Erdos287.m449E29' depends on axioms: [propext, Classical.choice]
+stage 30
+'Erdos287.m449E30' depends on axioms: [propext, Classical.choice]
+stage 31
+'Erdos287.m449E31' depends on axioms: [propext, Classical.choice]
+stage 32
+'Erdos287.m449E32' depends on axioms: [propext, Classical.choice]
+stage 33
+'Erdos287.m449E33' depends on axioms: [propext, Classical.choice]
+stage 34
+'Erdos287.m449E34' depends on axioms: [propext, Classical.choice]
+stage 35
+'Erdos287.m449E35' depends on axioms: [propext, Classical.choice]
+stage 36
+'Erdos287.m449E36' depends on axioms: [propext, Classical.choice]
