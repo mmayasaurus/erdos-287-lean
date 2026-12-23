@@ -1,0 +1,1 @@
+'Erdos287.oma_adjacent_window_tighter' depends on axioms: [propext, Classical.choice, Quot.sound]
