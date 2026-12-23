@@ -1,0 +1,2 @@
+# W152
+Reused W151 prime hub with cofactors 2689/2690, exponent 10142, witnesses 419/269 and cofactor budgets 7308/7311. Exact endpoint U in w152_reuse_hit.json ≈ 2.4767824889296366249e3272, 1.020493358633776× W151. Complete Lean theorem gap_at_least_three_w152 passed with three standard axioms; full conjecture remains open. Underlying OMA chain: @sloan111, lefttosolve2/open-math-agents PR #333331. Replay with python gen_w111.py w152_reuse_hit.json 152; Lean 4.37.1 with stack 131072.

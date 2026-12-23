@@ -1,0 +1,1 @@
+'Erdos287.one_hole_actual_conflict' depends on axioms: [propext, Classical.choice, Quot.sound]

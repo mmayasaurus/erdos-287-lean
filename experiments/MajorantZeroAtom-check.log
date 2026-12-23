@@ -1,0 +1,1 @@
+'Erdos287.general_majorant_zero_atom' depends on axioms: [propext, Classical.choice, Quot.sound]
