@@ -1,0 +1,1 @@
+W185 joins W184, reaching 6.8373937732591572262e3278 (1.107457899 times W184). m10154, cofactors 2762/2763, witnesses 53/43, budgets 7507/7509. Standard axioms only, Lean 4.37.1 end-to-end; the full conjecture remains open. Chain includes @sloan111's OMA PR #333331. Generate `python gen_w111.py w185_reuse_hit.json 185` and replay W185.lean.
