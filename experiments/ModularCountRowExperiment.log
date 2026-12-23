@@ -1,0 +1,4 @@
+100 500 15 {'tests': 280, 'positive': 280, 'positive_mod16': 261, 'positive_mod4': 205, 'positive_mod8': 238, 'positive_mod2': 136}
+500 1500 22 {'tests': 576, 'positive': 576, 'positive_mod4': 409, 'positive_mod8': 492, 'positive_mod16': 538, 'positive_mod2': 279}
+1500 3000 28 {'tests': 764, 'positive': 764, 'positive_mod8': 670, 'positive_mod16': 717, 'positive_mod2': 390, 'positive_mod4': 582}
+3000 5000 35 {'tests': 956, 'positive': 956, 'positive_mod4': 717, 'positive_mod8': 840, 'positive_mod16': 887, 'positive_mod2': 442}
