@@ -1,0 +1,6 @@
+M 100 span 63 splits 2 distinct targets 2
+target range 40 42 example (40, 72, 90)
+M 1000 span 630 splits 50 distinct targets 27
+target range 372 480 example (372, 620, 930)
+M 10000 span 6300 splits 722 distinct targets 313
+target range 3702 4920 example (3702, 6170, 9255)

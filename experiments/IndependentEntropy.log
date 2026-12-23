@@ -1,0 +1,1 @@
+'Erdos287.independent_entropy_barrier' depends on axioms: [propext, Classical.choice, Quot.sound]

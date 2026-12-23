@@ -1,0 +1,8 @@
+'Erdos287.canonical_with_fixed_selected' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.canonical_deficit_exists' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.parity_independent_partition' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.canonical_merge_blocked' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.canonical_trade_blocked' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.canonical_omission_exists' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.reciprocal_split_identity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.canonical_split_blocked' depends on axioms: [propext, Classical.choice, Quot.sound]
