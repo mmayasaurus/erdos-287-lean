@@ -1,0 +1,4 @@
+'Erdos287.parity_no_single_switch' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.parity_no_reverse_switch' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.rosa_parity_witness' does not depend on any axioms
+'Erdos287.rosa_parity_omissions_nonadjacent' does not depend on any axioms
