@@ -1,0 +1,5 @@
+'Erdos287.two_distant_omissions_28' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.seven_individual_viability' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.forbidden_pair_on_row' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.thirteen_individual_viability' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.thirteen_nonadjacent_omission_obstruction' depends on axioms: [propext, Classical.choice, Quot.sound]
