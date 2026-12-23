@@ -1,0 +1,8 @@
+'Erdos287.translate_loss_period' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.translate_loss_local' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.translate_loss_bounded' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.lcm_shift_factorization_bounded' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.shift_reduced_valuation_bounded' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.congruent_pow_dvd_iff' depends on axioms: [propext]
+'Erdos287.congruent_factorization_below' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.congruent_cleared' depends on axioms: [propext, Classical.choice]
