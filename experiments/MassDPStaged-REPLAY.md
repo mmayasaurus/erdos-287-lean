@@ -1,0 +1,1 @@
+The list refinement of denseMass is Lean verified. GenerateMassStages.py produces a literal complete table for each local recurrence, with Lean checking each transition independently, avoiding full exponential functional reduction. The p=31, k=8 example passes every transition with standard axioms. Larger p=449 k=36 is under investigation; no verified claim yet. Lean 4.37.1.
