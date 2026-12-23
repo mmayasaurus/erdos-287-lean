@@ -1,0 +1,1 @@
+W187 joins W186 to a reuse hub, reaching 2.0069108502954483271e3279 (1.096735669 times W186). m10156, cofactors 2755/2754, witnesses 419/419, budgets 7488/7485. Lean 4.37.1 standard axioms, full conjecture open. Chain includes @sloan111's OMA PR #333331. Generate `python gen_w111.py w187_reuse_hit.json 187` and replay W187.lean.
