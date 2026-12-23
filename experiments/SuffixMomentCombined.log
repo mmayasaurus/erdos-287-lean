@@ -1,0 +1,1 @@
+'Erdos287.equal_suffix_next_moment' depends on axioms: [propext, Classical.choice, Quot.sound]

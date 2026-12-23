@@ -1,0 +1,6 @@
+prefix trials 5000 mass-compatible two-site residuals 106 square tests passed 0 actual suffix completions 0
+moment 0 true 601 recovered 601 width 6.01e-25 checked True
+moment 1 true 300700 recovered 300700 width 6.01e-22 checked True
+moment 2 true 200700500 recovered 200700500 width 6.01e-19 checked True
+moment 3 true 150700749400 recovered 150700749400 width 6.01e-16 checked True
+all 77 small gap/cardinality configurations agree with exact contiguous first-moment range

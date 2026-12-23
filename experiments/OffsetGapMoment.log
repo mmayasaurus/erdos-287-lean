@@ -1,0 +1,3 @@
+'Erdos287.doubled_weight_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.gap_offsets_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.gap_first_moment_formula' depends on axioms: [propext, Classical.choice, Quot.sound]
