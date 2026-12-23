@@ -1,0 +1,2 @@
+'Erdos287.common_grid_difference' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.interval_unique_grid_point' depends on axioms: [propext, Classical.choice, Quot.sound]

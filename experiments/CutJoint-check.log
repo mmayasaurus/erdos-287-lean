@@ -1,0 +1,2 @@
+'Erdos287.middle_block_cut_budget' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.middle_block_lcm_budget' depends on axioms: [propext, Classical.choice, Quot.sound]
