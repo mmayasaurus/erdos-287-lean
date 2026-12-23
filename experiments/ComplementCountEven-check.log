@@ -1,0 +1,1 @@
+'Erdos287.centered_count_even' depends on axioms: [propext, Classical.choice, Quot.sound]
