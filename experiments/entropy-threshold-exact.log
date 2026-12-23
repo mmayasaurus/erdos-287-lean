@@ -1,0 +1,3 @@
+K 26000 M bit length 10836 T bit length 10821 r 4 sum count bound bits 9438 exception count bound bits 9439 site bound bits 9454
+Exact comparison K*B < M^(.9): True
+Cofactor size vs old 1.562 log M: approximately 2.216143411036461

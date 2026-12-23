@@ -1,0 +1,6 @@
+'Erdos287.occupied_prime_rows_entropy_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.prime_product_dvd' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.large_prime_divisor_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.exceptional_prime_entropy_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.subset_sum_grid_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.split_grid_entropy_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
