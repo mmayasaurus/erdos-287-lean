@@ -1,0 +1,2 @@
+# W162
+Fresh hub from longer W161-baseline search seed1, exponent10146, cofactors2584/2583, exact half-order witnesses431/419, budgets7023/7020. U≈2.5550287945039084559 × 10^3274 (2.0252680033130683622× W161); another candidate from W160 baseline was smaller, not needed. Entire theorem gap_at_least_three_w162 passed Lean 4.37.1 with standard axioms. Replay python gen_w111.py w162_oldbaseline_hit.json 162; stack131072. OMA chain credited to @sloan111, lefttosolve2/open-math-agents PR #333331. Full conjecture remains open.
