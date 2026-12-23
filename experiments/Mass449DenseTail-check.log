@@ -1,0 +1,5 @@
+'Erdos287.omittedPairs_clear' depends on axioms: [propext]
+'Erdos287.subsetSumSize_complement' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.subsetSizeTwo' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.mass449_size34_exact_via_complement' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.mass449_size35_exact_via_complement' depends on axioms: [propext, Classical.choice, Quot.sound]
