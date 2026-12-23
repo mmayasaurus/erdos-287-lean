@@ -1,0 +1,1 @@
+'Erdos287.disjoint_rows_budget' depends on axioms: [propext, Classical.choice, Quot.sound]
