@@ -1,0 +1,2 @@
+# W171
+Delayed fresh hub from W170-baseline search seed5, m10148, cofactors2566/2565 and witnesses419/419, budgets6974/6971. Exact U≈4.2034835532650979356 × 10^3275 (1.0069492883145246192× W170). Entire theorem gap_at_least_three_w171 checked Lean 4.37.1 standard axioms, including overlap. Replay python gen_w111.py w171_oldbaseline_hit.json 171; stack131072. OMA chain credited to @sloan111, lefttosolve2/open-math-agents PR #333331. Full conjecture remains open.
