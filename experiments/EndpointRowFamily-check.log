@@ -1,0 +1,4 @@
+'Erdos287.endpoint_3259_row_not_empty' depends on axioms: [propext, Quot.sound]
+'Erdos287.endpoint_family_3259_16' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.endpoint_row_family' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.endpoint_family_11_4' depends on axioms: [propext, Classical.choice, Quot.sound]

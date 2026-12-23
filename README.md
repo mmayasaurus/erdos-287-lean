@@ -2,6 +2,10 @@
 
 Lean-checked partial results for Erdős Problem #287. The full conjecture remains open.
 
+## Endpoint-specific infinite families (structural experiment)
+
+[Lean module](experiments/EndpointRowFamily.lean) verifies a reusable maximum-denominator obstruction for all powers of a specified prime, using a required-cofactor modular bitset and no adjacent-gap hypothesis. In particular no strictly increasing positive unit sum equal to one can have maximum denominator `4 × 11^(t+1)` or `16 × 3259^(t+1)` for any natural `t`. The latter row admits a nonempty zero subset `[1,3,7,8,11,14]`, but none containing the endpoint cofactor 16. These sparse infinite families do not extend the continuous cutoff or solve the conjecture; they specialize the project's earlier modular tools. [Axiom audit](experiments/EndpointRowFamily-check.log) uses only standard axioms.
+
 ## Completed Lean integration of the OMA finite certificate and improved terminal endpoint
 
 [Complete source snapshot](Erdos287-OMA10309-Source.zip): all **7,100** rows from our W108 seam (3210–10309) of [@sloan111 / Open Math Agents' external computational certificate](https://github.com/lefttosolve2/open-math-agents/pull/333331) are now joined in Lean 4.37.1, using the earlier verified prefix. The complete computational verifier was also independently replayed for all 10,309 rows and 20,580 prime witnesses. The new unconditional theorem `Erdos287.gap_at_least_three_oma_extended` excludes all counterexamples with maximum denominator at most **floor(105922 × 2^10835 / 100000) ≈ 4.8416031809812395 × 10^3261**. Only the three standard axioms, no incoming range assumption. A sharpened harmonic ratio 2.718 and larger cofactor budgets allow a small extension beyond the external published computational endpoint (floor(1059 × 2^10835 / 1000)). Credit the original huge numerical certificate to @sloan111; our contributions are the concrete Lean integration and terminal refinement. This is a checkpoint-backed result, not a clean rebuild of the whole chain nor independent formal review. The full conjecture remains open. Source SHA-256: `4e05853eff7fcbf28575065ea000697cc34f6174128fa494bffb69fa22ee0ab3`.
