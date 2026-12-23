@@ -1,0 +1,2 @@
+# W160
+Fresh hub from the longer W159-baseline search, seed11, exponent10144, adjacent cofactors2283/2282, witnesses439/431 and budgets6205/6202. Exact U≈1.059278118919749392 × 10^3274 (1.256919641193845342× W159). Exact overlap and complete gap_at_least_three_w160 proved in Lean 4.37.1 using only standard axioms. Replay python gen_w111.py w160_oldbaseline_hit.json 160, stack131072. Underlying OMA chain credited to @sloan111, lefttosolve2/open-math-agents PR #333331. Full conjecture remains open.
