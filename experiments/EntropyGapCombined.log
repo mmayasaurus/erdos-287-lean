@@ -1,0 +1,2 @@
+'Erdos287.occupied_site_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.exact_gap_entropy_count' depends on axioms: [propext, Classical.choice, Quot.sound]

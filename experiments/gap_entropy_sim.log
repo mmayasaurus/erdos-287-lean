@@ -1,0 +1,4 @@
+M= 100 large primes= 10 log10 gap lists= 13.026 log10 possible exact lists after prime omission= 7.807 theory bound exact? True
+M= 1000 large primes= 73 log10 gap lists= 131.522 log10 possible exact lists after prime omission= 92.727 theory bound exact? True
+M= 10000 large primes= 560 log10 gap lists= 1316.482 log10 possible exact lists after prime omission= 1017.254 theory bound exact? True
+M= 100000 large primes= 4459 log10 gap lists= 13166.081 log10 possible exact lists after prime omission= 10764.269 theory bound exact? True
