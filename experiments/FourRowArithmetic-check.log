@@ -1,0 +1,1 @@
+'Erdos287.four_row_weight_conflict' depends on axioms: [propext, Classical.choice, Quot.sound]
