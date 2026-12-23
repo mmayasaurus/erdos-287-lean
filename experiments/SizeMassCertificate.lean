@@ -132,3 +132,48 @@ theorem nextMass_step (p w : Nat) (hp : 0<p) (T : MassTable)
     rfl
 #print axioms nextMass_step
 end Erdos287
+namespace Erdos287
+/-- Zero state and executable recurrence with an explicit finite
+residue range. The range guard avoids unreachable out-of-range states. -/
+def zeroMass : MassTable := fun r s=>if r=0 ∧ s=0 then some (0,0) else none
+def stepMass (p w : Nat) (T : MassTable) : MassTable :=
+  fun r s=>if r<p then nextMass p w T r s else none
+
+def computeMass (p : Nat) : List Nat → MassTable
+  | [] => zeroMass
+  | w::ws => stepMass p w (computeMass p ws)
+
+theorem computeMass_range (p : Nat) (hp : 0<p) (ws : List Nat) :
+    ∀ r s l u,computeMass p ws r s=some (l,u) → r<p := by
+  cases ws with
+  | nil =>
+    intro r s l u h
+    simp [computeMass,zeroMass] at h
+    omega
+  | cons w ws =>
+    intro r s l u h
+    simp only [computeMass,stepMass] at h
+    split at h <;> simp_all
+
+theorem computeMass_sound (p : Nat) (hp : 0<p) (ws : List Nat) :
+    ∀ x∈subsetSumSize ws,massCovered (computeMass p ws) p x.1 x.2 := by
+  induction ws with
+  | nil =>
+    intro x hx
+    simp [subsetSumSize] at hx
+    subst x
+    exact ⟨0,0,by simp [computeMass,zeroMass],by simp,by simp⟩
+  | cons w ws ih =>
+    intro x hx
+    rw [subsetSumSize] at hx
+    have hs := nextMass_step p w hp (computeMass p ws) (computeMass_range p hp ws)
+    have extend (m s : Nat) (hm : massCovered (nextMass p w (computeMass p ws)) p m s) :
+        massCovered (computeMass p (w::ws)) p m s := by
+      obtain ⟨l,u,ht,hl,hu⟩ := hm
+      exact ⟨l,u,by simpa [computeMass,stepMass,Nat.mod_lt _ hp] using ht,hl,hu⟩
+    rcases List.mem_append.mp hx with hx|hx
+    · exact extend _ _ (mass_step_sound p w _ _ hs _ _ (ih x hx)).1
+    · obtain ⟨y,hy,rfl⟩ := List.mem_map.mp hx
+      exact extend _ _ (mass_step_sound p w _ _ hs _ _ (ih y hy)).2
+#print axioms computeMass_sound
+end Erdos287
