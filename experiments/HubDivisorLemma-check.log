@@ -1,0 +1,3 @@
+'Erdos287.adjacent_cofactor_coprime' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.unique_hub_partner' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.unique_hub_cofactor' depends on axioms: [propext, Classical.choice, Quot.sound]
