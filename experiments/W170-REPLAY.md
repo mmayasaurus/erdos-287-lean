@@ -1,0 +1,2 @@
+# W170
+Fresh delayed wheel hub from W169-baseline search seed12, exponent10148, cofactors2564/2565, witnesses421/443, budgets6968/6971. U≈4.1744739303615487656 × 10^3275 (2.5069932430923541564× W169). Exact overlap and entire theorem gap_at_least_three_w170 checked Lean 4.37.1 standard axioms. Replay python gen_w111.py w170_oldbaseline_hit.json 170; stack131072. Underlying OMA chain credited to @sloan111, lefttosolve2/open-math-agents PR #333331. Full conjecture remains open.

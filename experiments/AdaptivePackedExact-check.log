@@ -1,0 +1,4 @@
+'Erdos287.adaptive_vector_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.adaptive_packed_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+AdaptivePackedExact.lean:111:110: warning: exponent 9863 exceeds the threshold 256, exponentiation operation was not evaluated, use `set_option exponentiation.threshold <num>` to set a new threshold
+'Erdos287.packed1409_exact_44' depends on axioms: [propext, Classical.choice, Quot.sound]
