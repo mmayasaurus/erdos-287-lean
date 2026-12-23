@@ -1,0 +1,3 @@
+'Erdos287.gcd_lcm_list_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.two_lcm_height' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.lcm_height_step' depends on axioms: [propext, Classical.choice, Quot.sound]
