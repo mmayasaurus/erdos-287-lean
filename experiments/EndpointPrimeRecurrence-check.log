@@ -1,0 +1,4 @@
+'Erdos287.terminal_prime_power_impossible' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.prime_power_lcm_member' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.terminal_prime_power_recurs' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.terminal_den_dvd_cover' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,1 @@
+'Erdos287.distinct_large_factor_recurrences' depends on axioms: [propext, Classical.choice, Quot.sound]
