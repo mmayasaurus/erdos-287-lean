@@ -1,0 +1,2 @@
+'Erdos287.common_divisor_le_span' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.large_divisor_unique_in_cell' depends on axioms: [propext, Classical.choice, Quot.sound]

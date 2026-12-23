@@ -1,0 +1,9 @@
+r 2 anchor 10001 modulus 44100 real delta 1.6084764131359402e-07 reduced denom digits 17 cancel 1
+r 2 anchor 100001 modulus 44100 real delta 1.7474015574984008e-10 reduced denom digits 21 cancel 1
+r 2 anchor 1000001 modulus 44100 real delta 1.762328978493577e-13 reduced denom digits 25 cancel 1
+r 3 anchor 10001 modulus 9261000 real delta 3.368547296562885e-08 reduced denom digits 33 cancel 1
+r 3 anchor 100001 modulus 9261000 real delta 4.317112270002704e-12 reduced denom digits 41 cancel 1
+r 3 anchor 1000001 modulus 9261000 real delta 4.4322205557200714e-16 reduced denom digits 49 cancel 1
+r 4 anchor 10001 modulus 1944810000 real delta 1.4885827482579617e-08 reduced denom digits 65 cancel 1
+r 4 anchor 100001 modulus 1944810000 real delta 2.763822250165999e-13 reduced denom digits 80 cancel 1
+r 4 anchor 1000001 modulus 1944810000 real delta 2.963813531834569e-18 reduced denom digits 97 cancel 1

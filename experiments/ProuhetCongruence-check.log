@@ -1,0 +1,4 @@
+'Erdos287.two_cell_coprime_denominator' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.two_cell_numerator' depends on axioms: [propext]
+'Erdos287.two_cell_neutral' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.congruent_coprime' depends on axioms: [propext, Classical.choice, Quot.sound]
