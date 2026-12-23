@@ -1,0 +1,1 @@
+'Erdos287.crossing_bracket' depends on axioms: [propext, Classical.choice, Quot.sound]

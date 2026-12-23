@@ -1,0 +1,2 @@
+'Erdos287.stride_independent' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.buffered_union_independent' depends on axioms: [propext, Classical.choice, Quot.sound]
