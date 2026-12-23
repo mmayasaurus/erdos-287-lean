@@ -1,0 +1,1 @@
+'Erdos287.rosa_55_row_conflict' depends on axioms: [propext, Classical.choice, Quot.sound]
