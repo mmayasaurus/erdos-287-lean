@@ -1,0 +1,3 @@
+'Erdos287.translate_difference_degree' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.low_degree_signed_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.signed_power_moment_zero' depends on axioms: [propext, Classical.choice, Quot.sound]

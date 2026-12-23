@@ -1,0 +1,2 @@
+{'local_nodes': 99, 'fail_depth_2': 3, 'fail_depth_3': 310, 'ordinary_moment_delta': 34, 'true_target': 34, 'alternative_target': 0, 'incompatible_exact_signed': 150, 'edges': 220}
+{'local_nodes': 99, 'fail_depth_2': 5, 'fail_depth_3': 309, 'ordinary_moment_delta': 96, 'true_target': 34, 'alternative_target': 0, 'incompatible_exact_signed': 190, 'edges': 220}
