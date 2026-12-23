@@ -1,0 +1,5 @@
+'Erdos287.quad_group_loss' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.quad_loss_budget' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.quad_small_valuation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.quad_two_table' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.quad_three_table' depends on axioms: [propext, Classical.choice, Quot.sound]
