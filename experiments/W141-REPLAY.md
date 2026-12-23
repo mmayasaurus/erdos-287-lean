@@ -1,0 +1,2 @@
+# Window 141
+Reused prime hub from Window 140, searched for adjacent-multiple partner by hub_reuse_all.py. Cofactors 2748/2747; witnesses 419/41; cofactor budgets 7469/7466. Exact arithmetic checked the overlap and primality witnesses. Endpoint 13590*floor(n/5000) ≈ 6.0745736961424257915e3269 (1.218085106 times W140). Prior coverage includes the formally integrated Open Math Agents certificate by @sloan111, PR #333331. The conjecture remains open.
