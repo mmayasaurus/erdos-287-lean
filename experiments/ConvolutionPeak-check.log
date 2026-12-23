@@ -1,0 +1,3 @@
+'Erdos287.convolution_peak_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.convolution_peak_pointwise' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.convolution_energy_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
