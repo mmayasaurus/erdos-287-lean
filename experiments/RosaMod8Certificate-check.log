@@ -1,0 +1,2 @@
+'Erdos287.rosa_mod8_certificate' depends on axioms: [propext, Classical.choice]
+'Erdos287.rosa_mod8_measurements' does not depend on any axioms

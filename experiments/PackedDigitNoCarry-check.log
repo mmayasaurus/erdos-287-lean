@@ -1,0 +1,2 @@
+'Erdos287.packed_add_quot' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.packed_add_digit' depends on axioms: [propext, Classical.choice, Quot.sound]

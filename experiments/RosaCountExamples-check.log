@@ -1,0 +1,5 @@
+'Erdos287.rosa331_true' depends on axioms: [propext, Classical.choice]
+'Erdos287.rosa331_false' depends on axioms: [propext, Classical.choice]
+'Erdos287.rosa23_true' depends on axioms: [propext, Classical.choice]
+'Erdos287.rosa23_false' depends on axioms: [propext, Classical.choice]
+'Erdos287.rosa331_optimal_examples' depends on axioms: [propext, Classical.choice]

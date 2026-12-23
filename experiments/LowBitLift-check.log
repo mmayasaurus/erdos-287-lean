@@ -1,0 +1,1 @@
+'Erdos287.lowBitLift' depends on axioms: [propext, Classical.choice, Quot.sound]

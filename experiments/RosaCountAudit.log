@@ -1,0 +1,11 @@
+target 331 kernel {0: -1, 154: 1, -154: 1} x 241 true 34 alternative 0 /  1
+target 331 kernel {0: -2, 85: 1, -85: 1, 154: 1, -154: 1} x 241 true 34 alternative 0 /  2
+target 331 kernel {0: 1, 38: 1, -38: 1, 116: 1, -116: 1, 77: -1, -77: -1, 105: -1, -105: -1} x 241 true 34 alternative 0 /  1
+target 331 kernel {0: 1, 38: 1, -38: 1, 144: 1, -144: 1, 77: -1, -77: -1, 104: -1, -104: -1} x 241 true 34 alternative 0 /  1
+331 {'nodes': 697, 'neg': 0, 'holes': 4, 'occupancy_deficit': 0, 'multiplicity_deficit': 2, 'false_accept': 0, 'false_reject': 1}
+331 {'nodes': 697, 'neg': 0, 'holes': 4, 'occupancy_deficit': 0, 'multiplicity_deficit': 0, 'false_accept': 0, 'false_reject': 1}
+331 {'nodes': 697, 'neg': 0, 'holes': 2, 'occupancy_deficit': 0, 'multiplicity_deficit': 0, 'false_accept': 0, 'false_reject': 1}
+331 {'nodes': 697, 'neg': 0, 'holes': 4, 'occupancy_deficit': 0, 'multiplicity_deficit': 0, 'false_accept': 0, 'false_reject': 1}
+target 23 kernel {0: -1, 2: 1, -2: 1} x 6 true 0 alternative 2 /  1
+23 {'nodes': 176, 'neg': 0, 'holes': 0, 'occupancy_deficit': 0, 'multiplicity_deficit': 1159, 'false_accept': 5, 'false_reject': 0}
+off-pair ranks Counter({704: 153})
