@@ -1,0 +1,2 @@
+# Window 198 (2026-12-23)
+Lean 4.37.1 checks `Erdos287.gap_at_least_three_w198`, extending the continuous finite exclusion to **7.7406500678996200057 × 10^3281**, 2.569929 times W197. Fresh adjacent pair search seed 6; exact primality witnesses, cofactor and harmonic bounds, overlap and joined theorem checked with standard axioms only. Full conjecture remains open. Restore W197 dependencies and run `lake env lean --tstack=131072 -R . W198.lean` with existing LEAN_PATH. Underlying chain builds on @sloan111's certificate in Open Math Agents PR #333331.
