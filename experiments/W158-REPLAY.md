@@ -1,0 +1,2 @@
+# W158
+Reused W157 hub at m10144, cofactors2757/2758, witnesses191/191, budgets7493/7496. Exact U≈4.0157620994714371982 × 10^3273, 1.1103503826016915022× W157. Entire theorem gap_at_least_three_w158 passes Lean 4.37.1 with only standard axioms. Replay python gen_w111.py w158_reuse_hit.json 158; stack 131072. Underlying OMA chain @sloan111, lefttosolve2/open-math-agents PR #333331. Full conjecture open.
