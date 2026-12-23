@@ -1,0 +1,2 @@
+# W157
+Fresh hub at seed5, m10144, cofactors2482/2483, witnesses419/191, k6746/l6748. U≈3.6166620576668765191 × 10^3273 (2.3818596263877417952× W156). Exact arithmetic, prime certificates, overlap and full theorem gap_at_least_three_w157 pass Lean 4.37.1 with only standard axioms. Replay python gen_w111.py w157_double_hit.json 157 and Lean stack 131072. Separate W157 reuse hit at exponent10142 was smaller; not needed for the continuous proof. OMA chain credited to @sloan111, lefttosolve2/open-math-agents PR #333331. Full conjecture remains open.
