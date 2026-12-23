@@ -1,0 +1,2 @@
+# W161
+Reused W160 hub, exponent10144, adjacent cofactors2719/2720, witnesses439/421, budgets7390/7392. Exact endpoint 1.2615756484199731041 × 10^3274 (1.1909767849321068769× W160). Exact arithmetic, overlap, and complete theorem gap_at_least_three_w161 pass Lean 4.37.1 with only standard axioms. Replay python gen_w111.py w161_reuse_hit.json 161, stack131072. OMA chain credited to @sloan111, lefttosolve2/open-math-agents PR #333331. Full conjecture remains open.
