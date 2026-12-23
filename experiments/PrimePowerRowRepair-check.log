@@ -1,0 +1,2 @@
+'Erdos287.large_power_rows_disjoint' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.simultaneous_power_repair' depends on axioms: [propext, Classical.choice, Quot.sound]
