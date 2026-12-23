@@ -1,3 +1,5 @@
+'Erdos287.omission_gap_capacity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.many_prime_rows_impossible' depends on axioms: [propext, Classical.choice, Quot.sound]
 'Erdos287.counted_omissions_floor_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
 'Erdos287.row_count_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
 'Erdos287.counted_forced_omissions' depends on axioms: [propext, Classical.choice, Quot.sound]

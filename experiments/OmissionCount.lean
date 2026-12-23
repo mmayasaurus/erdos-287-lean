@@ -121,6 +121,58 @@ theorem counted_omissions_floor_bound (M a : Nat) (ps : Finset Nat) (xs : List N
     exact row_count_exact a M p (hp p hpm).1.pos ha
   rwa [he] at h
 
+/-- No gap-valid list can omit more than half of a closed internal
+    interval: map every omitted numerator to its required successor. -/
+theorem omission_gap_capacity (xs : List Nat) (a M : Nat)
+    (hgap : smallGaps xs) (ha : a ∈ xs) (hM : M ∈ xs) (_hAM : a≤M) :
+    2*((Finset.Icc a M).filter (fun d => d∉xs)).card ≤ M+1-a := by
+  classical
+  let O := (Finset.Icc a M).filter (fun d => d∉xs)
+  let K := (Finset.Icc a M).filter (fun d => d∈xs)
+  let emb : Nat ↪ Nat := ⟨fun x=>x+1,fun x y h=>by change x+1=y+1 at h;omega⟩
+  have hsub : O.map emb ⊆ K := by
+    intro d hd
+    obtain ⟨u,hu,rfl⟩ := Finset.mem_map.mp hd
+    have h := Finset.mem_filter.mp hu
+    have hi := Finset.mem_Icc.mp h.1
+    have hlu : a<u := by
+      by_contra h'
+      have e:a=u:=by omega
+      exact h.2 (e▸ha)
+    have hmu : u<M := by
+      by_contra h'
+      have e:M=u:=by omega
+      exact h.2 (e▸hM)
+    have hkeep : u+1∈xs := by
+      by_contra hn
+      by_cases huM : u+1=M
+      · exact hn (huM.symm ▸ hM)
+      · exact no_internal_two_omissions xs u hgap ⟨a,ha,hlu⟩
+          ⟨M,hM,by omega⟩ h.2 hn
+    exact Finset.mem_filter.mpr ⟨Finset.mem_Icc.mpr ⟨by change a≤u+1;omega,by change u+1≤M;omega⟩, hkeep⟩
+  have hcard := Finset.card_le_card hsub
+  rw [Finset.card_map] at hcard
+  have he : O.card+K.card = (Finset.Icc a M).card := by
+    dsimp [O,K]
+    simpa [add_comm] using Finset.card_filter_add_card_filter_not
+      (s:=Finset.Icc a M) (p:=fun d : Nat=>d∈xs)
+  rw [Nat.card_Icc] at he
+  change 2*O.card≤M+1-a
+  omega
+
+theorem many_prime_rows_impossible (M a : Nat) (ps : Finset Nat) (xs : List Nat)
+    (hp : ∀ p∈ps, eligiblePrime M p)
+    (hlarge : ∀ p∈ps, ∀ q∈ps, p≠q → M<p*q)
+    (hgap : smallGaps xs) (hpos : ∀ d∈xs,0<d) (hmax : ∀ d∈xs, d≤M)
+    (hs : unitSum xs=1) (ha : 0<a) (ham : a∈xs) (hmm : M∈xs)
+    (hcount : M+1-a < 2*(∑ p∈ps, (M/p-(a-1)/p))) : False := by
+  have hbound := counted_omissions_floor_bound M a ps xs hp hlarge
+    (smallGaps_nodup xs hgap) hpos hmax hs ha
+  have hcap := omission_gap_capacity xs a M hgap ham hmm (hmax a ham)
+  omega
+
+#print axioms omission_gap_capacity
+#print axioms many_prime_rows_impossible
 #print axioms counted_omissions_floor_bound
 #print axioms row_count_exact
 #print axioms counted_forced_omissions
