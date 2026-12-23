@@ -1,0 +1,6 @@
+'Erdos287.pack_and' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.low_mask_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.packed_modular_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.modCountPacked_vector' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.modVectorCounts_correct' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.modPacked_exact' depends on axioms: [propext, Classical.choice, Quot.sound]

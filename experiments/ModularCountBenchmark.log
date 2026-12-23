@@ -1,0 +1,4 @@
+20 exact 0.105 ms mod8 0.019 ms speedup 5.58 all 1409 digits match
+100 exact 1.323 ms mod8 0.09 ms speedup 14.71 all 1409 digits match
+500 exact 55.581 ms mod8 0.617 ms speedup 90.03 all 1409 digits match
+1000 exact 182.658 ms mod8 1.207 ms speedup 151.39 all 1409 digits match
