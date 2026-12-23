@@ -1,0 +1,123 @@
+'Erdos287.compact_unforced_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.row292_31' depends on axioms: [propext, Classical.choice, Quot.sound]
+Compact292Aggregate.lean:390:69: warning: This simp argument is unused:
+  Nat.add_assoc
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [List.map_cons, List.map_nil, List.sum_cons, List.sum_nil, Nat.mul_add, mul_ite,
+    Nat.mul_zero] at hmul
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+Compact292Aggregate.lean:399:69: warning: This simp argument is unused:
+  Nat.add_assoc
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [List.map_cons, List.map_nil, List.sum_cons, List.sum_nil, Nat.mul_add, mul_ite,
+    Nat.mul_zero] at hmul
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+Compact292Aggregate.lean:408:69: warning: This simp argument is unused:
+  Nat.add_assoc
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [List.map_cons, List.map_nil, List.sum_cons, List.sum_nil, Nat.mul_add, mul_ite,
+    Nat.mul_zero] at hmul
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+Compact292Aggregate.lean:417:69: warning: This simp argument is unused:
+  Nat.add_assoc
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [List.map_cons, List.map_nil, List.sum_cons, List.sum_nil, Nat.mul_add, mul_ite,
+    Nat.mul_zero] at hmul
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+Compact292Aggregate.lean:426:69: warning: This simp argument is unused:
+  Nat.add_assoc
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [List.map_cons, List.map_nil, List.sum_cons, List.sum_nil, Nat.mul_add, mul_ite,
+    Nat.mul_zero] at hmul
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+Compact292Aggregate.lean:435:69: warning: This simp argument is unused:
+  Nat.add_assoc
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [List.map_cons, List.map_nil, List.sum_cons, List.sum_nil, Nat.mul_add, mul_ite,
+    Nat.mul_zero] at hmul
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+Compact292Aggregate.lean:444:69: warning: This simp argument is unused:
+  Nat.add_assoc
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [List.map_cons, List.map_nil, List.sum_cons, List.sum_nil, Nat.mul_add, mul_ite,
+    Nat.mul_zero] at hmul
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+Compact292Aggregate.lean:453:69: warning: This simp argument is unused:
+  Nat.add_assoc
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [List.map_cons, List.map_nil, List.sum_cons, List.sum_nil, Nat.mul_add, mul_ite,
+    Nat.mul_zero] at hmul
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+Compact292Aggregate.lean:462:69: warning: This simp argument is unused:
+  Nat.add_assoc
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [List.map_cons, List.map_nil, List.sum_cons, List.sum_nil, Nat.mul_add, mul_ite,
+    Nat.mul_zero] at hmul
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+Compact292Aggregate.lean:471:69: warning: This simp argument is unused:
+  Nat.add_assoc
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [List.map_cons, List.map_nil, List.sum_cons, List.sum_nil, Nat.mul_add, mul_ite,
+    Nat.mul_zero] at hmul
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+Compact292Aggregate.lean:480:69: warning: This simp argument is unused:
+  Nat.add_assoc
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [List.map_cons, List.map_nil, List.sum_cons, List.sum_nil, Nat.mul_add, mul_ite,
+    Nat.mul_zero] at hmul
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+Compact292Aggregate.lean:489:69: warning: This simp argument is unused:
+  Nat.add_assoc
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [List.map_cons, List.map_nil, List.sum_cons, List.sum_nil, Nat.mul_add, mul_ite,
+    Nat.mul_zero] at hmul
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+Compact292Aggregate.lean:498:69: warning: This simp argument is unused:
+  Nat.add_assoc
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [List.map_cons, List.map_nil, List.sum_cons, List.sum_nil, Nat.mul_add, mul_ite,
+    Nat.mul_zero] at hmul
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+Compact292Aggregate.lean:507:69: warning: This simp argument is unused:
+  Nat.add_assoc
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [List.map_cons, List.map_nil, List.sum_cons, List.sum_nil, Nat.mul_add, mul_ite,
+    Nat.mul_zero] at hmul
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+Compact292Aggregate.lean:516:69: warning: This simp argument is unused:
+  Nat.add_assoc
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [List.map_cons, List.map_nil, List.sum_cons, List.sum_nil, Nat.mul_add, mul_ite,
+    Nat.mul_zero] at hmul
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'Erdos287.compact292_actual' depends on axioms: [propext, Classical.choice, Quot.sound]
