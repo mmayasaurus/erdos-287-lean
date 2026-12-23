@@ -1,0 +1,1 @@
+'Erdos287.three_dyadic_weights_fixture' depends on axioms: [propext, Classical.choice, Quot.sound]

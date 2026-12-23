@@ -1,0 +1,2 @@
+# Window 143
+Reused prime hub from W142, adjacent cofactors 2702/2703, witnesses 419/421, budgets 7344/7346. Exact arithmetic overlap, primality witnesses, and cofactor sums pass. Endpoint 13590*floor(n/5000) ≈ 2.2208540075906569216e3270, 1.46529284165×W142. Prior coverage includes the formally integrated Open Math Agents @sloan111 certificate, PR #333331; see W108 attribution. This is still finite exclusion, not a full proof.
