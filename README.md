@@ -2,6 +2,10 @@
 
 Lean-checked partial results for Erdős Problem #287. The full conjecture remains open.
 
+## Verified integration through OMA row 3429
+
+[Full source snapshot](Erdos287-OMA3429-Source.zip): 220 consecutive rows from @sloan111's OMA computational certificate are now joined to our previous concrete Lean theorem, reaching **2^3955−1 ≈ 3.7465613713463400 × 10^1190**. The final theorem `gap_at_least_three_oma3429` uses only standard axioms and no incoming range assumption. In addition, the final OMA enhanced interval has been Lean-verified conditional on the dyadic coverage through 2^10835−1, using a sharpened harmonic bound. The middle 6,880 rows still need formal checking; the full conjecture remains open. Archive SHA-256: `117534d754afad5218513dc19208065b2b2a2e0475f9085b64e649b6c1450328`.
+
 ## Verified integration of the OMA certificate: rows 3210–3229
 
 Credit: [@sloan111 / Open Math Agents](https://github.com/lefttosolve2/open-math-agents/pull/333331) published a 10,309-row computational certificate reaching floor(1059 × 2^10835 / 1000). We retrieved their [certificate](https://erdos-287.crispchick8192.chatgpt.site/certificate.txt), matched its SHA-256, independently checked all exact overlaps and prime cofactor budgets, and ran their complete GMP verifier successfully. The original Lean reduction is conditional on finite coverage. Our first [20-row Lean integration](experiments/OMABatch3210.lean), starting at the W108 seam, now proves a contiguous bound through **2^3755 − 1 ≈ 2.33149086533326646 × 10^1130**. The final [theorem](experiments/OMAComplete3229.lean) has no incoming range assumption and only standard axioms. The remaining 7,080 rows are not yet part of the concrete Lean proof. This is a checkpoint-backed extension and explicitly credits the external certificate; the full conjecture remains open.
