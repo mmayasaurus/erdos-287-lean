@@ -1,0 +1,7 @@
+'Erdos287.vectorCounts_length' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.vectorCounts_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.countPacked_vector' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.packed_count_read' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.vectorCounts_correct' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.packed_count_correct' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.packed_count_exact_subset_number' depends on axioms: [propext, Classical.choice, Quot.sound]
