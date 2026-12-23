@@ -1,0 +1,1 @@
+'Erdos287.Compact31_10_27E18' depends on axioms: [propext, Classical.choice, Quot.sound]

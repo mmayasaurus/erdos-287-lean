@@ -1,0 +1,1 @@
+'Erdos287.compactMass_sound' depends on axioms: [propext, Classical.choice, Quot.sound]

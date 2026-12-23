@@ -1,0 +1,3 @@
+'Erdos287.compact31_forced' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.compact71_forced' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.compact83_forced' depends on axioms: [propext, Classical.choice, Quot.sound]
