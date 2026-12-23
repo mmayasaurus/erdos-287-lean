@@ -1,0 +1,7 @@
+'Erdos287.row_162_kernel' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.row_162' depends on axioms: [propext, Classical.choice]
+'Erdos287.row_54' depends on axioms: [propext, Classical.choice]
+'Erdos287.row_6_kernel' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.rowBitCount_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.subsetBits_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.subsetBits_correct' depends on axioms: [propext, Classical.choice, Quot.sound]
