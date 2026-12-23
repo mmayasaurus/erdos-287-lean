@@ -1,0 +1,2 @@
+'Erdos287.rosa_offset_449' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.rosa_offset_131' depends on axioms: [propext, Classical.choice, Quot.sound]

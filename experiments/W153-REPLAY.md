@@ -1,0 +1,2 @@
+# W153
+New wheel search seed 2 found cofactors 2063/2064 at exponent10142, witnesses431/43, k5607/l5609. Exact endpoint U in w153_double_hit.json ≈6.110124927923645319e3272 (2.466960645609292× W152). Complete Lean theorem gap_at_least_three_w153 passed standard axioms. The full conjecture remains open. Underlying OMA chain @sloan111, lefttosolve2/open-math-agents PR #333331. Replay python gen_w111.py w153_double_hit.json 153; Lean 4.37.1 stack 131072.

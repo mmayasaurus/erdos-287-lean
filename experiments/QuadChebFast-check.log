@@ -1,0 +1,1 @@
+'Erdos287.cosPoly_double_add' depends on axioms: [propext, Classical.choice, Quot.sound]
