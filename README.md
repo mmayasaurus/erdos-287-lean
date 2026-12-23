@@ -2,6 +2,10 @@
 
 Lean-checked partial results for Erdős Problem #287. The full conjecture remains open.
 
+## Completed Lean integration of the OMA finite certificate and improved terminal endpoint
+
+[Complete source snapshot](Erdos287-OMA10309-Source.zip): all **7,100** rows from our W108 seam (3210–10309) of [@sloan111 / Open Math Agents' external computational certificate](https://github.com/lefttosolve2/open-math-agents/pull/333331) are now joined in Lean 4.37.1, using the earlier verified prefix. The complete computational verifier was also independently replayed for all 10,309 rows and 20,580 prime witnesses. The new unconditional theorem `Erdos287.gap_at_least_three_oma_extended` excludes all counterexamples with maximum denominator at most **floor(105922 × 2^10835 / 100000) ≈ 4.8416031809812395 × 10^3261**. Only the three standard axioms, no incoming range assumption. A sharpened harmonic ratio 2.718 and larger cofactor budgets allow a small extension beyond the external published computational endpoint (floor(1059 × 2^10835 / 1000)). Credit the original huge numerical certificate to @sloan111; our contributions are the concrete Lean integration and terminal refinement. This is a checkpoint-backed result, not a clean rebuild of the whole chain nor independent formal review. The full conjecture remains open. Source SHA-256: `4e05853eff7fcbf28575065ea000697cc34f6174128fa494bffb69fa22ee0ab3`.
+
 ## Verified integration through OMA row 10049
 
 [Full source snapshot](Erdos287-OMA10049-Source.zip): 6,840 consecutive rows from @sloan111's computational certificate joined in Lean, reaching **2^10575−1 ≈ 2.4671988083115062 × 10^3183**. `gap_at_least_three_oma10049` depends only on the three standard axioms, without an incoming range assumption. The remaining 260 rows require Lean verification. An improved terminal interval through floor(105922 × 2^10835 / 100000) is Lean-verified conditional on the final dyadic prefix. The complete computational certificate has already replayed successfully; this is our formal integration with attribution, not a full conjecture proof. Source SHA-256: `9937b8e836cf92faf589c1c0f0522f0151be0cdb5208f2d16201942317216d50`.
