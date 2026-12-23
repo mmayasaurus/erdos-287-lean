@@ -1,0 +1,5 @@
+'Erdos287.ordinary_first_scaled' depends on axioms: [propext]
+'Erdos287.ordinary_second_scaled' depends on axioms: [propext]
+'Erdos287.shifted_second_difference' depends on axioms: [propext]
+'Erdos287.symmetric_second_difference' depends on axioms: [propext, Quot.sound]
+'Erdos287.norm_nine_moment_change' depends on axioms: [propext, Quot.sound]
