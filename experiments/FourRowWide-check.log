@@ -1,0 +1,7 @@
+FourRowWide.lean:42:14: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+FourRowWide.lean:42:14: warning: Unused tactic linter: `<;>` can be replaced with `;`.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+'Erdos287.four_row_wide_rectangle' depends on axioms: [propext, Classical.choice, Quot.sound]
