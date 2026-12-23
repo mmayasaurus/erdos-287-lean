@@ -1,0 +1,2 @@
+'Erdos287.single_separator_two_factors' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.prime_power_no_separator' depends on axioms: [propext, Classical.choice, Quot.sound]

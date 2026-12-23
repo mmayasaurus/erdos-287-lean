@@ -1,0 +1,3 @@
+'Erdos287.cut_prime_power_two_sides' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.arbitrary_split_not_coprime' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.split_grid_two_half' depends on axioms: [propext, Classical.choice, Quot.sound]

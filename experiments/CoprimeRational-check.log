@@ -1,0 +1,8 @@
+'Erdos287.separator_component_mass' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.separator_component_budget' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.separator_product_identity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.separator_lcm_budget' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.single_separator_identity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.sum_coprime_den_product' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.unitSum_flatten_blocks' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.add_coprime_den_product' depends on axioms: [propext, Classical.choice, Quot.sound]
