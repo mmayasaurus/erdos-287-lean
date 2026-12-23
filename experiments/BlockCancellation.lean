@@ -177,6 +177,118 @@ theorem split_lcm_loss_budget (pre suf : List Nat) (a D : Nat)
   rw [Nat.mul_comm R (L/R), Nat.div_mul_cancel hRL] at hprod
   exact hprod
 
+/-- A cancellation at p requires at least two selected denominators
+    to carry the maximal p-power in the LCM. -/
+theorem cancellation_has_two_sites (xs : List Nat) (p : Nat)
+    (hp : p.Prime) (hpos : ∀ d ∈ xs, 0 < d) (hn : xs.Nodup)
+    (hc : (unitSum xs).den.factorization p < (listLCM xs).factorization p) :
+    ∃ d ∈ xs, ∃ e ∈ xs, d ≠ e ∧
+      p^(listLCM xs).factorization p ∣ d ∧
+      p^(listLCM xs).factorization p ∣ e := by
+  let q := p^(listLCM xs).factorization p
+  have hL := listLCM_pos xs hpos
+  have hq : q ∣ listLCM xs := (hp.pow_dvd_iff_le_factorization hL.ne').2 (Nat.le_refl _)
+  have hE : 0 < (listLCM xs).factorization p := by omega
+  obtain ⟨d,hd,hdq⟩ := prime_power_lcm_member xs p _ hp hE hpos hq
+  change q ∣ d at hdq
+  refine ⟨d,hd,?_⟩
+  by_contra h
+  let ys := xs.filter (fun u => decide (q ∣ u))
+  have hyn : ys.Nodup := hn.filter _
+  have hym : d ∈ ys := by simp [ys,hd,hdq]
+  have hall : ∀ u ∈ ys, u = d := by
+    intro u hu
+    have hm := List.mem_filter.mp hu
+    by_contra hne
+    exact h ⟨u,hm.1,Ne.symm hne,hdq,of_decide_eq_true hm.2⟩
+  have hsingle : ys = [d] := by
+    cases hys : ys with
+    | nil => rw [hys] at hym; simp at hym
+    | cons u us =>
+      have hu := hall u (by rw [hys]; simp)
+      subst u
+      rw [hys,List.nodup_cons] at hyn
+      cases us with
+      | nil => rfl
+      | cons v vs =>
+        have hv := hall v (by rw [hys]; simp)
+        subst v
+        exact (hyn.1 (by simp)).elim
+  have hlen : ys.length = 1 := by rw [hsingle]; rfl
+  have hh := unique_top_prime_not_cancel xs p hp hpos hlen hE
+  omega
+
+/-- The loss budget can use only the actual distances between selected sites,
+    not the entire set of integers up to the maximum span. -/
+theorem block_cancellation_distance_budget (xs dist : List Nat)
+    (hpos : ∀ d ∈ xs, 0 < d) (hn : xs.Nodup)
+    (hcover : ∀ d ∈ xs, ∀ e ∈ xs, d ≠ e → max d e - min d e ∈ dist) :
+    listLCM xs / (unitSum xs).den ∣ listLCM dist := by
+  let L := listLCM xs
+  let R := (unitSum xs).den
+  have hL := listLCM_pos xs hpos
+  have hRL : R ∣ L := reduced_den_divides_common_multiple xs L hL hpos
+    (fun d hd => dvd_listLCM xs d hd)
+  apply (Nat.dvd_iff_prime_pow_dvd_dvd _ _).2
+  intro p k hp hk
+  by_cases hk0 : k = 0
+  · simp [hk0]
+  have hquot : 0 < L/R := Nat.div_pos (Nat.le_of_dvd hL hRL) (unitSum xs).den_pos
+  have hval := (hp.pow_dvd_iff_le_factorization hquot.ne').1 hk
+  rw [Nat.factorization_div hRL] at hval
+  change k ≤ L.factorization p - R.factorization p at hval
+  have hc : (unitSum xs).den.factorization p < (listLCM xs).factorization p := by
+    change R.factorization p < L.factorization p
+    omega
+  obtain ⟨d,hd,e,he,hne,hqd,hqe⟩ := cancellation_has_two_sites xs p hp hpos hn hc
+  have hpkq : p^k ∣ p^(listLCM xs).factorization p := by
+    apply pow_dvd_pow
+    change k ≤ L.factorization p
+    omega
+  have hpkd := Nat.dvd_trans hpkq hqd
+  have hpke := Nat.dvd_trans hpkq hqe
+  have hh : p^k ∣ max d e - min d e := by
+    rcases Nat.le_total d e with h | h
+    · rw [max_eq_right h,min_eq_left h]
+      exact Nat.dvd_sub hpke hpkd
+    · rw [max_eq_left h,min_eq_right h]
+      exact Nat.dvd_sub hpkd hpke
+  exact Nat.dvd_trans hh (dvd_listLCM dist _ (hcover d hd e he hne))
+
+/-- A stronger loss budget uses the common divisors of the two sites
+    where cancellation can occur. -/
+theorem block_cancellation_gcd_budget (xs common : List Nat)
+    (hpos : ∀ d ∈ xs, 0 < d) (hn : xs.Nodup)
+    (hcover : ∀ d ∈ xs, ∀ e ∈ xs, d ≠ e → d.gcd e ∈ common) :
+    listLCM xs / (unitSum xs).den ∣ listLCM common := by
+  let L := listLCM xs
+  let R := (unitSum xs).den
+  have hL := listLCM_pos xs hpos
+  have hRL : R ∣ L := reduced_den_divides_common_multiple xs L hL hpos
+    (fun d hd => dvd_listLCM xs d hd)
+  apply (Nat.dvd_iff_prime_pow_dvd_dvd _ _).2
+  intro p k hp hk
+  by_cases hk0 : k = 0
+  · simp [hk0]
+  have hquot : 0 < L/R := Nat.div_pos (Nat.le_of_dvd hL hRL) (unitSum xs).den_pos
+  have hval := (hp.pow_dvd_iff_le_factorization hquot.ne').1 hk
+  rw [Nat.factorization_div hRL] at hval
+  change k ≤ L.factorization p - R.factorization p at hval
+  have hc : (unitSum xs).den.factorization p < (listLCM xs).factorization p := by
+    change R.factorization p < L.factorization p
+    omega
+  obtain ⟨d,hd,e,he,hne,hqd,hqe⟩ := cancellation_has_two_sites xs p hp hpos hn hc
+  have hpkq : p^k ∣ p^(listLCM xs).factorization p := by
+    apply pow_dvd_pow
+    change k ≤ L.factorization p
+    omega
+  have hpkd := Nat.dvd_trans hpkq hqd
+  have hpke := Nat.dvd_trans hpkq hqe
+  exact Nat.dvd_trans (Nat.dvd_gcd hpkd hpke) (dvd_listLCM common _ (hcover d hd e he hne))
+
+#print axioms block_cancellation_gcd_budget
+#print axioms block_cancellation_distance_budget
+#print axioms cancellation_has_two_sites
 #print axioms split_lcm_loss_budget
 #print axioms block_cancellation_loss
 #print axioms split_large_top_prime_recurs
