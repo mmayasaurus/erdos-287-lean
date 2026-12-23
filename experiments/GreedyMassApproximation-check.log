@@ -1,0 +1,1 @@
+'Erdos287.greedy_mass_approximation' depends on axioms: [propext, Classical.choice, Quot.sound]
