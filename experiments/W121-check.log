@@ -1,0 +1,2 @@
+'Erdos287.w121Window' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.gap_at_least_three_w121' depends on axioms: [propext, Classical.choice, Quot.sound]
