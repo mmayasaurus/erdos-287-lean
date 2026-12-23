@@ -44,3 +44,9 @@ exact rounding bounds put the reciprocal sums about 5.15e-18 above
 and 2.74e-17 below 1. These lists do not necessarily satisfy the
 target valuation constraints themselves; they show invariance, not
 joint feasibility with an exact target.
+Update: CellHeightCore now formalizes the entire arbitrary-list
+LCM lower comparison: product(L) ≤ pairwiseGcdProduct(L)*lcm(L).
+If every pairwise gcd≤D, product(L)≤D^(choose(length,2))*lcm(L)
+with the pair-count defined recursively. Standard axioms only.
+This checks the denominator-growth part of the paper argument at
+the finite integer level.
