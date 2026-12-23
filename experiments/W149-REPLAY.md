@@ -1,0 +1,3 @@
+# W149
+The W148 hub was reused with cofactors 2752 and 2751, exponent 10140, producing a new verified overlapping window. `Erdos287.gap_at_least_three_w149` proves continuous finite exclusion through exact endpoint U in w149_reuse_hit.json, about 7.7061733719415755243e3271 (1.18263859046 times W148). Lean 4.37.1 checks standard axioms only. The full conjecture remains open. The underlying OMA chain is credited to @sloan111, lefttosolve2/open-math-agents PR #333331.
+Replay with `python gen_w111.py w149_reuse_hit.json 149` and `lake env lean --tstack=131072 -R . -o "$LEAN_PATH/W149.olean" W149.lean` with stack limit 131072.
