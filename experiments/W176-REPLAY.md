@@ -1,0 +1,2 @@
+# W176
+Reused W175 hub m10150 cofactors2405/2406, witnesses431/401, budgets6536/6539. Exact U≈3.8040935118872707303 × 10^3276 (1.1355051935788479698× W175). Complete gap_at_least_three_w176 checked Lean 4.37.1 standard axioms. Replay python gen_w111.py w176_reuse_hit.json 176; stack131072. Underlying OMA chain credited to @sloan111, lefttosolve2/open-math-agents PR #333331. Full conjecture remains open.
