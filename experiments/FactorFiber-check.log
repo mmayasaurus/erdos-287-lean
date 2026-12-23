@@ -1,0 +1,1 @@
+'Erdos287.multiple_fiber_bound' depends on axioms: [propext, Classical.choice, Quot.sound]

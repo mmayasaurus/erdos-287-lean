@@ -1,0 +1,4 @@
+10000 B 6 primes 209 pairs 52 max empirical loss/factor 2 guaranteed bad budget 3 refined budget 39
+100000 B 9 primes 1144 pairs 433 max empirical loss/factor 4 guaranteed bad budget 23 refined budget 211
+1000000 B 12 primes 7091 pairs 2576 max empirical loss/factor 6 guaranteed bad budget 106 refined budget 1096
+10000000 B 14 primes 51475 pairs 18502 max empirical loss/factor 8 guaranteed bad budget 659 refined budget 8008
