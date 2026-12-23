@@ -1,0 +1,3 @@
+'Erdos287.both_neighbor_mass' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.right_neighbor_mass' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.paired_upper_lower_mass' depends on axioms: [propext, Classical.choice, Quot.sound]

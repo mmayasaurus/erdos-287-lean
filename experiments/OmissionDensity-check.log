@@ -1,0 +1,1 @@
+'Erdos287.omission_right_neighbors' depends on axioms: [propext, Classical.choice, Quot.sound]
