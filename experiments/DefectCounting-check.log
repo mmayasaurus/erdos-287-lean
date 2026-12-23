@@ -1,0 +1,4 @@
+'Erdos287.defect_chain_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.defect_count_positive' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.defects_split' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.defect_count_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
