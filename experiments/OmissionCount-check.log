@@ -1,0 +1,5 @@
+'Erdos287.counted_omissions_floor_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.row_count_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.counted_forced_omissions' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.large_primes_disjoint_in_range' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.eligible_prime_omits' depends on axioms: [propext, Classical.choice, Quot.sound]
