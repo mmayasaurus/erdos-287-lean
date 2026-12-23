@@ -1,0 +1,6 @@
+'Erdos287.terminal_gap_pair_cover' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.terminal_pair_prime_power_recurs' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.even_gap_two_reduced_den' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.gap_two_odd_coprime' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.coprime_pair_reduced_den' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.terminal_coprime_pair_cover' depends on axioms: [propext, Classical.choice, Quot.sound]
