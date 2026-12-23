@@ -2,6 +2,10 @@
 
 Lean-checked partial results for Erdős Problem #287. The full conjecture remains open.
 
+## Verified integration through OMA row 8449
+
+[Full source snapshot](Erdos287-OMA8449-Source.zip): 5,240 consecutive rows from @sloan111's computational certificate joined in Lean, reaching **2^8975−1 ≈ 5.5489534843040909 × 10^2701**. `gap_at_least_three_oma8449` depends only on the three standard axioms, without an incoming range assumption. The remaining 1,860 rows require Lean verification. The complete computational certificate has already replayed successfully; this is our formal integration with attribution, not a full conjecture proof. Source SHA-256: `671c4127744042956663ffcf137f6af054d8b8758d6f058713d9f4ce9050ef7d`.
+
 ## Verified integration through OMA row 8129
 
 [Full source snapshot](Erdos287-OMA8129-Source.zip): 4,920 consecutive rows from @sloan111's computational certificate joined in Lean, reaching **2^8655−1 ≈ 2.5978404320753349 × 10^2605**. `gap_at_least_three_oma8129` depends only on the three standard axioms, without an incoming range assumption. The remaining 2,180 rows require Lean verification. The complete computational certificate has already replayed successfully; this is our formal integration with attribution, not a full conjecture proof. Source SHA-256: `f9dece549e5d395e8f23e437b6faa5da4a4b828a22d78e28e21fa7ebda1bcbd3`.
