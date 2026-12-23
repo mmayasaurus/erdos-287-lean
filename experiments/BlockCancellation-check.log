@@ -1,0 +1,5 @@
+'Erdos287.split_lcm_loss_budget' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.block_cancellation_loss' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.split_large_top_prime_recurs' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.large_top_prime_survives' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.unique_top_prime_not_cancel' depends on axioms: [propext, Classical.choice, Quot.sound]
