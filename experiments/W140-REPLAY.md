@@ -1,0 +1,2 @@
+# Window 140
+Independent adjacent Proth pair found by fresh seed 12 of w140_double_search.py. Exact overlap and cofactor sum bounds checked, then Lean 4.37.1 verified the joined theorem with only propext, Classical.choice and Quot.sound. Cofactors 2256/2255, witnesses 419/41, budgets 6131/6129. Endpoint 13590*floor(n/5000) ≈ 4.9869862658287163703e3269, 2.7109219088 times W139. This is a finite exclusion, not a proof of the full conjecture. Prior coverage includes the formally integrated Open Math Agents certificate by @sloan111, PR #333331, with attribution in W108.
