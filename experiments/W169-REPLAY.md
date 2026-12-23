@@ -1,0 +1,2 @@
+# W169
+Reused W168 hub m10148, cofactors2566/2565, witnesses419/193, budgets6974/6971. Exact U≈1.6651317038303509028 × 10^3275 (1.0227182144280589876× W168). Exact arithmetic, overlap, and full gap_at_least_three_w169 passed Lean 4.37.1 standard axioms. Replay python gen_w111.py w169_reuse_hit.json 169, stack131072. OMA chain credited to @sloan111, lefttosolve2/open-math-agents PR #333331. Full conjecture remains open.
