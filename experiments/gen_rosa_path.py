@@ -50,7 +50,7 @@ for x in (path[0][0],path[-1][1]):
  for y,z,v in [(a,ha,'ha'),(b,hb,'hb')]:
   pr=prime(y);u,w=sorted(active[pr]);args=f'{v} hz' if y==u else f'hz {v}'
   out += [f'    have omit{z} : {z}∉xs := by intro hz; exact conflict{pr} {args}']
- out += [f'    exact (hg {ha} (by decide) (by decide)).elim omit{ha} homit{hb}']
+ out += [f'    exact (hg {ha} (by decide) (by decide)).elim omit{ha} omit{hb}']
 # propagate
 out += [f'  have step0 : {path[0][0]}∈xs := force{path[0][0]}']
 for i,(a,b) in enumerate(path):
