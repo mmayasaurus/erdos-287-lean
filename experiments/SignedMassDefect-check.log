@@ -1,0 +1,15 @@
+SignedMassDefect.lean:14:47: warning: Variable name `hR` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hR
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+'Erdos287.integer_mass_separation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.mass_separation_two' depends on axioms: [propext, Classical.choice, Quot.sound]
+SignedMassDefect.lean:49:5: warning: Variable name `hR` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hR
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+'Erdos287.mass_lattice_count' depends on axioms: [propext, Classical.choice, Quot.sound]
