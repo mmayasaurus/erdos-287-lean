@@ -1,0 +1,2 @@
+'Erdos287.modCountFast_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.rosa1409_lowbits' depends on axioms: [propext, Classical.choice]
