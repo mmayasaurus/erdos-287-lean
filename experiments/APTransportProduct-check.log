@@ -1,0 +1,1 @@
+'Erdos287.triple_transport_product' depends on axioms: [propext, Classical.choice, Quot.sound]

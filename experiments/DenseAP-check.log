@@ -1,1 +1,2 @@
 'Erdos287.dense_nine_AP' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.dense_nine_AP_translate' depends on axioms: [propext, Classical.choice, Quot.sound]

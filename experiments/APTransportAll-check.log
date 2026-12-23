@@ -1,0 +1,2 @@
+'Erdos287.short_AP_prime_survives' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.short_AP_transport_product' depends on axioms: [propext, Classical.choice, Quot.sound]
