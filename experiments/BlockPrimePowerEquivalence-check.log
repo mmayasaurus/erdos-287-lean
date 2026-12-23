@@ -1,0 +1,4 @@
+'Erdos287.unitSum_prime_power_has_site' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.prime_power_unique_bounded_block' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.unitSum_unique_prime_power_survives' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.short_block_prime_power_equiv' depends on axioms: [propext, Classical.choice, Quot.sound]

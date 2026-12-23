@@ -1,0 +1,1 @@
+'Erdos287.row_aggregate_pair_obstruction' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,2 @@
+'Erdos287.prime_row_aggregate_loses_level' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.prime_row_aggregate_equiv' depends on axioms: [propext, Classical.choice, Quot.sound]
