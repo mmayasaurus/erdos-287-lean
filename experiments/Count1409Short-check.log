@@ -1,0 +1,1 @@
+'Erdos287.rosa_short_count_1409' depends on axioms: [propext, Classical.choice, Quot.sound]
