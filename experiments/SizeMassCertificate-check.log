@@ -1,0 +1,4 @@
+'Erdos287.mass_step_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.mass_table_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.mass_table_excludes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.nextMass_step' depends on axioms: [propext, Classical.choice, Quot.sound]
