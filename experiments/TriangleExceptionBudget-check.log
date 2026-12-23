@@ -1,0 +1,2 @@
+'Erdos287.triangle_bad_budget' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.disjoint_block_exception_budget' depends on axioms: [propext, Classical.choice, Quot.sound]
