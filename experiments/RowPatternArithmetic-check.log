@@ -1,0 +1,1 @@
+'Erdos287.three_row_weight_contradiction' depends on axioms: [propext, Classical.choice, Quot.sound]
