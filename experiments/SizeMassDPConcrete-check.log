@@ -1,0 +1,28 @@
+SizeMassDPConcrete.lean:66:51: warning: This simp argument is unused:
+  Array.getElem?_range
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [denseMass, arrayMassTable, computeMass, hr]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+SizeMassDPConcrete.lean:77:60: warning: This simp argument is unused:
+  Array.getElem?_range
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [denseMass, arrayMassTable, computeMass, stepMass, hr, hlen, hall]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+SizeMassDPConcrete.lean:75:66: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+SizeMassDPConcrete.lean:80:58: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+SizeMassDPConcrete.lean:75:66: warning: Unused tactic linter: `<;>` can be replaced with `;`.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+SizeMassDPConcrete.lean:80:58: warning: Unused tactic linter: `<;>` can be replaced with `;`.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+'Erdos287.denseMass_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.denseMass_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
