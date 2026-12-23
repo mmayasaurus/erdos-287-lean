@@ -1,0 +1,4 @@
+1000 plain min > 134 plain max <= 368 new min > 136 new max <= 270 weighted penalty 0.009471276826420117
+10000 plain min > 1352 plain max <= 3679 new min > 1364 new max <= 2728 weighted penalty 0.00859208393393031
+100000 plain min > 13533 plain max <= 36788 new min > 13627 new max <= 28368 weighted penalty 0.006981988326513532
+1000000 plain min > 135334 plain max <= 367880 new min > 136128 new max <= 291918 weighted penalty 0.00585009528344441

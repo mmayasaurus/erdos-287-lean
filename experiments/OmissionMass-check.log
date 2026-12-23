@@ -1,0 +1,2 @@
+'Erdos287.forced_omission_mass' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.forced_omission_weight' depends on axioms: [propext, Classical.choice, Quot.sound]

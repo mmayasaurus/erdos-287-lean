@@ -1,0 +1,2 @@
+'Erdos287.isolated_weight_injective' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.isolated_weight_many_sums' depends on axioms: [propext, Classical.choice, Quot.sound]
