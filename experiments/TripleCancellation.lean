@@ -191,6 +191,77 @@ theorem triple_loss_three_requires (a g h : Nat)
     rcases he with he | he | he <;>
     subst d <;> subst e <;> omega
 
+theorem triple_loss_three_mod_nine (a g h : Nat)
+    (ha : 0 < a) (hg : 0 < g ∧ g ≤ 2) (hh : 0 < h ∧ h ≤ 2)
+    (hloss : 3 ∣ listLCM [a,a+g,a+g+h] / (unitSum [a,a+g,a+g+h]).den) :
+    g+h=3 ∧ a%9=3 := by
+  let xs := [a,a+g,a+g+h]
+  let L := listLCM xs
+  let R := (unitSum xs).den
+  let E := L.factorization 3
+  have hpos : ∀ d ∈ xs, 0 < d := by
+    intro d hd
+    simp [xs] at hd
+    rcases hd with rfl | rfl | rfl <;> omega
+  have hn : xs.Nodup := by simp [xs]; omega
+  have hL := listLCM_pos xs hpos
+  have hRL : R ∣ L := reduced_den_divides_common_multiple xs L hL hpos
+    (fun d hd => dvd_listLCM xs d hd)
+  have hQ : 0 < L/R := Nat.div_pos (Nat.le_of_dvd hL hRL) (unitSum xs).den_pos
+  have hv := (Nat.prime_three.dvd_iff_one_le_factorization hQ.ne').1 hloss
+  rw [Nat.factorization_div hRL] at hv
+  change 1 ≤ E - R.factorization 3 at hv
+  have hc : R.factorization 3 < E := by omega
+  have hE : 0 < E := by omega
+  have hE1 : E = 1 := by
+    by_contra hn
+    have hbig : 4 < 3^E := by
+      have ht := Nat.pow_le_pow_right (by decide : 0 < 3) (show 2 ≤ E by omega)
+      norm_num at ht
+      omega
+    have hs := large_top_prime_survives xs a 4 3 Nat.prime_three hpos (by simp [xs];omega)
+      (by intro d hd; simp [xs] at hd; rcases hd with rfl | rfl | rfl <;> omega)
+      (by change 4 < 3^E; exact hbig) (by exact hE)
+    change R.factorization 3 = E at hs
+    omega
+  have hno9 : ∀ d ∈ xs, ¬9 ∣ d := by
+    intro d hd h
+    have h9 : 3^2 ∣ L := Nat.dvd_trans h (dvd_listLCM xs d hd)
+    have hval := (Nat.prime_three.pow_dvd_iff_le_factorization hL.ne').1 h9
+    change 2 ≤ E at hval
+    omega
+  obtain ⟨hgap,ha3⟩ := triple_loss_three_requires a g h ha hg hh hloss
+  have h1 := hno9 a (by simp [xs])
+  have h2 := hno9 (a+g+h) (by simp [xs])
+  rw [Nat.dvd_iff_mod_eq_zero] at h1 h2
+  exact ⟨hgap,by omega⟩
+
+theorem triple_full_lcm_generic (a g h : Nat)
+    (ha : 0 < a) (hg : 0 < g ∧ g ≤ 2) (hh : 0 < h ∧ h ≤ 2)
+    (hnot : ¬ (g+h=3 ∧ a%9=3)) :
+    (unitSum [a,a+g,a+g+h]).den = listLCM [a,a+g,a+g+h] := by
+  let xs := [a,a+g,a+g+h]
+  let L := listLCM xs
+  let R := (unitSum xs).den
+  have hpos : ∀ d ∈ xs, 0 < d := by
+    intro d hd
+    simp [xs] at hd
+    rcases hd with rfl | rfl | rfl <;> omega
+  have hL := listLCM_pos xs hpos
+  have hRL : R ∣ L := reduced_den_divides_common_multiple xs L hL hpos
+    (fun d hd => dvd_listLCM xs d hd)
+  have hd := triple_loss_div_three a g h ha hg hh
+  have h3 : ¬ 3 ∣ L/R := fun h => hnot (triple_loss_three_mod_nine a g _ ha hg hh h)
+  have hcases := (Nat.dvd_prime Nat.prime_three).mp hd
+  change L/R = 1 ∨ L/R = 3 at hcases
+  rcases hcases with h1 | h2
+  · have h := Nat.div_mul_cancel hRL
+    rw [h1,Nat.one_mul] at h
+    exact h
+  · exact (h3 (by rw [h2])).elim
+
+#print axioms triple_full_lcm_generic
+#print axioms triple_loss_three_mod_nine
 #print axioms triple_loss_three_requires
 #print axioms terminal_triple_cover
 #print axioms triple_loss_div_three
