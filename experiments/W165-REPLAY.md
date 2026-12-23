@@ -1,0 +1,2 @@
+# W165
+Reused W164 hub, exponent10146, cofactors2459/2460, witnesses23/23 and budgets6683/6686. Exact U≈5.9124280881825775457 × 10^3274 (1.0280100334448160535× W164). Exact overlap and complete gap_at_least_three_w165 verified Lean 4.37.1, standard axioms. Replay python gen_w111.py w165_reuse_hit.json 165; stack131072. OMA chain credited to @sloan111, lefttosolve2/open-math-agents PR #333331. Full conjecture open.
