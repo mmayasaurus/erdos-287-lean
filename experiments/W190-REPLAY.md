@@ -1,0 +1,1 @@
+W190 joins W189 with fresh pair reaching 1.3168686449269083335e3280 (2.264590201 times W189). m10158, cofactors 2043/2044, witnesses419/73, budgets5552/5555. End-to-end Lean 4.37.1, standard axioms only; full conjecture open. The chain includes @sloan111 OMA PR #333331. Generate `python gen_w111.py w190_double_hit.json 190` then replay W190.lean.
