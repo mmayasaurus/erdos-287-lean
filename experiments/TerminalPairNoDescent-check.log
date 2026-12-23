@@ -1,0 +1,1 @@
+'Erdos287.terminal_pair_no_equal_mass' depends on axioms: [propext, Classical.choice, Quot.sound]
