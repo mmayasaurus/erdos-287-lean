@@ -1,0 +1,2 @@
+'Erdos287.pair_mass_bound' depends on axioms: [propext]
+'Erdos287.paired_loss_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
