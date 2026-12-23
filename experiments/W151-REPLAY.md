@@ -1,0 +1,2 @@
+# W151
+Reused W150 prime hub with cofactors 2636/2635, exponent 10142, witnesses 431/419, cofactor budgets 7164/7161. The exact bound is U in w151_reuse_hit.json, approximately 2.4270442016844895897e3272 (1.267917267917 times W150). Complete theorem `Erdos287.gap_at_least_three_w151` passes Lean 4.37.1 with standard axioms only. Full conjecture remains open. Credits: original OMA chain @sloan111, lefttosolve2/open-math-agents PR #333331. Replay python gen_w111.py w151_reuse_hit.json 151 then lean --tstack=131072 with stack limit 131072.

@@ -1,0 +1,1 @@
+'Erdos287.global_reserve_repair' depends on axioms: [propext, Classical.choice, Quot.sound]
