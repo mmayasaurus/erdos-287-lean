@@ -1,0 +1,2 @@
+# W168
+Fresh wheel hub seed2, exponent10148, adjacent cofactors2508/2509, witnesses421/419, budgets6816/6819. U≈1.6281431975488505126 × 10^3275 (2.3623680177291616813× W167). Exact arithmetic, overlap and joined gap_at_least_three_w168 checked Lean 4.37.1 using standard axioms only. Replay python gen_w111.py w168_double_hit.json 168; stack131072. OMA chain credited to @sloan111, lefttosolve2/open-math-agents PR #333331. Full conjecture open.
