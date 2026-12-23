@@ -1,3 +1,5 @@
+'Erdos287.triple_loss_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.triple_exception_loss_three' depends on axioms: [propext, Classical.choice, Quot.sound]
 'Erdos287.triple_full_lcm_generic' depends on axioms: [propext, Classical.choice, Quot.sound]
 'Erdos287.triple_loss_three_mod_nine' depends on axioms: [propext, Classical.choice, Quot.sound]
 'Erdos287.triple_loss_three_requires' depends on axioms: [propext, Classical.choice, Quot.sound]

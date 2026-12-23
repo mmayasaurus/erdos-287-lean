@@ -1,6 +1,7 @@
 module
 public import BlockCancellation
 public import Mathlib.Tactic.NormNum
+public import Mathlib.Tactic.Ring
 @[expose] public section
 namespace Erdos287
 
@@ -260,6 +261,103 @@ theorem triple_full_lcm_generic (a g h : Nat)
     exact h
   · exact (h3 (by rw [h2])).elim
 
+theorem triple_exception_loss_three (a g h : Nat)
+    (ha : 0 < a) (hg : 0 < g ∧ g ≤ 2) (hh : 0 < h ∧ h ≤ 2)
+    (hmix : g+h=3) (hmod : a%9=3) :
+    listLCM [a,a+g,a+g+h] / (unitSum [a,a+g,a+g+h]).den = 3 := by
+  let b := a+g
+  let c := a+g+h
+  let xs := [a,b,c]
+  let L := listLCM xs
+  let R := (unitSum xs).den
+  let D := a*b*c
+  let N := b*c + a*c + a*b
+  have hb : 0 < b := by dsimp [b]; omega
+  have hc : 0 < c := by dsimp [c]; omega
+  have hD : 0 < D := Nat.mul_pos (Nat.mul_pos ha hb) hc
+  have hpos : ∀ d ∈ xs, 0 < d := by
+    intro d hd
+    simp [xs] at hd
+    rcases hd with rfl | rfl | rfl <;> assumption
+  have hsum : unitSum xs = Rat.divInt (N:Int) (D:Int) := by
+    rw [unitSum_divInt xs hpos]
+    simp [xs, numer, denom, D, N,Nat.mul_add,Nat.mul_assoc,Int.add_assoc]
+  have ha3 : a%3=0 := by omega
+  have hc3 : c%3=0 := by dsimp [c]; omega
+  have hb3 : b%3≠0 := by dsimp [b]; omega
+  have ha9 : a%9 ≠ 0 := by omega
+  have hc9 : c%9 ≠ 0 := by dsimp [c]; omega
+  have haF : a.factorization 3 = 1 := by
+    have h1 := (Nat.prime_three.dvd_iff_one_le_factorization ha.ne').1 (Nat.dvd_iff_mod_eq_zero.2 ha3)
+    have h2 : ¬ 2 ≤ a.factorization 3 := by
+      intro h
+      have h9 := (Nat.prime_three.pow_dvd_iff_le_factorization ha.ne').2 h
+      exact ha9 (Nat.dvd_iff_mod_eq_zero.mp h9)
+    omega
+  have hcF : c.factorization 3 = 1 := by
+    have h1 := (Nat.prime_three.dvd_iff_one_le_factorization hc.ne').1 (Nat.dvd_iff_mod_eq_zero.2 hc3)
+    have h2 : ¬ 2 ≤ c.factorization 3 := by
+      intro h
+      have h9 := (Nat.prime_three.pow_dvd_iff_le_factorization hc.ne').2 h
+      exact hc9 (Nat.dvd_iff_mod_eq_zero.mp h9)
+    omega
+  have hbF : b.factorization 3 = 0 := by
+    by_contra h
+    exact hb3 (Nat.dvd_iff_mod_eq_zero.mp (Nat.dvd_of_factorization_pos h))
+  have hDF : D.factorization 3 = 2 := by
+    dsimp [D]
+    rw [Nat.factorization_mul (Nat.mul_pos ha hb).ne' hc.ne', Nat.factorization_mul ha.ne' hb.ne']
+    change a.factorization 3+b.factorization 3+c.factorization 3=2
+    omega
+  have hN9 : 9 ∣ N := by
+    have h_ac : 9 ∣ a*c := by
+      have h1 := Nat.dvd_iff_mod_eq_zero.2 ha3
+      have h2 := Nat.dvd_iff_mod_eq_zero.2 hc3
+      exact Nat.mul_dvd_mul h1 h2
+    have h_acsum : 9 ∣ a+c := Nat.dvd_iff_mod_eq_zero.2 (by dsimp [c]; omega)
+    have hbc : 9 ∣ b*(a+c) := Nat.dvd_mul_left_of_dvd h_acsum _
+    have hsum : N = a*c+b*(a+c) := by dsimp [N]; ring
+    rw [hsum]
+    exact Nat.dvd_add h_ac hbc
+  have hD9 : 9 ∣ D := (Nat.prime_three.pow_dvd_iff_le_factorization hD.ne').2 (by omega : 2 ≤ D.factorization 3)
+  have hgcd : 9 ∣ N.gcd D := Nat.dvd_gcd hN9 hD9
+  have hgpos : 0 < N.gcd D := Nat.gcd_pos_of_pos_right _ hD
+  have hgf := (Nat.prime_three.pow_dvd_iff_le_factorization (k:=2) hgpos.ne').1 hgcd
+  have hRF : R.factorization 3 = 0 := by
+    dsimp [R]
+    rw [hsum,Rat.divInt_ofNat,← Rat.normalize_eq_mkRat hD.ne', Rat.normalize_eq]
+    change (D/(N.gcd D)).factorization 3 = 0
+    rw [Nat.factorization_div (Nat.gcd_dvd_right _ _)]
+    change D.factorization 3 - (N.gcd D).factorization 3 = 0
+    omega
+  have hL := listLCM_pos xs hpos
+  have hLa : a ∣ L := dvd_listLCM xs a (by simp [xs])
+  have hLf := (Nat.factorization_prime_le_iff_dvd ha.ne' hL.ne').2 hLa 3 Nat.prime_three
+  change a.factorization 3 ≤ L.factorization 3 at hLf
+  have hR := reduced_den_divides_common_multiple xs L hL hpos (fun d hd => dvd_listLCM xs d hd)
+  have hQ : 0 < L/R := Nat.div_pos (Nat.le_of_dvd hL hR) (unitSum xs).den_pos
+  have h3 : 3 ∣ L/R := by
+    apply (Nat.prime_three.dvd_iff_one_le_factorization hQ.ne').2
+    rw [Nat.factorization_div hR]
+    change 1 ≤ L.factorization 3 - R.factorization 3
+    omega
+  exact Nat.dvd_antisymm (triple_loss_div_three a g h ha hg hh) h3
+
+/-- Complete classification of the cancellation factor for a gap-valid triple. -/
+theorem triple_loss_exact (a g h : Nat)
+    (ha : 0 < a) (hg : 0 < g ∧ g ≤ 2) (hh : 0 < h ∧ h ≤ 2) :
+    listLCM [a,a+g,a+g+h] / (unitSum [a,a+g,a+g+h]).den =
+      if g+h=3 ∧ a%9=3 then 3 else 1 := by
+  split
+  · rename_i he
+    exact triple_exception_loss_three a g h ha hg hh he.1 he.2
+  · rename_i hn
+    rw [triple_full_lcm_generic a g h ha hg hh hn]
+    apply Nat.div_self
+    exact listLCM_pos _ (by intro d hd; simp at hd; rcases hd with rfl | rfl | rfl <;> omega)
+
+#print axioms triple_loss_exact
+#print axioms triple_exception_loss_three
 #print axioms triple_full_lcm_generic
 #print axioms triple_loss_three_mod_nine
 #print axioms triple_loss_three_requires
