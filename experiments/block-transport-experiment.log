@@ -1,0 +1,4 @@
+100 100 12 log demand 413.32 log cap 1460.38 ratio 3.533 product deficient blocks 1 LCM deficient blocks 12
+1000 1000 112 log demand 6429.58 log cap 184465.9 ratio 28.69 product deficient blocks 1 LCM deficient blocks 103
+10000 2000 223 log demand 16889.02 log cap 754176.02 ratio 44.655 product deficient blocks 0 LCM deficient blocks 219
+100000 2000 223 log demand 21322.39 log cap 753188.2 ratio 35.324 product deficient blocks 0 LCM deficient blocks 223

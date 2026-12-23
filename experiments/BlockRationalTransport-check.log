@@ -1,0 +1,10 @@
+BlockRationalTransport.lean:14:52: warning: Variable name `hD` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hD
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+'Erdos287.blockRatSum_den_dvd' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.blockRat_transport' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.blockRat_transport_middle' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.partition_reduced_transport' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,2 @@
+'Erdos287.block_transport_pairwise' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.block_height_pairwise' depends on axioms: [propext, Classical.choice, Quot.sound]

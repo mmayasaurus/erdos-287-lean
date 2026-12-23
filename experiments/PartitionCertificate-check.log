@@ -1,0 +1,4 @@
+'Erdos287.reduced_cut_example' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.reduced_cut_example_no_unit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.reduced_partition_strict_example' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.reduced_partition_strict_no_unit' depends on axioms: [propext, Classical.choice, Quot.sound]
