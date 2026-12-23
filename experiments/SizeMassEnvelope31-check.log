@@ -1,0 +1,1 @@
+'Erdos287.row31_size5_forces_mass' depends on axioms: [propext, Classical.choice, Quot.sound]
