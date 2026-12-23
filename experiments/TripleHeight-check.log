@@ -1,0 +1,16 @@
+TripleHeight.lean:38:21: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+TripleHeight.lean:38:42: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+TripleHeight.lean:38:21: warning: Unused tactic linter: `<;>` can be replaced with `;`.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+TripleHeight.lean:38:42: warning: Unused tactic linter: `<;>` can be replaced with `;`.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+'Erdos287.triple_cancellation_dvd' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.triple_reduced_height' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.triple_span_height' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.triple_span_transport_height' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,8 @@
+APResultantHeight.lean:36:69: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+APResultantHeight.lean:36:69: warning: Unused tactic linter: `<;>` can be replaced with `;`.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+'Erdos287.AP_cancellation_resultant' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.AP_resultant_reduced_height' depends on axioms: [propext, Classical.choice, Quot.sound]

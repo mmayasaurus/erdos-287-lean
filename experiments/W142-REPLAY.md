@@ -1,0 +1,2 @@
+# Window 142
+Fresh adjacent Proth pair seed 0, cofactors 1844/1843, witnesses 419/443, budgets 5011/5009. Exact overlap, primality witnesses, and reciprocal cofactor budgets pass. Endpoint 13590*floor(n/5000) ≈ 1.5156383382669027992e3270, 2.4950530096×W141. Prior continuous coverage includes Open Math Agents @sloan111 certificate PR #333331, formalized and credited in W108. Finite exclusion, not full proof.

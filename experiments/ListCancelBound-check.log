@@ -1,0 +1,17 @@
+ListCancelBound.lean:13:39: warning: This simp argument is unused:
+  Nat.add_mul
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [numer, denom, Nat.mul_add]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+ListCancelBound.lean:20:5: warning: Variable name `hD` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hD
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+'Erdos287.gcd_numer_split_dvd' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.list_gcd_numer_each_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.list_cancellation_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.list_reduced_height' depends on axioms: [propext, Classical.choice, Quot.sound]

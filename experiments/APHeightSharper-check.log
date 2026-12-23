@@ -1,0 +1,1 @@
+'Erdos287.progression_reduced_height' depends on axioms: [propext, Classical.choice, Quot.sound]
