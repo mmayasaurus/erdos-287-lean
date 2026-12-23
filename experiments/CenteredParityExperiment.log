@@ -1,0 +1,1 @@
+{'tested': 5094, 'positive': 4066, 'half_odd': 2020, 'half_nonzero_mod8': 3616, 'half_nonzero_mod16': 3853, 'zero': 1028}
