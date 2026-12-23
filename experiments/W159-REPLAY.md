@@ -1,0 +1,2 @@
+# W159
+Fresh hub from the longer W158-baseline search, seed21, exponent10144, adjacent cofactors2009/2010, witnesses421/67, budgets5460/5463. Exact arithmetic shows overlap with W158 and endpoint 8.4275723300308012919 × 10^3273 (2.0986234047928425737× W158). Entire theorem gap_at_least_three_w159 passed Lean 4.37.1 with standard axioms only. Replay python gen_w111.py w159_oldbaseline_hit.json 159; Lean stack131072. OMA chain credited to @sloan111, lefttosolve2/open-math-agents PR #333331. Full conjecture open.
