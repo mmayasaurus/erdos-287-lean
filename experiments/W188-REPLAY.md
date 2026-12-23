@@ -1,0 +1,1 @@
+W188 joins W187 to a fresh adjacent pair, reaching 5.1912385469794126574e3279 (2.58668119 times W187). m10156, cofactors 2431/2430, witnesses 419/421, budgets 6607/6604. End-to-end Lean 4.37.1 standard axioms only; full conjecture remains open. Chain includes @sloan111's OMA PR #333331. Generate `python gen_w111.py w188_double_hit.json 188` and replay W188.lean.
