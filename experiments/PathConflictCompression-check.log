@@ -1,0 +1,1 @@
+'Erdos287.path_contact_equiv' depends on axioms: [propext, Classical.choice, Quot.sound]
