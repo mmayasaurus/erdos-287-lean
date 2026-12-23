@@ -1,0 +1,6 @@
+100 21 q min/median/max 15 17 21
+disjoint-reserve checks passed
+1000 135 q min/median/max 22 24 27
+disjoint-reserve checks passed
+10000 1033 q min/median/max 30 32 35
+disjoint-reserve checks passed

@@ -1,0 +1,2 @@
+'Erdos287.odd_backbone_gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.even_dilation_respects_backbone' depends on axioms: [propext]

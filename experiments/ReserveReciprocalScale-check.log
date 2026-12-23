@@ -1,0 +1,1 @@
+'Erdos287.dilated_cofactor_weights' depends on axioms: [propext, Quot.sound]

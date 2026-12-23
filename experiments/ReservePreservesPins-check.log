@@ -1,0 +1,1 @@
+'Erdos287.repair_preserves_pinned_membership' depends on axioms: [propext, Classical.choice, Quot.sound]

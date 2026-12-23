@@ -1,0 +1,1 @@
+'Erdos287.competing_numerator_gcd' depends on axioms: [propext, Classical.choice, Quot.sound]
