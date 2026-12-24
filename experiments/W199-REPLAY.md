@@ -1,0 +1,4 @@
+# Window 199 (2026-12-23 Eastern)
+Lean 4.37.1 checks `Erdos287.gap_at_least_three_w199`, extending continuous finite exclusion to **2.0784185520930106921 × 10^3282**, 2.685 times W198. Fresh adjacent pair seed 1; exact primality witnesses, cofactor and harmonic bounds, overlap and joined theorem checked using only the standard axioms. Full conjecture remains open. Restore W198 dependencies and run `lake env lean --tstack=131072 -R . W199.lean` with existing LEAN_PATH. Underlying chain builds on @sloan111's computational certificate in Open Math Agents PR #333331.
+
+TreeVertexBudget.lean formalizes the local vertex combination inequality for tree-structured row constraints. TreeComponentMass.py runs exact arithmetic experiments using a spanning forest, relaxing cyclic edges. 23 near-one interval exclusions found in 3864 trials; these are interior computational experiments, not new global bound claims.

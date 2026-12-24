@@ -1,0 +1,33 @@
+HIT {'a': 669, 'b': 1925, 'base': 1.000768778014248, 'bound': 0.9992609150805538, 'largest': 28, 'nodes': 28, 'removed': 14}
+HIT {'a': 707, 'b': 2021, 'base': 1.0015257577515757, 'bound': 0.9992096812922767, 'largest': 25, 'nodes': 25, 'removed': 11}
+progress 840 530 2
+HIT {'a': 859, 'b': 2463, 'base': 1.0021307454829447, 'bound': 0.9996046100667838, 'largest': 31, 'nodes': 31, 'removed': 23}
+HIT {'a': 878, 'b': 2506, 'base': 1.0009558677568844, 'bound': 0.9988877251715005, 'largest': 30, 'nodes': 30, 'removed': 24}
+HIT {'a': 916, 'b': 2623, 'base': 1.0033148424973168, 'bound': 0.9995921006966626, 'largest': 35, 'nodes': 35, 'removed': 12}
+progress 935 770 5
+HIT {'a': 973, 'b': 2787, 'base': 1.0026169400916922, 'bound': 0.9991072778527846, 'largest': 40, 'nodes': 40, 'removed': 22}
+HIT {'a': 992, 'b': 2854, 'base': 1.0025989741674397, 'bound': 0.9971600184087909, 'largest': 42, 'nodes': 42, 'removed': 35}
+HIT {'a': 1049, 'b': 3019, 'base': 1.0009722211207734, 'bound': 0.9982795108112968, 'largest': 42, 'nodes': 42, 'removed': 35}
+HIT {'a': 1144, 'b': 3269, 'base': 1.0001014489213935, 'bound': 0.9992655364986973, 'largest': 44, 'nodes': 44, 'removed': 32}
+progress 1163 1340 9
+HIT {'a': 1201, 'b': 3425, 'base': 1.0003364940041435, 'bound': 0.9993841910864036, 'largest': 41, 'nodes': 41, 'removed': 36}
+progress 1220 1480 10
+HIT {'a': 1239, 'b': 3540, 'base': 1.0002726827034478, 'bound': 0.9992992138822153, 'largest': 42, 'nodes': 44, 'removed': 28}
+progress 1296 1670 11
+HIT {'a': 1505, 'b': 4288, 'base': 1.0010372286863105, 'bound': 0.9999728126605395, 'largest': 51, 'nodes': 51, 'removed': 38}
+progress 1600 2420 12
+HIT {'a': 1638, 'b': 4639, 'base': 1.000412057967344, 'bound': 0.9989242211853895, 'largest': 51, 'nodes': 51, 'removed': 20}
+HIT {'a': 1657, 'b': 4708, 'base': 1.000845846431386, 'bound': 0.9997173072146116, 'largest': 52, 'nodes': 52, 'removed': 20}
+progress 1657 2560 14
+HIT {'a': 1752, 'b': 4977, 'base': 1.0002229965258047, 'bound': 0.9989540984223346, 'largest': 53, 'nodes': 53, 'removed': 40}
+HIT {'a': 1771, 'b': 5029, 'base': 1.0002143992738532, 'bound': 0.9992893346962771, 'largest': 54, 'nodes': 54, 'removed': 40}
+HIT {'a': 1809, 'b': 5124, 'base': 1.0003319301177356, 'bound': 0.9998017611123343, 'largest': 52, 'nodes': 52, 'removed': 25}
+HIT {'a': 1980, 'b': 5610, 'base': 1.0005257134907921, 'bound': 0.9994865012299963, 'largest': 55, 'nodes': 57, 'removed': 45}
+HIT {'a': 1999, 'b': 5661, 'base': 1.000804779557111, 'bound': 0.9997455265359084, 'largest': 54, 'nodes': 56, 'removed': 38}
+progress 1999 3400 19
+HIT {'a': 2056, 'b': 5837, 'base': 1.0003416577418396, 'bound': 0.9997846213748863, 'largest': 61, 'nodes': 61, 'removed': 45}
+progress 2056 3540 20
+HIT {'a': 2113, 'b': 6004, 'base': 1.0008043635593145, 'bound': 0.9993594240452165, 'largest': 64, 'nodes': 64, 'removed': 50}
+HIT {'a': 2151, 'b': 6107, 'base': 1.0019157475192515, 'bound': 0.9999866594605606, 'largest': 65, 'nodes': 65, 'removed': 46}
+HIT {'a': 2189, 'b': 6222, 'base': 1.000268039592163, 'bound': 0.9984073824629685, 'largest': 69, 'nodes': 69, 'removed': 35}
+total 3864 23
