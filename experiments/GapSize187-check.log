@@ -1,0 +1,1 @@
+'Erdos287.gap_size_27_187' depends on axioms: [propext, Classical.choice, Quot.sound]
