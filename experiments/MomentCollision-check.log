@@ -1,0 +1,2 @@
+'Erdos287.eight_scale_balance' depends on axioms: [propext]
+'Erdos287.moment_collision_fixture' depends on axioms: [propext, Classical.choice, Quot.sound]
