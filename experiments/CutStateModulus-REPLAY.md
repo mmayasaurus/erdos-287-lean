@@ -1,0 +1,9 @@
+# Compressed exact prime-level states
+
+The prime-specific state of a rational with a fixed positive common denominator D is its cleared numerator residue modulo p^(v_p(D)+1-e), where e is the denominator depth being tested (>0). This follows by writing the reduced denominator as D/gcd(D,a), comparing its valuation with e, and gives an exact state even when e exceeds v_p(D). For selected terms, each site contributes the integer D/d to the numerator. Only this one residue is needed.
+
+The existing reachable-residue DP and optional/required-site bitset can consequently be used for nonzero anchored targets and lower depth checks, not just zero-residue prime rows. A necessary condition for an exact unit sum is that the row can clear the initial state. Example [3,4,5] prefix, future sites 6..15, level 5: the possible future carriers 10,15 reach residues {0,1,4} with common denominator 360360, while the required residue is 3. This is a conditional regression within the already verified domain, not a new numerical bound.
+
+Python cross-checks compare the compressed calculation to small rational enumeration. At a large row with 120 cofactor choices modulo 449, the DP has at most 449 possible residue states instead of enumerating 2^120 subsets; in this particular case all 449 residues are attainable (so no exclusion results). This illustrates why local tests eventually saturate, and why interacting row constraints are needed. The optimization is standard modular DP, not a novelty or full-conjecture claim.
+
+Lean 4.37.1 also checked the exact witness theorem for every one of the 449 residues of the 120-label example, not merely the indicator bit values. Both can be replayed in seconds. Compile CutStateModulus after CutStateCount, ResidueDP and RequestBitset. Nine printed theorems use only the standard axioms.
