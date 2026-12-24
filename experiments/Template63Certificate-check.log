@@ -1,0 +1,5 @@
+'Erdos287.template63_offsets_shape' does not depend on any axioms
+'Erdos287.template63_constraint_checks' does not depend on any axioms
+'Erdos287.template63_residual_check' does not depend on any axioms
+'Erdos287.template63_compatible' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.template63_exists' depends on axioms: [propext, Classical.choice, Quot.sound]

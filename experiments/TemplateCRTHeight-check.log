@@ -1,0 +1,10 @@
+TemplateCRTHeight.lean:30:26: warning: Variable name `a` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _a
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+'Erdos287.crtList_lcm_le_prod' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.crtList_prod_le_pow' depends on axioms: [propext]
+'Erdos287.labels_product_common' depends on axioms: [propext]
+'Erdos287.labels_product_height' depends on axioms: [propext]
