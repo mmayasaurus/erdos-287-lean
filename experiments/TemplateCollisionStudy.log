@@ -1,0 +1,5 @@
+5000 collision primes 372 expected distinct collision primes 46.2307 prelock bits 4353
+10000 collision primes 932 expected distinct collision primes 63.3704 prelock bits 11544
+20000 collision primes 1965 expected distinct collision primes 72.0388 prelock bits 25840
+50000 collision primes 4836 expected distinct collision primes 77.1339 prelock bits 69015
+100000 collision primes 9295 expected distinct collision primes 78.7384 prelock bits 141083

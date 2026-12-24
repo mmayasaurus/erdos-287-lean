@@ -1,0 +1,21 @@
+prelock 10000 bits 11545
+sieve primes 8363
+screen score 1 choice 54710
+round 1 incompatible 4 bits 11611 secs 34.5
+screen score 0 choice 771777
+round 2 incompatible 2 bits 11646 secs 46.9
+screen score 1 choice 518
+round 3 incompatible 1 bits 11660 secs 59.2
+screen score 1 choice 149263
+round 4 incompatible 4 bits 11729 secs 71.2
+screen score 1 choice 165457
+round 5 incompatible 3 bits 11779 secs 81.3
+screen score 1 choice 137539
+round 6 incompatible 3 bits 11829 secs 92.2
+screen score 1 choice 247773
+round 7 incompatible 3 bits 11882 secs 102.6
+screen score 1 choice 401382
+round 8 incompatible 2 bits 11912 secs 113.8
+screen score 1 choice 8160
+round 9 incompatible 1 bits 11926 secs 125.4
+screen score 2 choice 18696

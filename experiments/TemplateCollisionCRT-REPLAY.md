@@ -1,0 +1,11 @@
+# Compatible collisions and pre-screening a CRT template
+
+Wankang Chen's December 2026 density result (https://aixiv.online/pdf/2612.03514) uses a CRT construction to give labels whose pairwise differences divide the smaller label. Previous batch searches banned every shared prime of two edge differences. This is sufficient but not necessary: the shifts are compatible exactly when their required residues agree modulo the gcd of the moduli. The standard generalized CRT supplies a solution below their lcm in that case. For common-endpoint edges this agreement follows automatically. The explicit three-offset example (10,16,22) uses shift 2 successfully, even though all three differences share 3.
+
+Ten Lean-checked lemmas formalize the determinant obstruction, common gcd condition, reusing a compatible lcm, a triangle collision, and invariance under common scaling. These are standard modular arithmetic facts applied to the ongoing template problem, not a novelty claim.
+
+The numerical pre-screening uses the fixed tags of the earlier 63-label construction. For each prime p, compute the roots of T*l+v modulo p; retain roots causing collisions between distinct endpoint residue classes. For candidate shifts within a locked CRT class, a score counts known conflicting roots. Exact product-tree GCD checks then inspect the promising candidates, including primes outside the screen. See scripts and logs. A low score is not certification; only a fully compatible CRT and final edge tests are sufficient. No implication about the full conjecture or continuous bound.
+
+TemplateGcdTreeExact also checks that remainders may be passed from a product-tree parent to any divisor-square child, so the leaf gcd is exactly the gcd with the product of all other factors. This extends the prior batch identity to arbitrary nested remainder nodes.
+
+The larger screen samples up to 1,048,576 representatives using an exact uint16 score array (8,363 primes, so no overflow). On the first test the old batch method had 166 collision-edge entries, whereas the screened representative had four genuinely incompatible pairwise checks. In subsequent trials the minimum observed incompatible count was one, not zero. Some scores were zero but untested primes still caused collisions. This is diagnostic progress, not a 63-label certificate.

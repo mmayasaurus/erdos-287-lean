@@ -1,0 +1,8 @@
+prelock 10000 bits 11545
+round 1 incompatible 12 bits 11723 secs 9.7
+round 2 incompatible 24 bits 12082 secs 18.8
+round 3 incompatible 21 bits 12364 secs 29.2
+round 4 incompatible 15 bits 12556 secs 39.6
+round 5 incompatible 15 bits 12777 secs 50.8
+round 6 incompatible 19 bits 13059 secs 61.7
+round 7 incompatible 15 bits 13272 secs 71.7
