@@ -1,0 +1,8 @@
+../../../../restore/sources/AnchorMaxIncrement.lean:9:5: warning: Variable name `hn` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hn
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+'Erdos287.max_mass_card_increment' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.minimal_card_mass_surplus' depends on axioms: [propext, Classical.choice, Quot.sound]

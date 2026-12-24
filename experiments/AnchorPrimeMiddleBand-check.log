@@ -1,0 +1,2 @@
+'Erdos287.eventually_prime_middle_band' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.eventually_forbidden_middle' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,16 @@
+../../../../restore/sources/AnchorMaxDisplacementRectangle.lean:19:27: warning: `if_true` has been deprecated: Use `ite_true` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵t̵r̵u̵e̵i̲t̲e̲_̲t̲r̲u̲e̲
+../../../../restore/sources/AnchorMaxDisplacementRectangle.lean:22:27: warning: `if_true` has been deprecated: Use `ite_true` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵t̵r̵u̵e̵i̲t̲e̲_̲t̲r̲u̲e̲
+../../../../restore/sources/AnchorMaxDisplacementRectangle.lean:9:40: warning: Variable name `ht` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _ht
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+'Erdos287.max_displacement_monotone_to_pivot' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.max_displacement_rectangle_budget' depends on axioms: [propext, Classical.choice, Quot.sound]

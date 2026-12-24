@@ -1,0 +1,2 @@
+'Erdos287.opposite_omissions_force_unit_gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.max_opposite_omission_suffix_budget' depends on axioms: [propext, Classical.choice, Quot.sound]

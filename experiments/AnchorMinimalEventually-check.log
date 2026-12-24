@@ -1,0 +1,2 @@
+'Erdos287.min_count_displacement' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.eventually_minimal_cardinality_excluded' depends on axioms: [propext, Classical.choice, Quot.sound]
