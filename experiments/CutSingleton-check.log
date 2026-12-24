@@ -1,0 +1,4 @@
+'Erdos287.future_two_carriers' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.future_two_carriers_fixture' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.future_row_completion' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.fixture_thirteen_row_unique' depends on axioms: [propext, Classical.choice, Quot.sound]
