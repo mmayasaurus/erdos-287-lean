@@ -1,0 +1,2 @@
+'Erdos287.packet_trigger_left' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.packet_switch_off' depends on axioms: [propext, Quot.sound]
