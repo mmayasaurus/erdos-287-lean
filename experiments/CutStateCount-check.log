@@ -1,0 +1,5 @@
+'Erdos287.local_state_refl' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.local_state_symm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.local_state_trans' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.common_integer_difference_state' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.cleared_local_state' depends on axioms: [propext, Classical.choice, Quot.sound]

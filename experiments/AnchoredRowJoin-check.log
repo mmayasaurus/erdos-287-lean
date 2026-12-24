@@ -1,0 +1,5 @@
+'Erdos287.anchored_row_pattern_mem' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.anchored_rows_agree' depends on axioms: [propext, Quot.sound]
+'Erdos287.anchored_row_edge' depends on axioms: [propext]
+'Erdos287.anchored_rows_fixture57' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.anchored_rows_fixture22' depends on axioms: [propext, Classical.choice, Quot.sound]
