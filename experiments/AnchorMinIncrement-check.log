@@ -1,0 +1,2 @@
+'Erdos287.min_mass_card_increment' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.maximal_card_mass_surplus' depends on axioms: [propext, Classical.choice, Quot.sound]
