@@ -1,0 +1,4 @@
+BEST (Fraction(14, 1665), (167, 380, 3, 2, Fraction(1, 90)))
+BEST (Fraction(26179, 1819020), (167, 497, 6, 4, Fraction(3, 140)))
+BEST (Fraction(22367, 1402695), (225, 621, 9, 7, Fraction(13, 630)))
+Counter({'tests': 520, 'direct': 148}) (Fraction(22367, 1402695), (225, 621, 9, 7, Fraction(13, 630)))

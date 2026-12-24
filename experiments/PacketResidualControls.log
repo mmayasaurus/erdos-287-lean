@@ -1,0 +1,6 @@
+after five packets and gap neighbors: 47 selected 18 omitted
+remaining rational mass 1008320300977443625947942011112268008012917057/1166597216616942355437475145601899762894292000
+individual prime power restrictions: old [61, 79, 97, 101, 103, 109, 179, 283, 293, 401, 499, 569] new [61, 79, 97, 101, 103, 109, 179, 283, 293, 401, 499, 569]
+incremental pair exclusions []
+feasible individual modulus count 92
+feasible pair tests 2812 conflicts 34 incremental []

@@ -1,0 +1,2 @@
+'Erdos287.packet_filter_split' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.five_packet_residual_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
