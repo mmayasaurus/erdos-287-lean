@@ -1,0 +1,3 @@
+'Erdos287.future_fractional_cover_mass' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.cut_fractional_cover' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.fractional_cut_fixture' depends on axioms: [propext, Classical.choice, Quot.sound]

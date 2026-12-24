@@ -1,0 +1,3 @@
+'Erdos287.future_fractional_count_mass' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.future_general_linear_mass' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.future_general_linear_mass_cap' depends on axioms: [propext, Classical.choice, Quot.sound]
