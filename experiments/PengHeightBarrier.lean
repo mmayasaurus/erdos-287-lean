@@ -136,3 +136,15 @@ theorem peng_sparse_two_group_fixture :
   · decide +kernel
 #print axioms peng_sparse_two_group_fixture
 end Erdos287
+
+namespace Erdos287
+/-- Both independent groups can repeat levels at once, and the
+four forms are still admissible via n=0 modulo each prime. -/
+theorem peng_sparse_repeated_both :
+    (63:Nat).factorization 2=(65:Nat).factorization 2 ∧
+    (66:Nat).factorization 2=(70:Nat).factorization 2 ∧
+    (∀ a∈([63,65]:List Nat),∀ b∈([66,70]:List Nat),a<b ∧ b-a∣a) ∧
+    (∀ a∈([63,65,66,70]:List Nat),a∣90090) := by
+  decide +kernel
+#print axioms peng_sparse_repeated_both
+end Erdos287

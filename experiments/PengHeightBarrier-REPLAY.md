@@ -9,3 +9,5 @@ The adjacent-multiple identity in Lemma 2.3 uses only the two selected labels' d
 The exact small clique experiment gives minimal maximal label 2,4,12,48,240 for sizes 2 through 6 (computational only; no large extrapolation).
 
 Replay using Lean 4.37.1: lake env lean -R . PengHeightBarrier.lean; python PengHeightExperiment.py; python PengSparseWitness.py.
+
+Follow-up: both groups can repeat levels simultaneously: [63,65] and [66,70], all cross pairs obey the difference rule and all labels divide 90090. Checked in Lean; found by PengGroupSparseSearch.py (search cap 600, no 3-by-3 all-repeated example in that scan). This remains a tiny geometry witness without the sieve-distance constraints.

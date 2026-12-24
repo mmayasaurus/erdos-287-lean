@@ -9,3 +9,4 @@ Note: This linter can be disabled with `set_option linter.unusedVariables false`
 'Erdos287.peng_edge_coloring' depends on axioms: [propext, Classical.choice, Quot.sound]
 'Erdos287.peng_edge_adjacent_multiples' depends on axioms: [propext, Classical.choice, Quot.sound]
 'Erdos287.peng_sparse_two_group_fixture' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.peng_sparse_repeated_both' depends on axioms: [propext, Classical.choice, Quot.sound]
