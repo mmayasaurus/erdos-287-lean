@@ -1,0 +1,4 @@
+# Window 201 (2026-12-23 Eastern)
+Lean 4.37.1 verifies `Erdos287.gap_at_least_three_w201`, continuous exclusion through **5.4625463807660871019 × 10^3282**, 0.70028% above W200. Reused prime hub; exact primality, cofactor/harmonic bounds, overlap and joined theorem verified with standard axioms only. Full conjecture remains open. Restore W200 dependencies, run `lake env lean --tstack=131072 -R . W201.lean` with existing LEAN_PATH. Based on @sloan111's chain in Open Math Agents PR #333331.
+
+Packet1137.lean independently checks the two-pattern omission combination at 3112=8*389 and 3113=11*283 for positive unit sums with small gaps in [1137,3411] that cross the adjacent pair. UniformPatternOmission.lean abstracts this argument for arbitrary reference row certificates. PacketConflictExperiment.py found 25 adjacent-absence cases among 66 test intervals; only examples formally checked are claimed as Lean results.
