@@ -1,0 +1,28 @@
+8 attempt 5 T bits 74 label bits 2009 K bits 14032
+12 repair 10 T bits 185
+12 attempt 16 T bits 233 label bits 14984 K bits 164696
+20 repair 10 T bits 390
+20 repair 20 T bits 479
+20 repair 30 T bits 573
+20 repair 40 T bits 665
+20 repair 50 T bits 758
+20 repair 60 T bits 849
+20 repair 70 T bits 946
+20 repair 80 T bits 1044
+20 repair 90 T bits 1139
+20 attempt 99 T bits 1227 label bits 230441 K bits 4377925
+32 repair 10 T bits 888
+32 repair 20 T bits 983
+32 repair 30 T bits 1090
+32 repair 40 T bits 1198
+32 repair 50 T bits 1298
+32 repair 60 T bits 1397
+32 repair 70 T bits 1500
+32 repair 80 T bits 1609
+32 repair 90 T bits 1714
+32 repair 100 T bits 1851
+32 repair 110 T bits 1962
+32 repair 120 T bits 2076
+32 repair 130 T bits 2192
+32 repair 140 T bits 2309
+32 repair 150 T bits 2423
