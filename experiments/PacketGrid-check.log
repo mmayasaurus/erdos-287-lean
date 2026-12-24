@@ -1,0 +1,1 @@
+'Erdos287.packet_unique_in_rational_list' depends on axioms: [propext, Classical.choice, Quot.sound]
