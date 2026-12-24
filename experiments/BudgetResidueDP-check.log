@@ -1,0 +1,9 @@
+'Erdos287.budgetResidueBits_complete' depends on axioms: [propext, Classical.choice, Quot.sound]
+../../../../restore/sources/BudgetResidueDP.lean:90:47: warning: This simp argument is unused:
+  Array.getElem!_eq_getD
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [budgetTable, budgetResidueBits, Array.getD_eq_getD_getElem?, hp, hb]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'Erdos287.budgetTable_correct' depends on axioms: [propext, Classical.choice, Quot.sound]
