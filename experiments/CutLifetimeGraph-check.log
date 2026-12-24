@@ -1,0 +1,20 @@
+CutLifetimeGraph.lean:26:17: warning: `dif_pos` has been deprecated: Use `dite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  d̵i̵f̵_̵p̵o̵s̵d̲i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+'Erdos287.distinct_future_carriers' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.unique_future_carrier_forced' depends on axioms: [propext, Classical.choice, Quot.sound]
+CutLifetimeGraph.lean:63:5: warning: Variable name `hM` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hM
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+'Erdos287.future_carrier_mass_floor' depends on axioms: [propext, Classical.choice, Quot.sound]
+CutLifetimeGraph.lean:107:17: warning: `dif_pos` has been deprecated: Use `dite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  d̵i̵f̵_̵p̵o̵s̵d̲i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+'Erdos287.future_carrier_weighted_floor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.unique_future_carrier_list_mass' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.cut_prefix_mass_cap' depends on axioms: [propext, Classical.choice, Quot.sound]

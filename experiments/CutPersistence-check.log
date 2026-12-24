@@ -1,0 +1,4 @@
+'Erdos287.prefix_level_persists' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.prefix_level_future_site' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.cut_transport_across_empty_band' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.cut_level_cannot_disappear' depends on axioms: [propext, Classical.choice, Quot.sound]

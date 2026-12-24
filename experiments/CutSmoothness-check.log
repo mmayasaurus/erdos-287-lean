@@ -1,0 +1,2 @@
+'Erdos287.prefix_den_smooth' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.cut_interval_no_carrier' depends on axioms: [propext, Classical.choice, Quot.sound]
