@@ -1,0 +1,30 @@
+../../../../restore/sources/MatrixPowMod.lean:28:68: warning: This simp argument is unused:
+  Matrix.one_apply
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [Quad.eval, Quad.one]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+../../../../restore/sources/MatrixPowMod.lean:51:22: warning: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+../../../../restore/sources/MatrixPowMod.lean:53:22: warning: `if_true` has been deprecated: Use `ite_true` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵t̵r̵u̵e̵i̲t̲e̲_̲t̲r̲u̲e̲
+../../../../restore/sources/MatrixPowMod.lean:57:38: warning: `if_false` has been deprecated: Use `ite_false` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵f̵a̵l̵s̵e̵i̲t̲e̲_̲f̲a̲l̲s̲e̲
+../../../../restore/sources/MatrixPowMod.lean:87:4: warning: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+'Erdos287.matrix_pocklington_fast' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.Quad.eval_mul' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.Quad.powMod_correct' depends on axioms: [propext, Classical.choice, Quot.sound]

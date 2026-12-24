@@ -1,0 +1,2 @@
+W234 p=4445227, e=495, c=4, witness=2; seed 28723401 of root_sieve_exact.py. Lean 4.37.1 complete continuous theorem through 5.543850434032012229e3291.
+MatrixPowMod.lean implements and proves sound a binary modular matrix exponentiation evaluator and concrete primality checker for a companion matrix with determinant one. This is an established Lucas-style primality idea, now integrated into the project. root_sieve_minus.py is exploratory and hits are only probable primes until Lean checks them.
