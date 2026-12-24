@@ -1,0 +1,1 @@
+'Erdos287.prime_power_adjacent_window' depends on axioms: [propext, Classical.choice, Quot.sound]
