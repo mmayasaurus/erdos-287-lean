@@ -1,0 +1,9 @@
+TemplateWords32_00.lean
+TemplateWords32_01.lean
+TemplateWords32_02.lean
+TemplateWords32_03.lean
+TemplateWords32_04.lean
+TemplateWords32_05.lean
+TemplateWords32_06.lean
+TemplateWords32_07.lean
+TemplateBatchFixture32.lean
