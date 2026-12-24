@@ -1,0 +1,1 @@
+'Erdos287.anchor_exclusion_from_omissions' depends on axioms: [propext, Classical.choice, Quot.sound]
