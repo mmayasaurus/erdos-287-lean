@@ -1,0 +1,5 @@
+'Erdos287.fractional_exception_survivor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.fractional_matching_survivor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.five_cycle_fractional' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.primeCycle_arithmetic' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.actual_cycle_survivor' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,5 @@
+10000 B 6 edges 52 greedy 43 capacity2_weight 86 bad_budget 42 half_edges 0
+100000 B 9 edges 295 greedy 215 capacity2_weight 436 bad_budget 217 half_edges 0
+1000000 B 12 edges 1917 greedy 1223 capacity2_weight 2524 bad_budget 1261 half_edges 0
+10000000 B 14 edges 14109 greedy 9187 capacity2_weight 19017 bad_budget 9508 half_edges 5
+half_weight_edges [(1064801, 1197901), (1064801, 1277761), (1118041, 1277761), (1118041, 1397551), (1197901, 1397551)]
