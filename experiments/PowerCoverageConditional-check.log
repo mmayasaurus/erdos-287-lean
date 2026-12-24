@@ -1,0 +1,1 @@
+'Erdos287.prime_power_coverage_conditional' depends on axioms: [propext, Classical.choice, Quot.sound]
