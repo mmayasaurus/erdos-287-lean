@@ -1,0 +1,11 @@
+'Erdos287.gapTailOK_append' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.gap_tail_state_append' does not depend on any axioms
+'Erdos287.boundaryBits_complete' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.composeBits_complete' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.block_join_complete' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.fixture31_split_exact' depends on axioms: [propext, Classical.choice]
+'Erdos287.fixture31_split_obstruction' depends on axioms: [propext, Classical.choice]
+'Erdos287.projected_residue_add' depends on axioms: [propext]
+'Erdos287.projected_boundary_witness' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.split_gap_product_obstruction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.split_fixture31' depends on axioms: [propext, Classical.choice, Quot.sound]
