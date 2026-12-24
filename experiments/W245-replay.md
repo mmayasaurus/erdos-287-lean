@@ -1,0 +1,2 @@
+W244 minus p=1155969980587,e=273,c=2,trace3 seed28724403; W245 plus p=1678797203,e=357,c=2,witness2 seed28724402. Both complete Lean 4.37.1 theorems passed, standard axioms.
+GapLogRatio and GapLogDefect prove all-scale inequalities. If a is first denominator, M last, S=1, and D is the sum of 1/d over all gap-one edges starting at d, then log(M/a)+2/M+D≤2, hence M≤a exp(2−D−2/M). This is elementary log telescoping and is a position-weighted refinement of the prior defect-mass argument; it does not exclude all possibilities or claim novelty.

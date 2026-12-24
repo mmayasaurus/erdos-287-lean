@@ -1,0 +1,12 @@
+../../../../restore/sources/GapLogRatio.lean:18:53: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+../../../../restore/sources/GapLogRatio.lean:18:49: warning: Unused tactic linter: `<;>` can be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+../../../../restore/sources/GapLogRatio.lean:18:53: warning: Unused tactic linter: `ring` is never executed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+'Erdos287.gap_log_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.gap_log_telescope' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.gap_minimum_exp_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
