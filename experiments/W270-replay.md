@@ -1,0 +1,1 @@
+W270 plus p4353661475509 e261 c4 witness2 seed28727001 U=5.9892838209682771911e3299. Joined to W269, standard axioms.
