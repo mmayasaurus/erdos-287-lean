@@ -2,6 +2,17 @@
 
 Lean-checked partial results for Erdős Problem #287. The full conjecture remains open.
 
+## Latest Lean-checked finite bound
+
+**Window 232 (December 24, 2026): approximately 1.7445729568861319149 × 10^3291.** The exact cutoff is `w232U = 13590 * ((2 * 2369529587^351) / 5000)` with natural-number division. The theorem excludes every hypothetical counterexample whose largest denominator is at most this cutoff, without assuming an earlier range.
+
+- [Pinned theorem](https://github.com/mmayasaurus/erdos-287-lean/blob/de5b6f4366cb9e468ffa31d9be54724308589742/experiments/W232.lean) and [replay note](https://github.com/mmayasaurus/erdos-287-lean/blob/de5b6f4366cb9e468ffa31d9be54724308589742/experiments/W232-REPLAY.md).
+- Lean 4.37.1 checks the joined theorem using only standard axioms; this is project verification backed by an existing checked dependency chain, not an independent replay or peer-review verdict.
+- Earlier computational certificate: [@sloan111 / Open Math Agents](https://github.com/lefttosolve2/open-math-agents/pull/333331). The project formalized and extended that certificate, then developed additional prime-power windows. The conjecture remains open; the cutoff is finite.
+
+The following sections preserve earlier milestones and structural experiments.
+
+
 ## Endpoint-specific infinite families (structural experiment)
 
 [Lean module](experiments/EndpointRowFamily.lean) verifies a reusable maximum-denominator obstruction for all powers of a specified prime, using a required-cofactor modular bitset and no adjacent-gap hypothesis. In particular no strictly increasing positive unit sum equal to one can have maximum denominator `4 × 11^(t+1)` or `16 × 3259^(t+1)` for any natural `t`. The latter row admits a nonempty zero subset `[1,3,7,8,11,14]`, but none containing the endpoint cofactor 16. These sparse infinite families do not extend the continuous cutoff or solve the conjecture; they specialize the project's earlier modular tools. [Axiom audit](experiments/EndpointRowFamily-check.log) uses only standard axioms.
