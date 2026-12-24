@@ -1,0 +1,51 @@
+../../../../restore/sources/AnchorRunnerUp.lean:23:22: warning: This simp argument is unused:
+  h
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [anchorMinMass]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+../../../../restore/sources/AnchorRunnerUp.lean:47:36: warning: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+../../../../restore/sources/AnchorRunnerUp.lean:51:38: warning: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+../../../../restore/sources/AnchorRunnerUp.lean:54:85: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+../../../../restore/sources/AnchorRunnerUp.lean:54:85: warning: Unused tactic linter: `<;>` can be replaced with `;`.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+../../../../restore/sources/AnchorRunnerUp.lean:138:40: warning: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+../../../../restore/sources/AnchorRunnerUp.lean:131:30: warning: This simp argument is unused:
+  show (a + 2 - a) % 2 = 0 by omega
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [runnerIncrement, show a + 2 - 1 = a + 1 by omega, unitSum_cons_explicit, unitSum]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+../../../../restore/sources/AnchorRunnerUp.lean:131:80: warning: This simp argument is unused:
+  unitSum_cons_explicit
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [runnerIncrement, show (a + 2 - a) % 2 = 0 by omega, show a + 2 - 1 = a + 1 by omega, unitSum]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+../../../../restore/sources/AnchorRunnerUp.lean:141:19: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+../../../../restore/sources/AnchorRunnerUp.lean:141:19: warning: Unused tactic linter: `<;>` can be replaced with `;`.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+'Erdos287.anchor_runner_attained' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.anchor_runner_excludes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.runner_fixture_2_6' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.runner_fixture_6_36' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.anchor_first_departure_cost' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.anchor_runner_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
