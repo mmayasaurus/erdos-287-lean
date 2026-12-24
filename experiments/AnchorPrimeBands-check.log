@@ -1,0 +1,2 @@
+'Erdos287.eventually_prime_pairs_in_band' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.eventually_prime_suffix_band' depends on axioms: [propext, Classical.choice, Quot.sound]
