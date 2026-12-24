@@ -1,0 +1,7 @@
+'Erdos287.coprime_grid_unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.coprime_grid_target' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.noncoprime_grid_residue' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.short_grid_unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.grid_slice_exclusion' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.grid_fixture_18' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.prefix_78910_no_18' depends on axioms: [propext, Classical.choice, Quot.sound]
