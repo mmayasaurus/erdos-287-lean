@@ -1,0 +1,1 @@
+W254 minus p=1482059,e=534,c=2,trace17 seed28725402. Complete Lean theorem. AnchorGreedyFeasible proves the segment minimum is attained by a positive gap-two list for arbitrary ordered endpoints; standard axioms.

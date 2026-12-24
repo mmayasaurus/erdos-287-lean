@@ -1,0 +1,5 @@
+../../../../restore/sources/AnchorGreedyFeasible.lean:13:2: warning: Unused tactic linter: `congr 1` does not change the goal.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+'Erdos287.anchor_greedy_feasible' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.anchor_min_attained' depends on axioms: [propext, Classical.choice, Quot.sound]
