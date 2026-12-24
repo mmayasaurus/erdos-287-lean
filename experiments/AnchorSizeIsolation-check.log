@@ -1,0 +1,2 @@
+'Erdos287.anchor_size_isolated' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.anchor_size_11_73' depends on axioms: [propext, Classical.choice, Quot.sound]
