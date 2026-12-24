@@ -1,0 +1,7 @@
+'Erdos287.numerator_fiber_projection' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.numerator_fiber_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.gap_numerator_fiber_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.labeled_isolated_weight_injective' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.labeled_isolated_projection' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.labeled_gap_numerator_fiber_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.isolated_fiber_unique_when_projection_singleton' depends on axioms: [propext, Classical.choice, Quot.sound]
