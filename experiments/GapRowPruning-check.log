@@ -1,0 +1,7 @@
+'Erdos287.anchored_forbidden_required' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.force_omission_anchored' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.force_inclusion_anchored' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.prune_chain_fixture102' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.prune_fixture11_independent_alternatives' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.forced_future_mass' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.prune_inclusion_by_mass' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,11 @@
+# Anchored row pruning with required and forbidden sites
+
+The exact modular-state bitset may be restricted by deleting forbidden sites and forcing required ones. If the test with an extra required site fails, the site is omitted; if the test with an extra forbidden site fails, it is retained. The theorems generalize prior zero-target row propagation to arbitrary anchored prime-power levels.
+
+Conditional test: prefix [40,42,44] and future interval [45,102]. The 13-row allows either no sites or [78,91], so 65 is excluded. The gap rule requires 66; in the 11-row there are two possible completions [77] and [55,66,77], and the extra requirement of 66 forces 55. This is not a global bound advance (the interval is already covered and other tests may exclude the prefix). The search using exact rational enumeration found the example independently.
+
+A computational diagnostic over [floor(M/3),M] starts with the cheap zero-sum large-prime row screen, marks neighbors required, and examines local residue supports. It deliberately does not propagate contradictory sites (which already make the whole instance impossible). At M=100000 it finds 16,257 initially omitted sites, 28,862 forced-neighbor sites and 6,136 overlaps directly contradictory. Of the nontrivial checked row screens, 629 are incompatible with the retained/omitted requirements and locally suggest 338 additional omitted and 353 retained sites. These are conditional diagnostic counts, not independent new implications about existing counterexamples; most intervals are already excluded by the simplest gap contradiction. M=1000000 run was interrupted before completing.
+
+The standalone forced-mass lemmas additionally let a checker exclude any new inclusion when its exact mass plus already mandatory sites would exceed the residual target. This is elementary arithmetic, a bridge to iterative joint row and mass propagation. Two more ambitious direct full-row cascade searches returned no examples under their stricter filters (the relaxed pair search above succeeded); no claim of a long cascade.
+
+All seven printed theorems in GapRowPruning passed Lean 4.37.1 with only standard axioms. Compile after CutFrontierBarrier and AnchoredRowJoin.
