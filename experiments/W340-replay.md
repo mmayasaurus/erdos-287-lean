@@ -1,0 +1,1 @@
+Lean 4.37.1: W340 joins W339 to the verified reverse-prime window from seed 28733902 (p=295473397,e=391,c=6). Axioms standard; exact cutoff 13590*((6*295473397^391-1)/5000). approximately 1.363 times W339. Full conjecture remains open.
