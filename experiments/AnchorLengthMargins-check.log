@@ -1,0 +1,3 @@
+'Erdos287.min_mass_increment_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.max_mass_increment_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.eventually_nearby_lengths_interior' depends on axioms: [propext, Classical.choice, Quot.sound]
