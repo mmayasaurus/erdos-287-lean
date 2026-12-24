@@ -1,0 +1,2 @@
+'Erdos287.future_forced_gap_mass' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.cut_gap_joint_composite_fixture' depends on axioms: [propext, Classical.choice, Quot.sound]
