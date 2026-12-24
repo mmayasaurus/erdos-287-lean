@@ -1,0 +1,4 @@
+# Uniform prime-power row extraction and endpoint families (2026-12-23 Eastern)
+Lean verifies a general cofactor sublist extraction theorem without enumerating denominator intervals, a reusable arbitrary-marked row budget, and a rational mass scaling lemma. In particular `scale449_two_marks_mass` gives an exact reciprocal mass bound for the prime 449 row at **every power 449^(t+1)** under its stated interval and required-multiple assumptions. It is not a uniform exclusion of all denominators.
+
+`tree992_endpoint_family` lifts the previously verified example to every first/last endpoint pair with 992≤a≤1384 and 2149≤b≤2854, totaling 393×706 = 277458 endpoint pairs, using only the small-gap rule and exact sum assumption. These endpoints are inside our previously verified continuous range. The proofs use only standard axioms. Compile IntervalFamilyBridge, UniformCofactorRow, UniformForced449, RowMassScale in order on Lean 4.37.1 with old project dependencies.
