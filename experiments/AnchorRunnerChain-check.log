@@ -1,0 +1,9 @@
+../../../../restore/sources/AnchorRunnerChain.lean:50:47: warning: This simp argument is unused:
+  List.mem_singleton
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [List.mem_cons, List.mem_append] at *
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'Erdos287.anchor_chain_runner_excludes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.anchor_chain_runner_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
