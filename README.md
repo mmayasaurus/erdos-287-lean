@@ -4,13 +4,15 @@ Lean-checked partial results for Erdős Problem #287. The full conjecture remain
 
 ## Latest Lean-checked finite bound
 
-**Window 340 (December 24, 2026): approximately 1.531402368797987114 × 10^3313.** The exact cutoff is `w340U = 13590 * ((6 * 295473397^391 - 1) / 5000)` with natural-number division. The theorem excludes every hypothetical counterexample whose largest denominator is at most this cutoff, without assuming an earlier range.
+**Window 343 (December 24, 2026): approximately 7.040285822746226153 × 10^3313.** The exact cutoff is `w343U = 13590 * ((4 * 19419309857^322) / 5000)` with natural-number division. The theorem excludes every hypothetical counterexample whose largest denominator is at most this cutoff, without assuming an earlier range.
 
-- [Latest theorem](https://github.com/mmayasaurus/erdos-287-lean/blob/main/experiments/W340.lean) and [replay note](https://github.com/mmayasaurus/erdos-287-lean/blob/main/experiments/W340-replay.md).
+- [Latest theorem](https://github.com/mmayasaurus/erdos-287-lean/blob/main/experiments/W343.lean) and [replay note](https://github.com/mmayasaurus/erdos-287-lean/blob/main/experiments/W343-replay.md).
 - Lean 4.37.1 checks the joined theorem using only standard axioms; this is project verification backed by an existing checked dependency chain, not an independent replay or peer-review verdict.
 - Earlier computational certificate: [@sloan111 / Open Math Agents](https://github.com/lefttosolve2/open-math-agents/pull/333331). The project formalized and extended that certificate, then developed additional prime-power windows. The conjecture remains open; the cutoff is finite.
 
 The following sections preserve earlier milestones and structural experiments.
+
+[Local valuation carries](experiments/LocalValuationCarry.lean) preserve exact constraints after coprime changes to the common denominator. [Odd contact cycles](experiments/ContactOddCycle.lean) rule out bounded odd walks with exactly one even coefficient of valuation one per contact. [Two-site rows](experiments/TwoSiteRow.lean) require p²≤2M, and a [joint prime-power fixture](experiments/PrimePowerJointFixture.lean) illustrates the extra strength of full prime-power precision. [Details](experiments/LocalValuationCarry-REPLAY.md).
 
 [Arithmetic contact cycles](experiments/ContactCycle.lean) verify exact affine balance for bounded closed contact walks, with a sharper triangle bound. [Valuation-layer carries](experiments/ValuationCarry.lean) verify the equivalence between an exact cleared sum and an integer carry chain, including an obstruction from consecutive empty valuation levels. [Details and limitations](experiments/ContactCycle-REPLAY.md).
 

@@ -1,0 +1,1 @@
+Lean 4.37.1, compile W341 W342 W343 after W340. All exact joins and axioms standard. W341 reverse seed28734102, W342 reverse seed28734202, W343 forward seed28734301. Exact final cutoff 13590*((4*19419309857^322)/5000) ≈7.040285822746226153e3313. Full conjecture remains open.

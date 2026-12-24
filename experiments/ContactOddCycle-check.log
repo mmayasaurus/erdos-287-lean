@@ -1,0 +1,19 @@
+../../../../restore/sources/ContactOddCycle.lean:79:52: warning: This simp argument is unused:
+  Int.mul_emod
+
+Hint: Omit it from the simp argument list.
+  [apply] simp
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+../../../../restore/sources/ContactOddCycle.lean:85:54: warning: This simp argument is unused:
+  Int.mul_emod
+
+Hint: Omit it from the simp argument list.
+  [apply] simp
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'Erdos287.contact_parity_counts' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.contact_parity_factors' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.odd_power_two_unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.odd_contact_products_unbalanced' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.large_odd_contact_walk_excluded' depends on axioms: [propext, Classical.choice, Quot.sound]

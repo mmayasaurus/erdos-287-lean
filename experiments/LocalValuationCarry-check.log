@@ -1,0 +1,6 @@
+'Erdos287.local_carry_small_forces_layer' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.local_carry_empty_run_excluded' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.local_carry_divides' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.local_carry_step' depends on axioms: [propext]
+'Erdos287.local_carry_forces_layer' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.local_carry_empty_run' depends on axioms: [propext, Classical.choice, Quot.sound]
