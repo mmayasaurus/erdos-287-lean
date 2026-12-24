@@ -1,0 +1,8 @@
+../../../../restore/sources/AnchorPrefixBudget.lean:9:40: warning: Variable name `ht` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _ht
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+'Erdos287.displacement_monotone_to_pivot' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.displacement_rectangle_budget' depends on axioms: [propext, Classical.choice, Quot.sound]

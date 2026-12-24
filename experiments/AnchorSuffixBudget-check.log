@@ -1,0 +1,22 @@
+../../../../restore/sources/AnchorSuffixBudget.lean:10:15: warning: Variable name `ht` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _ht
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+../../../../restore/sources/AnchorSuffixBudget.lean:24:15: warning: This simp argument is unused:
+  xs
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [List.length_cons] at hi
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+../../../../restore/sources/AnchorSuffixBudget.lean:26:64: warning: This simp argument is unused:
+  xs
+
+Hint: Omit it from the simp argument list.
+  [apply] simp at hi
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'Erdos287.suffix_forbidden_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.suffix_forbidden_budget' depends on axioms: [propext, Classical.choice, Quot.sound]
