@@ -1,0 +1,19 @@
+../../../../restore/sources/PrimeRowNormalized.lean:25:6: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+../../../../restore/sources/PrimeRowNormalized.lean:25:6: warning: Unused tactic linter: `<;>` can be replaced with `;`.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+'Erdos287.rational_row_flow_balance' depends on axioms: [propext, Classical.choice, Quot.sound]
+../../../../restore/sources/PrimeRowNormalized.lean:51:53: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+../../../../restore/sources/PrimeRowNormalized.lean:51:49: warning: Unused tactic linter: `<;>` can be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+../../../../restore/sources/PrimeRowNormalized.lean:51:53: warning: Unused tactic linter: `ring` is never executed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+'Erdos287.normalized_difference_identity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.scaled_cofactor_modular' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.normalized_triangle_fixture' does not depend on any axioms

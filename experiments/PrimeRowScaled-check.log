@@ -1,0 +1,2 @@
+'Erdos287.scaled_signed_row_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.scaled_signed_interval_excludes' depends on axioms: [propext, Classical.choice, Quot.sound]
