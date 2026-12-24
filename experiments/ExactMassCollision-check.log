@@ -1,0 +1,8 @@
+../../../../restore/sources/ExactMassCollision.lean:22:4: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+../../../../restore/sources/ExactMassCollision.lean:22:4: warning: Unused tactic linter: `<;>` can be replaced with `;`.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+'Erdos287.scaled_omission_collision' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.exact_path_collision' depends on axioms: [propext, Classical.choice, Quot.sound]

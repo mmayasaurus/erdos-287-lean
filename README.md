@@ -4,13 +4,15 @@ Lean-checked partial results for Erdős Problem #287. The full conjecture remain
 
 ## Latest Lean-checked finite bound
 
-**Window 326 (December 24, 2026): approximately 4.149487337252723611 × 10^3310.** The exact cutoff is `w326U = 13590 * ((2 * 58840687^426 - 1) / 5000)` with natural-number division. The theorem excludes every hypothetical counterexample whose largest denominator is at most this cutoff, without assuming an earlier range.
+**Window 330 (December 24, 2026): approximately 3.139568073133557070 × 10^3311.** The exact cutoff is `w330U = 13590 * ((2 * 20348129^453) / 5000)` with natural-number division. The theorem excludes every hypothetical counterexample whose largest denominator is at most this cutoff, without assuming an earlier range.
 
-- [Latest theorem](https://github.com/mmayasaurus/erdos-287-lean/blob/main/experiments/W326.lean) and [replay note](https://github.com/mmayasaurus/erdos-287-lean/blob/main/experiments/W326-replay.md).
+- [Latest theorem](https://github.com/mmayasaurus/erdos-287-lean/blob/main/experiments/W330.lean) and [replay note](https://github.com/mmayasaurus/erdos-287-lean/blob/main/experiments/W330-replay.md).
 - Lean 4.37.1 checks the joined theorem using only standard axioms; this is project verification backed by an existing checked dependency chain, not an independent replay or peer-review verdict.
 - Earlier computational certificate: [@sloan111 / Open Math Agents](https://github.com/lefttosolve2/open-math-agents/pull/333331). The project formalized and extended that certificate, then developed additional prime-power windows. The conjecture remains open; the cutoff is finite.
 
 The following sections preserve earlier milestones and structural experiments.
+
+[Prime-row graph balance](experiments/PrimeRowFlow.lean) joins modular constraints through an antisymmetric reciprocal flow. When bounded integer row numerators reconstruct to exact zero, the doubled edge weight equals twice the prime-weighted singleton contribution. A positive singleton-free component cannot have every numerator small. This is conditional on the row representation and bounds. [Exact mass collision](experiments/ExactMassCollision.lean) verifies two gap-valid lists with equal size, denominator sum and reciprocal mass; the omitted triples admit arbitrary positive scaling. [Details and limitations](experiments/PrimeRowFlow-REPLAY.md).
 
 
 ## Endpoint-specific infinite families (structural experiment)

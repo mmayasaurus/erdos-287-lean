@@ -1,0 +1,28 @@
+../../../../restore/sources/PrimeRowFlow.lean:24:6: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+../../../../restore/sources/PrimeRowFlow.lean:24:6: warning: Unused tactic linter: `<;>` can be replaced with `;`.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+../../../../restore/sources/PrimeRowFlow.lean:86:2: warning: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+../../../../restore/sources/PrimeRowFlow.lean:129:4: warning: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+'Erdos287.prime_row_graph_large_numerator' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.prime_row_graph_balance' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.prime_row_difference_dvd' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.prime_row_modular_balance' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.prime_row_flow_balance' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.prime_row_flow_nonzero' depends on axioms: [propext, Classical.choice, Quot.sound]
