@@ -4,13 +4,15 @@ Lean-checked partial results for Erdős Problem #287. The full conjecture remain
 
 ## Latest Lean-checked finite bound
 
-**Window 337 (December 24, 2026): approximately 5.220155690472233934 × 10^3312.** The exact cutoff is `w337U = 13590 * ((2 * 20474789^453) / 5000)` with natural-number division. The theorem excludes every hypothetical counterexample whose largest denominator is at most this cutoff, without assuming an earlier range.
+**Window 339 (December 24, 2026): approximately 1.123560888491321865 × 10^3313.** The exact cutoff is `w339U = 13590 * ((4 * 26009935057^318) / 5000)` with natural-number division. The theorem excludes every hypothetical counterexample whose largest denominator is at most this cutoff, without assuming an earlier range.
 
-- [Latest theorem](https://github.com/mmayasaurus/erdos-287-lean/blob/main/experiments/W337.lean) and [replay note](https://github.com/mmayasaurus/erdos-287-lean/blob/main/experiments/W337-replay.md).
+- [Latest theorem](https://github.com/mmayasaurus/erdos-287-lean/blob/main/experiments/W339.lean) and [replay note](https://github.com/mmayasaurus/erdos-287-lean/blob/main/experiments/W339-replay.md).
 - Lean 4.37.1 checks the joined theorem using only standard axioms; this is project verification backed by an existing checked dependency chain, not an independent replay or peer-review verdict.
 - Earlier computational certificate: [@sloan111 / Open Math Agents](https://github.com/lefttosolve2/open-math-agents/pull/333331). The project formalized and extended that certificate, then developed additional prime-power windows. The conjecture remains open; the cutoff is finite.
 
 The following sections preserve earlier milestones and structural experiments.
+
+[Arithmetic contact cycles](experiments/ContactCycle.lean) verify exact affine balance for bounded closed contact walks, with a sharper triangle bound. [Valuation-layer carries](experiments/ValuationCarry.lean) verify the equivalence between an exact cleared sum and an integer carry chain, including an obstruction from consecutive empty valuation levels. [Details and limitations](experiments/ContactCycle-REPLAY.md).
 
 [Normalized graph cut and row peeling](experiments/PrimeRowCut.lean) verify that reconstructing only a subset of rows suffices if crossing flows have one sign. [Small-prime connectivity](experiments/SmallPrimeCore.lean) shows a multiple of six can keep dense gap-valid patterns connected even after many deletions. [Joint row conflict](experiments/JointRowConflict.lean) verifies a minimal four-prescription contradiction in a 15-cofactor row with 11 free choices. [Details and limitations](experiments/PrimeRowCut-REPLAY.md).
 

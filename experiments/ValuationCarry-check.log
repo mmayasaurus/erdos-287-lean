@@ -1,0 +1,11 @@
+../../../../restore/sources/ValuationCarry.lean:60:45: warning: Variable name `hp` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hp
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+'Erdos287.empty_layer_carry_dvd' depends on axioms: [propext]
+'Erdos287.empty_layer_carry_excluded' depends on axioms: [propext]
+'Erdos287.carryChain_of_exact' depends on axioms: [propext]
+'Erdos287.exact_of_carryChain' depends on axioms: [propext]
+'Erdos287.carryChain_terminal_positive' depends on axioms: [propext, Classical.choice, Quot.sound]

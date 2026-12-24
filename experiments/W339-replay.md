@@ -1,0 +1,1 @@
+Lean 4.37.1; build from W337 checked dependency chain in order W338 W339. Both joined theorems passed, standard axioms only. W338 reverse seed28733806, W339 forward seed28733901. Exact cutoff 13590 * ((4 * 26009935057^318) / 5000) ≈1.123560888491321865e3313, 2.15235 times W337. The conjecture remains open.

@@ -1,0 +1,21 @@
+../../../../restore/sources/ContactCycle.lean:73:5: warning: Variable name `ha` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _ha
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+../../../../restore/sources/ContactCycle.lean:74:35: warning: Variable name `hf` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hf
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+'Erdos287.bounded_contact_walk_balance' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.double_contact_balance' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.contact_chain_envelope' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.contact_triangle_bounded' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.balanced_prime_triangle_fixture' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.contact_cycle_balance' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.contact_chain_identity' depends on axioms: [propext, Quot.sound]
+'Erdos287.contact_walk_closed_balance' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.contact_triangle_identity' depends on axioms: [propext, Quot.sound]
