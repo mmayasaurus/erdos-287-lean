@@ -13,3 +13,5 @@ lake env lean -R . PacketCardThresholdMass.lean
 python PacketCardModTest.py
 python PacketCardSaturationScan.py
 ```
+
+Follow-up: dual count-mass threshold inequality verifies the upper bound 364 from the same 18 omitted sites, using threshold 1/206. Thus under the full fixture hypotheses the total count must lie in [348,364], exactly 17 possible integers. These bounds use a mass relaxation; the result neither asserts all 17 counts are feasible nor advances the overall cutoff.

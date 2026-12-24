@@ -28,10 +28,10 @@ theorem count_mass_threshold (xs U : List Nat) (w : Nat→Rat) (t : Rat) (K : Na
 def fiveAvailable : List Nat := (List.range' 196 392).filter
   (fun d=>decide (d∉[201,219,236,249,269,284,292,331,353,365,402,413,426,498,512,531,538,568]))
 
-theorem five_mass_count_lower (xs : List Nat)
+theorem five_available_of_unit_sum (xs : List Nat)
     (hg : smallGaps xs) (hpos : ∀ d∈xs,0<d) (he : numer xs=denom xs)
-    (hlo : ∀ d∈xs,196≤d) (hhi : ∀ d∈xs,d≤587)
-    (hl : 196∈xs) (hr : 587∈xs) : 348≤xs.length := by
+    (hlo : ∀ d∈xs,196≤d) (hhi : ∀ d∈xs,d≤587) :
+    ∀ d∈xs,d∈fiveAvailable := by
   have hp59 := row59_five_pattern xs hg hpos he hlo hhi
   have hp67 := row67_five_pattern xs hg hpos he hlo hhi
   have hp71 := row71_five_pattern xs hg hpos he hlo hhi
@@ -81,6 +81,13 @@ theorem five_mass_count_lower (xs : List Nat)
     intro hh
     simp at hh
     rcases hh with rfl|rfl|rfl|rfl|rfl|rfl|rfl|rfl|rfl|rfl|rfl|rfl|rfl|rfl|rfl|rfl|rfl|rfl <;> contradiction
+  exact hN
+
+theorem five_mass_count_lower (xs : List Nat)
+    (hg : smallGaps xs) (hpos : ∀ d∈xs,0<d) (he : numer xs=denom xs)
+    (hlo : ∀ d∈xs,196≤d) (hhi : ∀ d∈xs,d≤587)
+    (hl : 196∈xs) (hr : 587∈xs) : 348≤xs.length := by
+  have hN := five_available_of_unit_sum xs hg hpos he hlo hhi
   by_contra h
   have hc := count_mass_threshold xs fiveAvailable (fun d=>(1:Rat)/d) ((1:Rat)/559) 347
     (smallGaps_nodup _ hg) hN (by omega) (by decide +kernel)
@@ -91,4 +98,53 @@ theorem five_mass_count_lower (xs : List Nat)
   exact (not_lt_of_ge hc) hm
 #print axioms count_mass_threshold
 #print axioms five_mass_count_lower
+end Erdos287
+
+namespace Erdos287
+theorem count_mass_lower_threshold (xs U : List Nat) (w : Nat→Rat) (t : Rat) (K : Nat)
+    (hn : xs.Nodup) (hsub : ∀ d∈xs,d∈U) (hk : K≤xs.length) (ht : 0≤t) :
+    (K:Rat)*t-(U.map (fun d=>max 0 (t-w d))).sum ≤ (xs.map w).sum := by
+  have hdom := rat_weighted_domination (fun d=>max 0 (t-w d)) xs U hn hsub (fun d=>le_max_left _ _)
+  have hsplit : ∀ L : List Nat, (L.length:Rat)*t-(L.map (fun d=>max 0 (t-w d))).sum≤(L.map w).sum := by
+    intro L
+    induction L with
+    | nil => simp
+    | cons a L ih =>
+      have ha : t-max 0 (t-w a)≤w a := by
+        have h := le_max_right 0 (t-w a)
+        linarith
+      simp only [List.map_cons,List.sum_cons,List.length_cons,Nat.cast_add,Nat.cast_one]
+      linarith
+  have hc : (K:Rat)*t≤(xs.length:Rat)*t :=
+     mul_le_mul_of_nonneg_right (by exact_mod_cast hk) ht
+  linarith [hsplit xs]
+#print axioms count_mass_lower_threshold
+end Erdos287
+
+namespace Erdos287
+theorem five_mass_count_upper (xs : List Nat)
+    (hg : smallGaps xs) (hpos : ∀ d∈xs,0<d) (he : numer xs=denom xs)
+    (hlo : ∀ d∈xs,196≤d) (hhi : ∀ d∈xs,d≤587) : xs.length≤364 := by
+  have hN := five_available_of_unit_sum xs hg hpos he hlo hhi
+  by_contra h
+  have hc := count_mass_lower_threshold xs fiveAvailable (fun d=>(1:Rat)/d) ((1:Rat)/206) 365
+    (smallGaps_nodup _ hg) hN (by omega) (by decide +kernel)
+  have hm : 1<(365:Rat)*(1/206)-(fiveAvailable.map (fun d=>max 0 (1/206-(1:Rat)/d))).sum := by decide +kernel
+  have hs := (unitSum_one_iff xs hpos).mpr he
+  change _≤unitSum xs at hc
+  rw [hs] at hc
+  exact (not_lt_of_ge hc) hm
+#print axioms five_available_of_unit_sum
+#print axioms five_mass_count_upper
+end Erdos287
+
+namespace Erdos287
+theorem five_mass_count_interval (xs : List Nat)
+    (hg : smallGaps xs) (hpos : ∀ d∈xs,0<d) (he : numer xs=denom xs)
+    (hlo : ∀ d∈xs,196≤d) (hhi : ∀ d∈xs,d≤587)
+    (hl : 196∈xs) (hr : 587∈xs) :
+    348≤xs.length ∧ xs.length≤364 :=
+  ⟨five_mass_count_lower xs hg hpos he hlo hhi hl hr,
+   five_mass_count_upper xs hg hpos he hlo hhi⟩
+#print axioms five_mass_count_interval
 end Erdos287
