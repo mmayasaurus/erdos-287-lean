@@ -1,0 +1,5 @@
+'Erdos287.budget_fixture_15_72' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.budget_combined_15_72' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.budget72_count' does not depend on any axioms
+'Erdos287.budget72_mod_alone_feasible' depends on axioms: [propext, Classical.choice]
+'Erdos287.budget72_witness' depends on axioms: [propext]
