@@ -1,0 +1,2 @@
+'Erdos287.budget180_count' does not depend on any axioms
+'Erdos287.budget_fixture_50_180' depends on axioms: [propext, Classical.choice, Quot.sound]
