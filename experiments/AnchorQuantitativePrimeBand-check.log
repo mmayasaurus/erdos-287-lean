@@ -1,0 +1,8 @@
+../../../../restore/sources/AnchorQuantitativePrimeBand.lean:23:41: warning: This simp argument is unused:
+  Pi.div_apply
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [Function.comp_apply, id_eq]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'Erdos287.eventually_prime_count_band' depends on axioms: [propext, Classical.choice, Quot.sound]
