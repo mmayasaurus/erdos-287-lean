@@ -1,0 +1,3 @@
+'Erdos287.dyadic_packet_numerator_grid' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.dyadic_packet_tail_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.dyadic_packet_tail_unique' depends on axioms: [propext]
