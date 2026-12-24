@@ -1,0 +1,9 @@
+../../../../restore/sources/AnchorPivotAttain.lean:33:8: warning: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+../../../../restore/sources/AnchorPivotAttain.lean:38:8: warning: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+'Erdos287.anchor_min_runner_pivot_attained' depends on axioms: [propext, Classical.choice, Quot.sound]

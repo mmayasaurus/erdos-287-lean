@@ -1,0 +1,1 @@
+'Erdos287.anchor_size_max_pivot_defect' depends on axioms: [propext, Classical.choice, Quot.sound]

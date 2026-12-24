@@ -1,0 +1,2 @@
+'Erdos287.min_pivot_rigid' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.max_pivot_rigid' depends on axioms: [propext, Classical.choice, Quot.sound]

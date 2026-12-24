@@ -1,0 +1,10 @@
+../../../../restore/sources/AnchorSizePivotDefect.lean:57:21: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+../../../../restore/sources/AnchorSizePivotDefect.lean:57:17: warning: Unused tactic linter: `<;>` can be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+../../../../restore/sources/AnchorSizePivotDefect.lean:57:21: warning: Unused tactic linter: `ring` is never executed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+'Erdos287.anchor_size_min_pivot_defect' depends on axioms: [propext, Classical.choice, Quot.sound]
