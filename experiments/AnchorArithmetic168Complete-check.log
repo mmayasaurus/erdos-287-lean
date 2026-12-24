@@ -1,0 +1,1 @@
+'Erdos287.anchor168_no_counterexample' depends on axioms: [propext, Classical.choice, Quot.sound]

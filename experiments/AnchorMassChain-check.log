@@ -1,0 +1,8 @@
+../../../../restore/sources/AnchorMassChain.lean:66:47: warning: This simp argument is unused:
+  List.mem_singleton
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [List.mem_cons, List.mem_append] at *
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'Erdos287.anchor_chain_mass_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
