@@ -1,0 +1,8 @@
+406 60 Counter({'adjacent': 30, 'endpoints': 30})
+777 200 Counter({'adjacent': 108, 'endpoints': 92})
+1148 340 Counter({'endpoints': 172, 'adjacent': 168})
+1519 480 Counter({'endpoints': 262, 'adjacent': 218})
+1890 620 Counter({'endpoints': 333, 'adjacent': 287})
+2261 760 Counter({'endpoints': 400, 'adjacent': 360})
+2632 900 Counter({'endpoints': 470, 'adjacent': 430})
+FINAL 1020 Counter({'endpoints': 543, 'adjacent': 477})
