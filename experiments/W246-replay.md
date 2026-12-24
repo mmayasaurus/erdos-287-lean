@@ -1,0 +1,2 @@
+W246 minus p=5531847367,e=338,c=6,trace3 seed28724601. Complete Lean theorem standard axioms only.
+GapDefectLower connects weighted gap-one mass to the count of gap-one edges, and GapDefectExact verifies the exact rational identity for gap-two lists: 2S=H+(1/a+1/M)/2+sum_gap1 (1/d+1/(d+1))/2+sum_gap2 1/[d(d+1)(d+2)]. Here S selected mass and H the full consecutive harmonic sum from a to M. This explicitly isolates the position-weighted effect of each shorter edge; no full solution or novelty claim.
