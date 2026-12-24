@@ -1,0 +1,1 @@
+'Erdos287.uniform_row_patterns' depends on axioms: [propext, Classical.choice, Quot.sound]

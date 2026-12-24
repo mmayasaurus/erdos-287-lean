@@ -1,0 +1,4 @@
+'Erdos287.unique1279AllPowers' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.unique971AllPowers' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.unique857AllPowers' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.unique1291AllPowers' depends on axioms: [propext, Classical.choice, Quot.sound]
