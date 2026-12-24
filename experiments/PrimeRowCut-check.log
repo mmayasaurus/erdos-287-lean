@@ -1,0 +1,12 @@
+../../../../restore/sources/PrimeRowCut.lean:115:26: warning: `Finset.nonempty_iff_ne_empty` has been deprecated: Use `Finset.ne_empty_iff_nonempty` instead
+
+Note: The updated constant has a different type:
+  ∀ {α : Type u_1} {s : Finset α}, s ≠ ∅ ↔ s.Nonempty
+instead of
+  ∀ {α : Type u_1} {s : Finset α}, s.Nonempty ↔ s ≠ ∅
+'Erdos287.positive_candidate_row_empty' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.normalized_peeling_fixture' depends on axioms: [propext]
+'Erdos287.internal_flow_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.rational_cut_balance' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.rational_lower_cut_excluded' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.rational_lower_cut_singleton_excluded' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,2 @@
+'Erdos287.small_prime_core_survives' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.mod_six_core_gap' depends on axioms: [propext, Classical.choice, Quot.sound]

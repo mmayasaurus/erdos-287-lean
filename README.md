@@ -12,6 +12,8 @@ Lean-checked partial results for Erdős Problem #287. The full conjecture remain
 
 The following sections preserve earlier milestones and structural experiments.
 
+[Normalized graph cut and row peeling](experiments/PrimeRowCut.lean) verify that reconstructing only a subset of rows suffices if crossing flows have one sign. [Small-prime connectivity](experiments/SmallPrimeCore.lean) shows a multiple of six can keep dense gap-valid patterns connected even after many deletions. [Joint row conflict](experiments/JointRowConflict.lean) verifies a minimal four-prescription contradiction in a 15-cofactor row with 11 free choices. [Details and limitations](experiments/PrimeRowCut-REPLAY.md).
+
 [Scaled signed modular rows](experiments/PrimeRowScaled.lean) verify when modular feasibility reduces to exact integer subset sums and a cheap signed interval exclusion test. [Normalized graph coordinates](experiments/PrimeRowNormalized.lean) give a rational-coordinate flow identity and a cross-band fixture. [Separator carry](experiments/SeparatorCarry.lean) verifies arbitrary finite coprime-grid uniqueness and an exact carry obstruction for three grids 2,3,5. [Details and limitations](experiments/PrimeRowScaled-REPLAY.md).
 
 [Actual prime-row reconstruction](experiments/PrimeRowActual.lean) derives the modular row from a cleared integer sum, permits arbitrary congruent cofactors, and proves the positive small-numerator obstruction. The graph theorem now needs multipliers only for nonzero-weight neighbors. [Moment collision](experiments/MomentCollision.lean) verifies a 24-site omission collision also matching squared denominator sums. [Details and limitations](experiments/PrimeRowActual-REPLAY.md).

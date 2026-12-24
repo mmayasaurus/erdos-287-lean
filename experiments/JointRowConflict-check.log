@@ -1,0 +1,4 @@
+'Erdos287.joint_row_minimal_witnesses' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.joint_weight_valid' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.signed_subset_envelope' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.joint_row_conflict' depends on axioms: [propext, Classical.choice, Quot.sound]
