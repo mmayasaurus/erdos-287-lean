@@ -1,0 +1,2 @@
+'Erdos287.anchor_chain_fixed_runner_excludes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.anchor_chain_fixed_runner_lower' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,29 @@
+../../../../restore/sources/AnchorSizeDual.lean:54:63: warning: This simp argument is unused:
+  Bool.true_eq
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [Bool.false_eq_true, ↓reduceIte, massAdjust] at hh ⊢
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+../../../../restore/sources/AnchorSizeDual.lean:99:49: warning: This simp argument is unused:
+  List.mem_singleton
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [List.mem_cons, List.mem_append] at *
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+../../../../restore/sources/AnchorSizeDual.lean:103:71: warning: This simp argument is unused:
+  List.mem_singleton
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [List.mem_cons, List.mem_append] at *
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+../../../../restore/sources/AnchorSizeDual.lean:128:65: warning: This simp argument is unused:
+  Bool.true_eq
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [Bool.false_eq_true, ↓reduceIte, List.sum_cons] at *
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'Erdos287.anchor_chain_dual' depends on axioms: [propext, Classical.choice, Quot.sound]

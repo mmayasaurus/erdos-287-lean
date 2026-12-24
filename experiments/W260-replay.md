@@ -1,0 +1,1 @@
+W260 reverse prime-power: p=37929103,e=435,c=2,trace3,seed28725902 (candidate found in parallel with W259), joined to W259. Exact cutoff 13590*((2*37929103^435-1)/5000), 3.8756832813673233767e3297. Lean 4.37.1 standard axioms.
