@@ -1,0 +1,5 @@
+'Erdos287.packet_count_dvd' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.packet_count_lattice' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.coprime_packet_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.packet_count_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.packet_count_interval_obstruction' depends on axioms: [propext, Classical.choice, Quot.sound]

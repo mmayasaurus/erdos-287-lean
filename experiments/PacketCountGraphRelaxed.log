@@ -1,0 +1,15 @@
+100 Counter({'old': 15, 'noedge': 5}) largest component 0 duplicate masses 0
+270 Counter({'noedge': 170, 'old': 53, 'zero': 19, 'pass': 7}) largest component 2 duplicate masses 0
+440 Counter({'noedge': 313, 'pass': 73, 'old': 64, 'zero': 19}) largest component 3 duplicate masses 0
+610 Counter({'noedge': 476, 'pass': 75, 'old': 67, 'zero': 64}) largest component 3 duplicate masses 0
+780 Counter({'noedge': 566, 'pass': 134, 'zero': 114, 'old': 81}) largest component 3 duplicate masses 0
+950 Counter({'noedge': 679, 'pass': 187, 'zero': 160, 'old': 81}) largest component 4 duplicate masses 4
+1120 Counter({'noedge': 701, 'zero': 283, 'pass': 251, 'old': 81}) largest component 4 duplicate masses 4
+1290 Counter({'noedge': 892, 'zero': 297, 'pass': 256, 'old': 81}) largest component 4 duplicate masses 4
+1460 Counter({'noedge': 1102, 'zero': 297, 'pass': 256, 'old': 81}) largest component 4 duplicate masses 4
+1630 Counter({'noedge': 1302, 'zero': 297, 'pass': 266, 'old': 81}) largest component 4 duplicate masses 4
+1800 Counter({'noedge': 1453, 'pass': 321, 'zero': 300, 'old': 81}) largest component 4 duplicate masses 4
+1970 Counter({'noedge': 1613, 'pass': 354, 'zero': 309, 'old': 88}) largest component 4 duplicate masses 4
+2140 Counter({'noedge': 1805, 'pass': 354, 'zero': 310, 'old': 105}) largest component 4 duplicate masses 4
+2310 Counter({'noedge': 1866, 'zero': 388, 'pass': 354, 'old': 176}) largest component 4 duplicate masses 4
+Counter({'noedge': 1866, 'zero': 436, 'pass': 354, 'old': 233}) largest component 4 duplicate masses 4
