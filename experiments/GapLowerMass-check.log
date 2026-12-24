@@ -1,0 +1,2 @@
+'Erdos287.small_gaps_index_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.gap_two_mass_lower' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,1 @@
+W243 minus p=356995646107,e=285,c=6,trace4 seed28724301. Complete theorem with standard axioms. GapLowerMass proves the elementary reciprocal lower bound from the maximal-gap arithmetic progression at arbitrary scale.
