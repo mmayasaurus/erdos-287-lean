@@ -1,0 +1,2 @@
+'Erdos287.saturated_alternating_chain' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.saturated_chain_conflict' depends on axioms: [propext, Classical.choice, Quot.sound]
