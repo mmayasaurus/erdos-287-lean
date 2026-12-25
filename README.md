@@ -4,13 +4,15 @@ Lean-checked partial results for Erdős Problem #287. The full conjecture remain
 
 ## Latest Lean-checked finite bound
 
-**Window 391 (December 24, 2026): approximately 8.29985823058710262 × 10^3322.** The exact cutoff is `w391U = 13590 * ((6 * 7537711^483) / 5000)` with natural-number division. The theorem excludes every hypothetical counterexample whose largest denominator is at most this cutoff, without assuming an earlier range.
+**Window 396 (December 24, 2026): approximately 5.29089823329436982 × 10^3323.** The exact cutoff is `w396U = 13590 * ((4 * 1599999043^361) / 5000)` with natural-number division. The theorem excludes every hypothetical counterexample whose largest denominator is at most this cutoff, without assuming an earlier range.
 
-- [Latest theorem](https://github.com/mmayasaurus/erdos-287-lean/blob/main/experiments/W391.lean) and [replay note](https://github.com/mmayasaurus/erdos-287-lean/blob/main/experiments/W391-replay.md).
+- [Latest theorem](https://github.com/mmayasaurus/erdos-287-lean/blob/main/experiments/W396.lean) and [replay note](https://github.com/mmayasaurus/erdos-287-lean/blob/main/experiments/W396-replay.md).
 - Lean 4.37.1 checks the joined theorem using only standard axioms; this is project verification backed by an existing checked dependency chain, not an independent replay or peer-review verdict.
 - Earlier computational certificate: [@sloan111 / Open Math Agents](https://github.com/lefttosolve2/open-math-agents/pull/333331). The project formalized and extended that certificate, then developed additional prime-power windows. The conjecture remains open; the cutoff is finite.
 
 The following sections preserve earlier milestones and structural experiments.
+
+[Component gap cover](experiments/ComponentGapCover.lean) proves disjoint matching mass bounds and dyadic active-count limits. [Component menu fixture](experiments/ComponentMenuFixture.lean) verifies all attainable joint masses of two prime rows, excluding 1/4 even though separate menus admit it. [Scope](experiments/ComponentMenuFixture-REPLAY.md).
 
 [Component mass grid](experiments/ComponentMassGrid.lean) verifies that pairwise coprime residual denominator budgets force each component onto the common mass grid, with a minimum positive quantum. [Replay and scope](experiments/ComponentMassGrid-REPLAY.md).
 

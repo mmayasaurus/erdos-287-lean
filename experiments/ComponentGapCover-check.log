@@ -1,0 +1,11 @@
+../../../../restore/sources/ComponentGapCover.lean:65:16: warning: Variable name `hb` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hb
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+'Erdos287.component_edge_mass_min' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.component_matching_mass' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.dyadic_active_cardinality' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.grid_common_factor_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.matching_global_budget' depends on axioms: [propext, Classical.choice, Quot.sound]
