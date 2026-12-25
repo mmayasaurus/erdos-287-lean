@@ -1,0 +1,2 @@
+'cycle2_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'parity_cycle_exact' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,7 @@
+[1, 2, 5, 4, 6, 7]
+[0, 1, 3, 2, 7, 6, 4, 5]
+[2, 0, 3]
+[2, 4, 5, 8, 10, 12, 13, 14, 15]
+'HighCycleResidual.weights_exact' depends on axioms: [propext]
+'HighCycleResidual.row_data_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HighCycleResidual.residual_survives' depends on axioms: [propext, Classical.choice]

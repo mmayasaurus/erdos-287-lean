@@ -1,0 +1,4 @@
+'path_contains_perm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'rich_first_cycle' depends on axioms: [propext, Classical.choice, Quot.sound]
+'rich_anywhere_cycle' depends on axioms: [propext, Classical.choice, Quot.sound]
+'failed_surjective_cycle_odd' depends on axioms: [propext, Classical.choice, Quot.sound]
