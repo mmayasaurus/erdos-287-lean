@@ -4,13 +4,15 @@ Lean-checked partial results for Erdős Problem #287. The full conjecture remain
 
 ## Latest Lean-checked finite bound
 
-**Window 552 (December 25, 2026): approximately 5.66570870088831640 × 10^3350.** The exact cutoff is `w552U = 13590 * ((4 * 1516313111003^275 - 1) / 5000)` with natural-number division. The theorem excludes every hypothetical counterexample whose largest denominator is at most this cutoff, without assuming an earlier range.
+**Window 557 (December 25, 2026): approximately 1.11066650550267370 × 10^3352.** The exact cutoff is `w557U = 13590 * ((2 * 3954281^508 - 1) / 5000)` with natural-number division. The theorem excludes every hypothetical counterexample whose largest denominator is at most this cutoff, without assuming an earlier range.
 
-- [Latest theorem](https://github.com/mmayasaurus/erdos-287-lean/blob/main/experiments/W552.lean) and [replay note](https://github.com/mmayasaurus/erdos-287-lean/blob/main/experiments/W552-replay.md).
+- [Latest theorem](https://github.com/mmayasaurus/erdos-287-lean/blob/main/experiments/W557.lean) and [replay note](https://github.com/mmayasaurus/erdos-287-lean/blob/main/experiments/W557-replay.md).
 - Lean 4.37.1 checks the joined theorem using only standard axioms; this is project verification backed by an existing checked dependency chain, not an independent replay or peer-review verdict.
 - Earlier computational certificate: [@sloan111 / Open Math Agents](https://github.com/lefttosolve2/open-math-agents/pull/333331). The project formalized and extended that certificate, then developed additional prime-power windows. The conjecture remains open; the cutoff is finite.
 
 The following sections preserve earlier milestones and structural experiments.
+
+[Projection-only conflict](experiments/ProjectionOnly18.lean), [shared interfaces](experiments/SharedProjection.lean), [actual sorted list transfer](experiments/ActualProjectionList.lean), and [gap coverage](experiments/ProjectionGapCertificate.lean) demonstrate an exact 18-switch exclusion stronger than unary propagation of the two rows. [Nonsmooth-pair packing](experiments/NonSmoothPacking.lean) and [incidence budget](experiments/LocalCRTIncidences.lean) are finite supporting lemmas. [Scope](experiments/ProjectionOnly18-REPLAY.md).
 
 [Projected 24-switch target contradiction](experiments/ProjectedRow24.lean), [smooth correction obstruction](experiments/SmoothCorrectionBarrier.lean), and [density/omission transfer](experiments/DensityGapTransfer.lean) provide an exact coupled-row exclusion and a limitation on Croot-inspired corrections. [Scope](experiments/ProjectedRow24-REPLAY.md).
 

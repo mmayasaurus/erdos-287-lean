@@ -1,0 +1,127 @@
+../../../../restore/sources/ProjectionGapCertificate.lean:21:46: warning: This simp argument is unused:
+  ite_false
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [h]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+../../../../restore/sources/ProjectionGapCertificate.lean:26:46: warning: This simp argument is unused:
+  ite_false
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [h]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+../../../../restore/sources/ProjectionGapCertificate.lean:31:46: warning: This simp argument is unused:
+  ite_false
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [h]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+../../../../restore/sources/ProjectionGapCertificate.lean:36:46: warning: This simp argument is unused:
+  ite_false
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [h]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+../../../../restore/sources/ProjectionGapCertificate.lean:41:46: warning: This simp argument is unused:
+  ite_false
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [h]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+../../../../restore/sources/ProjectionGapCertificate.lean:46:46: warning: This simp argument is unused:
+  ite_false
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [h]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+../../../../restore/sources/ProjectionGapCertificate.lean:51:46: warning: This simp argument is unused:
+  ite_false
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [h]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+../../../../restore/sources/ProjectionGapCertificate.lean:56:46: warning: This simp argument is unused:
+  ite_false
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [h]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+../../../../restore/sources/ProjectionGapCertificate.lean:61:46: warning: This simp argument is unused:
+  ite_false
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [h]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+../../../../restore/sources/ProjectionGapCertificate.lean:66:46: warning: This simp argument is unused:
+  ite_false
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [h]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+../../../../restore/sources/ProjectionGapCertificate.lean:71:47: warning: This simp argument is unused:
+  ite_false
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [h]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+../../../../restore/sources/ProjectionGapCertificate.lean:76:47: warning: This simp argument is unused:
+  ite_false
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [h]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+../../../../restore/sources/ProjectionGapCertificate.lean:88:47: warning: This simp argument is unused:
+  ite_false
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [h]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+../../../../restore/sources/ProjectionGapCertificate.lean:93:47: warning: This simp argument is unused:
+  ite_false
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [h]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+../../../../restore/sources/ProjectionGapCertificate.lean:98:47: warning: This simp argument is unused:
+  ite_false
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [h]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+../../../../restore/sources/ProjectionGapCertificate.lean:103:47: warning: This simp argument is unused:
+  ite_false
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [h]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+../../../../restore/sources/ProjectionGapCertificate.lean:108:47: warning: This simp argument is unused:
+  ite_false
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [h]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+../../../../restore/sources/ProjectionGapCertificate.lean:113:47: warning: This simp argument is unused:
+  ite_false
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [h]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'ProjectionGapCertificate.interval_coverage' depends on axioms: [propext, Classical.choice, Quot.sound]

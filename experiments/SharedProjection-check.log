@@ -1,0 +1,3 @@
+'SharedProjection.projected_exclusion' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharedProjection.projected_compatibility' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharedProjection.equality_inequality_unary' does not depend on any axioms

@@ -1,0 +1,3 @@
+'ProjectionOnly18.every49_unary' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ProjectionOnly18.every11_unary' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ProjectionOnly18.exact_exclusion' depends on axioms: [propext, Classical.choice, Quot.sound]
