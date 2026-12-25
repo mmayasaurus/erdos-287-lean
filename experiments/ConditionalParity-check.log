@@ -1,0 +1,3 @@
+'ConditionalParity.conditional_to_quadratic' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConditionalParity.quadratic_exclusion' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConditionalParity.polynomial_certificate' depends on axioms: [propext, Classical.choice, Quot.sound]

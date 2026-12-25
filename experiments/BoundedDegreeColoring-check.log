@@ -1,0 +1,2 @@
+'BoundedDegreeColoring.greedy_coloring' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundedDegreeColoring.bounded_degree_independent' depends on axioms: [propext, Classical.choice, Quot.sound]

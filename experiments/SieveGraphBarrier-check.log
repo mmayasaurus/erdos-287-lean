@@ -1,0 +1,2 @@
+'SieveGraphBarrier.independent_count_obstruction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SieveGraphBarrier.coloring_independent_bound' depends on axioms: [propext, Classical.choice, Quot.sound]

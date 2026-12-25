@@ -1,0 +1,2 @@
+'QuadraticSumCertificate.identity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuadraticSumCertificate.polynomial_no_target' depends on axioms: [propext, Classical.choice, Quot.sound]

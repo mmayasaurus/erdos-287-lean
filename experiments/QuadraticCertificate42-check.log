@@ -1,0 +1,6 @@
+../../../../restore/sources/QuadraticCertificate42.lean:44:6: warning: `dif_pos` has been deprecated: Use `dite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  d̵i̵f̵_̵p̵o̵s̵d̲i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+'QuadraticCertificate42.all_affine_consistent' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuadraticCertificate42.quadratic_no_target' depends on axioms: [propext, Classical.choice, Quot.sound]

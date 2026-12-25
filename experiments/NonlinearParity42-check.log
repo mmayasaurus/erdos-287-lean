@@ -1,0 +1,4 @@
+'NonlinearParity42.exact_exclusion' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NonlinearParity42.aff121_witness' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NonlinearParity42.aff169_witness' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NonlinearParity42.affine_glue' depends on axioms: [propext]
