@@ -4,13 +4,15 @@ Lean-checked partial results for Erdős Problem #287. The full conjecture remain
 
 ## Latest Lean-checked finite bound
 
-**Window 670 (December 25, 2026): approximately 1.7507551316292363 × 10^3373.** The exact cutoff is `w670U = 13590 * ((4 * 282908767^399) / 5000)` with natural-number division. The theorem excludes every hypothetical counterexample whose largest denominator is at most this cutoff, without assuming an earlier range.
+**Window 679 (December 25, 2026): approximately 6.0537091888790580 × 10^3374.** The exact cutoff is `w679U = 13590 * ((4 * 7677067^490) / 5000)` with natural-number division. The theorem excludes every hypothetical counterexample whose largest denominator is at most this cutoff, without assuming an earlier range.
 
-- [Latest theorem](https://github.com/mmayasaurus/erdos-287-lean/blob/main/experiments/W670.lean) and [replay note](https://github.com/mmayasaurus/erdos-287-lean/blob/main/experiments/W670-replay.md).
+- [Latest theorem](https://github.com/mmayasaurus/erdos-287-lean/blob/main/experiments/W679.lean) and [replay note](https://github.com/mmayasaurus/erdos-287-lean/blob/main/experiments/W679-replay.md).
 - Lean 4.37.1 checks the joined theorem using only standard axioms; this is project verification backed by an existing checked dependency chain, not an independent replay or peer-review verdict.
 - Earlier computational certificate: [@sloan111 / Open Math Agents](https://github.com/lefttosolve2/open-math-agents/pull/333331). The project formalized and extended that certificate, then developed additional prime-power windows. The conjecture remains open; the cutoff is finite.
 
 The following sections preserve earlier milestones and structural experiments.
+
+[Translation growth average](experiments/ResidueGrowthAverage.lean), [exact greedy expansion](experiments/GreedyResidueExpansion.lean), [zero-sum block guarantee](experiments/GreedyZeroSumBlock.lean), [positional flip transfer](experiments/GreedyFlipTransfer.lean), [conditional Olson transfer](experiments/OlsonCubeTransfer.lean), and [rank-window numerical certificate](experiments/SpacedLYM20.lean). [Scope and references](experiments/GreedyZeroSum-REPLAY.md).
 
 [Primitive zero-sum cube cover](experiments/PrimitiveZeroDecomposition.lean), [non-affine cube limitation](experiments/NonAffineCube114.lean), [rank-window LYM](experiments/SpacedMenuLYM.lean), [translation growth](experiments/ResidueTranslationGrowth.lean), [coupled arithmetic flips](experiments/CoupledFlip70.lean), and [exact gap implications](experiments/GapFlipImplications.lean). [Scope](experiments/PrimitiveCubes-REPLAY.md).
 

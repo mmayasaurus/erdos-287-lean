@@ -1,0 +1,4 @@
+'growth_average' depends on axioms: [propext, Classical.choice, Quot.sound]
+'some_growth_large' depends on axioms: [propext, Classical.choice, Quot.sound]
+'available_growth' depends on axioms: [propext, Classical.choice, Quot.sound]
+'available_growth_step' depends on axioms: [propext, Classical.choice, Quot.sound]

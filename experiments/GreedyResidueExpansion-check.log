@@ -1,0 +1,22 @@
+../../../../restore/sources/GreedyResidueExpansion.lean:7:0: warning: automatically included section variable(s) unused in theorem `subsetSums_mono`:
+  [NeZero p]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [NeZero p] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+../../../../restore/sources/GreedyResidueExpansion.lean:12:0: warning: automatically included section variable(s) unused in theorem `subsetSums_nonempty`:
+  [NeZero p]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [NeZero p] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+'greedy_subset_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+../../../../restore/sources/GreedyResidueExpansion.lean:41:29: warning: Variable name `hn` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hn
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+'greedy_expansion' depends on axioms: [propext, Classical.choice, Quot.sound]
+'greedy_majority' depends on axioms: [propext, Classical.choice, Quot.sound]
+'extra_residue_growth' depends on axioms: [propext, Classical.choice, Quot.sound]
