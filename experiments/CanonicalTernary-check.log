@@ -1,0 +1,36 @@
+../../../../restore/sources/CanonicalTernary.lean:69:8: warning: `Finsupp.add_apply` has been deprecated: Use `add_apply` instead
+
+Note: The updated constant has a different type:
+  ∀ {F : Type u_1} {α : outParam (Type u_2)} {β : outParam (α → Type u_3)} {inst : DFunLike F α β}
+    {inst_1 : (a : α) → Add (β a)} {inst_2 : Add F} [self : IsAddApply F] (f g : F) (x : α), (f + g) x = f x + g x
+instead of
+  ∀ {ι : Type u_1} {M : Type u_3} [inst : AddZeroClass M] (g₁ g₂ : ι →₀ M) (a : ι), (g₁ + g₂) a = g₁ a + g₂ a
+
+Note: The updated constant is in a different namespace. Dot notation may need to be changed (e.g., from `x.add_apply` to `add_apply x`).
+../../../../restore/sources/CanonicalTernary.lean:91:50: warning: `Finsupp.add_apply` has been deprecated: Use `add_apply` instead
+
+Note: The updated constant has a different type:
+  ∀ {F : Type u_1} {α : outParam (Type u_2)} {β : outParam (α → Type u_3)} {inst : DFunLike F α β}
+    {inst_1 : (a : α) → Add (β a)} {inst_2 : Add F} [self : IsAddApply F] (f g : F) (x : α), (f + g) x = f x + g x
+instead of
+  ∀ {ι : Type u_1} {M : Type u_3} [inst : AddZeroClass M] (g₁ g₂ : ι →₀ M) (a : ι), (g₁ + g₂) a = g₁ a + g₂ a
+
+Note: The updated constant is in a different namespace. Dot notation may need to be changed (e.g., from `x.add_apply` to `add_apply x`).
+../../../../restore/sources/CanonicalTernary.lean:125:4: warning: Unused tactic linter: `change d ∈ T.image (fun c => c * h) ↔ d ∈ S.filter (fun d => h ∣ d)` does not change the goal.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+../../../../restore/sources/CanonicalTernary.lean:155:8: warning: Unused tactic linter: `simp only [mul_ite, mul_one, mul_zero]` does not change the goal.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+../../../../restore/sources/CanonicalTernary.lean:156:4: warning: Unused tactic linter: `try` can be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+../../../../restore/sources/CanonicalTernary.lean:207:16: warning: `if_true` has been deprecated: Use `ite_true` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵t̵r̵u̵e̵i̲t̲e̲_̲t̲r̲u̲e̲
+'Erdos287.canonical_ternary_high_start' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.canonical_ternary_forced' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.canonical_ternary_mask' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.six_carrier_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.canonical_ternary_clear' depends on axioms: [propext, Classical.choice, Quot.sound]

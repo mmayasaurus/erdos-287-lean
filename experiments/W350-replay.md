@@ -1,0 +1,1 @@
+Lean 4.37.1. Compile W349 W350 after W348. Both exact joins pass, axioms standard. W349 forward seed28734901; W350 reverse seed28734902. Exact cutoff 13590*((2*4975963^495-1)/5000) ≈4.891757636199120929e3315. Full conjecture remains open.
