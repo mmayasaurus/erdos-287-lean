@@ -4,13 +4,15 @@ Lean-checked partial results for Erdős Problem #287. The full conjecture remain
 
 ## Latest Lean-checked finite bound
 
-**Window 407 (December 25, 2026): approximately 1.60761216036674681 × 10^3325.** The exact cutoff is `w407U = 13590 * ((8 * 2772102023^352 - 1) / 5000)` with natural-number division. The theorem excludes every hypothetical counterexample whose largest denominator is at most this cutoff, without assuming an earlier range.
+**Window 412 (December 25, 2026): approximately 4.54049820219292441 × 10^3326.** The exact cutoff is `w412U = 13590 * ((4 * 37622357^439 - 1) / 5000)` with natural-number division. The theorem excludes every hypothetical counterexample whose largest denominator is at most this cutoff, without assuming an earlier range.
 
-- [Latest theorem](https://github.com/mmayasaurus/erdos-287-lean/blob/main/experiments/W407.lean) and [replay note](https://github.com/mmayasaurus/erdos-287-lean/blob/main/experiments/W407-replay.md).
+- [Latest theorem](https://github.com/mmayasaurus/erdos-287-lean/blob/main/experiments/W412.lean) and [replay note](https://github.com/mmayasaurus/erdos-287-lean/blob/main/experiments/W412-replay.md).
 - Lean 4.37.1 checks the joined theorem using only standard axioms; this is project verification backed by an existing checked dependency chain, not an independent replay or peer-review verdict.
 - Earlier computational certificate: [@sloan111 / Open Math Agents](https://github.com/lefttosolve2/open-math-agents/pull/333331). The project formalized and extended that certificate, then developed additional prime-power windows. The conjecture remains open; the cutoff is finite.
 
 The following sections preserve earlier milestones and structural experiments.
+
+[Boundary-grid carries](experiments/BoundaryGridCarry.lean) verify exact transitions for nonnested denominator grids, using a local prefix/suffix intersection grid. [Replay](experiments/BoundaryGridCarry-REPLAY.md).
 
 [Nested-grid carry](experiments/NestedGridCarry.lean) verifies exact mixed-radix menu convolution, a depth-independent state bound, and an exact 1000-level regression. [Smooth complement barrier](experiments/SmoothComplementBarrier.lean) proves that the unrestricted interior smooth denominator grid absorbs the high-prime cofactors. [Replay](experiments/NestedGridCarry-REPLAY.md).
 

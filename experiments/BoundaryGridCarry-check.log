@@ -1,0 +1,13 @@
+../../../../restore/sources/BoundaryGridCarry.lean:16:23: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+../../../../restore/sources/BoundaryGridCarry.lean:16:23: warning: Unused tactic linter: `<;>` can be replaced with `;`.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+'Erdos287.boundary_grid' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.boundaryStep_mem' depends on axioms: [propext, Quot.sound]
+'Erdos287.boundaryStep_rat' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.boundaryStep_incomparable_demo' depends on axioms: [propext, Quot.sound]
+'Erdos287.boundaryRun_union' depends on axioms: [propext, Quot.sound]
+'Erdos287.boundaryRun_exact' depends on axioms: [propext, Quot.sound]
+'Erdos287.boundaryRun_demo_full' depends on axioms: [propext, Classical.choice, Quot.sound]
