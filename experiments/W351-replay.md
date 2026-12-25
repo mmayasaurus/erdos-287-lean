@@ -1,0 +1,1 @@
+Lean 4.37.1; W351 joins W350 to forward prime-power window from seed28735001 (p6280903000849,e259,c4). Exact cutoff 13590*((4*6280903000849^259)/5000) ≈5.296998236968002044e3315. About 1.083×W350. Standard axioms. Full conjecture remains open.
