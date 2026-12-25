@@ -1,0 +1,6 @@
+'Erdos287.countEnvelope_complete' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.countTable_correct' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.excludes_count_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.all_counts_excluded_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.count_gap_interval_obstruction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.countTable_cons_eq' depends on axioms: [propext]
