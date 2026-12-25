@@ -1,0 +1,1 @@
+Lean 4.37.1, existing checked dependency chain. W498 uses the prime-power certificate in W498-hit.json, with exact overlap with preceding window; final theorem gap_at_least_three_w498. Standard axioms only.
