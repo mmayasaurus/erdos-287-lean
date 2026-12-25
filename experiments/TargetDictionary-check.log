@@ -1,0 +1,10 @@
+../../../../restore/sources/TargetDictionary.lean:9:27: warning: Variable name `hf` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hf
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+'TargetDictionary.lookup_exact' does not depend on any axioms
+'TargetDictionary.injective_capacity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TargetDictionary.eleven_candidates' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TargetDictionary.branch_excluded' depends on axioms: [propext, Classical.choice, Quot.sound]

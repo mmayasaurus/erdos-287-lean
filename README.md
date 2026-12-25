@@ -4,13 +4,15 @@ Lean-checked partial results for Erdős Problem #287. The full conjecture remain
 
 ## Latest Lean-checked finite bound
 
-**Window 532 (December 25, 2026): approximately 6.84495430423758201 × 10^3346.** The exact cutoff is `w532U = 13590 * ((2 * 8467271^483) / 5000)` with natural-number division. The theorem excludes every hypothetical counterexample whose largest denominator is at most this cutoff, without assuming an earlier range.
+**Window 535 (December 25, 2026): approximately 1.45987445552628520 × 10^3347.** The exact cutoff is `w535U = 13590 * ((2 * 174757591^406 - 1) / 5000)` with natural-number division. The theorem excludes every hypothetical counterexample whose largest denominator is at most this cutoff, without assuming an earlier range.
 
-- [Latest theorem](https://github.com/mmayasaurus/erdos-287-lean/blob/main/experiments/W532.lean) and [replay note](https://github.com/mmayasaurus/erdos-287-lean/blob/main/experiments/W532-replay.md).
+- [Latest theorem](https://github.com/mmayasaurus/erdos-287-lean/blob/main/experiments/W535.lean) and [replay note](https://github.com/mmayasaurus/erdos-287-lean/blob/main/experiments/W535-replay.md).
 - Lean 4.37.1 checks the joined theorem using only standard axioms; this is project verification backed by an existing checked dependency chain, not an independent replay or peer-review verdict.
 - Earlier computational certificate: [@sloan111 / Open Math Agents](https://github.com/lefttosolve2/open-math-agents/pull/333331). The project formalized and extended that certificate, then developed additional prime-power windows. The conjecture remains open; the cutoff is finite.
 
 The following sections preserve earlier milestones and structural experiments.
+
+[47-switch modular injection](experiments/CoreModularCode.lean) and [target dictionary](experiments/TargetDictionary.lean) establish a single finite residue code distinguishing every core assignment and an exact 432-list exclusion using eleven residual candidates. [Scope](experiments/CoreModularCode-REPLAY.md).
 
 [Full 47-switch mass injection](experiments/CoreFullPeel.lean), [composable joint background menus](experiments/ComposedBackground.lean), and [periodic-template deletion bound](experiments/PeriodicTemplateObstruction.lean) prove exact uniqueness within the core, a 288-list joint exclusion, and a conditional lower bound on deviations from periodic templates. [Scope](experiments/CoreFullPeel-REPLAY.md).
 
