@@ -1,0 +1,3 @@
+'ProjectedFive625.no_target' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ProjectedFive625.exact_exclusion' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ProjectedFive625.mass_envelope' depends on axioms: [propext, Classical.choice, Quot.sound]

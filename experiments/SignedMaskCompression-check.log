@@ -1,0 +1,4 @@
+'signed_mask_compression' depends on axioms: [Quot.sound]
+'signed_cycle_even_length' depends on axioms: [propext, Classical.choice, Quot.sound]
+'complement_central_target' depends on axioms: [propext, Classical.choice, Quot.sound]
+'signed_height_zero' depends on axioms: [propext, Classical.choice, Quot.sound]

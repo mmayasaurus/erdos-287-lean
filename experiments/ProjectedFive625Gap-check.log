@@ -1,0 +1,11 @@
+'ProjectedFive625.ordered_coverage' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ProjectedFive625.all_gap_valid' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ProjectedFive625.ordered_mem' depends on axioms: [propext, Classical.choice, Quot.sound]
+../../../../restore/sources/ProjectedFive625Gap.lean:163:26: warning: This simp argument is unused:
+  fixed
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [site] at hna
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'ProjectedFive625.ordered_exclusion' depends on axioms: [propext, Classical.choice, Quot.sound]
