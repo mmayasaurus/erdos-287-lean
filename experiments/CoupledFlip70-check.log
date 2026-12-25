@@ -1,0 +1,3 @@
+'CoupledFlip70.exact_menu' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CoupledFlip70.toggle_merge' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CoupledFlip70.exclusion' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -4,13 +4,15 @@ Lean-checked partial results for Erdős Problem #287. The full conjecture remain
 
 ## Latest Lean-checked finite bound
 
-**Window 665 (December 25, 2026): approximately 3.1757027687470453 × 10^3372.** The exact cutoff is `w665U = 13590 * ((4 * 8653103^486) / 5000)` with natural-number division. The theorem excludes every hypothetical counterexample whose largest denominator is at most this cutoff, without assuming an earlier range.
+**Window 669 (December 25, 2026): approximately 1.0037346736909340 × 10^3373.** The exact cutoff is `w669U = 13590 * ((8 * 321652269047^293) / 5000)` with natural-number division. The theorem excludes every hypothetical counterexample whose largest denominator is at most this cutoff, without assuming an earlier range.
 
-- [Latest theorem](https://github.com/mmayasaurus/erdos-287-lean/blob/main/experiments/W665.lean) and [replay note](https://github.com/mmayasaurus/erdos-287-lean/blob/main/experiments/W665-replay.md).
+- [Latest theorem](https://github.com/mmayasaurus/erdos-287-lean/blob/main/experiments/W669.lean) and [replay note](https://github.com/mmayasaurus/erdos-287-lean/blob/main/experiments/W669-replay.md).
 - Lean 4.37.1 checks the joined theorem using only standard axioms; this is project verification backed by an existing checked dependency chain, not an independent replay or peer-review verdict.
 - Earlier computational certificate: [@sloan111 / Open Math Agents](https://github.com/lefttosolve2/open-math-agents/pull/333331). The project formalized and extended that certificate, then developed additional prime-power windows. The conjecture remains open; the cutoff is finite.
 
 The following sections preserve earlier milestones and structural experiments.
+
+[Primitive zero-sum cube cover](experiments/PrimitiveZeroDecomposition.lean), [non-affine cube limitation](experiments/NonAffineCube114.lean), [rank-window LYM](experiments/SpacedMenuLYM.lean), [translation growth](experiments/ResidueTranslationGrowth.lean), [coupled arithmetic flips](experiments/CoupledFlip70.lean), and [exact gap implications](experiments/GapFlipImplications.lean). [Scope](experiments/PrimitiveCubes-REPLAY.md).
 
 [Independent zero-sum flip lower bound and mass decomposition](experiments/IndependentZeroFlips.lean), [four-mask exact compression](experiments/FourMask67.lean), [six-mask non-affine obstruction](experiments/NonAffineMenu114.lean), and [nested residue rank spacing](experiments/ResidueMenuSpacing.lean). [Scope](experiments/MultiMask-REPLAY.md).
 
