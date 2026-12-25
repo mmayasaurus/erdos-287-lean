@@ -4,9 +4,9 @@ Lean-checked partial results for Erdős Problem #287. The full conjecture remain
 
 ## Latest Lean-checked finite bound
 
-**Window 462 (December 25, 2026): approximately 4.07563491446241433 × 10^3334.** The exact cutoff is `w462U = 13590 * ((6 * 24233536967^321) / 5000)` with natural-number division. The theorem excludes every hypothetical counterexample whose largest denominator is at most this cutoff, without assuming an earlier range.
+**Window 466 (December 25, 2026): approximately 1.95649089367258477 × 10^3335.** The exact cutoff is `w466U = 13590 * ((4 * 10298602207^333) / 5000)` with natural-number division. The theorem excludes every hypothetical counterexample whose largest denominator is at most this cutoff, without assuming an earlier range.
 
-- [Latest theorem](https://github.com/mmayasaurus/erdos-287-lean/blob/main/experiments/W462.lean) and [replay note](https://github.com/mmayasaurus/erdos-287-lean/blob/main/experiments/W462-replay.md).
+- [Latest theorem](https://github.com/mmayasaurus/erdos-287-lean/blob/main/experiments/W466.lean) and [replay note](https://github.com/mmayasaurus/erdos-287-lean/blob/main/experiments/W466-replay.md).
 - Lean 4.37.1 checks the joined theorem using only standard axioms; this is project verification backed by an existing checked dependency chain, not an independent replay or peer-review verdict.
 - Earlier computational certificate: [@sloan111 / Open Math Agents](https://github.com/lefttosolve2/open-math-agents/pull/333331). The project formalized and extended that certificate, then developed additional prime-power windows. The conjecture remains open; the cutoff is finite.
 
