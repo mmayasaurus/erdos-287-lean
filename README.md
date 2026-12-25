@@ -4,13 +4,15 @@ Lean-checked partial results for Erdős Problem #287. The full conjecture remain
 
 ## Latest Lean-checked finite bound
 
-**Window 636 (December 25, 2026): approximately 7.7988629981969447 × 10^3365.** The exact cutoff is `w636U = 13590 * ((2 * 17885167^464 - 1) / 5000)` with natural-number division. The theorem excludes every hypothetical counterexample whose largest denominator is at most this cutoff, without assuming an earlier range.
+**Window 637 (December 25, 2026): approximately 1.6277742385879953 × 10^3366.** The exact cutoff is `w637U = 13590 * ((6 * 6463879853^343) / 5000)` with natural-number division. The theorem excludes every hypothetical counterexample whose largest denominator is at most this cutoff, without assuming an earlier range.
 
-- [Latest theorem](https://github.com/mmayasaurus/erdos-287-lean/blob/main/experiments/W636.lean) and [replay note](https://github.com/mmayasaurus/erdos-287-lean/blob/main/experiments/W636-replay.md).
+- [Latest theorem](https://github.com/mmayasaurus/erdos-287-lean/blob/main/experiments/W637.lean) and [replay note](https://github.com/mmayasaurus/erdos-287-lean/blob/main/experiments/W637-replay.md).
 - Lean 4.37.1 checks the joined theorem using only standard axioms; this is project verification backed by an existing checked dependency chain, not an independent replay or peer-review verdict.
 - Earlier computational certificate: [@sloan111 / Open Math Agents](https://github.com/lefttosolve2/open-math-agents/pull/333331). The project formalized and extended that certificate, then developed additional prime-power windows. The conjecture remains open; the cutoff is finite.
 
 The following sections preserve earlier milestones and structural experiments.
+
+[General projected odd-cycle contradiction](experiments/ProjectedOddCycleLift.lean): conditional private menus satisfying the exact-one criterion forbid any odd cycle.
 
 [Exact private-witness gluing](experiments/ProjectedPrivateGluing.lean): independently chosen row-private variables can be eliminated without losing information about the shared variables.
 
