@@ -1,0 +1,3 @@
+'greedy_integer_power' depends on axioms: [propext, Classical.choice, Quot.sound]
+'greedy_integer_size' depends on axioms: [propext, Classical.choice, Quot.sound]
+'greedy_integer_blocks' depends on axioms: [propext, Classical.choice, Quot.sound]

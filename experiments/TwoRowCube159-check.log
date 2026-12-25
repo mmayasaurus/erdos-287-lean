@@ -1,0 +1,4 @@
+'TwoRowCube159.first_row' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TwoRowCube159.next_row' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TwoRowCube159.exclusion' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TwoRowCube159.first_straddle' depends on axioms: [propext, Classical.choice, Quot.sound]

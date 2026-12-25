@@ -4,13 +4,15 @@ Lean-checked partial results for Erdős Problem #287. The full conjecture remain
 
 ## Latest Lean-checked finite bound
 
-**Window 679 (December 25, 2026): approximately 6.0537091888790580 × 10^3374.** The exact cutoff is `w679U = 13590 * ((4 * 7677067^490) / 5000)` with natural-number division. The theorem excludes every hypothetical counterexample whose largest denominator is at most this cutoff, without assuming an earlier range.
+**Window 683 (December 25, 2026): approximately 2.7857751757453599 × 10^3375.** The exact cutoff is `w683U = 13590 * ((4 * 718977967^381) / 5000)` with natural-number division. The theorem excludes every hypothetical counterexample whose largest denominator is at most this cutoff, without assuming an earlier range.
 
-- [Latest theorem](https://github.com/mmayasaurus/erdos-287-lean/blob/main/experiments/W679.lean) and [replay note](https://github.com/mmayasaurus/erdos-287-lean/blob/main/experiments/W679-replay.md).
+- [Latest theorem](https://github.com/mmayasaurus/erdos-287-lean/blob/main/experiments/W683.lean) and [replay note](https://github.com/mmayasaurus/erdos-287-lean/blob/main/experiments/W683-replay.md).
 - Lean 4.37.1 checks the joined theorem using only standard axioms; this is project verification backed by an existing checked dependency chain, not an independent replay or peer-review verdict.
 - Earlier computational certificate: [@sloan111 / Open Math Agents](https://github.com/lefttosolve2/open-math-agents/pull/333331). The project formalized and extended that certificate, then developed additional prime-power windows. The conjecture remains open; the cutoff is finite.
 
 The following sections preserve earlier milestones and structural experiments.
+
+[Integer growth threshold](experiments/GreedyIntegerThreshold.lean), [disjoint zero-sum packing](experiments/ZeroFlipPacking.lean), [primitive and exponential mask bounds](experiments/GreedyPackedRows.lean), [signed inverse multiplicity transfer](experiments/ResidueMultiplicityPacking.lean), [gap-safe packing](experiments/GapSafePackedRows.lean), [two-row cube test](experiments/TwoRowCube159.lean), and [rank-conflict dual](experiments/RankConflictDual.lean). [Scope](experiments/PackedRows-REPLAY.md).
 
 [Translation growth average](experiments/ResidueGrowthAverage.lean), [exact greedy expansion](experiments/GreedyResidueExpansion.lean), [zero-sum block guarantee](experiments/GreedyZeroSumBlock.lean), [positional flip transfer](experiments/GreedyFlipTransfer.lean), [conditional Olson transfer](experiments/OlsonCubeTransfer.lean), and [rank-window numerical certificate](experiments/SpacedLYM20.lean). [Scope and references](experiments/GreedyZeroSum-REPLAY.md).
 

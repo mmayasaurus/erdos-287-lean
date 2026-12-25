@@ -1,0 +1,3 @@
+'greedy_packed_rows' depends on axioms: [propext, Classical.choice, Quot.sound]
+'complementary_row_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'primitive_block_integer_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
