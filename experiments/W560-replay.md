@@ -1,0 +1,1 @@
+Lean 4.37.1, existing checked dependency chain. W560 uses the prime-power certificate in W560-hit.json, with exact overlap with preceding window; final theorem gap_at_least_three_w560. Standard axioms only.

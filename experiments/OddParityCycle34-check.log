@@ -1,0 +1,8 @@
+'OddParityCycle34.pairwise_witness27_121' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddParityCycle34.pairwise_witness27_17' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddParityCycle34.pairwise_witness121_17' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddParityCycle34.certificate_no_target' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddParityCycle34.exact_exclusion' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddParityCycle34.unary121_4' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddParityCycle34.unary27_24' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddParityCycle34.unary17_30' depends on axioms: [propext, Classical.choice, Quot.sound]

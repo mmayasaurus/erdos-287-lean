@@ -4,13 +4,15 @@ Lean-checked partial results for Erdős Problem #287. The full conjecture remain
 
 ## Latest Lean-checked finite bound
 
-**Window 559 (December 25, 2026): approximately 2.84583818491541686 × 10^3352.** The exact cutoff is `w559U = 13590 * ((2 * 19335059^460 - 1) / 5000)` with natural-number division. The theorem excludes every hypothetical counterexample whose largest denominator is at most this cutoff, without assuming an earlier range.
+**Window 561 (December 25, 2026): approximately 7.62101413537415459 × 10^3352.** The exact cutoff is `w561U = 13590 * ((8 * 1143480721^370 - 1) / 5000)` with natural-number division. The theorem excludes every hypothetical counterexample whose largest denominator is at most this cutoff, without assuming an earlier range.
 
-- [Latest theorem](https://github.com/mmayasaurus/erdos-287-lean/blob/main/experiments/W559.lean) and [replay note](https://github.com/mmayasaurus/erdos-287-lean/blob/main/experiments/W559-replay.md).
+- [Latest theorem](https://github.com/mmayasaurus/erdos-287-lean/blob/main/experiments/W561.lean) and [replay note](https://github.com/mmayasaurus/erdos-287-lean/blob/main/experiments/W561-replay.md).
 - Lean 4.37.1 checks the joined theorem using only standard axioms; this is project verification backed by an existing checked dependency chain, not an independent replay or peer-review verdict.
 - Earlier computational certificate: [@sloan111 / Open Math Agents](https://github.com/lefttosolve2/open-math-agents/pull/333331). The project formalized and extended that certificate, then developed additional prime-power windows. The conjecture remains open; the cutoff is finite.
 
 The following sections preserve earlier milestones and structural experiments.
+
+[Three-row odd parity cycle](experiments/OddParityCycle34.lean), [exact pairwise compatibility](experiments/ParityPairwiseGlue.lean), [actual list transfer](experiments/OddCycleList34.lean), [general parity certificate](experiments/ParityCertificates.lean), and [pairwise-blind row](experiments/PairwiseBlindRow.lean) check an obstruction beyond pairwise feasibility. [Lift and even-carrier barriers](experiments/ParityCarrierDisjoint.lean). [Scope](experiments/OddParityCycle34-REPLAY.md).
 
 [Projection-only conflict](experiments/ProjectionOnly18.lean), [shared interfaces](experiments/SharedProjection.lean), [actual sorted list transfer](experiments/ActualProjectionList.lean), and [gap coverage](experiments/ProjectionGapCertificate.lean) demonstrate an exact 18-switch exclusion stronger than unary propagation of the two rows. [Nonsmooth-pair packing](experiments/NonSmoothPacking.lean) and [incidence budget](experiments/LocalCRTIncidences.lean) are finite supporting lemmas. [Scope](experiments/ProjectionOnly18-REPLAY.md).
 

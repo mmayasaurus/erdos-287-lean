@@ -1,0 +1,2 @@
+'ParityCertificates.parity_certificate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ParityCertificates.local_transfer' depends on axioms: [propext, Classical.choice, Quot.sound]
