@@ -1,0 +1,1 @@
+Lean 4.37.1; W417 joins W416 to forward-prime window from seed 28741701. Exact cutoff 13590*((2*264727607^395)/5000), approximately 5.50778306279472818E+3327. Standard axioms only; checked against restored dependencies. Full conjecture remains open.

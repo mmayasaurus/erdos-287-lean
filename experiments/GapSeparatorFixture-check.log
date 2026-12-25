@@ -1,0 +1,7 @@
+'Erdos287.steps10_27_result' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.steps24_65_result' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.steps30_84_result' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.steps2_6_result' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.steps100_280_result' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.oneSite_positive_control' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.siteTrace_sound' depends on axioms: [propext, Classical.choice, Quot.sound]

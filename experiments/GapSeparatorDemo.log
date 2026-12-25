@@ -1,0 +1,4 @@
+209 arbitrary order cases match exact brute force
+10 27 natural (False, 13) greedy (False, 1)
+24 65 natural (False, 932) greedy (False, 1)
+30 84 natural (False, 4660) greedy (False, 1)
