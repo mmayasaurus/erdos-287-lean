@@ -1,0 +1,1 @@
+Lean 4.37.1, existing checked dependency chain. W493 uses the prime-power certificate in W493-hit.json, with exact overlap with preceding window; final theorem gap_at_least_three_w493. Standard axioms only.

@@ -4,13 +4,15 @@ Lean-checked partial results for Erdős Problem #287. The full conjecture remain
 
 ## Latest Lean-checked finite bound
 
-**Window 492 (December 25, 2026): approximately 6.06980351540250812 × 10^3339.** The exact cutoff is `w492U = 13590 * ((2 * 11462989^473 - 1) / 5000)` with natural-number division. The theorem excludes every hypothetical counterexample whose largest denominator is at most this cutoff, without assuming an earlier range.
+**Window 496 (December 25, 2026): approximately 2.41912475882617355 × 10^3340.** The exact cutoff is `w496U = 13590 * ((10 * 4961638611289^263) / 5000)` with natural-number division. The theorem excludes every hypothetical counterexample whose largest denominator is at most this cutoff, without assuming an earlier range.
 
-- [Latest theorem](https://github.com/mmayasaurus/erdos-287-lean/blob/main/experiments/W492.lean) and [replay note](https://github.com/mmayasaurus/erdos-287-lean/blob/main/experiments/W492-replay.md).
+- [Latest theorem](https://github.com/mmayasaurus/erdos-287-lean/blob/main/experiments/W496.lean) and [replay note](https://github.com/mmayasaurus/erdos-287-lean/blob/main/experiments/W496-replay.md).
 - Lean 4.37.1 checks the joined theorem using only standard axioms; this is project verification backed by an existing checked dependency chain, not an independent replay or peer-review verdict.
 - Earlier computational certificate: [@sloan111 / Open Math Agents](https://github.com/lefttosolve2/open-math-agents/pull/333331). The project formalized and extended that certificate, then developed additional prime-power windows. The conjecture remains open; the cutoff is finite.
 
 The following sections preserve earlier milestones and structural experiments.
+
+[Newton reconstruction](experiments/MomentNewtonReconstruction.lean) verifies exact finite-set uniqueness from sufficient moments, and [cross-neutrality budget](experiments/CrossNeutralBudget.lean) bounds how many independent large moduli can be neutral on an elementary exchange. [Scope](experiments/MomentNewtonReconstruction-REPLAY.md).
 
 [Arbitrary-order moment extraction](experiments/ArbitraryMomentDigits.lean) and [sharp fixed-sum moment floor](experiments/SharpMomentFloor.lean) generalize target recovery and sharpen the variance test. [Scope](experiments/ArbitraryMomentDigits-REPLAY.md).
 

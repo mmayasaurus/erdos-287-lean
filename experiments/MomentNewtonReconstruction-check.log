@@ -1,0 +1,6 @@
+'MomentNewtonReconstruction.moment_difference_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MomentNewtonReconstruction.moment_finset_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MomentNewtonReconstruction.third_moment_reject' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MomentNewtonReconstruction.esymm_eq_of_moments' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MomentNewtonReconstruction.moment_polynomial_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MomentNewtonReconstruction.moment_image_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
