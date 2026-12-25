@@ -1,0 +1,1 @@
+Lean 4.37.1, existing checked dependency chain. W446 uses prime-power certificate p=234295718227,e=293,c=4 and exact overlap with W445; run lake env lean W446.lean with project modules available. Final theorem gap_at_least_three_w446.

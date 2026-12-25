@@ -4,13 +4,15 @@ Lean-checked partial results for Erdős Problem #287. The full conjecture remain
 
 ## Latest Lean-checked finite bound
 
-**Window 443 (December 25, 2026): approximately 1.93276775101234884 × 10^3331.** The exact cutoff is `w443U = 13590 * ((2 * 2978334066791^267) / 5000)` with natural-number division. The theorem excludes every hypothetical counterexample whose largest denominator is at most this cutoff, without assuming an earlier range.
+**Window 447 (December 25, 2026): approximately 4.80762151074446411 × 10^3332.** The exact cutoff is `w447U = 13590 * ((2 * 2784653^517) / 5000)` with natural-number division. The theorem excludes every hypothetical counterexample whose largest denominator is at most this cutoff, without assuming an earlier range.
 
-- [Latest theorem](https://github.com/mmayasaurus/erdos-287-lean/blob/main/experiments/W443.lean) and [replay note](https://github.com/mmayasaurus/erdos-287-lean/blob/main/experiments/W443-replay.md).
+- [Latest theorem](https://github.com/mmayasaurus/erdos-287-lean/blob/main/experiments/W447.lean) and [replay note](https://github.com/mmayasaurus/erdos-287-lean/blob/main/experiments/W447-replay.md).
 - Lean 4.37.1 checks the joined theorem using only standard axioms; this is project verification backed by an existing checked dependency chain, not an independent replay or peer-review verdict.
 - Earlier computational certificate: [@sloan111 / Open Math Agents](https://github.com/lefttosolve2/open-math-agents/pull/333331). The project formalized and extended that certificate, then developed additional prime-power windows. The conjecture remains open; the cutoff is finite.
 
 The following sections preserve earlier milestones and structural experiments.
+
+[Prime-row support height](experiments/RowSupportHeight.lean) proves an exact numerator bound for the number of selected cofactors in every nonempty top prime-power layer, including a sharper bound for distinct ordered cofactors. [Replay and scope](experiments/RowSupportHeight-REPLAY.md).
 
 [Cauchy–Davenport saturation](experiments/RowCauchySaturation.lean) verifies unconditional residue growth for independent block menus, including fixed one-choice-per-pair blocks. [Scope](experiments/RowCauchySaturation-REPLAY.md).
 
