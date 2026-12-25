@@ -4,13 +4,15 @@ Lean-checked partial results for Erdős Problem #287. The full conjecture remain
 
 ## Latest Lean-checked finite bound
 
-**Window 382 (December 24, 2026): approximately 7.36133255714281073 × 10^3321.** The exact cutoff is `w382U = 13590 * ((6 * 6623080912633^259) / 5000)` with natural-number division. The theorem excludes every hypothetical counterexample whose largest denominator is at most this cutoff, without assuming an earlier range.
+**Window 384 (December 24, 2026): approximately 1.00693632959920788 × 10^3322.** The exact cutoff is `w384U = 13590 * ((6 * 5443567^493 - 1) / 5000)` with natural-number division. The theorem excludes every hypothetical counterexample whose largest denominator is at most this cutoff, without assuming an earlier range.
 
-- [Latest theorem](https://github.com/mmayasaurus/erdos-287-lean/blob/main/experiments/W382.lean) and [replay note](https://github.com/mmayasaurus/erdos-287-lean/blob/main/experiments/W382-replay.md).
+- [Latest theorem](https://github.com/mmayasaurus/erdos-287-lean/blob/main/experiments/W384.lean) and [replay note](https://github.com/mmayasaurus/erdos-287-lean/blob/main/experiments/W384-replay.md).
 - Lean 4.37.1 checks the joined theorem using only standard axioms; this is project verification backed by an existing checked dependency chain, not an independent replay or peer-review verdict.
 - Earlier computational certificate: [@sloan111 / Open Math Agents](https://github.com/lefttosolve2/open-math-agents/pull/333331). The project formalized and extended that certificate, then developed additional prime-power windows. The conjecture remains open; the cutoff is finite.
 
 The following sections preserve earlier milestones and structural experiments.
+
+[Staged cut-count exclusion 24–65](experiments/CountCut65.lean) checks all count bins in nine independently compiled stages and joins them into a complete interval exclusion; [replay and scope](experiments/CountCut65-REPLAY.md).
 
 [Arithmetic hyperedge integrality](experiments/HyperedgeIntegrality.lean) verifies arbitrary integer row combinations, a general coprime-multiplier certificate, and a four-triple arithmetic fixture where exact reciprocal mass removes thirds from the fractional relaxation. [Replay and scope](experiments/HyperedgeIntegrality-REPLAY.md).
 
