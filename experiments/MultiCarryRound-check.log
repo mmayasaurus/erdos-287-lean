@@ -1,0 +1,8 @@
+'Erdos287.multiCarryWeight_sum' depends on axioms: [propext, Quot.sound]
+'Erdos287.multiCarry_gap_obstruction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.multi_carry_fixture27' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.multi27_witness_valid' depends on axioms: [propext, Classical.choice]
+'Erdos287.multi27_convex5' depends on axioms: [propext]
+'Erdos287.multi27_convex11' depends on axioms: [propext]
+'Erdos287.multi27_joint_mod_pass' depends on axioms: [propext]
+'Erdos287.multiCarry_gap_general' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,1 @@
+Lean 4.37.1; W366 joins W365 to forward-prime window from seed 28736601. Exact cutoff 13590*((4*1277540140813^274)/5000), approximately 1.523833223882815823E+3318. Standard axioms only; checked against restored dependencies. Full conjecture remains open.

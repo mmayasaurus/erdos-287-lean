@@ -4,13 +4,15 @@ Lean-checked partial results for Erdős Problem #287. The full conjecture remain
 
 ## Latest Lean-checked finite bound
 
-**Window 363 (December 24, 2026): approximately 4.072710963619974620 × 10^3317.** The exact cutoff is `w363U = 13590 * ((2 * 56196209^428 - 1) / 5000)` with natural-number division. The theorem excludes every hypothetical counterexample whose largest denominator is at most this cutoff, without assuming an earlier range.
+**Window 366 (December 24, 2026): approximately 1.523833223882815823 × 10^3318.** The exact cutoff is `w366U = 13590 * ((4 * 1277540140813^274) / 5000)` with natural-number division. The theorem excludes every hypothetical counterexample whose largest denominator is at most this cutoff, without assuming an earlier range.
 
-- [Latest theorem](https://github.com/mmayasaurus/erdos-287-lean/blob/main/experiments/W363.lean) and [replay note](https://github.com/mmayasaurus/erdos-287-lean/blob/main/experiments/W363-replay.md).
+- [Latest theorem](https://github.com/mmayasaurus/erdos-287-lean/blob/main/experiments/W366.lean) and [replay note](https://github.com/mmayasaurus/erdos-287-lean/blob/main/experiments/W366-replay.md).
 - Lean 4.37.1 checks the joined theorem using only standard axioms; this is project verification backed by an existing checked dependency chain, not an independent replay or peer-review verdict.
 - Earlier computational certificate: [@sloan111 / Open Math Agents](https://github.com/lefttosolve2/open-math-agents/pull/333331). The project formalized and extended that certificate, then developed additional prime-power windows. The conjecture remains open; the cutoff is finite.
 
 The following sections preserve earlier milestones and structural experiments.
+
+[Multi-coordinate carry](experiments/MultiCarryRound.lean) combines arbitrarily many modular remainder coordinates with exact mass in one signed gap DP. The verified 10-to-27 example passes both individual convex tests and pure joint modular reachability but fails the combined certificate. [Replay and scope](experiments/MultiCarryRound-REPLAY.md).
 
 [Integer carry and signed path optimization](experiments/CarryRound.lean) combines exact quotient/remainder constraints with a signed two-state gap DP. Two complete small-interval exclusions pass even though separate mass and modular tests admit witnesses. [Cut alternatives](experiments/CutAlternative.lean) verifies an exact boundary-grid exclusivity criterion for adjacent swaps. [Replay and limitations](experiments/CarryRound-REPLAY.md).
 
