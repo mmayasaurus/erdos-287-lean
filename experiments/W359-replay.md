@@ -1,0 +1,1 @@
+Lean 4.37.1; W359 joins W358 to a reversed prime-power window from seed 28735802. Exact cutoff 13590*((4*505279163^381-1)/5000), approximately 1.207170518545667766E+3317. Standard axioms only; checked against the restored dependency chain. Full conjecture remains open.

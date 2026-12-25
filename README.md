@@ -4,13 +4,15 @@ Lean-checked partial results for Erdős Problem #287. The full conjecture remain
 
 ## Latest Lean-checked finite bound
 
-**Window 355 (December 24, 2026): approximately 2.008413365744482035 × 10^3316.** The exact cutoff is `w355U = 13590 * ((6 * 19315817^455 - 1) / 5000)` with natural-number division. The theorem excludes every hypothetical counterexample whose largest denominator is at most this cutoff, without assuming an earlier range.
+**Window 360 (December 24, 2026): approximately 1.296917717624785629 × 10^3317.** The exact cutoff is `w360U = 13590 * ((4 * 1578607^535) / 5000)` with natural-number division. The theorem excludes every hypothetical counterexample whose largest denominator is at most this cutoff, without assuming an earlier range.
 
-- [Latest theorem](https://github.com/mmayasaurus/erdos-287-lean/blob/main/experiments/W355.lean) and [replay note](https://github.com/mmayasaurus/erdos-287-lean/blob/main/experiments/W355-replay.md).
+- [Latest theorem](https://github.com/mmayasaurus/erdos-287-lean/blob/main/experiments/W360.lean) and [replay note](https://github.com/mmayasaurus/erdos-287-lean/blob/main/experiments/W360-replay.md).
 - Lean 4.37.1 checks the joined theorem using only standard axioms; this is project verification backed by an existing checked dependency chain, not an independent replay or peer-review verdict.
 - Earlier computational certificate: [@sloan111 / Open Math Agents](https://github.com/lefttosolve2/open-math-agents/pull/333331). The project formalized and extended that certificate, then developed additional prime-power windows. The conjecture remains open; the cutoff is finite.
 
 The following sections preserve earlier milestones and structural experiments.
+
+[Cut support barrier](experiments/CutSupportBarrier.lean) proves that the artificial cut jump condition is precisely the redundant prime-power carrier test. Two verified fixtures, including a 133-site list with mass within 10^-6 above one, pass every jump check but do not sum to one. [Scope and replay](experiments/CutSupportBarrier-REPLAY.md).
 
 [Growing-depth local height](experiments/LocalCarryHeightActual.lean) bounds a gap of empty valuation layers using a local common denominator, and derives the clearing factors from the original sum-one hypothesis. [Cut lifetime](experiments/CutLifetimeBudget.lean) verifies the carrier coverage, persistence and active arc budget lemmas. [Scope and related literature](experiments/LocalCarryHeight-REPLAY.md).
 
