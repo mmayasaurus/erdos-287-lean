@@ -1,0 +1,2 @@
+'Erdos287.local_carry_height_actual' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.local_carry_height_canonical' depends on axioms: [propext, Classical.choice, Quot.sound]

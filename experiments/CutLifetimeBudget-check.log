@@ -1,0 +1,5 @@
+'Erdos287.carrier_arc_min_steps' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.carrier_band_cover' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.carrier_has_active_cut' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.active_arc_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.active_arc_budget' depends on axioms: [propext, Classical.choice, Quot.sound]

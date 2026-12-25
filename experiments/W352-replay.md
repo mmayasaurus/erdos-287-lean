@@ -1,0 +1,1 @@
+Lean 4.37.1, W352 joins W351 to reversed-prime window from seed 28735202 (p=67973072227, exponent=306, cofactor=6). Exact cutoff 13590*((6*67973072227^306-1)/5000), approximately 8.081499378039546459e3315. Project check against restored checked dependencies, standard axioms only.

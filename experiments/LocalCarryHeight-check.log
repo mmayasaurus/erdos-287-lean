@@ -1,0 +1,3 @@
+'Erdos287.local_weight_sum_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.local_carry_height' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.local_carry_height_exclusion' depends on axioms: [propext, Classical.choice, Quot.sound]

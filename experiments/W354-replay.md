@@ -1,0 +1,1 @@
+Lean 4.37.1, W354 joins W353 to forward-prime window from seed 28735301 (p=8925419, exponent=477, cofactor=2; candidate compared against actual W353 cutoff). Cutoff 13590*((2*8925419^477)/5000), approximately 1.531538309495958737e3316. Project check against restored checked dependencies, standard axioms only.
