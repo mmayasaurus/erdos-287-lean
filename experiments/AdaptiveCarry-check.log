@@ -1,0 +1,6 @@
+'Erdos287.triangular_integrality' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.adaptive_threshold_integrality' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.adaptive_threshold_binary' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.fractional_carry_implies_quotient' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.adaptive_carry_binary' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.adaptive_threshold_flexible' depends on axioms: [propext, Classical.choice, Quot.sound]

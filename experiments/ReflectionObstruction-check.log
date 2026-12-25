@@ -1,0 +1,6 @@
+'Erdos287.reflected_pair_cancels' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.reflected_single_impossible' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.reflectWeight_divides' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.reflectWeight_not_target' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.prime_reflect_list_exclusion' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.prime_reflect_pairs_exclusion' depends on axioms: [propext, Classical.choice, Quot.sound]

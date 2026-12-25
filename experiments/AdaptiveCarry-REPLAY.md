@@ -1,0 +1,10 @@
+# Adaptive threshold exactness and reflection obstructions
+Lean 4.37.1, standard axioms only. Build AdaptiveCarry and ReflectionObstruction following imports.
+
+AdaptiveCarry proves that for a rational fractional vector x inside the unit cube and distinct strictly descending positive integer weights W, exact mass D plus integer remainder carries for moduli C_i=W_i force binary x. The proof derives integer floor-weight totals from the mass equality, using W_j=C_i*floor(W_j/C_i)+W_j%C_i. These quotient rows are triangular with unit diagonal, so induction gives integrality. The flexible theorem permits any positive C_i with W_i/2<C_i≤W_i and every later weight below C_i. This is an all-size exactness statement of a relaxation, not an all-size exclusion: integer carry choices may still need exponential search.
+
+For a fixed interval, the convex hull of gap-valid selections lies in the unit cube; imposing all these integer carries and the exact mass leaves only actual binary selections. This follows from the verified theorem, not a claim that we implemented an efficient complete solver. Restricting only to prime powers dividing the original clearing denominator is not covered. In classical terms, if the common denominator grows exponentially with the endpoint, prime gaps O(x^0.525) (Baker-Harman-Pintz) eventually supply primes in the threshold gaps. Such huge primes also do not imply efficient search. No assertion of novelty or completeness of natural small-prime rows.
+
+ReflectionObstruction verifies that clearing paired reciprocal denominators d,e with d+e=T gives weights summing to zero modulo P whenever P divides T and is coprime to d*e. For a prime T, a list composed entirely of positive reflection pairs cannot sum to one. Even allowing one unmatched denominator 1<d<T cannot repair the target, because the remaining congruence would require d≡1 mod T. Both direct list theorems derive suitable canonical clearing factors from the original rational sum. Pair symmetry and near-symmetry are structural special cases only: the gap-two rule does not require them.
+
+The full conjecture remains open.
