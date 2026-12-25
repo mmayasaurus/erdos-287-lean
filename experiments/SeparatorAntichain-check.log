@@ -1,0 +1,7 @@
+'Erdos287.pruneMaskStates_subset' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.pruneMaskStates_covers' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.gapMaskStep_monotone' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.oneSite_subsumed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.oneSite_list_subsumed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.pruned_run_subsumes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.pruned_accepts' depends on axioms: [propext, Classical.choice, Quot.sound]

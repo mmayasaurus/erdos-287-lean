@@ -1,0 +1,4 @@
+'Erdos287.consecutive_contains_multiple' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.shared_grid_lcm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.run_pigeonhole' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.shared_grid_exponential' depends on axioms: [propext, Classical.choice, Quot.sound]

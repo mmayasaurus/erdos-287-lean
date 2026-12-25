@@ -4,13 +4,15 @@ Lean-checked partial results for Erdős Problem #287. The full conjecture remain
 
 ## Latest Lean-checked finite bound
 
-**Window 423 (December 25, 2026): approximately 6.29695316570941935 × 10^3328.** The exact cutoff is `w423U = 13590 * ((2 * 397784809^387 - 1) / 5000)` with natural-number division. The theorem excludes every hypothetical counterexample whose largest denominator is at most this cutoff, without assuming an earlier range.
+**Window 430 (December 25, 2026): approximately 4.05957754179181565 × 10^3329.** The exact cutoff is `w430U = 13590 * ((2 * 12231917681^330 - 1) / 5000)` with natural-number division. The theorem excludes every hypothetical counterexample whose largest denominator is at most this cutoff, without assuming an earlier range.
 
-- [Latest theorem](https://github.com/mmayasaurus/erdos-287-lean/blob/main/experiments/W423.lean) and [replay note](https://github.com/mmayasaurus/erdos-287-lean/blob/main/experiments/W423-replay.md).
+- [Latest theorem](https://github.com/mmayasaurus/erdos-287-lean/blob/main/experiments/W430.lean) and [replay note](https://github.com/mmayasaurus/erdos-287-lean/blob/main/experiments/W430-replay.md).
 - Lean 4.37.1 checks the joined theorem using only standard axioms; this is project verification backed by an existing checked dependency chain, not an independent replay or peer-review verdict.
 - Earlier computational certificate: [@sloan111 / Open Math Agents](https://github.com/lefttosolve2/open-math-agents/pull/333331). The project formalized and extended that certificate, then developed additional prime-power windows. The conjecture remains open; the cutoff is finite.
 
 The following sections preserve earlier milestones and structural experiments.
+
+[Separator antichains](experiments/SeparatorAntichain.lean) verify sound redundant-mask pruning and [complete 16–62 fixture](experiments/SeparatorPrunedFixture.lean). [Width barrier](experiments/SeparatorWidthBarrier.lean) verifies shared-grid growth when both sides contain long consecutive runs; [scope](experiments/SeparatorWidthBarrier-REPLAY.md).
 
 [Gap separator menus](experiments/GapSeparatorMenu.lean) verify exact contact-mask compatibility and arithmetic transitions, with [finite instruction regressions](experiments/GapSeparatorFixture.lean) and [scope](experiments/GapSeparatorMenu-REPLAY.md). [Transfer and certificate checker](experiments/GapSeparatorTransfer.lean) and [rational 100–280 exclusion](experiments/GapSeparatorRational.lean) now establish full soundness and a complete original-list fixture. [Replay](experiments/GapSeparatorTransfer-REPLAY.md).
 

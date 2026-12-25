@@ -1,0 +1,1 @@
+'Erdos287.pruned16_62_rational' depends on axioms: [propext, Classical.choice, Quot.sound]
