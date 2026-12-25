@@ -1,0 +1,394 @@
+../../../../restore/sources/PrimitiveTriplePacking.lean:25:24: warning: This simp argument is unused:
+  hij
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [hik, hjk]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+../../../../restore/sources/PrimitiveTriplePacking.lean:25:28: warning: This simp argument is unused:
+  hik
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [hij, hjk]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+../../../../restore/sources/PrimitiveTriplePacking.lean:25:32: warning: This simp argument is unused:
+  hjk
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [hij, hik]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+../../../../restore/sources/PrimitiveTriplePacking.lean:26:72: warning: This simp argument is unused:
+  hjk
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [Finset.mem_filter, Finset.mem_powerset, hij, hik, Ne.symm hij, Ne.symm hik, Ne.symm hjk]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+../../../../restore/sources/PrimitiveTriplePacking.lean:26:76: warning: This simp argument is unused:
+  Ne.symm hij
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [Finset.mem_filter, Finset.mem_powerset, hij, hik, hjk, Ne.symm hik, Ne.symm hjk]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+../../../../restore/sources/PrimitiveTriplePacking.lean:26:88: warning: This simp argument is unused:
+  Ne.symm hik
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [Finset.mem_filter, Finset.mem_powerset, hij, hik, hjk, Ne.symm hij, Ne.symm hjk]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+../../../../restore/sources/PrimitiveTriplePacking.lean:26:100: warning: This simp argument is unused:
+  Ne.symm hjk
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [Finset.mem_filter, Finset.mem_powerset, hij, hik, hjk, Ne.symm hij, Ne.symm hik]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+../../../../restore/sources/PrimitiveTriplePacking.lean:26:178: warning: This simp argument is unused:
+  hij
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [hik, hjk, Ne.symm hij, Ne.symm hik, Ne.symm hjk] at hh
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+../../../../restore/sources/PrimitiveTriplePacking.lean:26:182: warning: This simp argument is unused:
+  hik
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [hij, hjk, Ne.symm hij, Ne.symm hik, Ne.symm hjk] at hh
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+../../../../restore/sources/PrimitiveTriplePacking.lean:26:202: warning: This simp argument is unused:
+  Ne.symm hik
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [hij, hik, hjk, Ne.symm hij, Ne.symm hjk] at hh
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+../../../../restore/sources/PrimitiveTriplePacking.lean:26:214: warning: This simp argument is unused:
+  Ne.symm hjk
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [hij, hik, hjk, Ne.symm hij, Ne.symm hik] at hh
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+../../../../restore/sources/PrimitiveTriplePacking.lean:27:64: warning: This simp argument is unused:
+  hij
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [Finset.mem_filter, Finset.mem_powerset, hik, hjk, Ne.symm hij, Ne.symm hik, Ne.symm hjk]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+../../../../restore/sources/PrimitiveTriplePacking.lean:27:68: warning: This simp argument is unused:
+  hik
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [Finset.mem_filter, Finset.mem_powerset, hij, hjk, Ne.symm hij, Ne.symm hik, Ne.symm hjk]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+../../../../restore/sources/PrimitiveTriplePacking.lean:27:88: warning: This simp argument is unused:
+  Ne.symm hik
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [Finset.mem_filter, Finset.mem_powerset, hij, hik, hjk, Ne.symm hij, Ne.symm hjk]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+../../../../restore/sources/PrimitiveTriplePacking.lean:27:100: warning: This simp argument is unused:
+  Ne.symm hjk
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [Finset.mem_filter, Finset.mem_powerset, hij, hik, hjk, Ne.symm hij, Ne.symm hik]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+../../../../restore/sources/PrimitiveTriplePacking.lean:27:186: warning: This simp argument is unused:
+  hjk
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [hij, hik, Ne.symm hij, Ne.symm hik, Ne.symm hjk] at hh
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+../../../../restore/sources/PrimitiveTriplePacking.lean:27:190: warning: This simp argument is unused:
+  Ne.symm hij
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [hij, hik, hjk, Ne.symm hik, Ne.symm hjk] at hh
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+../../../../restore/sources/PrimitiveTriplePacking.lean:27:202: warning: This simp argument is unused:
+  Ne.symm hik
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [hij, hik, hjk, Ne.symm hij, Ne.symm hjk] at hh
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+../../../../restore/sources/PrimitiveTriplePacking.lean:27:214: warning: This simp argument is unused:
+  Ne.symm hjk
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [hij, hik, hjk, Ne.symm hij, Ne.symm hik] at hh
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+../../../../restore/sources/PrimitiveTriplePacking.lean:28:64: warning: This simp argument is unused:
+  hij
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [Finset.mem_filter, Finset.mem_powerset, hik, hjk, Ne.symm hij, Ne.symm hik, Ne.symm hjk]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+../../../../restore/sources/PrimitiveTriplePacking.lean:28:68: warning: This simp argument is unused:
+  hik
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [Finset.mem_filter, Finset.mem_powerset, hij, hjk, Ne.symm hij, Ne.symm hik, Ne.symm hjk]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+../../../../restore/sources/PrimitiveTriplePacking.lean:28:72: warning: This simp argument is unused:
+  hjk
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [Finset.mem_filter, Finset.mem_powerset, hij, hik, Ne.symm hij, Ne.symm hik, Ne.symm hjk]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+../../../../restore/sources/PrimitiveTriplePacking.lean:28:76: warning: This simp argument is unused:
+  Ne.symm hij
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [Finset.mem_filter, Finset.mem_powerset, hij, hik, hjk, Ne.symm hik, Ne.symm hjk]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+../../../../restore/sources/PrimitiveTriplePacking.lean:28:186: warning: This simp argument is unused:
+  hjk
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [hij, hik, Ne.symm hij, Ne.symm hik, Ne.symm hjk] at hh
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+../../../../restore/sources/PrimitiveTriplePacking.lean:28:190: warning: This simp argument is unused:
+  Ne.symm hij
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [hij, hik, hjk, Ne.symm hik, Ne.symm hjk] at hh
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+../../../../restore/sources/PrimitiveTriplePacking.lean:28:202: warning: This simp argument is unused:
+  Ne.symm hik
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [hij, hik, hjk, Ne.symm hij, Ne.symm hjk] at hh
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+../../../../restore/sources/PrimitiveTriplePacking.lean:28:214: warning: This simp argument is unused:
+  Ne.symm hjk
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [hij, hik, hjk, Ne.symm hij, Ne.symm hik] at hh
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+../../../../restore/sources/PrimitiveTriplePacking.lean:29:66: warning: This simp argument is unused:
+  hij
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [Finset.mem_filter, Finset.mem_powerset, hik, hjk, Ne.symm hij, Ne.symm hik, Ne.symm hjk]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+../../../../restore/sources/PrimitiveTriplePacking.lean:29:70: warning: This simp argument is unused:
+  hik
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [Finset.mem_filter, Finset.mem_powerset, hij, hjk, Ne.symm hij, Ne.symm hik, Ne.symm hjk]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+../../../../restore/sources/PrimitiveTriplePacking.lean:29:78: warning: This simp argument is unused:
+  Ne.symm hij
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [Finset.mem_filter, Finset.mem_powerset, hij, hik, hjk, Ne.symm hik, Ne.symm hjk]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+../../../../restore/sources/PrimitiveTriplePacking.lean:29:90: warning: This simp argument is unused:
+  Ne.symm hik
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [Finset.mem_filter, Finset.mem_powerset, hij, hik, hjk, Ne.symm hij, Ne.symm hjk]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+../../../../restore/sources/PrimitiveTriplePacking.lean:29:102: warning: This simp argument is unused:
+  Ne.symm hjk
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [Finset.mem_filter, Finset.mem_powerset, hij, hik, hjk, Ne.symm hij, Ne.symm hik]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+../../../../restore/sources/PrimitiveTriplePacking.lean:29:180: warning: This simp argument is unused:
+  hij
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [hik, hjk, Ne.symm hij, Ne.symm hik, Ne.symm hjk] at hh
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+../../../../restore/sources/PrimitiveTriplePacking.lean:29:184: warning: This simp argument is unused:
+  hik
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [hij, hjk, Ne.symm hij, Ne.symm hik, Ne.symm hjk] at hh
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+../../../../restore/sources/PrimitiveTriplePacking.lean:29:188: warning: This simp argument is unused:
+  hjk
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [hij, hik, Ne.symm hij, Ne.symm hik, Ne.symm hjk] at hh
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+../../../../restore/sources/PrimitiveTriplePacking.lean:29:192: warning: This simp argument is unused:
+  Ne.symm hij
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [hij, hik, hjk, Ne.symm hik, Ne.symm hjk] at hh
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+../../../../restore/sources/PrimitiveTriplePacking.lean:30:66: warning: This simp argument is unused:
+  hij
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [Finset.mem_filter, Finset.mem_powerset, hik, hjk, Ne.symm hij, Ne.symm hik, Ne.symm hjk]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+../../../../restore/sources/PrimitiveTriplePacking.lean:30:70: warning: This simp argument is unused:
+  hik
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [Finset.mem_filter, Finset.mem_powerset, hij, hjk, Ne.symm hij, Ne.symm hik, Ne.symm hjk]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+../../../../restore/sources/PrimitiveTriplePacking.lean:30:74: warning: This simp argument is unused:
+  hjk
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [Finset.mem_filter, Finset.mem_powerset, hij, hik, Ne.symm hij, Ne.symm hik, Ne.symm hjk]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+../../../../restore/sources/PrimitiveTriplePacking.lean:30:78: warning: This simp argument is unused:
+  Ne.symm hij
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [Finset.mem_filter, Finset.mem_powerset, hij, hik, hjk, Ne.symm hik, Ne.symm hjk]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+../../../../restore/sources/PrimitiveTriplePacking.lean:30:90: warning: This simp argument is unused:
+  Ne.symm hik
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [Finset.mem_filter, Finset.mem_powerset, hij, hik, hjk, Ne.symm hij, Ne.symm hjk]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+../../../../restore/sources/PrimitiveTriplePacking.lean:30:102: warning: This simp argument is unused:
+  Ne.symm hjk
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [Finset.mem_filter, Finset.mem_powerset, hij, hik, hjk, Ne.symm hij, Ne.symm hik]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+../../../../restore/sources/PrimitiveTriplePacking.lean:30:180: warning: This simp argument is unused:
+  hij
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [hik, hjk, Ne.symm hij, Ne.symm hik, Ne.symm hjk] at hh
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+../../../../restore/sources/PrimitiveTriplePacking.lean:30:184: warning: This simp argument is unused:
+  hik
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [hij, hjk, Ne.symm hij, Ne.symm hik, Ne.symm hjk] at hh
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+../../../../restore/sources/PrimitiveTriplePacking.lean:30:204: warning: This simp argument is unused:
+  Ne.symm hik
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [hij, hik, hjk, Ne.symm hij, Ne.symm hjk] at hh
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+../../../../restore/sources/PrimitiveTriplePacking.lean:30:216: warning: This simp argument is unused:
+  Ne.symm hjk
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [hij, hik, hjk, Ne.symm hij, Ne.symm hik] at hh
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+../../../../restore/sources/PrimitiveTriplePacking.lean:31:66: warning: This simp argument is unused:
+  hij
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [Finset.mem_filter, Finset.mem_powerset, hik, hjk, Ne.symm hij, Ne.symm hik, Ne.symm hjk]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+../../../../restore/sources/PrimitiveTriplePacking.lean:31:70: warning: This simp argument is unused:
+  hik
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [Finset.mem_filter, Finset.mem_powerset, hij, hjk, Ne.symm hij, Ne.symm hik, Ne.symm hjk]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+../../../../restore/sources/PrimitiveTriplePacking.lean:31:74: warning: This simp argument is unused:
+  hjk
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [Finset.mem_filter, Finset.mem_powerset, hij, hik, Ne.symm hij, Ne.symm hik, Ne.symm hjk]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+../../../../restore/sources/PrimitiveTriplePacking.lean:31:78: warning: This simp argument is unused:
+  Ne.symm hij
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [Finset.mem_filter, Finset.mem_powerset, hij, hik, hjk, Ne.symm hik, Ne.symm hjk]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+../../../../restore/sources/PrimitiveTriplePacking.lean:31:90: warning: This simp argument is unused:
+  Ne.symm hik
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [Finset.mem_filter, Finset.mem_powerset, hij, hik, hjk, Ne.symm hij, Ne.symm hjk]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+../../../../restore/sources/PrimitiveTriplePacking.lean:31:102: warning: This simp argument is unused:
+  Ne.symm hjk
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [Finset.mem_filter, Finset.mem_powerset, hij, hik, hjk, Ne.symm hij, Ne.symm hik]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+../../../../restore/sources/PrimitiveTriplePacking.lean:31:188: warning: This simp argument is unused:
+  hjk
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [hij, hik, Ne.symm hij, Ne.symm hik, Ne.symm hjk] at hh
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+../../../../restore/sources/PrimitiveTriplePacking.lean:31:192: warning: This simp argument is unused:
+  Ne.symm hij
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [hij, hik, hjk, Ne.symm hik, Ne.symm hjk] at hh
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+../../../../restore/sources/PrimitiveTriplePacking.lean:31:204: warning: This simp argument is unused:
+  Ne.symm hik
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [hij, hik, hjk, Ne.symm hij, Ne.symm hjk] at hh
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+../../../../restore/sources/PrimitiveTriplePacking.lean:31:216: warning: This simp argument is unused:
+  Ne.symm hjk
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [hij, hik, hjk, Ne.symm hij, Ne.symm hik] at hh
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'triple_inside_menu' depends on axioms: [propext, Classical.choice, Quot.sound]
+'triple_packing_linear' depends on axioms: [propext, Classical.choice, Quot.sound]

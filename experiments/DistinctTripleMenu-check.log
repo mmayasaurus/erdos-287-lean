@@ -1,0 +1,1 @@
+'triple_menu_lower_bound' depends on axioms: [propext, Classical.choice, Quot.sound]

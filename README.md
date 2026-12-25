@@ -4,13 +4,15 @@ Lean-checked partial results for Erdős Problem #287. The full conjecture remain
 
 ## Latest Lean-checked finite bound
 
-**Window 652 (December 25, 2026): approximately 2.6177890869774341 × 10^3370.** The exact cutoff is `w652U = 13590 * ((6 * 92262433^423 - 1) / 5000)` with natural-number division. The theorem excludes every hypothetical counterexample whose largest denominator is at most this cutoff, without assuming an earlier range.
+**Window 657 (December 25, 2026): approximately 3.0252931163589928 × 10^3371.** The exact cutoff is `w657U = 13590 * ((2 * 132519041^415) / 5000)` with natural-number division. The theorem excludes every hypothetical counterexample whose largest denominator is at most this cutoff, without assuming an earlier range.
 
-- [Latest theorem](https://github.com/mmayasaurus/erdos-287-lean/blob/main/experiments/W652.lean) and [replay note](https://github.com/mmayasaurus/erdos-287-lean/blob/main/experiments/W652-replay.md).
+- [Latest theorem](https://github.com/mmayasaurus/erdos-287-lean/blob/main/experiments/W657.lean) and [replay note](https://github.com/mmayasaurus/erdos-287-lean/blob/main/experiments/W657-replay.md).
 - Lean 4.37.1 checks the joined theorem using only standard axioms; this is project verification backed by an existing checked dependency chain, not an independent replay or peer-review verdict.
 - Earlier computational certificate: [@sloan111 / Open Math Agents](https://github.com/lefttosolve2/open-math-agents/pull/333331). The project formalized and extended that certificate, then developed additional prime-power windows. The conjecture remains open; the cutoff is finite.
 
 The following sections preserve earlier milestones and structural experiments.
+
+[Two independent signed components](experiments/TwoComponent109List.lean), [common divisor and dominant interval tests](experiments/TwoComponentSieve.lean), [primitive translated-menu packing](experiments/PrimitiveMenuPacking.lean), [distinct triple menu](experiments/DistinctTripleMenu.lean), [triple packing](experiments/PrimitiveTriplePacking.lean), and [six-site obstruction modulo 11](experiments/PrimitiveSix11.lean). [Scope](experiments/TwoComponent109-REPLAY.md).
 
 [Independent component signed-sum decoder](experiments/ComponentImbalanceSum.lean) and [primitive row length bound via proper prefix sums](experiments/PrimitiveRowLength.lean). A zero imbalance can be discarded from the mass equation, subject to the other constraints.
 

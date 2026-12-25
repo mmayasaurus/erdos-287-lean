@@ -1,0 +1,2 @@
+'translated_menu_disjoint' depends on axioms: [propext, Classical.choice, Quot.sound]
+'menu_pack_bound' depends on axioms: [propext, Classical.choice, Quot.sound]

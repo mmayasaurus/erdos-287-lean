@@ -1,0 +1,1 @@
+'primitive_six_two_triples_impossible' depends on axioms: [propext, Classical.choice, Quot.sound]

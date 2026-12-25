@@ -1,0 +1,2 @@
+'TwoComponent109.actual_exclusion' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TwoComponent109.feasible_mass_envelope' depends on axioms: [propext]
