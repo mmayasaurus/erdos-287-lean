@@ -12,7 +12,7 @@ Lean-checked partial results for Erdős Problem #287. The full conjecture remain
 
 The following sections preserve earlier milestones and structural experiments.
 
-[Signed cubic interpolation](experiments/FlipSignVariation.lean) proves a geometric obstruction to exact-mass exchanges sharing first two moments when a signed cubic separates the exchange signs. [Scope](experiments/FlipSignVariation-REPLAY.md). [Double-pair transition budgets](experiments/PairRunBudget.lean) prove count saturation forces exactly-one stretches outside disjoint transition intervals. [Scope](experiments/PairRunBudget-REPLAY.md).
+[Signed cubic interpolation](experiments/FlipSignVariation.lean) proves a geometric obstruction to exact-mass exchanges sharing first two moments when a signed cubic separates the exchange signs. [Scope](experiments/FlipSignVariation-REPLAY.md). [Explicit four-block certificate](experiments/FlipSignVariation-BLOCKS.md). [Double-pair transition budgets](experiments/PairRunBudget.lean) prove count saturation forces exactly-one stretches outside disjoint transition intervals. [Scope](experiments/PairRunBudget-REPLAY.md).
 
 [Three-flip moment rigidity](experiments/FlipMomentTriple.lean) proves root-set uniqueness for positive triples with fixed first two moments and exact flip mass, derives an integer square-discriminant necessity, and verifies a forbidden target. [Scope](experiments/FlipMomentTriple-REPLAY.md).
 

@@ -91,6 +91,48 @@ theorem flip_sign_cubic_obstruction (I : Finset ℕ) (x e : ℕ→ℚ)
   rw [hz] at hpos
   exact (lt_irrefl _ hpos)
 
+/-- Three positive cut points determine at most four alternating
+blocks. An exchange aligned with those blocks gives the signed
+cubic certificate without computing the interpolation roots. -/
+theorem cubic_alternating_blocks (I : Finset ℕ) (x e : ℕ→ℚ)
+    (a b c σ : ℚ) (hab : a<b) (hbc : b<c)
+    (hs : ∀ i∈I, (x i<a ∧ σ*e i<0) ∨
+        (a<x i ∧ x i<b ∧ 0<σ*e i) ∨
+        (b<x i ∧ x i<c ∧ σ*e i<0) ∨
+        (c<x i ∧ 0<σ*e i)) :
+    ∀ i∈I,0<σ*e i*((x i-a)*(x i-b)*(x i-c)) := by
+  intro i hi
+  rcases hs i hi with h|h|h|h
+  · have h1 : x i-a<0 := sub_neg.mpr h.1
+    have h2 : x i-b<0 := sub_neg.mpr (h.1.trans hab)
+    have h3 : x i-c<0 := sub_neg.mpr (h.1.trans (hab.trans hbc))
+    exact mul_pos_of_neg_of_neg h.2 (mul_neg_of_pos_of_neg (mul_pos_of_neg_of_neg h1 h2) h3)
+  · have h1 : 0<x i-a := sub_pos.mpr h.1
+    have h2 : x i-b<0 := sub_neg.mpr h.2.1
+    have h3 : x i-c<0 := sub_neg.mpr (h.2.1.trans hbc)
+    exact mul_pos h.2.2 (mul_pos_of_neg_of_neg (mul_neg_of_pos_of_neg h1 h2) h3)
+  · have h1 : 0<x i-a := sub_pos.mpr (hab.trans h.1)
+    have h2 : 0<x i-b := sub_pos.mpr h.1
+    have h3 : x i-c<0 := sub_neg.mpr h.2.1
+    exact mul_pos_of_neg_of_neg h.2.2 (mul_neg_of_pos_of_neg (mul_pos h1 h2) h3)
+  · have h1 : 0<x i-a := sub_pos.mpr (hab.trans (hbc.trans h.1))
+    have h2 : 0<x i-b := sub_pos.mpr (hbc.trans h.1)
+    have h3 : 0<x i-c := sub_pos.mpr h.1
+    exact mul_pos h.2 (mul_pos (mul_pos h1 h2) h3)
+
+theorem flip_four_block_obstruction (I : Finset ℕ) (x e : ℕ→ℚ)
+    (a b c σ : ℚ) (hI : I.Nonempty) (ha : 0<a) (hab : a<b) (hbc : b<c)
+    (hσ : σ≠0) (hx : ∀ i∈I,0<x i)
+    (h0 : ∑ i∈I,e i=0) (h1 : ∑ i∈I,e i*x i=0) (h2 : ∑ i∈I,e i*(x i)^2=0)
+    (hm : ∑ i∈I,e i*(1/(x i)-1/(x i+1))=0)
+    (hs : ∀ i∈I, (x i<a ∧ σ*e i<0) ∨
+        (a<x i ∧ x i<b ∧ 0<σ*e i) ∨
+        (b<x i ∧ x i<c ∧ σ*e i<0) ∨
+        (c<x i ∧ 0<σ*e i)) : False :=
+  flip_sign_cubic_obstruction I x e a b c σ hI ha (ha.trans hab) (ha.trans (hab.trans hbc))
+    hσ hx h0 h1 h2 hm (cubic_alternating_blocks I x e a b c σ hab hbc hs)
+
+#print axioms flip_four_block_obstruction
 #print axioms signInterp3_identity
 #print axioms signInterp3_annihilated
 #print axioms flip_sign_cubic_obstruction

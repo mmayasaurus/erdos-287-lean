@@ -10,6 +10,7 @@ Hint: The binding can be removed (if unused) or named `_` (if used implicitly). 
   [apply] _hσ
 
 Note: This linter can be disabled with `set_option linter.unusedVariables false`
+'Erdos287.flip_four_block_obstruction' depends on axioms: [propext, Classical.choice, Quot.sound]
 'Erdos287.signInterp3_identity' depends on axioms: [propext, Classical.choice, Quot.sound]
 'Erdos287.signInterp3_annihilated' depends on axioms: [propext, Classical.choice, Quot.sound]
 'Erdos287.flip_sign_cubic_obstruction' depends on axioms: [propext, Classical.choice, Quot.sound]
