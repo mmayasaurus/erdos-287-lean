@@ -1,0 +1,1 @@
+Lean 4.37.1; W441 joins W440 to reverse-prime window from seed 28744102. Exact cutoff 13590*((2*7599797^484-1)/5000), approximately 1.10520673713742479E+3331. Standard axioms only; checked against restored dependencies. Full conjecture remains open.

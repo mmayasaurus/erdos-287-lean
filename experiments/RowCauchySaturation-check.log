@@ -1,0 +1,28 @@
+../../../../restore/sources/RowCauchySaturation.lean:33:60: warning: This simp argument is unused:
+  hw
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [Ne.symm hw]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+../../../../restore/sources/RowCauchySaturation.lean:43:2: warning: Try this: 
+  haveI̵
+
+The goal is a proposition, so `have` is preferred over `haveI`.
+The difference between `have` and `haveI` is that `haveI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+'Erdos287.residueChoices_card_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.residueChoices_full' depends on axioms: [propext, Classical.choice, Quot.sound]
+../../../../restore/sources/RowCauchySaturation.lean:90:2: warning: Try this: 
+  haveI̵
+
+The goal is a proposition, so `have` is preferred over `haveI`.
+The difference between `have` and `haveI` is that `haveI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+'Erdos287.blockResidues_card_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.blockResidues_full' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.pairBlock_saturation' depends on axioms: [propext, Classical.choice, Quot.sound]

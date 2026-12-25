@@ -4,13 +4,15 @@ Lean-checked partial results for Erdős Problem #287. The full conjecture remain
 
 ## Latest Lean-checked finite bound
 
-**Window 436 (December 25, 2026): approximately 6.78282129395091719 × 10^3330.** The exact cutoff is `w436U = 13590 * ((4 * 8944489^479) / 5000)` with natural-number division. The theorem excludes every hypothetical counterexample whose largest denominator is at most this cutoff, without assuming an earlier range.
+**Window 443 (December 25, 2026): approximately 1.93276775101234884 × 10^3331.** The exact cutoff is `w443U = 13590 * ((2 * 2978334066791^267) / 5000)` with natural-number division. The theorem excludes every hypothetical counterexample whose largest denominator is at most this cutoff, without assuming an earlier range.
 
-- [Latest theorem](https://github.com/mmayasaurus/erdos-287-lean/blob/main/experiments/W436.lean) and [replay note](https://github.com/mmayasaurus/erdos-287-lean/blob/main/experiments/W436-replay.md).
+- [Latest theorem](https://github.com/mmayasaurus/erdos-287-lean/blob/main/experiments/W443.lean) and [replay note](https://github.com/mmayasaurus/erdos-287-lean/blob/main/experiments/W443-replay.md).
 - Lean 4.37.1 checks the joined theorem using only standard axioms; this is project verification backed by an existing checked dependency chain, not an independent replay or peer-review verdict.
 - Earlier computational certificate: [@sloan111 / Open Math Agents](https://github.com/lefttosolve2/open-math-agents/pull/333331). The project formalized and extended that certificate, then developed additional prime-power windows. The conjecture remains open; the cutoff is finite.
 
 The following sections preserve earlier milestones and structural experiments.
+
+[Cauchy–Davenport saturation](experiments/RowCauchySaturation.lean) verifies unconditional residue growth for independent block menus, including fixed one-choice-per-pair blocks. [Scope](experiments/RowCauchySaturation-REPLAY.md).
 
 [Prime-row implications](experiments/PrimeRowImplication.lean) verify exact local pair clauses and logical path forcing. [Saturation barrier](experiments/RowSaturationBarrier.lean) proves that local residue saturation allows any fixed pattern, with the restricted-sumset application conditional. [Scope](experiments/RowSaturationBarrier-REPLAY.md).
 
