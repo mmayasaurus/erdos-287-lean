@@ -1,0 +1,3 @@
+'Erdos287.periodic_gap_mask_deletions' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.forced_template_deletions' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.periodic_deletions' depends on axioms: [propext, Classical.choice, Quot.sound]

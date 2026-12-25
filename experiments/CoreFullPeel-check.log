@@ -1,0 +1,7 @@
+../../../../restore/sources/CoreFullPeel.lean:206:28: warning: Unused tactic linter: `contradiction` does not change the goal.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+../../../../restore/sources/CoreFullPeel.lean:240:4: warning: Unused tactic linter: `push_cast` does not change the goal.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+'CoreFullPeel.mass_injective' depends on axioms: [propext, Classical.choice, Quot.sound]

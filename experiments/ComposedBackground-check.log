@@ -1,0 +1,5 @@
+'ComposedBackground.total_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ComposedBackground.total_card' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ComposedBackground.branch_excluded' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ComposedBackground.joint_disjoint' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ComposedBackground.each_background_separate_feasible' depends on axioms: [propext, Classical.choice, Quot.sound]

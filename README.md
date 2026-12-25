@@ -4,13 +4,15 @@ Lean-checked partial results for Erdős Problem #287. The full conjecture remain
 
 ## Latest Lean-checked finite bound
 
-**Window 528 (December 25, 2026): approximately 5.85852372272745092 × 10^3345.** The exact cutoff is `w528U = 13590 * ((6 * 87965441^421) / 5000)` with natural-number division. The theorem excludes every hypothetical counterexample whose largest denominator is at most this cutoff, without assuming an earlier range.
+**Window 532 (December 25, 2026): approximately 6.84495430423758201 × 10^3346.** The exact cutoff is `w532U = 13590 * ((2 * 8467271^483) / 5000)` with natural-number division. The theorem excludes every hypothetical counterexample whose largest denominator is at most this cutoff, without assuming an earlier range.
 
-- [Latest theorem](https://github.com/mmayasaurus/erdos-287-lean/blob/main/experiments/W528.lean) and [replay note](https://github.com/mmayasaurus/erdos-287-lean/blob/main/experiments/W528-replay.md).
+- [Latest theorem](https://github.com/mmayasaurus/erdos-287-lean/blob/main/experiments/W532.lean) and [replay note](https://github.com/mmayasaurus/erdos-287-lean/blob/main/experiments/W532-replay.md).
 - Lean 4.37.1 checks the joined theorem using only standard axioms; this is project verification backed by an existing checked dependency chain, not an independent replay or peer-review verdict.
 - Earlier computational certificate: [@sloan111 / Open Math Agents](https://github.com/lefttosolve2/open-math-agents/pull/333331). The project formalized and extended that certificate, then developed additional prime-power windows. The conjecture remains open; the cutoff is finite.
 
 The following sections preserve earlier milestones and structural experiments.
+
+[Full 47-switch mass injection](experiments/CoreFullPeel.lean), [composable joint background menus](experiments/ComposedBackground.lean), and [periodic-template deletion bound](experiments/PeriodicTemplateObstruction.lean) prove exact uniqueness within the core, a 288-list joint exclusion, and a conditional lower bound on deviations from periodic templates. [Scope](experiments/CoreFullPeel-REPLAY.md).
 
 [Actual switch residue transfer](experiments/CoreActualResidue.lean), [multi-background joint decoder](experiments/MultiBackgroundDecoder.lean), and [joint residue entropy bound](experiments/JointResidueEntropy.lean) connect exact reciprocal mass to the prior menus, exclude a 192-list family, and prove a finite collision bound. [Scope](experiments/CoreActualResidue-REPLAY.md).
 

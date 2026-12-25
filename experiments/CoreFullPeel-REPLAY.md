@@ -1,0 +1,7 @@
+Lean 4.37.1, checked with the existing dependency chain. CoreFullPeel.mass_injective proves exact reciprocal switch mass is injective on all Boolean assignments to the 47 actual core pair starts, by two peeling phases and a six-bit exact residual check. It assumes the same fixed outside contribution when comparing completions. This is a finite uniqueness property, not existence or exclusion of arbitrary counterexamples.
+
+ComposedBackground.total_exact proves exact composition of finite additive menus for arbitrary lists of independent blocks, and total_card bounds intermediate menu sizes by the finite group size. Two outside menus and five binary switches give 288 actual gap-valid lists in 7–28; every background separately admits a mod-31 and mod-37 target mask, yet no mask meets both. branch_excluded transfers to the original rational reciprocal sum.
+
+PeriodicTemplateObstruction.periodic_gap_mask_deletions bounds the necessary deletions from any periodic gap-two Boolean template by the smaller of two supplied sets of forbidden sites in adjacent residue classes. The standard PNT for fixed reduced residue classes supplies asymptotically many such sites (primes or doubles of primes); this analytic supply is not formalized here and is not uniform for growing periods. The finite theorem does not rule out arbitrary irregular masks.
+
+All listed principal theorems checked with standard axioms, no sorryAx. The finite fixtures are within existing coverage.

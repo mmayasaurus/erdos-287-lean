@@ -1,0 +1,1 @@
+Lean 4.37.1, existing checked dependency chain. W529 uses the prime-power certificate in W529-hit.json, with exact overlap with preceding window; final theorem gap_at_least_three_w529. Standard axioms only.
