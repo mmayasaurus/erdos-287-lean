@@ -4,13 +4,15 @@ Lean-checked partial results for Erdős Problem #287. The full conjecture remain
 
 ## Latest Lean-checked finite bound
 
-**Window 564 (December 25, 2026): approximately 3.16983783200224357 × 10^3353.** The exact cutoff is `w564U = 13590 * ((6 * 20864477^458 - 1) / 5000)` with natural-number division. The theorem excludes every hypothetical counterexample whose largest denominator is at most this cutoff, without assuming an earlier range.
+**Window 567 (December 25, 2026): approximately 1.61572501308028085 × 10^3354.** The exact cutoff is `w567U = 13590 * ((2 * 4240501^506 - 1) / 5000)` with natural-number division. The theorem excludes every hypothetical counterexample whose largest denominator is at most this cutoff, without assuming an earlier range.
 
-- [Latest theorem](https://github.com/mmayasaurus/erdos-287-lean/blob/main/experiments/W564.lean) and [replay note](https://github.com/mmayasaurus/erdos-287-lean/blob/main/experiments/W564-replay.md).
+- [Latest theorem](https://github.com/mmayasaurus/erdos-287-lean/blob/main/experiments/W567.lean) and [replay note](https://github.com/mmayasaurus/erdos-287-lean/blob/main/experiments/W567-replay.md).
 - Lean 4.37.1 checks the joined theorem using only standard axioms; this is project verification backed by an existing checked dependency chain, not an independent replay or peer-review verdict.
 - Earlier computational certificate: [@sloan111 / Open Math Agents](https://github.com/lefttosolve2/open-math-agents/pull/333331). The project formalized and extended that certificate, then developed additional prime-power windows. The conjecture remains open; the cutoff is finite.
 
 The following sections preserve earlier milestones and structural experiments.
+
+[59-switch three-row nonlinear certificate](experiments/NonlinearTripleCertificate.lean), [affine consistency](experiments/TripleAffineGlue.lean), [fractional exact-mass witness](experiments/ConvexMassBarrier42.lean), and [second-moment contradiction](experiments/ConvexMoment42.lean) demonstrate strict limitations of pairwise and first-moment methods. [Scope](experiments/NonlinearTriple59-REPLAY.md).
 
 [42-switch nonlinear parity exclusion](experiments/NonlinearParity42.lean), [global affine consistency witness](experiments/QuadraticCertificate42.lean), [degree-two certificate](experiments/QuadraticSumCertificate.lean), and [bounded-degree sieve graph barrier](experiments/BoundedDegreeColoring.lean) distinguish linear and nonlinear checking on a real reciprocal branch. [Scope](experiments/NonlinearParity42-REPLAY.md).
 

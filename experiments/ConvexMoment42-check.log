@@ -1,0 +1,7 @@
+../../../../restore/sources/ConvexMoment42.lean:20:5: warning: Variable name `hpn` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hpn
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+'ConvexMoment42.no_second_moment_glue' depends on axioms: [propext, Classical.choice, Quot.sound]

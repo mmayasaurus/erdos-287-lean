@@ -1,0 +1,3 @@
+'LocalMarginalCycle.odd_cycle_inconsistent' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LocalMarginalCycle.local_pair_uniform' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LocalMarginalCycle.path_complement' depends on axioms: [propext, Classical.choice, Quot.sound]

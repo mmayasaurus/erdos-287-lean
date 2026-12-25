@@ -1,0 +1,4 @@
+'ConvexMassBarrier42.all_linear121' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexMassBarrier42.all_linear169' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexMassBarrier42.exact_mass' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexMassBarrier42.shared_product_conflict' depends on axioms: [propext, Classical.choice, Quot.sound]

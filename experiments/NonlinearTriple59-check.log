@@ -1,0 +1,7 @@
+'NonlinearTriple59.exact_exclusion' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NonlinearTriple59.aff25_witness' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NonlinearTriple59.aff121_witness' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NonlinearTriple59.aff23_witness' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NonlinearTriple59.pairwise25_121' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NonlinearTriple59.pairwise25_23' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NonlinearTriple59.pairwise121_23' depends on axioms: [propext, Classical.choice, Quot.sound]

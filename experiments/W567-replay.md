@@ -1,0 +1,1 @@
+Lean 4.37.1, existing checked dependency chain. W567 uses the prime-power certificate in W567-hit.json, with exact overlap with preceding window; final theorem gap_at_least_three_w567. Standard axioms only.

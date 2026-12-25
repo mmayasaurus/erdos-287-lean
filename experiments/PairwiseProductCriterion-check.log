@@ -1,0 +1,3 @@
+'PairwiseProductCriterion.weighted_inequality' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PairwiseProductCriterion.weighted_identity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PairwiseProductCriterion.moment_conflict' depends on axioms: [propext, Classical.choice, Quot.sound]
