@@ -4,13 +4,15 @@ Lean-checked partial results for Erdős Problem #287. The full conjecture remain
 
 ## Latest Lean-checked finite bound
 
-**Window 384 (December 24, 2026): approximately 1.00693632959920788 × 10^3322.** The exact cutoff is `w384U = 13590 * ((6 * 5443567^493 - 1) / 5000)` with natural-number division. The theorem excludes every hypothetical counterexample whose largest denominator is at most this cutoff, without assuming an earlier range.
+**Window 387 (December 24, 2026): approximately 2.30235750575786617 × 10^3322.** The exact cutoff is `w387U = 13590 * ((2 * 3072929^512 - 1) / 5000)` with natural-number division. The theorem excludes every hypothetical counterexample whose largest denominator is at most this cutoff, without assuming an earlier range.
 
-- [Latest theorem](https://github.com/mmayasaurus/erdos-287-lean/blob/main/experiments/W384.lean) and [replay note](https://github.com/mmayasaurus/erdos-287-lean/blob/main/experiments/W384-replay.md).
+- [Latest theorem](https://github.com/mmayasaurus/erdos-287-lean/blob/main/experiments/W387.lean) and [replay note](https://github.com/mmayasaurus/erdos-287-lean/blob/main/experiments/W387-replay.md).
 - Lean 4.37.1 checks the joined theorem using only standard axioms; this is project verification backed by an existing checked dependency chain, not an independent replay or peer-review verdict.
 - Earlier computational certificate: [@sloan111 / Open Math Agents](https://github.com/lefttosolve2/open-math-agents/pull/333331). The project formalized and extended that certificate, then developed additional prime-power windows. The conjecture remains open; the cutoff is finite.
 
 The following sections preserve earlier milestones and structural experiments.
+
+[Bounded arithmetic rows](experiments/RoughPartRows.lean) verify the large-prime-power invariant across overlapping divisor groups, a scalable four-triple family, and a cross-row gap obstruction forcing the middle site under exact pair-count hypotheses. [Replay and scope](experiments/RoughPartRows-REPLAY.md).
 
 [Staged cut-count exclusion 24–65](experiments/CountCut65.lean) checks all count bins in nine independently compiled stages and joins them into a complete interval exclusion; [replay and scope](experiments/CountCut65-REPLAY.md).
 

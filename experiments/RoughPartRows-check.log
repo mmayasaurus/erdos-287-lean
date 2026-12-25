@@ -1,0 +1,25 @@
+'Erdos287.bounded_divisor_large_pow_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.bounded_row_walk_large_pow' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.bounded_row_walk_not_neighbors' depends on axioms: [propext, Classical.choice, Quot.sound]
+../../../../restore/sources/RoughPartRows.lean:117:22: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+../../../../restore/sources/RoughPartRows.lean:117:22: warning: Unused tactic linter: `<;>` can be replaced with `;`.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+../../../../restore/sources/RoughPartRows.lean:141:26: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+../../../../restore/sources/RoughPartRows.lean:141:22: warning: Unused tactic linter: `<;>` can be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+../../../../restore/sources/RoughPartRows.lean:141:26: warning: Unused tactic linter: `omega` is never executed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+'Erdos287.cross_row_gap_half' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.cross_row_gap_half_rigid' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.cross_row_gap_forces_middle' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.doubled_row_two_sites' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.second_doubled_row_two_sites' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.scaled_divisor_group_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.scaled_triple_patterns' depends on axioms: [propext, Classical.choice, Quot.sound]

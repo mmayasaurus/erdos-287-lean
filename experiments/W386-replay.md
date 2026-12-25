@@ -1,0 +1,1 @@
+Lean 4.37.1; W386 joins W385 to forward-prime window from seed 28738501. Exact cutoff 13590*((6*84265477^419)/5000), approximately 1.14714443310985089E+3322. Standard axioms only; checked against restored dependencies. Full conjecture remains open.
