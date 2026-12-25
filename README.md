@@ -4,13 +4,15 @@ Lean-checked partial results for Erdős Problem #287. The full conjecture remain
 
 ## Latest Lean-checked finite bound
 
-**Window 613 (December 25, 2026): approximately 3.01057346283829717 × 10^3361.** The exact cutoff is `w613U = 13590 * ((6 * 149909891^411) / 5000)` with natural-number division. The theorem excludes every hypothetical counterexample whose largest denominator is at most this cutoff, without assuming an earlier range.
+**Window 616 (December 25, 2026): approximately 7.6275274536606812 × 10^3361.** The exact cutoff is `w616U = 13590 * ((2 * 278671931^398 - 1) / 5000)` with natural-number division. The theorem excludes every hypothetical counterexample whose largest denominator is at most this cutoff, without assuming an earlier range.
 
-- [Latest theorem](https://github.com/mmayasaurus/erdos-287-lean/blob/main/experiments/W613.lean) and [replay note](https://github.com/mmayasaurus/erdos-287-lean/blob/main/experiments/W611-replay.md).
+- [Latest theorem](https://github.com/mmayasaurus/erdos-287-lean/blob/main/experiments/W616.lean) and [replay note](https://github.com/mmayasaurus/erdos-287-lean/blob/main/experiments/W616-replay.md).
 - Lean 4.37.1 checks the joined theorem using only standard axioms; this is project verification backed by an existing checked dependency chain, not an independent replay or peer-review verdict.
 - Earlier computational certificate: [@sloan111 / Open Math Agents](https://github.com/lefttosolve2/open-math-agents/pull/333331). The project formalized and extended that certificate, then developed additional prime-power windows. The conjecture remains open; the cutoff is finite.
 
 The following sections preserve earlier milestones and structural experiments.
+
+[Joint gap and modular branch exclusion](experiments/JointGap16List.lean), [exact witnesses and three necessary gap clauses](experiments/JointGap16.lean), [weighted edge packing](experiments/WeightedCompensationEdges.lean), and [LCM row occupancy bound](experiments/RowMassCount.lean). [Scope](experiments/JointGap16-REPLAY.md).
 
 [114-switch cascade](experiments/BlockCascade114List.lean), [pairwise witnesses](experiments/Cascade114Pairs.lean), [generic reciprocal transfer](experiments/GenericSwitchMass.lean), [rounded deficit count](experiments/RoundedCompensation.lean), [conditional strict rounding triangle](experiments/RoundedTriangle.lean), and [occupancy-to-adjacency constraints](experiments/CompensationAdjacency.lean). [Scope](experiments/BlockCascade114-REPLAY.md). [Odd-cycle rounded count](experiments/OddCycleCount.lean) and weighted edge occupancy strengthen conditional mass constraints.
 

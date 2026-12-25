@@ -1,0 +1,8 @@
+'JointGap16.exact_exclusion' depends on axioms: [propext, Classical.choice, Quot.sound]
+'JointGap16.mass_envelope' depends on axioms: [propext, Classical.choice, Quot.sound]
+'JointGap16.gap_exclusion' depends on axioms: [propext, Classical.choice, Quot.sound]
+'JointGap16.individual27_witness' depends on axioms: [propext, Classical.choice, Quot.sound]
+'JointGap16.individual49_witness' depends on axioms: [propext, Classical.choice, Quot.sound]
+'JointGap16.gap5_necessary' depends on axioms: [propext, Classical.choice, Quot.sound]
+'JointGap16.gap12_necessary' depends on axioms: [propext, Classical.choice, Quot.sound]
+'JointGap16.gap14_necessary' depends on axioms: [propext, Classical.choice, Quot.sound]

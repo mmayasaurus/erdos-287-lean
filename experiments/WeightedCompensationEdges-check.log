@@ -1,0 +1,2 @@
+'weighted_compensation_edges' depends on axioms: [propext, Classical.choice, Quot.sound]
+'row_surplus_demand' depends on axioms: [propext, Classical.choice, Quot.sound]
