@@ -1,0 +1,16 @@
+../../../../restore/sources/ReciprocalMomentReconstruction.lean:29:4: warning: `simp` already closes the goal
+
+Hint: Use `simp` instead of `simpa`:
+  [apply] simp at hjm
+
+Note: This linter can be disabled with `set_option linter.unnecessarySimpa false`
+../../../../restore/sources/ReciprocalMomentReconstruction.lean:167:50: warning: Unused tactic linter: `try` can be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+'ReciprocalMomentReconstruction.four_distinct_target_excluded' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ReciprocalMomentReconstruction.target_product625' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ReciprocalMomentReconstruction.reciprocal_moment_image_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ReciprocalMomentReconstruction.reciprocal_moment_poly_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ReciprocalMomentReconstruction.reciprocal_times_product' depends on axioms: [propext, Classical.choice, Quot.sound]

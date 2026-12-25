@@ -4,13 +4,15 @@ Lean-checked partial results for Erdős Problem #287. The full conjecture remain
 
 ## Latest Lean-checked finite bound
 
-**Window 513 (December 25, 2026): approximately 3.75976962991631599 × 10^3342.** The exact cutoff is `w513U = 13590 * ((2 * 815779933^375 - 1) / 5000)` with natural-number division. The theorem excludes every hypothetical counterexample whose largest denominator is at most this cutoff, without assuming an earlier range.
+**Window 517 (December 25, 2026): approximately 2.77516531064722817 × 10^3343.** The exact cutoff is `w517U = 13590 * ((2 * 4558069^502 - 1) / 5000)` with natural-number division. The theorem excludes every hypothetical counterexample whose largest denominator is at most this cutoff, without assuming an earlier range.
 
-- [Latest theorem](https://github.com/mmayasaurus/erdos-287-lean/blob/main/experiments/W513.lean) and [replay note](https://github.com/mmayasaurus/erdos-287-lean/blob/main/experiments/W513-replay.md).
+- [Latest theorem](https://github.com/mmayasaurus/erdos-287-lean/blob/main/experiments/W517.lean) and [replay note](https://github.com/mmayasaurus/erdos-287-lean/blob/main/experiments/W517-replay.md).
 - Lean 4.37.1 checks the joined theorem using only standard axioms; this is project verification backed by an existing checked dependency chain, not an independent replay or peer-review verdict.
 - Earlier computational certificate: [@sloan111 / Open Math Agents](https://github.com/lefttosolve2/open-math-agents/pull/333331). The project formalized and extended that certificate, then developed additional prime-power windows. The conjecture remains open; the cutoff is finite.
 
 The following sections preserve earlier milestones and structural experiments.
+
+[Reciprocal moment reconstruction](experiments/ReciprocalMomentReconstruction.lean) replaces the highest ordinary moment with reciprocal mass. [Arithmetic core peeling](experiments/ArithmeticCorePeel.lean) and [mask transfer](experiments/ArithmeticCoreTransfer.lean) verify injective menus covering 41 of the 47 core sites. [Scope](experiments/ReciprocalMomentReconstruction-REPLAY.md).
 
 [Three-cofactor rigidity](experiments/InverseTripleRigidity.lean), [peeling budget](experiments/PeelingBarrier.lean), and [47-variable core fixture](experiments/PeelingCoreFixture.lean) sharpen small-row tests and verify a limitation of degree-two elimination. [Scope](experiments/PeelingBarrier-REPLAY.md).
 

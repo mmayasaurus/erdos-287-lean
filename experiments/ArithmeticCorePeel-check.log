@@ -1,0 +1,5 @@
+'ArithmeticCorePeel.peeled_cover' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ArithmeticCorePeel.ten_initial_injections' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ArithmeticCorePeel.second_phase' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ArithmeticCorePeel.final_menu_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ArithmeticCorePeel.residual_mass_injective' depends on axioms: [propext, Classical.choice, Quot.sound]
