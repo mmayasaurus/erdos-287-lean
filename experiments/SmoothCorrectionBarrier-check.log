@@ -1,0 +1,2 @@
+'Erdos287.smooth_correction_forbidden' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.smooth_reservoir_precondition' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -4,13 +4,15 @@ Lean-checked partial results for Erdős Problem #287. The full conjecture remain
 
 ## Latest Lean-checked finite bound
 
-**Window 544 (December 25, 2026): approximately 8.84014971508309172 × 10^3348.** The exact cutoff is `w544U = 13590 * ((2 * 45899767^437 - 1) / 5000)` with natural-number division. The theorem excludes every hypothetical counterexample whose largest denominator is at most this cutoff, without assuming an earlier range.
+**Window 552 (December 25, 2026): approximately 5.66570870088831640 × 10^3350.** The exact cutoff is `w552U = 13590 * ((4 * 1516313111003^275 - 1) / 5000)` with natural-number division. The theorem excludes every hypothetical counterexample whose largest denominator is at most this cutoff, without assuming an earlier range.
 
-- [Latest theorem](https://github.com/mmayasaurus/erdos-287-lean/blob/main/experiments/W544.lean) and [replay note](https://github.com/mmayasaurus/erdos-287-lean/blob/main/experiments/W544-replay.md).
+- [Latest theorem](https://github.com/mmayasaurus/erdos-287-lean/blob/main/experiments/W552.lean) and [replay note](https://github.com/mmayasaurus/erdos-287-lean/blob/main/experiments/W552-replay.md).
 - Lean 4.37.1 checks the joined theorem using only standard axioms; this is project verification backed by an existing checked dependency chain, not an independent replay or peer-review verdict.
 - Earlier computational certificate: [@sloan111 / Open Math Agents](https://github.com/lefttosolve2/open-math-agents/pull/333331). The project formalized and extended that certificate, then developed additional prime-power windows. The conjecture remains open; the cutoff is finite.
 
 The following sections preserve earlier milestones and structural experiments.
+
+[Projected 24-switch target contradiction](experiments/ProjectedRow24.lean), [smooth correction obstruction](experiments/SmoothCorrectionBarrier.lean), and [density/omission transfer](experiments/DensityGapTransfer.lean) provide an exact coupled-row exclusion and a limitation on Croot-inspired corrections. [Scope](experiments/ProjectedRow24-REPLAY.md).
 
 [Exact adjacent-switch collision](experiments/SwitchCollisionBarrier.lean), [sparse CRT collision criterion](experiments/ExactSparseCollision.lean), and [piecewise periodic deletion theorem](experiments/PiecewiseTemplate.lean) establish limitations of generalizing the fixture-specific injection and additive finite constraints across bands. [Scope and unformalized asymptotic direction](experiments/ExactSparseCollision-REPLAY.md).
 
