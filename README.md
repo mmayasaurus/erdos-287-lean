@@ -4,13 +4,15 @@ Lean-checked partial results for Erdős Problem #287. The full conjecture remain
 
 ## Latest Lean-checked finite bound
 
-**Window 602 (December 25, 2026): approximately 2.66422954907373128 × 10^3359.** The exact cutoff is `w602U = 13590 * ((6 * 48383617^437 - 1) / 5000)` with natural-number division. The theorem excludes every hypothetical counterexample whose largest denominator is at most this cutoff, without assuming an earlier range.
+**Window 606 (December 25, 2026): approximately 1.37587875558504574 × 10^3360.** The exact cutoff is `w606U = 13590 * ((10 * 738266535109^283) / 5000)` with natural-number division. The theorem excludes every hypothetical counterexample whose largest denominator is at most this cutoff, without assuming an earlier range.
 
-- [Latest theorem](https://github.com/mmayasaurus/erdos-287-lean/blob/main/experiments/W602.lean) and [replay note](https://github.com/mmayasaurus/erdos-287-lean/blob/main/experiments/W602-replay.md).
+- [Latest theorem](https://github.com/mmayasaurus/erdos-287-lean/blob/main/experiments/W606.lean) and [replay note](https://github.com/mmayasaurus/erdos-287-lean/blob/main/experiments/W606-replay.md).
 - Lean 4.37.1 checks the joined theorem using only standard axioms; this is project verification backed by an existing checked dependency chain, not an independent replay or peer-review verdict.
 - Earlier computational certificate: [@sloan111 / Open Math Agents](https://github.com/lefttosolve2/open-math-agents/pull/333331). The project formalized and extended that certificate, then developed additional prime-power windows. The conjecture remains open; the cutoff is finite.
 
 The following sections preserve earlier milestones and structural experiments.
+
+[Exact block target recovery](experiments/BlockTargetRecovery.lean), [28-switch target rejection](experiments/BlockTarget28.lean), [compensation deficit bound](experiments/CompensationDeficit.lean), [adjacent pair incremental costs](experiments/CompensationPairCost.lean), and [complete small subset menus](experiments/SmallSubsetMenu.lean). [Scope](experiments/BlockTargetRecovery-REPLAY.md).
 
 [General staged block certificate](experiments/BlockPeeling.lean), [28-switch exact injectivity](experiments/BlockPeeling28List.lean), [singleton barrier](experiments/BlockPeeling28Barrier.lean), [wrapping three-switch core](experiments/BlockPeeling7.lean), and [22-switch exact target exclusion](experiments/BlockPeeling22List.lean). [Scope](experiments/BlockPeeling-REPLAY.md). [Semiprime compensation](experiments/SemiprimeCompensation.lean) proves two distinct mandatory arithmetic partners for a selected semiprime above half the endpoint. [Scope](experiments/SemiprimeCompensation-REPLAY.md).
 

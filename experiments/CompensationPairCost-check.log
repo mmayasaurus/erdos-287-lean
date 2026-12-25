@@ -1,0 +1,23 @@
+../../../../restore/sources/CompensationPairCost.lean:7:41: warning: Variable name `ha` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _ha
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+../../../../restore/sources/CompensationPairCost.lean:7:63: warning: Variable name `hab` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hab
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+../../../../restore/sources/CompensationPairCost.lean:10:39: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+../../../../restore/sources/CompensationPairCost.lean:10:35: warning: Unused tactic linter: `<;>` can be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+../../../../restore/sources/CompensationPairCost.lean:10:39: warning: Unused tactic linter: `linarith` is never executed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+'pair_family_increment' depends on axioms: [propext, Classical.choice, Quot.sound]
+'forced_mate_example' depends on axioms: [propext, Classical.choice, Quot.sound]

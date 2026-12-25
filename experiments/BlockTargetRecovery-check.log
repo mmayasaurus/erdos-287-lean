@@ -1,0 +1,3 @@
+'target_block_recover' depends on axioms: [propext, Classical.choice, Quot.sound]
+'target_nonintegral_reject' depends on axioms: [propext, Classical.choice, Quot.sound]
+'target_residue_reject' depends on axioms: [propext, Classical.choice, Quot.sound]

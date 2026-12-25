@@ -1,0 +1,1 @@
+'reject_small_target' depends on axioms: [propext, Classical.choice, Quot.sound]
