@@ -162,3 +162,35 @@ theorem pruned_accepts (S : List CutMaskState) (T : List AntichainInstruction)
 #print axioms pruned_run_subsumes
 #print axioms pruned_accepts
 end Erdos287
+
+namespace Erdos287
+/-- Pruned states remain actual reachable states, so the converse
+acceptance result also holds. -/
+theorem oneSiteCarry_subset (A B d : ℕ) (N : Finset ℕ) (f : Bool)
+    (X Y : List CutMaskState) (hA : 0<A) (hd : 0<d)
+    (h : ∀ x∈X,x∈Y) :
+    ∀ z∈oneSiteCarry A B d N f X,z∈oneSiteCarry A B d N f Y := by
+  intro z hz
+  obtain ⟨s,hs,x,hf,hm,he,hb⟩ := (oneSiteCarry_mem A B d N f X z hA hd).mp hz
+  exact (oneSiteCarry_mem A B d N f Y z hA hd).mpr ⟨s,h s hs,x,hf,hm,he,hb⟩
+
+theorem pruned_run_subset (X Y : List CutMaskState) (T : List AntichainInstruction)
+    (hp : ∀ t∈T,0<t.1∧0<t.2.2.1) (h : ∀ t∈X,t∈Y) :
+    ∀ z∈runPruned X T,z∈runUnpruned Y T := by
+  induction T generalizing X Y with
+  | nil=>exact h
+  | cons t T ih=>
+    rcases t with ⟨A,B,d,N,f⟩
+    have hpos := hp (A,B,d,N,f) (by simp)
+    unfold runUnpruned runPruned
+    simp only [List.foldl_cons]
+    apply ih _ _ (fun t ht=>hp t (by simp [ht]))
+    intro z hz
+    exact oneSiteCarry_subset A B d N f X Y hpos.1 hpos.2 h z (pruneMaskStates_subset _ z hz)
+
+theorem pruned_accepts_iff (S : List CutMaskState) (T : List AntichainInstruction)
+    (hp : ∀ t∈T,0<t.1∧0<t.2.2.1) :
+    ((1,∅):CutMaskState)∈runPruned S T ↔ ((1,∅):CutMaskState)∈runUnpruned S T :=
+  ⟨fun h=>pruned_run_subset S S T hp (fun _ h=>h) _ h,pruned_accepts S T hp⟩
+#print axioms pruned_accepts_iff
+end Erdos287
