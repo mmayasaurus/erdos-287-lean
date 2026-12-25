@@ -1,0 +1,16 @@
+../../../../restore/sources/SmallRowRigidity.lean:45:33: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+../../../../restore/sources/SmallRowRigidity.lean:45:33: warning: Unused tactic linter: `<;>` can be replaced with `;`.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+../../../../restore/sources/SmallRowRigidity.lean:52:5: warning: Variable name `hp` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hp
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+'SmallRowRigidity.row_difference_support' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmallRowRigidity.two_signed_inverse_rigid' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmallRowRigidity.two_bit_row_unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmallRowRigidity.large_prime_cofactors' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,4 @@
+'JointSwitchFixture.joint_incompatible' depends on axioms: [propext, Classical.choice, Quot.sound]
+'JointSwitchFixture.unary_survival' depends on axioms: [propext, Classical.choice, Quot.sound]
+'JointSwitchFixture.branch_excluded' depends on axioms: [propext, Classical.choice, Quot.sound]
+'JointSwitchFixture.gap_valid' depends on axioms: [propext, Classical.choice]
