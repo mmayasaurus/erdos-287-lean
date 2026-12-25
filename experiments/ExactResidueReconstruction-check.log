@@ -1,0 +1,4 @@
+'ExactResidueReconstruction.exact_collision_crt' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExactResidueReconstruction.mod_eq_product' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExactResidueReconstruction.exact_of_mod_bounded' depends on axioms: [propext]
+'ExactResidueReconstruction.div_of_mod_eq_pair' depends on axioms: [propext, Classical.choice, Quot.sound]

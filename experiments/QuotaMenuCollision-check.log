@@ -1,0 +1,2 @@
+'QuotaMenuCollision.joint_rows_quota_image' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuotaMenuCollision.exact_collision_of_menu_capacity' depends on axioms: [propext, Classical.choice, Quot.sound]

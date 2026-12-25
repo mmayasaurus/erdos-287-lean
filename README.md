@@ -4,13 +4,15 @@ Lean-checked partial results for Erdős Problem #287. The full conjecture remain
 
 ## Latest Lean-checked finite bound
 
-**Window 536 (December 25, 2026): approximately 2.90229278228413146 × 10^3347.** The exact cutoff is `w536U = 13590 * ((2 * 1347527^546 - 1) / 5000)` with natural-number division. The theorem excludes every hypothetical counterexample whose largest denominator is at most this cutoff, without assuming an earlier range.
+**Window 544 (December 25, 2026): approximately 8.84014971508309172 × 10^3348.** The exact cutoff is `w544U = 13590 * ((2 * 45899767^437 - 1) / 5000)` with natural-number division. The theorem excludes every hypothetical counterexample whose largest denominator is at most this cutoff, without assuming an earlier range.
 
-- [Latest theorem](https://github.com/mmayasaurus/erdos-287-lean/blob/main/experiments/W536.lean) and [replay note](https://github.com/mmayasaurus/erdos-287-lean/blob/main/experiments/W536-replay.md).
+- [Latest theorem](https://github.com/mmayasaurus/erdos-287-lean/blob/main/experiments/W544.lean) and [replay note](https://github.com/mmayasaurus/erdos-287-lean/blob/main/experiments/W544-replay.md).
 - Lean 4.37.1 checks the joined theorem using only standard axioms; this is project verification backed by an existing checked dependency chain, not an independent replay or peer-review verdict.
 - Earlier computational certificate: [@sloan111 / Open Math Agents](https://github.com/lefttosolve2/open-math-agents/pull/333331). The project formalized and extended that certificate, then developed additional prime-power windows. The conjecture remains open; the cutoff is finite.
 
 The following sections preserve earlier milestones and structural experiments.
+
+[Exact adjacent-switch collision](experiments/SwitchCollisionBarrier.lean), [sparse CRT collision criterion](experiments/ExactSparseCollision.lean), and [piecewise periodic deletion theorem](experiments/PiecewiseTemplate.lean) establish limitations of generalizing the fixture-specific injection and additive finite constraints across bands. [Scope and unformalized asymptotic direction](experiments/ExactSparseCollision-REPLAY.md).
 
 [47-switch modular injection](experiments/CoreModularCode.lean) and [target dictionary](experiments/TargetDictionary.lean) establish a single finite residue code distinguishing every core assignment and an exact 432-list exclusion using eleven residual candidates. [Scope](experiments/CoreModularCode-REPLAY.md).
 

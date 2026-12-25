@@ -1,0 +1,3 @@
+'SwitchCollisionBarrier.distinct_equal_count_mass' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SwitchCollisionBarrier.both_gap_valid' depends on axioms: [propext]
+'SwitchCollisionBarrier.exact_local_collision' depends on axioms: [propext, Classical.choice, Quot.sound]

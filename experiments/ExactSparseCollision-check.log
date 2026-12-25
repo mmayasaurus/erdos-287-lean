@@ -1,0 +1,12 @@
+../../../../restore/sources/ExactSparseCollision.lean:28:4: warning: `Finset.prod_le_prod'` has been deprecated: Use `Finset.prod_le_prod` instead
+
+Hint: Replace the deprecated name:
+  Finset.prod_le_prod'̵
+../../../../restore/sources/ExactSparseCollision.lean:31:55: warning: This simp argument is unused:
+  Fintype.card_fun
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [S]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'ExactSparseCollision.sparse_exact_collision' depends on axioms: [propext, Classical.choice, Quot.sound]

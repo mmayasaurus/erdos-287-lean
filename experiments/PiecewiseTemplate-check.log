@@ -1,0 +1,2 @@
+'Erdos287.sum_band_deletions' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.piecewise_periodic_deletions' depends on axioms: [propext, Classical.choice, Quot.sound]

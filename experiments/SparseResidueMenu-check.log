@@ -1,0 +1,2 @@
+'SparseResidueMenu.row_zero_filter' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SparseResidueMenu.row_menu_card' depends on axioms: [propext, Classical.choice, Quot.sound]
