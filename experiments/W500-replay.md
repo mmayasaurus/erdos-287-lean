@@ -1,0 +1,1 @@
+Lean 4.37.1, existing checked dependency chain. W500 uses the prime-power certificate in W500-hit.json, with exact overlap with preceding window; final theorem gap_at_least_three_w500. Standard axioms only.
