@@ -1,0 +1,1 @@
+Lean 4.37.1, existing checked dependency chain. W520 uses the prime-power certificate in W520-hit.json, with exact overlap with preceding window; final theorem gap_at_least_three_w520. Standard axioms only.
