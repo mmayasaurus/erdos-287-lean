@@ -1,0 +1,24 @@
+../../../../restore/sources/FlipMomentDigits.lean:102:20: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+../../../../restore/sources/FlipMomentDigits.lean:102:20: warning: Unused tactic linter: `<;>` can be replaced with `;`.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+../../../../restore/sources/FlipMomentDigits.lean:115:32: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+../../../../restore/sources/FlipMomentDigits.lean:115:32: warning: Unused tactic linter: `<;>` can be replaced with `;`.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+../../../../restore/sources/FlipMomentDigits.lean:151:21: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+../../../../restore/sources/FlipMomentDigits.lean:151:21: warning: Unused tactic linter: `<;>` can be replaced with `;`.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+'Erdos287.flip_actual_moment_rigid' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.flip_site_sum_expansion' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.flip_site_expansion' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.truncated_inverse_mod_cube' depends on axioms: [propext, Quot.sound]
+'Erdos287.three_moment_digits' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.flipExpansion_moment_rigid' depends on axioms: [propext, Classical.choice, Quot.sound]

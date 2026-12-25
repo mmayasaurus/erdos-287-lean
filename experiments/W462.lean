@@ -1,0 +1,52 @@
+module
+public import W461
+public import GeneralPowerWindow
+@[expose] public section
+namespace Erdos287
+set_option maxRecDepth 1000000
+set_option maxHeartbeats 0
+set_option exponentiation.threshold 20000
+
+def w462P : Nat := 24233536967
+def w462H : Nat := w462P^321
+def w462N : Nat := 6*w462H
+def w462Q : Nat := w462N+1
+def w462U : Nat := 13590*(w462N/5000)
+private theorem w462BasePrime2 : Nat.Prime 2 := by norm_num
+private theorem w462BasePrime19 : Nat.Prime 19 := by norm_num
+private theorem w462BasePrime23 : Nat.Prime 23 := by norm_num
+private theorem w462BasePrime97 : Nat.Prime 97 := by norm_num
+private theorem w462BasePrime197 : Nat.Prime 197 := by norm_num
+private theorem w462BasePrime1451 : Nat.Prime 1451 := by norm_num
+private theorem w462BasePrime24233536967 : Nat.Prime 24233536967 := by
+  apply Mathlib.Tactic.Primality.prime_of_lucasCheck (a:=5) (factorization:=[(2,1),(19,1),(23,1),(97,1),(197,1),(1451,1)])
+  · intro f hf
+    simp at hf
+    rcases hf with rfl|rfl|rfl|rfl|rfl|rfl <;> first | exact w462BasePrime2 | exact w462BasePrime19 | exact w462BasePrime23 | exact w462BasePrime97 | exact w462BasePrime197 | exact w462BasePrime1451
+  · decide +kernel
+theorem w462PrimeP : w462P.Prime := w462BasePrime24233536967
+theorem w462PrimeQ : w462Q.Prime :=
+  prime_power_pocklington_fast w462P 321 w462Q 2 w462PrimeP
+    (by decide) (by decide +kernel) (by decide +kernel) (by decide +kernel)
+    (by decide +kernel) (by decide +kernel)
+theorem w462Window : intervalExcluded (w462N+1) w462U :=
+  prime_power_adjacent_window w462P 320 w462Q w462N w462U 16 2
+    w462PrimeP w462PrimeQ (by decide +kernel) (by decide +kernel)
+    (by decide +kernel) (by decide +kernel) (by decide +kernel) (by decide +kernel)
+    (by decide +kernel) (by rfl)
+theorem w462Complete : intervalExcluded 2 w462U :=
+  intervalExcluded_join _ _ _ _ w461Complete w462Window (by decide +kernel)
+theorem gap_at_least_three_w462 (xs : List Nat) (M : Nat)
+    (hm : xs.max? = some M) (hhi : M ≤ w462U) (hlen : 2 ≤ xs.length)
+    (ho : xs.Pairwise (· < ·)) (hpos : ∀ d ∈ xs, 1 < d) (he : unitSum xs = 1) :
+    ∃ (pre post : List Nat) (a b : Nat), xs = pre ++ a :: b :: post ∧ a+3 ≤ b := by
+  apply adjacent_large_gap_of_not_small xs ho
+  intro hg
+  obtain ⟨hmem,hmax⟩ := List.max?_eq_some_iff.mp hm
+  exact w462Complete xs M
+    ⟨hlen,hpos,hg,(unitSum_one_iff _ (fun d hd => by have := hpos d hd; omega)).mp he⟩
+    hmem hmax (hpos M hmem) hhi
+#print axioms w462PrimeQ
+#print axioms w462Window
+#print axioms gap_at_least_three_w462
+end Erdos287

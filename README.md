@@ -4,13 +4,15 @@ Lean-checked partial results for Erdős Problem #287. The full conjecture remain
 
 ## Latest Lean-checked finite bound
 
-**Window 460 (December 25, 2026): approximately 2.38449956073231357 × 10^3334.** The exact cutoff is `w460U = 13590 * ((2 * 1702577^535) / 5000)` with natural-number division. The theorem excludes every hypothetical counterexample whose largest denominator is at most this cutoff, without assuming an earlier range.
+**Window 462 (December 25, 2026): approximately 4.07563491446241433 × 10^3334.** The exact cutoff is `w462U = 13590 * ((6 * 24233536967^321) / 5000)` with natural-number division. The theorem excludes every hypothetical counterexample whose largest denominator is at most this cutoff, without assuming an earlier range.
 
-- [Latest theorem](https://github.com/mmayasaurus/erdos-287-lean/blob/main/experiments/W460.lean) and [replay note](https://github.com/mmayasaurus/erdos-287-lean/blob/main/experiments/W460-replay.md).
+- [Latest theorem](https://github.com/mmayasaurus/erdos-287-lean/blob/main/experiments/W462.lean) and [replay note](https://github.com/mmayasaurus/erdos-287-lean/blob/main/experiments/W462-replay.md).
 - Lean 4.37.1 checks the joined theorem using only standard axioms; this is project verification backed by an existing checked dependency chain, not an independent replay or peer-review verdict.
 - Earlier computational certificate: [@sloan111 / Open Math Agents](https://github.com/lefttosolve2/open-math-agents/pull/333331). The project formalized and extended that certificate, then developed additional prime-power windows. The conjecture remains open; the cutoff is finite.
 
 The following sections preserve earlier milestones and structural experiments.
+
+[Second-order moment digit recovery](experiments/FlipMomentDigits.lean) proves that equal reciprocal flip residues modulo p³ force equal count and first two moments under bounded-difference and coprimality hypotheses. [Scope](experiments/FlipMomentDigits-REPLAY.md). [Prime-137 anchor exclusion](experiments/AnchorRow137.lean) verifies a complete interval exclusion from 94 to 685 via arithmetic-forced anchors, within existing coverage. [Scope](experiments/AnchorRow137-REPLAY.md).
 
 [Conditional switch interval intersection](experiments/ConditionalRunIntersection.lean) proves that fixed outside row residues with the height bound restrict switches to intervals and their endpoint intersection is exact. [Scope](experiments/ConditionalRunIntersection-REPLAY.md).
 

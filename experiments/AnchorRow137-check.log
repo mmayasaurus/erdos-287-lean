@@ -1,0 +1,8 @@
+../../../../restore/sources/AnchorRow137.lean:26:61: warning: Variable name `hH` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hH
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+'Erdos287.row137_forced_anchors' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.row137_interval_exclusion' depends on axioms: [propext, Classical.choice, Quot.sound]
