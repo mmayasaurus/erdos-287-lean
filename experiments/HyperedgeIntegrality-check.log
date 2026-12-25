@@ -1,0 +1,13 @@
+../../../../restore/sources/HyperedgeIntegrality.lean:72:22: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+../../../../restore/sources/HyperedgeIntegrality.lean:72:22: warning: Unused tactic linter: `<;>` can be replaced with `;`.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+'Erdos287.coprime_multiplier_integrality' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.triple_hyperedge_torsion' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.triple_hyperedge_mass_integral' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.triple_hyperedge_divisor_fixture' does not depend on any axioms
+'Erdos287.triple_hyperedge_mass_fixture' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.row_combination_integral' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.two_row_span_certificates' depends on axioms: [propext, Classical.choice, Quot.sound]
