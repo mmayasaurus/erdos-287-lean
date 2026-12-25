@@ -1,0 +1,9 @@
+../../../../restore/sources/FlipStripeRigidity.lean:80:30: warning: `Finset.nonempty_iff_ne_empty` has been deprecated: Use `Finset.ne_empty_iff_nonempty` instead
+
+Note: The updated constant has a different type:
+  ∀ {α : Type u_1} {s : Finset α}, s ≠ ∅ ↔ s.Nonempty
+instead of
+  ∀ {α : Type u_1} {s : Finset α}, s.Nonempty ↔ s ≠ ∅
+'Erdos287.stripeDiff_constant_sign' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.monotone_stripe_threshold' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.stripe_four_block_unique' depends on axioms: [propext, Classical.choice, Quot.sound]

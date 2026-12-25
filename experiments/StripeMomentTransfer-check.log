@@ -1,0 +1,9 @@
+../../../../restore/sources/StripeMomentTransfer.lean:35:14: warning: This simp argument is unused:
+  hab.trans_le hb
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [hab, hab.trans_le hb]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'Erdos287.stripe_moment_transfer' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.threshold_mass_strict' depends on axioms: [propext, Classical.choice, Quot.sound]

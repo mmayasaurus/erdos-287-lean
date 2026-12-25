@@ -4,13 +4,15 @@ Lean-checked partial results for Erdős Problem #287. The full conjecture remain
 
 ## Latest Lean-checked finite bound
 
-**Window 476 (December 25, 2026): approximately 1.67350614943655996 × 10^3337.** The exact cutoff is `w476U = 13590 * ((4 * 3378643^511) / 5000)` with natural-number division. The theorem excludes every hypothetical counterexample whose largest denominator is at most this cutoff, without assuming an earlier range.
+**Window 477 (December 25, 2026): approximately 4.13823673514492377 × 10^3337.** The exact cutoff is `w477U = 13590 * ((4 * 18588253^459) / 5000)` with natural-number division. The theorem excludes every hypothetical counterexample whose largest denominator is at most this cutoff, without assuming an earlier range.
 
-- [Latest theorem](https://github.com/mmayasaurus/erdos-287-lean/blob/main/experiments/W476.lean) and [replay note](https://github.com/mmayasaurus/erdos-287-lean/blob/main/experiments/W476-replay.md).
+- [Latest theorem](https://github.com/mmayasaurus/erdos-287-lean/blob/main/experiments/W477.lean) and [replay note](https://github.com/mmayasaurus/erdos-287-lean/blob/main/experiments/W477-replay.md).
 - Lean 4.37.1 checks the joined theorem using only standard axioms; this is project verification backed by an existing checked dependency chain, not an independent replay or peer-review verdict.
 - Earlier computational certificate: [@sloan111 / Open Math Agents](https://github.com/lefttosolve2/open-math-agents/pull/333331). The project formalized and extended that certificate, then developed additional prime-power windows. The conjecture remains open; the cutoff is finite.
 
 The following sections preserve earlier milestones and structural experiments.
+
+[Conditional stripe rigidity](experiments/FlipStripeRigidity.lean) establishes threshold structure, constant difference signs and four-block uniqueness under moment and mass equality. [Moment transfer and strict stripe mass](experiments/StripeMomentTransfer.lean). [Scope](experiments/FlipStripeRigidity-REPLAY.md).
 
 [Signed cubic interpolation](experiments/FlipSignVariation.lean) proves a geometric obstruction to exact-mass exchanges sharing first two moments when a signed cubic separates the exchange signs. [Scope](experiments/FlipSignVariation-REPLAY.md). [Explicit four-block certificate](experiments/FlipSignVariation-BLOCKS.md). [Double-pair transition budgets](experiments/PairRunBudget.lean) prove count saturation forces exactly-one stretches outside disjoint transition intervals. [Scope](experiments/PairRunBudget-REPLAY.md).
 
