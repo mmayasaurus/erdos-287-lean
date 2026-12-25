@@ -1,0 +1,1 @@
+'PrimitiveSix11Enumeration.no_bad_multiset' depends on axioms: [propext, Classical.choice]

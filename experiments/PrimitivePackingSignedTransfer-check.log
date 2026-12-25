@@ -1,0 +1,2 @@
+'six_site_compression_impossible' depends on axioms: [propext, Classical.choice, Quot.sound]
+'complementary_row_forbids_zero_block' depends on axioms: [propext, Classical.choice, Quot.sound]
