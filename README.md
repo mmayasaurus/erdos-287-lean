@@ -4,13 +4,15 @@ Lean-checked partial results for Erdős Problem #287. The full conjecture remain
 
 ## Latest Lean-checked finite bound
 
-**Window 466 (December 25, 2026): approximately 1.95649089367258477 × 10^3335.** The exact cutoff is `w466U = 13590 * ((4 * 10298602207^333) / 5000)` with natural-number division. The theorem excludes every hypothetical counterexample whose largest denominator is at most this cutoff, without assuming an earlier range.
+**Window 470 (December 25, 2026): approximately 3.99200291293745740 × 10^3335.** The exact cutoff is `w470U = 13590 * ((4 * 24437264531^321 - 1) / 5000)` with natural-number division. The theorem excludes every hypothetical counterexample whose largest denominator is at most this cutoff, without assuming an earlier range.
 
-- [Latest theorem](https://github.com/mmayasaurus/erdos-287-lean/blob/main/experiments/W466.lean) and [replay note](https://github.com/mmayasaurus/erdos-287-lean/blob/main/experiments/W466-replay.md).
+- [Latest theorem](https://github.com/mmayasaurus/erdos-287-lean/blob/main/experiments/W470.lean) and [replay note](https://github.com/mmayasaurus/erdos-287-lean/blob/main/experiments/W470-replay.md).
 - Lean 4.37.1 checks the joined theorem using only standard axioms; this is project verification backed by an existing checked dependency chain, not an independent replay or peer-review verdict.
 - Earlier computational certificate: [@sloan111 / Open Math Agents](https://github.com/lefttosolve2/open-math-agents/pull/333331). The project formalized and extended that certificate, then developed additional prime-power windows. The conjecture remains open; the cutoff is finite.
 
 The following sections preserve earlier milestones and structural experiments.
+
+[Three-flip moment rigidity](experiments/FlipMomentTriple.lean) proves root-set uniqueness for positive triples with fixed first two moments and exact flip mass, derives an integer square-discriminant necessity, and verifies a forbidden target. [Scope](experiments/FlipMomentTriple-REPLAY.md).
 
 [Second-order moment digit recovery](experiments/FlipMomentDigits.lean) proves that equal reciprocal flip residues modulo p³ force equal count and first two moments under bounded-difference and coprimality hypotheses. [Scope](experiments/FlipMomentDigits-REPLAY.md). [Prime-137 anchor exclusion](experiments/AnchorRow137.lean) verifies a complete interval exclusion from 94 to 685 via arithmetic-forced anchors, within existing coverage. [Scope](experiments/AnchorRow137-REPLAY.md).
 
