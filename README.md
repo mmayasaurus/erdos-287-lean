@@ -4,13 +4,15 @@ Lean-checked partial results for Erdős Problem #287. The full conjecture remain
 
 ## Latest Lean-checked finite bound
 
-**Window 431 (December 25, 2026): approximately 7.17358603353123817 × 10^3329.** The exact cutoff is `w431U = 13590 * ((2 * 1876359437^359) / 5000)` with natural-number division. The theorem excludes every hypothetical counterexample whose largest denominator is at most this cutoff, without assuming an earlier range.
+**Window 436 (December 25, 2026): approximately 6.78282129395091719 × 10^3330.** The exact cutoff is `w436U = 13590 * ((4 * 8944489^479) / 5000)` with natural-number division. The theorem excludes every hypothetical counterexample whose largest denominator is at most this cutoff, without assuming an earlier range.
 
-- [Latest theorem](https://github.com/mmayasaurus/erdos-287-lean/blob/main/experiments/W431.lean) and [replay note](https://github.com/mmayasaurus/erdos-287-lean/blob/main/experiments/W431-replay.md).
+- [Latest theorem](https://github.com/mmayasaurus/erdos-287-lean/blob/main/experiments/W436.lean) and [replay note](https://github.com/mmayasaurus/erdos-287-lean/blob/main/experiments/W436-replay.md).
 - Lean 4.37.1 checks the joined theorem using only standard axioms; this is project verification backed by an existing checked dependency chain, not an independent replay or peer-review verdict.
 - Earlier computational certificate: [@sloan111 / Open Math Agents](https://github.com/lefttosolve2/open-math-agents/pull/333331). The project formalized and extended that certificate, then developed additional prime-power windows. The conjecture remains open; the cutoff is finite.
 
 The following sections preserve earlier milestones and structural experiments.
+
+[Prime-row implications](experiments/PrimeRowImplication.lean) verify exact local pair clauses and logical path forcing. [Saturation barrier](experiments/RowSaturationBarrier.lean) proves that local residue saturation allows any fixed pattern, with the restricted-sumset application conditional. [Scope](experiments/RowSaturationBarrier-REPLAY.md).
 
 [Exact pruning equivalence](experiments/SeparatorAntichain.lean) and [antichain invariant](experiments/SeparatorMaskAntichain.lean) verify both acceptance directions and the absence of comparable retained masks. [Replay](experiments/SeparatorMaskAntichain-REPLAY.md).
 
