@@ -1,0 +1,1 @@
+Lean 4.37.1, existing checked dependency chain. W449 uses reverse prime-power certificate p=10393945825271,e=256,c=2 and exact overlap with W448; run lake env lean W449.lean with project modules available. Final theorem gap_at_least_three_w449.
