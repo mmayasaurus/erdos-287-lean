@@ -4,13 +4,15 @@ Lean-checked partial results for Erdős Problem #287. The full conjecture remain
 
 ## Latest Lean-checked finite bound
 
-**Window 449 (December 25, 2026): approximately 1.07417332512689030 × 10^3333.** The exact cutoff is `w449U = 13590 * ((2 * 10393945825271^256 - 1) / 5000)` with natural-number division. The theorem excludes every hypothetical counterexample whose largest denominator is at most this cutoff, without assuming an earlier range.
+**Window 452 (December 25, 2026): approximately 1.90920523395682831 × 10^3333.** The exact cutoff is `w452U = 13590 * ((6 * 5560039^494) / 5000)` with natural-number division. The theorem excludes every hypothetical counterexample whose largest denominator is at most this cutoff, without assuming an earlier range.
 
-- [Latest theorem](https://github.com/mmayasaurus/erdos-287-lean/blob/main/experiments/W449.lean) and [replay note](https://github.com/mmayasaurus/erdos-287-lean/blob/main/experiments/W449-replay.md).
+- [Latest theorem](https://github.com/mmayasaurus/erdos-287-lean/blob/main/experiments/W452.lean) and [replay note](https://github.com/mmayasaurus/erdos-287-lean/blob/main/experiments/W452-replay.md).
 - Lean 4.37.1 checks the joined theorem using only standard axioms; this is project verification backed by an existing checked dependency chain, not an independent replay or peer-review verdict.
 - Earlier computational certificate: [@sloan111 / Open Math Agents](https://github.com/lefttosolve2/open-math-agents/pull/333331). The project formalized and extended that certificate, then developed additional prime-power windows. The conjecture remains open; the cutoff is finite.
 
 The following sections preserve earlier milestones and structural experiments.
+
+[Flip-residue antichains](experiments/FlipResidueAntichain.lean) use Sperner's theorem to bound equal-mass and modular fibers of positive adjacent-switch weights. [Scope](experiments/FlipResidueAntichain-REPLAY.md). [Disjoint row quotas](experiments/QuotaPairMass.lean) give certified aggregate lower bounds on adjacent-pair increment costs. [Scope](experiments/QuotaPairMass-REPLAY.md).
 
 [Prime-row support height](experiments/RowSupportHeight.lean) proves an exact numerator bound for the number of selected cofactors in every nonempty top prime-power layer, including a sharper bound for distinct ordered cofactors. [Replay and scope](experiments/RowSupportHeight-REPLAY.md).
 
