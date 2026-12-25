@@ -1,0 +1,1 @@
+'Erdos287.rational_exclusion100_280' depends on axioms: [propext, Classical.choice, Quot.sound]

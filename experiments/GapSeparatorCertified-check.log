@@ -1,0 +1,5 @@
+'Erdos287.full10_27' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.full24_65' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.full30_84' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.full100_280' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.full2_6' depends on axioms: [propext, Classical.choice, Quot.sound]
