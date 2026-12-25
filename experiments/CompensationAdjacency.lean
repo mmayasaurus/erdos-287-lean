@@ -42,3 +42,14 @@ theorem odd_span_requires_unit_gap (L : List ℕ)
   omega
 #print axioms adjacent_occupancy
 #print axioms odd_span_requires_unit_gap
+theorem weighted_edge_occupancy {ι : Type*} [DecidableEq ι]
+    (S : Finset ι) (x y : ι→Bool) (w : ι→ℚ)
+    (hw : ∀ i∈S,0≤w i) (hg : ∀ i∈S,x i=true ∨ y i=true) :
+    (∑ i∈S,w i)+(∑ i∈S,if x i && y i then w i else 0)=
+      ∑ i∈S,((if x i then w i else 0)+(if y i then w i else 0)) := by
+  rw [←Finset.sum_add_distrib]
+  apply Finset.sum_congr rfl
+  intro i hi
+  have h := hg i hi
+  cases hx : x i <;> cases hy : y i <;> simp_all
+#print axioms weighted_edge_occupancy

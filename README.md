@@ -4,15 +4,15 @@ Lean-checked partial results for Erdős Problem #287. The full conjecture remain
 
 ## Latest Lean-checked finite bound
 
-**Window 611 (December 25, 2026): approximately 1.05065033872706212 × 10^3361.** The exact cutoff is `w611U = 13590 * ((4 * 1139104961^371 - 1) / 5000)` with natural-number division. The theorem excludes every hypothetical counterexample whose largest denominator is at most this cutoff, without assuming an earlier range.
+**Window 612 (December 25, 2026): approximately 2.80559031521629947 × 10^3361.** The exact cutoff is `w612U = 13590 * ((2 * 1322869^549 - 1) / 5000)` with natural-number division. The theorem excludes every hypothetical counterexample whose largest denominator is at most this cutoff, without assuming an earlier range.
 
-- [Latest theorem](https://github.com/mmayasaurus/erdos-287-lean/blob/main/experiments/W611.lean) and [replay note](https://github.com/mmayasaurus/erdos-287-lean/blob/main/experiments/W611-replay.md).
+- [Latest theorem](https://github.com/mmayasaurus/erdos-287-lean/blob/main/experiments/W612.lean) and [replay note](https://github.com/mmayasaurus/erdos-287-lean/blob/main/experiments/W611-replay.md).
 - Lean 4.37.1 checks the joined theorem using only standard axioms; this is project verification backed by an existing checked dependency chain, not an independent replay or peer-review verdict.
 - Earlier computational certificate: [@sloan111 / Open Math Agents](https://github.com/lefttosolve2/open-math-agents/pull/333331). The project formalized and extended that certificate, then developed additional prime-power windows. The conjecture remains open; the cutoff is finite.
 
 The following sections preserve earlier milestones and structural experiments.
 
-[114-switch cascade](experiments/BlockCascade114List.lean), [pairwise witnesses](experiments/Cascade114Pairs.lean), [generic reciprocal transfer](experiments/GenericSwitchMass.lean), [rounded deficit count](experiments/RoundedCompensation.lean), [conditional strict rounding triangle](experiments/RoundedTriangle.lean), and [occupancy-to-adjacency constraints](experiments/CompensationAdjacency.lean). [Scope](experiments/BlockCascade114-REPLAY.md).
+[114-switch cascade](experiments/BlockCascade114List.lean), [pairwise witnesses](experiments/Cascade114Pairs.lean), [generic reciprocal transfer](experiments/GenericSwitchMass.lean), [rounded deficit count](experiments/RoundedCompensation.lean), [conditional strict rounding triangle](experiments/RoundedTriangle.lean), and [occupancy-to-adjacency constraints](experiments/CompensationAdjacency.lean). [Scope](experiments/BlockCascade114-REPLAY.md). [Odd-cycle rounded count](experiments/OddCycleCount.lean) and weighted edge occupancy strengthen conditional mass constraints.
 
 [Exact block target recovery](experiments/BlockTargetRecovery.lean), [28-switch target rejection](experiments/BlockTarget28.lean), [compensation deficit bound](experiments/CompensationDeficit.lean), [adjacent pair incremental costs](experiments/CompensationPairCost.lean), and [complete small subset menus](experiments/SmallSubsetMenu.lean). [Scope](experiments/BlockTargetRecovery-REPLAY.md).
 
