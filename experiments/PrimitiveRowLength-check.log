@@ -1,0 +1,8 @@
+../../../../restore/sources/PrimitiveRowLength.lean:19:12: warning: This simp argument is unused:
+  Nat.min_eq_right (Nat.le_of_lt hij)
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [List.length_take, Nat.min_eq_left (by omega : i ≤ L.length), Nat.le_of_lt hij]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'primitive_length_le_card' depends on axioms: [propext, Classical.choice, Quot.sound]

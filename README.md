@@ -12,6 +12,8 @@ Lean-checked partial results for Erdős Problem #287. The full conjecture remain
 
 The following sections preserve earlier milestones and structural experiments.
 
+[Independent component signed-sum decoder](experiments/ComponentImbalanceSum.lean) and [primitive row length bound via proper prefix sums](experiments/PrimitiveRowLength.lean). A zero imbalance can be discarded from the mass equation, subject to the other constraints.
+
 [Exact signed component](experiments/SignedComponent100List.lean), [squared imbalance decoder](experiments/SignedImbalanceDecoder.lean), [primitive signed zero-sum](experiments/PrimitiveSignedRow.lean), and [disjoint component mass neutrality](experiments/SignedComponentNeutral.lean). [Scope](experiments/SignedComponent100-REPLAY.md).
 
 [Two exact mass choices in a signed component](experiments/SignedMaskMass.lean), [three- and four-cofactor ratio restrictions](experiments/SignedThreeCofactorRatio.lean), and [bounded-height three-row obstruction](experiments/ComplementaryRowObstruction.lean). The last result is conditional on the stated integer-height and interval-ratio hypotheses.
