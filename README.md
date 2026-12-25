@@ -4,13 +4,15 @@ Lean-checked partial results for Erdős Problem #287. The full conjecture remain
 
 ## Latest Lean-checked finite bound
 
-**Window 369 (December 24, 2026): approximately 1.581110154581883276 × 10^3319.** The exact cutoff is `w369U = 13590 * ((2 * 135984503^408 - 1) / 5000)` with natural-number division. The theorem excludes every hypothetical counterexample whose largest denominator is at most this cutoff, without assuming an earlier range.
+**Window 373 (December 24, 2026): approximately 6.891602147752727866 × 10^3319.** The exact cutoff is `w373U = 13590 * ((10 * 11603338332889^254) / 5000)` with natural-number division. The theorem excludes every hypothetical counterexample whose largest denominator is at most this cutoff, without assuming an earlier range.
 
-- [Latest theorem](https://github.com/mmayasaurus/erdos-287-lean/blob/main/experiments/W369.lean) and [replay note](https://github.com/mmayasaurus/erdos-287-lean/blob/main/experiments/W369-replay.md).
+- [Latest theorem](https://github.com/mmayasaurus/erdos-287-lean/blob/main/experiments/W373.lean) and [replay note](https://github.com/mmayasaurus/erdos-287-lean/blob/main/experiments/W373-replay.md).
 - Lean 4.37.1 checks the joined theorem using only standard axioms; this is project verification backed by an existing checked dependency chain, not an independent replay or peer-review verdict.
 - Earlier computational certificate: [@sloan111 / Open Math Agents](https://github.com/lefttosolve2/open-math-agents/pull/333331). The project formalized and extended that certificate, then developed additional prime-power windows. The conjecture remains open; the cutoff is finite.
 
 The following sections preserve earlier milestones and structural experiments.
+
+[Divisor staircase](experiments/DivisorStaircase.lean) relates normalized carry rows to short-window divisor counts and exact integer deficit transport. [Reflection lift](experiments/ReflectionLift.lean) verifies a two-unmatched inverse relation and a second-valuation-layer quadratic obstruction for two reflected pairs. [Replay and limitations](experiments/DivisorStaircase-REPLAY.md).
 
 [Adaptive carry exactness](experiments/AdaptiveCarry.lean) proves that carefully chosen threshold moduli force binary indicators in an exact-mass fractional relaxation. [Reflection obstruction](experiments/ReflectionObstruction.lean) excludes fully paired and one-unmatched lists at a prime reflection center. [Replay and limitations](experiments/AdaptiveCarry-REPLAY.md).
 

@@ -1,0 +1,1 @@
+Lean 4.37.1; W370 joins W369 to a forward prime-power window from seed 28737001. Exact cutoff 13590*((6*97182550559^302)/5000), approximately 2.911153953079289792E+3319. Standard axioms only; checked against restored dependencies. Full conjecture remains open.
