@@ -4,13 +4,15 @@ Lean-checked partial results for Erdős Problem #287. The full conjecture remain
 
 ## Latest Lean-checked finite bound
 
-**Window 482 (December 25, 2026): approximately 1.58138120101456778 × 10^3338.** The exact cutoff is `w482U = 13590 * ((2 * 15043241^465) / 5000)` with natural-number division. The theorem excludes every hypothetical counterexample whose largest denominator is at most this cutoff, without assuming an earlier range.
+**Window 485 (December 25, 2026): approximately 9.63175580221081025 × 10^3338.** The exact cutoff is `w485U = 13590 * ((2 * 8615156531^336 - 1) / 5000)` with natural-number division. The theorem excludes every hypothetical counterexample whose largest denominator is at most this cutoff, without assuming an earlier range.
 
-- [Latest theorem](https://github.com/mmayasaurus/erdos-287-lean/blob/main/experiments/W482.lean) and [replay note](https://github.com/mmayasaurus/erdos-287-lean/blob/main/experiments/W482-replay.md).
+- [Latest theorem](https://github.com/mmayasaurus/erdos-287-lean/blob/main/experiments/W485.lean) and [replay note](https://github.com/mmayasaurus/erdos-287-lean/blob/main/experiments/W482-replay.md).
 - Lean 4.37.1 checks the joined theorem using only standard axioms; this is project verification backed by an existing checked dependency chain, not an independent replay or peer-review verdict.
 - Earlier computational certificate: [@sloan111 / Open Math Agents](https://github.com/lefttosolve2/open-math-agents/pull/333331). The project formalized and extended that certificate, then developed additional prime-power windows. The conjecture remains open; the cutoff is finite.
 
 The following sections preserve earlier milestones and structural experiments.
+
+[Arbitrary degree sign separation](experiments/GeneralFlipVariation.lean) extends the fixed cubic obstruction to any number of positive separating roots, under corresponding vanishing moments and exact reciprocal mass. [Scope](experiments/GeneralFlipVariation-REPLAY.md).
 
 [Conditional stripe rigidity](experiments/FlipStripeRigidity.lean) establishes threshold structure, constant difference signs and four-block uniqueness under moment and mass equality. [Moment transfer and strict stripe mass](experiments/StripeMomentTransfer.lean). [Scope](experiments/FlipStripeRigidity-REPLAY.md).
 
