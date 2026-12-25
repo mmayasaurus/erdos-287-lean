@@ -1,0 +1,11 @@
+../../../../restore/sources/CoreActualResidue.lean:23:5: warning: Variable name `hdi` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hdi
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+'CoreActualResidue.zero_positions_removed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CoreActualResidue.residual_weight_match' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CoreActualResidue.actual_row_sums' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CoreActualResidue.actual_weights_match' depends on axioms: [propext, Classical.choice]
+'CoreActualResidue.residual_pair_injective' depends on axioms: [propext, Classical.choice, Quot.sound]

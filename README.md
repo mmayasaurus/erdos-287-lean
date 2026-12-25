@@ -4,13 +4,15 @@ Lean-checked partial results for Erdős Problem #287. The full conjecture remain
 
 ## Latest Lean-checked finite bound
 
-**Window 520 (December 25, 2026): approximately 1.89213958493916170 × 10^3344.** The exact cutoff is `w520U = 13590 * ((6 * 564258209^382) / 5000)` with natural-number division. The theorem excludes every hypothetical counterexample whose largest denominator is at most this cutoff, without assuming an earlier range.
+**Window 524 (December 25, 2026): approximately 8.87690247581803562 × 10^3344.** The exact cutoff is `w524U = 13590 * ((6 * 12566863^471 - 1) / 5000)` with natural-number division. The theorem excludes every hypothetical counterexample whose largest denominator is at most this cutoff, without assuming an earlier range.
 
-- [Latest theorem](https://github.com/mmayasaurus/erdos-287-lean/blob/main/experiments/W520.lean) and [replay note](https://github.com/mmayasaurus/erdos-287-lean/blob/main/experiments/W520-replay.md).
+- [Latest theorem](https://github.com/mmayasaurus/erdos-287-lean/blob/main/experiments/W524.lean) and [replay note](https://github.com/mmayasaurus/erdos-287-lean/blob/main/experiments/W524-replay.md).
 - Lean 4.37.1 checks the joined theorem using only standard axioms; this is project verification backed by an existing checked dependency chain, not an independent replay or peer-review verdict.
 - Earlier computational certificate: [@sloan111 / Open Math Agents](https://github.com/lefttosolve2/open-math-agents/pull/333331). The project formalized and extended that certificate, then developed additional prime-power windows. The conjecture remains open; the cutoff is finite.
 
 The following sections preserve earlier milestones and structural experiments.
+
+[Actual switch residue transfer](experiments/CoreActualResidue.lean), [multi-background joint decoder](experiments/MultiBackgroundDecoder.lean), and [joint residue entropy bound](experiments/JointResidueEntropy.lean) connect exact reciprocal mass to the prior menus, exclude a 192-list family, and prove a finite collision bound. [Scope](experiments/CoreActualResidue-REPLAY.md).
 
 [Reciprocal moment reconstruction](experiments/ReciprocalMomentReconstruction.lean) replaces the highest ordinary moment with reciprocal mass. [Arithmetic core peeling](experiments/ArithmeticCorePeel.lean) and [mask transfer](experiments/ArithmeticCoreTransfer.lean) verify injective menus covering 41 of the 47 core sites. [Scope](experiments/ReciprocalMomentReconstruction-REPLAY.md).
 
