@@ -4,13 +4,15 @@ Lean-checked partial results for Erdős Problem #287. The full conjecture remain
 
 ## Latest Lean-checked finite bound
 
-**Window 473 (December 25, 2026): approximately 1.63083807598479970 × 10^3336.** The exact cutoff is `w473U = 13590 * ((4 * 6033580027^341) / 5000)` with natural-number division. The theorem excludes every hypothetical counterexample whose largest denominator is at most this cutoff, without assuming an earlier range.
+**Window 476 (December 25, 2026): approximately 1.67350614943655996 × 10^3337.** The exact cutoff is `w476U = 13590 * ((4 * 3378643^511) / 5000)` with natural-number division. The theorem excludes every hypothetical counterexample whose largest denominator is at most this cutoff, without assuming an earlier range.
 
-- [Latest theorem](https://github.com/mmayasaurus/erdos-287-lean/blob/main/experiments/W473.lean) and [replay note](https://github.com/mmayasaurus/erdos-287-lean/blob/main/experiments/W473-replay.md).
+- [Latest theorem](https://github.com/mmayasaurus/erdos-287-lean/blob/main/experiments/W476.lean) and [replay note](https://github.com/mmayasaurus/erdos-287-lean/blob/main/experiments/W476-replay.md).
 - Lean 4.37.1 checks the joined theorem using only standard axioms; this is project verification backed by an existing checked dependency chain, not an independent replay or peer-review verdict.
 - Earlier computational certificate: [@sloan111 / Open Math Agents](https://github.com/lefttosolve2/open-math-agents/pull/333331). The project formalized and extended that certificate, then developed additional prime-power windows. The conjecture remains open; the cutoff is finite.
 
 The following sections preserve earlier milestones and structural experiments.
+
+[Signed cubic interpolation](experiments/FlipSignVariation.lean) proves a geometric obstruction to exact-mass exchanges sharing first two moments when a signed cubic separates the exchange signs. [Scope](experiments/FlipSignVariation-REPLAY.md). [Double-pair transition budgets](experiments/PairRunBudget.lean) prove count saturation forces exactly-one stretches outside disjoint transition intervals. [Scope](experiments/PairRunBudget-REPLAY.md).
 
 [Three-flip moment rigidity](experiments/FlipMomentTriple.lean) proves root-set uniqueness for positive triples with fixed first two moments and exact flip mass, derives an integer square-discriminant necessity, and verifies a forbidden target. [Scope](experiments/FlipMomentTriple-REPLAY.md).
 
