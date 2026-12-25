@@ -4,15 +4,15 @@ Lean-checked partial results for Erdős Problem #287. The full conjecture remain
 
 ## Latest Lean-checked finite bound
 
-**Window 574 (December 25, 2026): approximately 1.35472119824262651 × 10^3355.** The exact cutoff is `w574U = 13590 * ((4 * 2740333^521) / 5000)` with natural-number division. The theorem excludes every hypothetical counterexample whose largest denominator is at most this cutoff, without assuming an earlier range.
+**Window 576 (December 25, 2026): approximately 3.17736372596700694 × 10^3355.** The exact cutoff is `w576U = 13590 * ((4 * 256890163087^294) / 5000)` with natural-number division. The theorem excludes every hypothetical counterexample whose largest denominator is at most this cutoff, without assuming an earlier range.
 
-- [Latest theorem](https://github.com/mmayasaurus/erdos-287-lean/blob/main/experiments/W574.lean) and [replay note](https://github.com/mmayasaurus/erdos-287-lean/blob/main/experiments/W574-replay.md).
+- [Latest theorem](https://github.com/mmayasaurus/erdos-287-lean/blob/main/experiments/W576.lean) and [replay note](https://github.com/mmayasaurus/erdos-287-lean/blob/main/experiments/W576-replay.md).
 - Lean 4.37.1 checks the joined theorem using only standard axioms; this is project verification backed by an existing checked dependency chain, not an independent replay or peer-review verdict.
 - Earlier computational certificate: [@sloan111 / Open Math Agents](https://github.com/lefttosolve2/open-math-agents/pull/333331). The project formalized and extended that certificate, then developed additional prime-power windows. The conjecture remains open; the cutoff is finite.
 
 The following sections preserve earlier milestones and structural experiments.
 
-[Effective prime-power switch contacts](experiments/SwitchEffectivePower.lean), [sparse contact geometry](experiments/HighRowContact.lean), and [transformed switch-pair discriminant](experiments/SwitchProductDiscriminant.lean) give exact structural limits and a new target rejection. [Scope](experiments/HighRowContact-REPLAY.md).
+[Effective prime-power switch contacts](experiments/SwitchEffectivePower.lean), [sparse contact geometry](experiments/HighRowContact.lean), and [transformed switch-pair discriminant](experiments/SwitchProductDiscriminant.lean) give exact structural limits and a new target rejection. [Scope](experiments/HighRowContact-REPLAY.md). [Single-interface gluing](experiments/SingleInterfaceGluing.lean) proves exact pruning of a leaf row when both shared bit values are extendable.
 
 [59-switch three-row nonlinear certificate](experiments/NonlinearTripleCertificate.lean), [affine consistency](experiments/TripleAffineGlue.lean), [fractional exact-mass witness](experiments/ConvexMassBarrier42.lean), and [second-moment contradiction](experiments/ConvexMoment42.lean) demonstrate strict limitations of pairwise and first-moment methods. [Scope](experiments/NonlinearTriple59-REPLAY.md).
 
