@@ -1,0 +1,43 @@
+'peel_single_coefficient' depends on axioms: [propext, Classical.choice, Quot.sound]
+'one_scaled_peel' depends on axioms: [propext, Classical.choice, Quot.sound]
+'peeling_rigid' depends on axioms: [propext, Classical.choice, Quot.sound]
+../../../../restore/sources/ValuationPeeling.lean:93:51: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+../../../../restore/sources/ValuationPeeling.lean:94:33: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+../../../../restore/sources/ValuationPeeling.lean:96:51: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+../../../../restore/sources/ValuationPeeling.lean:97:33: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+../../../../restore/sources/ValuationPeeling.lean:99:51: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+../../../../restore/sources/ValuationPeeling.lean:100:33: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+../../../../restore/sources/ValuationPeeling.lean:93:51: warning: Unused tactic linter: `decide +kernel` is never executed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+../../../../restore/sources/ValuationPeeling.lean:94:12: warning: Unused tactic linter: `(unfold PeelingRule; decide +kernel)` does not change the goal.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+../../../../restore/sources/ValuationPeeling.lean:96:51: warning: Unused tactic linter: `decide +kernel` is never executed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+../../../../restore/sources/ValuationPeeling.lean:97:12: warning: Unused tactic linter: `(unfold PeelingRule; decide +kernel)` does not change the goal.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+../../../../restore/sources/ValuationPeeling.lean:99:51: warning: Unused tactic linter: `decide +kernel` is never executed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+../../../../restore/sources/ValuationPeeling.lean:100:12: warning: Unused tactic linter: `(unfold PeelingRule; decide +kernel)` does not change the goal.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+'staged_peeling_fixture' depends on axioms: [propext, Classical.choice, Quot.sound]
+'peeling_subset_injective' depends on axioms: [propext, Classical.choice, Quot.sound]
+'bounded_cleared_relation_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'modular_peeling_rigid' depends on axioms: [propext, Classical.choice, Quot.sound]
