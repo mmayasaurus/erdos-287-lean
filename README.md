@@ -4,13 +4,15 @@ Lean-checked partial results for Erdős Problem #287. The full conjecture remain
 
 ## Latest Lean-checked finite bound
 
-**Window 343 (December 24, 2026): approximately 7.040285822746226153 × 10^3313.** The exact cutoff is `w343U = 13590 * ((4 * 19419309857^322) / 5000)` with natural-number division. The theorem excludes every hypothetical counterexample whose largest denominator is at most this cutoff, without assuming an earlier range.
+**Window 346 (December 24, 2026): approximately 4.614418975398424610 × 10^3314.** The exact cutoff is `w346U = 13590 * ((2 * 5440361^492 - 1) / 5000)` with natural-number division. The theorem excludes every hypothetical counterexample whose largest denominator is at most this cutoff, without assuming an earlier range.
 
-- [Latest theorem](https://github.com/mmayasaurus/erdos-287-lean/blob/main/experiments/W343.lean) and [replay note](https://github.com/mmayasaurus/erdos-287-lean/blob/main/experiments/W343-replay.md).
+- [Latest theorem](https://github.com/mmayasaurus/erdos-287-lean/blob/main/experiments/W346.lean) and [replay note](https://github.com/mmayasaurus/erdos-287-lean/blob/main/experiments/W346-replay.md).
 - Lean 4.37.1 checks the joined theorem using only standard axioms; this is project verification backed by an existing checked dependency chain, not an independent replay or peer-review verdict.
 - Earlier computational certificate: [@sloan111 / Open Math Agents](https://github.com/lefttosolve2/open-math-agents/pull/333331). The project formalized and extended that certificate, then developed additional prime-power windows. The conjecture remains open; the cutoff is finite.
 
 The following sections preserve earlier milestones and structural experiments.
+
+[Weighted contact capacities](experiments/ContactCapacity.lean) verify a reusable exact inequality for overlapping or site-disjoint contacts and row capacity bounds. A strict capacity deficit excludes the proposed configuration; unweighted counts cannot be deficient when contact edges number at most the live rows and each capacity is at least one. [Details and limitations](experiments/ContactCapacity-REPLAY.md).
 
 [Local valuation carries](experiments/LocalValuationCarry.lean) preserve exact constraints after coprime changes to the common denominator. [Odd contact cycles](experiments/ContactOddCycle.lean) rule out bounded odd walks with exactly one even coefficient of valuation one per contact. [Two-site rows](experiments/TwoSiteRow.lean) require p²≤2M, and a [joint prime-power fixture](experiments/PrimePowerJointFixture.lean) illustrates the extra strength of full prime-power precision. [Details](experiments/LocalValuationCarry-REPLAY.md).
 

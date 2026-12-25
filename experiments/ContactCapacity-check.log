@@ -1,0 +1,7 @@
+'Erdos287.disjoint_contact_row_deficit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.weighted_capacity_excludes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.synthetic_bicyclic_capacity_excluded' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.disjoint_contact_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.capacity_no_deficit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.weighted_contact_capacity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.contact_capacity_rows' depends on axioms: [propext, Classical.choice, Quot.sound]
