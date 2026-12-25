@@ -1,0 +1,3 @@
+'ProjectedSwitch13.projected_switch' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ProjectedSwitch13.exact_menu' does not depend on any axioms
+'ProjectedSwitch13.envelope' depends on axioms: [propext, Classical.choice, Quot.sound]

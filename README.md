@@ -4,13 +4,15 @@ Lean-checked partial results for Erdős Problem #287. The full conjecture remain
 
 ## Latest Lean-checked finite bound
 
-**Window 631 (December 25, 2026): approximately 6.6921400808365077 × 10^3364.** The exact cutoff is `w631U = 13590 * ((6 * 10885481^478) / 5000)` with natural-number division. The theorem excludes every hypothetical counterexample whose largest denominator is at most this cutoff, without assuming an earlier range.
+**Window 633 (December 25, 2026): approximately 3.5895759557213164 × 10^3365.** The exact cutoff is `w633U = 13590 * ((4 * 31142983^449) / 5000)` with natural-number division. The theorem excludes every hypothetical counterexample whose largest denominator is at most this cutoff, without assuming an earlier range.
 
-- [Latest theorem](https://github.com/mmayasaurus/erdos-287-lean/blob/main/experiments/W631.lean) and [replay note](https://github.com/mmayasaurus/erdos-287-lean/blob/main/experiments/W631-replay.md).
+- [Latest theorem](https://github.com/mmayasaurus/erdos-287-lean/blob/main/experiments/W633.lean) and [replay note](https://github.com/mmayasaurus/erdos-287-lean/blob/main/experiments/W633-replay.md).
 - Lean 4.37.1 checks the joined theorem using only standard axioms; this is project verification backed by an existing checked dependency chain, not an independent replay or peer-review verdict.
 - Earlier computational certificate: [@sloan111 / Open Math Agents](https://github.com/lefttosolve2/open-math-agents/pull/333331). The project formalized and extended that certificate, then developed additional prime-power windows. The conjecture remains open; the cutoff is finite.
 
 The following sections preserve earlier milestones and structural experiments.
+
+[Projection criterion](experiments/ProjectedExactOne.lean), [high-prime row](experiments/ProjectedHighRowGap.lean), [switch projection](experiments/ProjectedSwitch13Gap.lean), and [genuine high-prime projected triangle](experiments/ProjectedTriangle240List.lean). [Scope](experiments/ProjectedTriangle240-REPLAY.md).
 
 [Genuine three-prime exact-one triangle](experiments/ExactOneTriangle.lean), [gap-valid ordered list transfer](experiments/ExactOneTriangleGap.lean), [general odd-cycle contradiction and high-prime limitation](experiments/ExactOneRowGeometry.lean). [Scope](experiments/ExactOneTriangle-REPLAY.md).
 

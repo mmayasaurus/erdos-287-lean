@@ -1,0 +1,6 @@
+'ProjectedTriangle240.no_target' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ProjectedTriangle240.exact_exclusion' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ProjectedTriangle240.mass_envelope' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ProjectedTriangle240.pair1719' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ProjectedTriangle240.pair1723' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ProjectedTriangle240.pair1923' depends on axioms: [propext, Classical.choice, Quot.sound]
