@@ -1,0 +1,20 @@
+../../../../restore/sources/InverseTripleRigidity.lean:61:101: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+../../../../restore/sources/InverseTripleRigidity.lean:61:113: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+../../../../restore/sources/InverseTripleRigidity.lean:61:141: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+../../../../restore/sources/InverseTripleRigidity.lean:61:101: warning: Unused tactic linter: `nlinarith` is never executed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+../../../../restore/sources/InverseTripleRigidity.lean:61:113: warning: Unused tactic linter: `exact hexc (by nlinarith)` is never executed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+../../../../restore/sources/InverseTripleRigidity.lean:61:141: warning: Unused tactic linter: `tauto` is never executed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+'InverseTripleRigidity.triple_row_rigid' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InverseTripleRigidity.exact_exception' depends on axioms: [propext, Classical.choice, Quot.sound]

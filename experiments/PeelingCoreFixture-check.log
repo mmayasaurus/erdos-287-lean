@@ -1,0 +1,5 @@
+'PeelingCoreFixture.full_prime_core_min_degree' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PeelingCoreFixture.relevant_coverage' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PeelingCoreFixture.obstruction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PeelingCoreFixture.every_core_touched' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PeelingCoreFixture.core_min_degree' depends on axioms: [propext, Classical.choice, Quot.sound]

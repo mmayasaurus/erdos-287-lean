@@ -1,0 +1,10 @@
+../../../../restore/sources/PeelingBarrier.lean:49:23: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+../../../../restore/sources/PeelingBarrier.lean:49:23: warning: Unused tactic linter: `<;>` can be replaced with `;`.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+'PeelingBarrier.repeated_orientation_impossible' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PeelingBarrier.elimination_budget' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PeelingBarrier.surviving_budget' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PeelingBarrier.opposite_orientation_impossible' depends on axioms: [propext, Classical.choice, Quot.sound]
