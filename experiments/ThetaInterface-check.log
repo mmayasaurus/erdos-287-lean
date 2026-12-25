@@ -1,0 +1,2 @@
+'theta_interface_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'theta_interface_check' depends on axioms: [propext, Classical.choice, Quot.sound]

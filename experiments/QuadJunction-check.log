@@ -1,0 +1,3 @@
+'QuadJunction.no_target' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuadJunction.exact_exclusion' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuadJunction.mass_envelope' depends on axioms: [propext, Classical.choice, Quot.sound]

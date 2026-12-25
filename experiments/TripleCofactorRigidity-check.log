@@ -1,0 +1,4 @@
+'triple_collision_complement' depends on axioms: [propext, Classical.choice, Quot.sound]
+'triple_complement_collision_unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+'rational_triple_factor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'triple_modular_exception' depends on axioms: [propext, Classical.choice, Quot.sound]
