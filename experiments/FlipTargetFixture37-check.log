@@ -1,0 +1,11 @@
+../../../../restore/sources/FlipTargetFixture37.lean:40:38: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+../../../../restore/sources/FlipTargetFixture37.lean:40:38: warning: Unused tactic linter: `<;>` can be replaced with `;`.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+'Erdos287.target37_branch_excluded' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.target37_gap_valid' depends on axioms: [propext, Classical.choice]
+'Erdos287.target37_switch_mass' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.target37_mass_excluded' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.target37_bracket' depends on axioms: [propext, Classical.choice, Quot.sound]
