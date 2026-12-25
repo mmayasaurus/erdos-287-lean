@@ -15,7 +15,7 @@ def tab(T):
 p=Path(f'../restore/sources/CountCut{b}.lean')
 with p.open('w') as f:
  f.write(f'module\npublic import CutCountEnvelope\n@[expose] public section\nnamespace Erdos287\nset_option maxRecDepth 1000000\nset_option maxHeartbeats 0\ndef cutD{b}:ℕ:={D}\n')
- f.write(f'def cutT{b}_{b}:CountTable:={tab(T)}\ntheorem cutTEq{b}_{b}:countTable cutD{b} {c} {K} {N} (List.range' {b} 0)=cutT{b}_{b}:=by decide +kernel\n')
+ f.write(f'def cutT{b}_{b}:CountTable:={tab(T)}\ntheorem cutTEq{b}_{b}:countTable cutD{b} {c} {K} {N} (List.range\' {b} 0)=cutT{b}_{b}:=by decide +kernel\n')
  for d in range(b-1,a,-1):
   g=int(d<=c);u={}
   for k in range(K+1):

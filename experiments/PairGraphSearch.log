@@ -1,0 +1,6 @@
+10 27 edges 12 components 8 largest 6 odd-cycle sites 6 endpoint anchored 10
+20 54 edges 20 components 15 largest 13 odd-cycle sites 0 endpoint anchored 13
+50 135 edges 59 components 34 largest 12 odd-cycle sites 15 endpoint anchored 16
+100 270 edges 106 components 72 largest 9 odd-cycle sites 18 endpoint anchored 6
+200 540 edges 223 components 137 largest 14 odd-cycle sites 68 endpoint anchored 14
+500 1350 edges 546 components 351 largest 18 odd-cycle sites 159 endpoint anchored 6

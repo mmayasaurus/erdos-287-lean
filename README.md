@@ -4,13 +4,15 @@ Lean-checked partial results for Erdős Problem #287. The full conjecture remain
 
 ## Latest Lean-checked finite bound
 
-**Window 376 (December 24, 2026): approximately 2.210135674286464229 × 10^3320.** The exact cutoff is `w376U = 13590 * ((6 * 6975433^485) / 5000)` with natural-number division. The theorem excludes every hypothetical counterexample whose largest denominator is at most this cutoff, without assuming an earlier range.
+**Window 379 (December 24, 2026): approximately 1.576168803161806567 × 10^3321.** The exact cutoff is `w379U = 13590 * ((4 * 47397974773^311) / 5000)` with natural-number division. The theorem excludes every hypothetical counterexample whose largest denominator is at most this cutoff, without assuming an earlier range.
 
-- [Latest theorem](https://github.com/mmayasaurus/erdos-287-lean/blob/main/experiments/W376.lean) and [replay note](https://github.com/mmayasaurus/erdos-287-lean/blob/main/experiments/W376-replay.md).
+- [Latest theorem](https://github.com/mmayasaurus/erdos-287-lean/blob/main/experiments/W379.lean) and [replay note](https://github.com/mmayasaurus/erdos-287-lean/blob/main/experiments/W379-replay.md).
 - Lean 4.37.1 checks the joined theorem using only standard axioms; this is project verification backed by an existing checked dependency chain, not an independent replay or peer-review verdict.
 - Earlier computational certificate: [@sloan111 / Open Math Agents](https://github.com/lefttosolve2/open-math-agents/pull/333331). The project formalized and extended that certificate, then developed additional prime-power windows. The conjecture remains open; the cutoff is finite.
 
 The following sections preserve earlier milestones and structural experiments.
+
+[Arithmetic pair-count graph](experiments/PairCountIntegrality.lean) verifies integer-anchor propagation, alternating fractional values and odd-cycle half-integrality, with a concrete triangle of divisor groups. [Replay and scope](experiments/PairCountIntegrality-REPLAY.md).
 
 [Cut-count envelopes](experiments/CutCountEnvelope.lean) verify a two-count DP and its transfer to the original gap-list hypothesis. [The 10-to-27 certificate](experiments/CountCut27.lean) excludes an interval using only prefix and total counts with exact mass, no prime residue tests. [Replay and scope](experiments/CutCountEnvelope-REPLAY.md).
 
