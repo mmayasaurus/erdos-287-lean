@@ -4,13 +4,15 @@ Lean-checked partial results for Erdős Problem #287. The full conjecture remain
 
 ## Latest Lean-checked finite bound
 
-**Window 346 (December 24, 2026): approximately 4.614418975398424610 × 10^3314.** The exact cutoff is `w346U = 13590 * ((2 * 5440361^492 - 1) / 5000)` with natural-number division. The theorem excludes every hypothetical counterexample whose largest denominator is at most this cutoff, without assuming an earlier range.
+**Window 348 (December 24, 2026): approximately 2.989832634951904012 × 10^3315.** The exact cutoff is `w348U = 13590 * ((8 * 3992880751583^263) / 5000)` with natural-number division. The theorem excludes every hypothetical counterexample whose largest denominator is at most this cutoff, without assuming an earlier range.
 
-- [Latest theorem](https://github.com/mmayasaurus/erdos-287-lean/blob/main/experiments/W346.lean) and [replay note](https://github.com/mmayasaurus/erdos-287-lean/blob/main/experiments/W346-replay.md).
+- [Latest theorem](https://github.com/mmayasaurus/erdos-287-lean/blob/main/experiments/W348.lean) and [replay note](https://github.com/mmayasaurus/erdos-287-lean/blob/main/experiments/W348-replay.md).
 - Lean 4.37.1 checks the joined theorem using only standard axioms; this is project verification backed by an existing checked dependency chain, not an independent replay or peer-review verdict.
 - Earlier computational certificate: [@sloan111 / Open Math Agents](https://github.com/lefttosolve2/open-math-agents/pull/333331). The project formalized and extended that certificate, then developed additional prime-power windows. The conjecture remains open; the cutoff is finite.
 
 The following sections preserve earlier milestones and structural experiments.
+
+[Triadic carry constraints](experiments/TriadicCarryFixture.lean) combine full 3-adic precision with a separate prime row and gap rules, and certify five possible top-two-layer masks under explicit local clearing hypotheses. [Valuation digit lift](experiments/ValuationDigitLift.lean) verifies the inverse-residue completion step and sparse omission gap property. [Details and limitations](experiments/TriadicCarryFixture-REPLAY.md).
 
 [Weighted contact capacities](experiments/ContactCapacity.lean) verify a reusable exact inequality for overlapping or site-disjoint contacts and row capacity bounds. A strict capacity deficit excludes the proposed configuration; unweighted counts cannot be deficient when contact edges number at most the live rows and each capacity is at least one. [Details and limitations](experiments/ContactCapacity-REPLAY.md).
 

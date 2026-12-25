@@ -1,0 +1,7 @@
+'Erdos287.six_carrier_weight' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.triadic_six_transfer_forced' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.triadic_six_transfer' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.triadic_carry_contact_excluded' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.triadic_carry_witnesses' depends on axioms: [propext]
+'Erdos287.triadic_six_mask' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.triadic_six_forced' depends on axioms: [propext, Classical.choice, Quot.sound]

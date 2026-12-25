@@ -1,0 +1,1 @@
+Lean 4.37.1; compile W347 then W348 after W346. Both exact joins pass with standard axioms. W347 forward seed28734701, W348 forward seed28734801. Exact cutoff 13590*((8*3992880751583^263)/5000) ≈2.989832634951904012e3315. Full conjecture open.
