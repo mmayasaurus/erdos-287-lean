@@ -1,0 +1,8 @@
+'Erdos287.mem_gridCarry' depends on axioms: [propext, Quot.sound]
+'Erdos287.nestedGrid_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.nestedGrid_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.gridCarry_small_demo' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.nestedGrid_two_level_conflict' depends on axioms: [propext, Quot.sound]
+'Erdos287.nestedGridFast_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.nestedGridFast_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.nestedGridFast_thousand' depends on axioms: [propext, Classical.choice, Quot.sound]

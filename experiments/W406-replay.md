@@ -1,0 +1,1 @@
+Lean 4.37.1; W406 joins W405 to reverse-prime window from seed 28740502. Exact cutoff 13590*((2*9631247^476-1)/5000), approximately 9.29307285918845720E+3324. Standard axioms only; checked against restored dependencies. Full conjecture remains open.

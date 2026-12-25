@@ -1,0 +1,23 @@
+../../../../restore/sources/SmoothComplementBarrier.lean:14:27: warning: `simp` already closes the goal
+
+Hint: Use `simp` instead of `simpa`:
+  [apply] simp
+
+Note: This linter can be disabled with `set_option linter.unnecessarySimpa false`
+../../../../restore/sources/SmoothComplementBarrier.lean:30:5: warning: Variable name `ha` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _ha
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+../../../../restore/sources/SmoothComplementBarrier.lean:44:47: warning: Variable name `hp` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hp
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+'Erdos287.doubling_above' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.smooth_interior_multiple' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.high_prime_cofactor_small' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.high_prime_interior_smooth' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.smooth_cover_absorbs_cofactor' depends on axioms: [propext, Classical.choice, Quot.sound]
