@@ -4,13 +4,15 @@ Lean-checked partial results for Erdős Problem #287. The full conjecture remain
 
 ## Latest Lean-checked finite bound
 
-**Window 647 (December 25, 2026): approximately 1.1898706478272778 × 10^3369.** The exact cutoff is `w647U = 13590 * ((4 * 37036283^445 - 1) / 5000)` with natural-number division. The theorem excludes every hypothetical counterexample whose largest denominator is at most this cutoff, without assuming an earlier range.
+**Window 651 (December 25, 2026): approximately 1.1143535952996639 × 10^3370.** The exact cutoff is `w651U = 13590 * ((2 * 3922519^511 - 1) / 5000)` with natural-number division. The theorem excludes every hypothetical counterexample whose largest denominator is at most this cutoff, without assuming an earlier range.
 
-- [Latest theorem](https://github.com/mmayasaurus/erdos-287-lean/blob/main/experiments/W647.lean) and [replay note](https://github.com/mmayasaurus/erdos-287-lean/blob/main/experiments/W647-replay.md).
+- [Latest theorem](https://github.com/mmayasaurus/erdos-287-lean/blob/main/experiments/W651.lean) and [replay note](https://github.com/mmayasaurus/erdos-287-lean/blob/main/experiments/W651-replay.md).
 - Lean 4.37.1 checks the joined theorem using only standard axioms; this is project verification backed by an existing checked dependency chain, not an independent replay or peer-review verdict.
 - Earlier computational certificate: [@sloan111 / Open Math Agents](https://github.com/lefttosolve2/open-math-agents/pull/333331). The project formalized and extended that certificate, then developed additional prime-power windows. The conjecture remains open; the cutoff is finite.
 
 The following sections preserve earlier milestones and structural experiments.
+
+[Exact signed component](experiments/SignedComponent100List.lean), [squared imbalance decoder](experiments/SignedImbalanceDecoder.lean), [primitive signed zero-sum](experiments/PrimitiveSignedRow.lean), and [disjoint component mass neutrality](experiments/SignedComponentNeutral.lean). [Scope](experiments/SignedComponent100-REPLAY.md).
 
 [Two exact mass choices in a signed component](experiments/SignedMaskMass.lean), [three- and four-cofactor ratio restrictions](experiments/SignedThreeCofactorRatio.lean), and [bounded-height three-row obstruction](experiments/ComplementaryRowObstruction.lean). The last result is conditional on the stated integer-height and interval-ratio hypotheses.
 

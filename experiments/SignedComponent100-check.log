@@ -1,0 +1,4 @@
+'SignedComponent100.no_target' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SignedComponent100.exact_exclusion' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SignedComponent100.mass_envelope' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SignedComponent100.actual_two_masks' depends on axioms: [propext]

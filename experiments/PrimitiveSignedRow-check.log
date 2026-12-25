@@ -1,0 +1,9 @@
+../../../../restore/sources/PrimitiveSignedRow.lean:18:22: warning: This simp argument is unused:
+  signedWeight
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [flipMask, hi]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'primitive_signed_row' depends on axioms: [propext, Classical.choice, Quot.sound]
+'full_signed_mass_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
