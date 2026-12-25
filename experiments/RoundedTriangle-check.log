@@ -1,0 +1,2 @@
+'RoundedTriangle.exact_slack' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RoundedTriangle.rounded_triangle_reject' depends on axioms: [propext, Classical.choice, Quot.sound]
