@@ -1,0 +1,10 @@
+'Erdos287.ExactOneTriangle.ordered_gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+../../../../restore/sources/ExactOneTriangleGap.lean:36:31: warning: This simp argument is unused:
+  ordered
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [List.mem_toFinset, List.mem_filter, retained, decide_eq_true_eq, actual, List.mem_append, optional,
+    fixed]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'Erdos287.ExactOneTriangle.ordered_exclusion' depends on axioms: [propext, Classical.choice, Quot.sound]

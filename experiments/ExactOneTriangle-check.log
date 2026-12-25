@@ -1,0 +1,30 @@
+../../../../restore/sources/ExactOneTriangle.lean:47:69: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+../../../../restore/sources/ExactOneTriangle.lean:47:65: warning: Unused tactic linter: `<;>` can be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+../../../../restore/sources/ExactOneTriangle.lean:47:69: warning: Unused tactic linter: `omega` is never executed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+../../../../restore/sources/ExactOneTriangle.lean:80:70: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+../../../../restore/sources/ExactOneTriangle.lean:80:66: warning: Unused tactic linter: `<;>` can be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+../../../../restore/sources/ExactOneTriangle.lean:80:70: warning: Unused tactic linter: `omega` is never executed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+../../../../restore/sources/ExactOneTriangle.lean:113:70: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+../../../../restore/sources/ExactOneTriangle.lean:113:66: warning: Unused tactic linter: `<;>` can be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+../../../../restore/sources/ExactOneTriangle.lean:113:70: warning: Unused tactic linter: `omega` is never executed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+'Erdos287.ExactOneTriangle.no_integer_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.ExactOneTriangle.sorted_exclusion' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.ExactOneTriangle.strict_rounding_separation' depends on axioms: [propext, Quot.sound]

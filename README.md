@@ -4,13 +4,15 @@ Lean-checked partial results for Erdős Problem #287. The full conjecture remain
 
 ## Latest Lean-checked finite bound
 
-**Window 620 (December 25, 2026): approximately 6.5785788084020359 × 10^3362.** The exact cutoff is `w620U = 13590 * ((2 * 2318106017^359) / 5000)` with natural-number division. The theorem excludes every hypothetical counterexample whose largest denominator is at most this cutoff, without assuming an earlier range.
+**Window 625 (December 25, 2026): approximately 7.7346267950183977 × 10^3363.** The exact cutoff is `w625U = 13590 * ((4 * 4425403^506) / 5000)` with natural-number division. The theorem excludes every hypothetical counterexample whose largest denominator is at most this cutoff, without assuming an earlier range.
 
-- [Latest theorem](https://github.com/mmayasaurus/erdos-287-lean/blob/main/experiments/W620.lean) and [replay note](https://github.com/mmayasaurus/erdos-287-lean/blob/main/experiments/W620-replay.md).
+- [Latest theorem](https://github.com/mmayasaurus/erdos-287-lean/blob/main/experiments/W625.lean) and [replay note](https://github.com/mmayasaurus/erdos-287-lean/blob/main/experiments/W625-replay.md).
 - Lean 4.37.1 checks the joined theorem using only standard axioms; this is project verification backed by an existing checked dependency chain, not an independent replay or peer-review verdict.
 - Earlier computational certificate: [@sloan111 / Open Math Agents](https://github.com/lefttosolve2/open-math-agents/pull/333331). The project formalized and extended that certificate, then developed additional prime-power windows. The conjecture remains open; the cutoff is finite.
 
 The following sections preserve earlier milestones and structural experiments.
+
+[Genuine three-prime exact-one triangle](experiments/ExactOneTriangle.lean), [gap-valid ordered list transfer](experiments/ExactOneTriangleGap.lean), [general odd-cycle contradiction and high-prime limitation](experiments/ExactOneRowGeometry.lean). [Scope](experiments/ExactOneTriangle-REPLAY.md).
 
 [Joint gap and modular branch exclusion](experiments/JointGap16List.lean), [exact witnesses and three necessary gap clauses](experiments/JointGap16.lean), [weighted edge packing](experiments/WeightedCompensationEdges.lean), and [LCM row occupancy bound](experiments/RowMassCount.lean). [Scope](experiments/JointGap16-REPLAY.md).
 
