@@ -1,0 +1,2 @@
+'nested_residue_gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'chain_residue_gap' depends on axioms: [propext, Classical.choice, Quot.sound]

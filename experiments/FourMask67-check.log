@@ -1,0 +1,5 @@
+'FourMask67.all_gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FourMask67.row_menu' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FourMask67.compressed_mass' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FourMask67.actual_exclusion' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FourMask67.straddle' depends on axioms: [propext, Classical.choice, Quot.sound]

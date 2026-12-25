@@ -1,0 +1,39 @@
+../../../../restore/sources/IndependentZeroFlips.lean:10:0: warning: automatically included section variable(s) unused in theorem `flipBlocks_injective`:
+  [Fintype I]
+  [Fintype R]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype I] [Fintype R] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+../../../../restore/sources/IndependentZeroFlips.lean:33:0: warning: automatically included section variable(s) unused in theorem `flipMask_injective`:
+  [Fintype I]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype I] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+../../../../restore/sources/IndependentZeroFlips.lean:37:70: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+../../../../restore/sources/IndependentZeroFlips.lean:37:89: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+../../../../restore/sources/IndependentZeroFlips.lean:37:66: warning: Unused tactic linter: `<;>` can be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+../../../../restore/sources/IndependentZeroFlips.lean:37:70: warning: Unused tactic linter: `cases hx : x i` is never executed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+../../../../restore/sources/IndependentZeroFlips.lean:37:85: warning: Unused tactic linter: `<;>` can be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+../../../../restore/sources/IndependentZeroFlips.lean:37:89: warning: Unused tactic linter: `simp_all` is never executed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+'independent_zero_flips' depends on axioms: [propext, Classical.choice, Quot.sound]
+../../../../restore/sources/IndependentZeroFlips.lean:63:0: warning: automatically included section variable(s) unused in theorem `disjoint_flip_mass`:
+  [DecidableEq R]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq R] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+'disjoint_flip_mass' depends on axioms: [propext, Classical.choice, Quot.sound]

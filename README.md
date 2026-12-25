@@ -4,13 +4,15 @@ Lean-checked partial results for Erdős Problem #287. The full conjecture remain
 
 ## Latest Lean-checked finite bound
 
-**Window 660 (December 25, 2026): approximately 1.3759007163111683 × 10^3372.** The exact cutoff is `w660U = 13590 * ((2 * 26668493^454 - 1) / 5000)` with natural-number division. The theorem excludes every hypothetical counterexample whose largest denominator is at most this cutoff, without assuming an earlier range.
+**Window 663 (December 25, 2026): approximately 1.8869952764048879 × 10^3372.** The exact cutoff is `w663U = 13590 * ((4 * 10085047009^337) / 5000)` with natural-number division. The theorem excludes every hypothetical counterexample whose largest denominator is at most this cutoff, without assuming an earlier range.
 
-- [Latest theorem](https://github.com/mmayasaurus/erdos-287-lean/blob/main/experiments/W660.lean) and [replay note](https://github.com/mmayasaurus/erdos-287-lean/blob/main/experiments/W660-replay.md).
+- [Latest theorem](https://github.com/mmayasaurus/erdos-287-lean/blob/main/experiments/W663.lean) and [replay note](https://github.com/mmayasaurus/erdos-287-lean/blob/main/experiments/W663-replay.md).
 - Lean 4.37.1 checks the joined theorem using only standard axioms; this is project verification backed by an existing checked dependency chain, not an independent replay or peer-review verdict.
 - Earlier computational certificate: [@sloan111 / Open Math Agents](https://github.com/lefttosolve2/open-math-agents/pull/333331). The project formalized and extended that certificate, then developed additional prime-power windows. The conjecture remains open; the cutoff is finite.
 
 The following sections preserve earlier milestones and structural experiments.
+
+[Independent zero-sum flip lower bound and mass decomposition](experiments/IndependentZeroFlips.lean), [four-mask exact compression](experiments/FourMask67.lean), [six-mask non-affine obstruction](experiments/NonAffineMenu114.lean), and [nested residue rank spacing](experiments/ResidueMenuSpacing.lean). [Scope](experiments/MultiMask-REPLAY.md).
 
 [Transfer to exact two-mask rows](experiments/PrimitivePackingSignedTransfer.lean), [signed inverse multiplicity at most two](experiments/SignedResidueMultiplicity.lean), and [independent six-entry mod-11 multiset check](experiments/PrimitiveSix11Enumeration.lean).
 
