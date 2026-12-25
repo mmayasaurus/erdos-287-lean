@@ -1,0 +1,6 @@
+# Arbitrary-order moment extraction and sharp fixed-sum floor
+Lean 4.37.1, standard axioms only. ArbitraryMomentDigits.lean verifies the finite geometric inverse modulo p^n via Horner recursion, arbitrary-order expansion, and exact digit recovery from a target under the bounded moment-difference and coprime coefficient hypotheses. arbitrary_actual_target_moments transfers actual modular inverse differences to those moments for every order below n. No assumption that the target itself is realized by a subset.
+
+SharpMomentFloor.lean proves an exact minimum second moment among sorted integer lists with a fixed sum and unit spacing. For r values, first moment equal to the sum of z_i=q+i+1_{cut<=i}, the minimum second moment is the sum of z_i squared. The sum of z_i is explicitly r*q+sum_i i+(r-cut) for cut<=r. One-crossing comparison proves optimality; the fixture r=3, first moment 4, second moment 8 is rejected even though the previous variance and parity inequalities allow it (minimum 10).
+
+The arbitrary-order theorem can be combined with these bounds and the sign-separation theorem. Its coefficients must be units and the moment differences bounded, and the structured switch sites and outside contributions must be established separately. Neither result resolves the infinite gap-two conjecture.

@@ -4,13 +4,15 @@ Lean-checked partial results for Erdős Problem #287. The full conjecture remain
 
 ## Latest Lean-checked finite bound
 
-**Window 489 (December 25, 2026): approximately 2.77173037652943423 × 10^3339.** The exact cutoff is `w489U = 13590 * ((4 * 14586877^466) / 5000)` with natural-number division. The theorem excludes every hypothetical counterexample whose largest denominator is at most this cutoff, without assuming an earlier range.
+**Window 492 (December 25, 2026): approximately 6.06980351540250812 × 10^3339.** The exact cutoff is `w492U = 13590 * ((2 * 11462989^473 - 1) / 5000)` with natural-number division. The theorem excludes every hypothetical counterexample whose largest denominator is at most this cutoff, without assuming an earlier range.
 
-- [Latest theorem](https://github.com/mmayasaurus/erdos-287-lean/blob/main/experiments/W489.lean) and [replay note](https://github.com/mmayasaurus/erdos-287-lean/blob/main/experiments/W489-replay.md).
+- [Latest theorem](https://github.com/mmayasaurus/erdos-287-lean/blob/main/experiments/W492.lean) and [replay note](https://github.com/mmayasaurus/erdos-287-lean/blob/main/experiments/W492-replay.md).
 - Lean 4.37.1 checks the joined theorem using only standard axioms; this is project verification backed by an existing checked dependency chain, not an independent replay or peer-review verdict.
 - Earlier computational certificate: [@sloan111 / Open Math Agents](https://github.com/lefttosolve2/open-math-agents/pull/333331). The project formalized and extended that certificate, then developed additional prime-power windows. The conjecture remains open; the cutoff is finite.
 
 The following sections preserve earlier milestones and structural experiments.
+
+[Arbitrary-order moment extraction](experiments/ArbitraryMomentDigits.lean) and [sharp fixed-sum moment floor](experiments/SharpMomentFloor.lean) generalize target recovery and sharpen the variance test. [Scope](experiments/ArbitraryMomentDigits-REPLAY.md).
 
 [Target moment extraction](experiments/FlipTargetMoments.lean) and [gap-two branch fixture](experiments/FlipTargetFixture37.lean) prove a direct rejection test, including the exact variance bound and a nonsquare target discriminant. [Scope](experiments/FlipTargetMoments-REPLAY.md).
 

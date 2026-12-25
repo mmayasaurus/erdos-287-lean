@@ -1,0 +1,6 @@
+../../../../restore/sources/SharpMomentFloor.lean:94:6: warning: Unused tactic linter: `push_cast` does not change the goal.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+'SharpMomentFloor.sharper_than_variance' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpMomentFloor.balanced_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpMomentFloor.balanced_square_minimum' depends on axioms: [propext, Classical.choice, Quot.sound]
