@@ -1,0 +1,1 @@
+Lean 4.37.1, existing checked dependency chain. W518 uses the prime-power certificate in W518-hit.json, with exact overlap with preceding window; final theorem gap_at_least_three_w518. Standard axioms only.
