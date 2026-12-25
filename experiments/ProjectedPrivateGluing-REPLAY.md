@@ -1,0 +1,1 @@
+When each row has its own private variable tuple, selecting a private witness independently for each row is equivalent to the existence of a single private-variable assignment satisfying the whole system for fixed exposed variables. No gluing conclusion for shared private variables. Applies to projected exact-one cycles with truly private compensators.
