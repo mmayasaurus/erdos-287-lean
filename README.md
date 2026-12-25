@@ -12,6 +12,8 @@ Lean-checked partial results for Erdős Problem #287. The full conjecture remain
 
 The following sections preserve earlier milestones and structural experiments.
 
+[Two exact mass choices in a signed component](experiments/SignedMaskMass.lean), [three- and four-cofactor ratio restrictions](experiments/SignedThreeCofactorRatio.lean), and [bounded-height three-row obstruction](experiments/ComplementaryRowObstruction.lean). The last result is conditional on the stated integer-height and interval-ratio hypotheses.
+
 [Five-prime projected cycle](experiments/ProjectedFive625Gap.lean), [drop-one controls](experiments/ProjectedFive625Controls.lean), [signed mask compression and central target](experiments/SignedMaskCompression.lean), and [direct two-carrier cycle barrier](experiments/DirectSwitchCycleBarrier.lean). [Scope](experiments/ProjectedFive625-REPLAY.md).
 
 [General projected odd-cycle contradiction](experiments/ProjectedOddCycleLift.lean): conditional private menus satisfying the exact-one criterion forbid any odd cycle.
