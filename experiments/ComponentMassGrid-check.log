@@ -1,0 +1,41 @@
+../../../../restore/sources/ComponentMassGrid.lean:18:21: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+../../../../restore/sources/ComponentMassGrid.lean:18:21: warning: Unused tactic linter: `<;>` can be replaced with `;`.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+../../../../restore/sources/ComponentMassGrid.lean:40:23: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+../../../../restore/sources/ComponentMassGrid.lean:40:23: warning: Unused tactic linter: `<;>` can be replaced with `;`.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+'Erdos287.coprime_component_grid' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.component_grid_family' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.grid_positive_minimum' depends on axioms: [propext, Classical.choice, Quot.sound]
+../../../../restore/sources/ComponentMassGrid.lean:84:23: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+../../../../restore/sources/ComponentMassGrid.lean:84:36: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+../../../../restore/sources/ComponentMassGrid.lean:85:23: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+../../../../restore/sources/ComponentMassGrid.lean:85:36: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+../../../../restore/sources/ComponentMassGrid.lean:84:23: warning: Unused tactic linter: `<;>` can be replaced with `;`.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+../../../../restore/sources/ComponentMassGrid.lean:84:36: warning: Unused tactic linter: `<;>` can be replaced with `;`.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+../../../../restore/sources/ComponentMassGrid.lean:85:23: warning: Unused tactic linter: `<;>` can be replaced with `;`.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+../../../../restore/sources/ComponentMassGrid.lean:85:36: warning: Unused tactic linter: `<;>` can be replaced with `;`.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+'Erdos287.component_grid_zero_of_small' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.component_grid_fixture' depends on axioms: [propext, Classical.choice, Quot.sound]
