@@ -1,0 +1,15 @@
+'high_row_no_three' depends on axioms: [propext, Classical.choice, Quot.sound]
+../../../../restore/sources/HighRowContact.lean:60:5: warning: Variable name `hd` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hd
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+../../../../restore/sources/HighRowContact.lean:60:16: warning: Variable name `he` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _he
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+'high_row_at_most_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'no_three_high_rows_at_switch' depends on axioms: [propext, Classical.choice, Quot.sound]

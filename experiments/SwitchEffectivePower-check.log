@@ -1,0 +1,10 @@
+../../../../restore/sources/SwitchEffectivePower.lean:6:26: warning: Variable name `hk` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hk
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+'switch_effective_power' depends on axioms: [propext, Classical.choice, Quot.sound]
+'effective_rows_no_three' depends on axioms: [propext, Classical.choice, Quot.sound]
+'effective_rows_at_most_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'effective_switch_no_three_rows' depends on axioms: [propext, Classical.choice, Quot.sound]
