@@ -1,0 +1,2 @@
+'Erdos287.short_row_log_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.one_sided_log_contact' depends on axioms: [propext, Classical.choice, Quot.sound]

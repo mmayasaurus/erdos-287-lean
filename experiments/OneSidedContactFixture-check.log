@@ -1,0 +1,2 @@
+'Erdos287.one_sided_163_164' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.four_cofactor_numerator' depends on axioms: [propext, Classical.choice, Quot.sound]

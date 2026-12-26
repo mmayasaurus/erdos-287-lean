@@ -1,0 +1,25 @@
+../../../../restore/sources/OneSidedPrimeContact.lean:9:5: warning: Variable name `hp` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hp
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+../../../../restore/sources/OneSidedPrimeContact.lean:46:2: warning: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+../../../../restore/sources/OneSidedPrimeContact.lean:62:2: warning: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+'Erdos287.small_common_pool_no_exception' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.small_actual_row_omitted' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.one_sided_prime_contact' depends on axioms: [propext, Classical.choice, Quot.sound]
