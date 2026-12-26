@@ -1,0 +1,3 @@
+'frozen_union_budget' depends on axioms: [propext, Classical.choice, Quot.sound]
+'frozen_support_preserves' depends on axioms: [propext, Classical.choice, Quot.sound]
+'frozen_row_spacing' depends on axioms: [propext, Classical.choice, Quot.sound]

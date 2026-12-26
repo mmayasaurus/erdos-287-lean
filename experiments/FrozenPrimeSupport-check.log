@@ -1,0 +1,12 @@
+'cleared_weight_support' depends on axioms: [propext, Classical.choice, Quot.sound]
+../../../../restore/sources/FrozenPrimeSupport.lean:25:5: warning: Variable name `hq` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hq
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+../../../../restore/sources/FrozenPrimeSupport.lean:34:6: warning: Unused tactic linter: `change 0 < n / q` does not change the goal.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+'multiple_support_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+'fixed_row_support_bound' depends on axioms: [propext, Classical.choice, Quot.sound]

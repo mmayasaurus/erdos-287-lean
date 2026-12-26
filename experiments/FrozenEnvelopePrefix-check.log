@@ -1,0 +1,9 @@
+'frozen_prefix_shift' depends on axioms: [propext, Classical.choice, Quot.sound]
+'prefix_weight_identity' depends on axioms: [propext, Classical.choice, Quot.sound]
+../../../../restore/sources/FrozenEnvelopePrefix.lean:28:5: warning: Variable name `hC` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hC
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+'prefix_weight_bound' depends on axioms: [propext, Classical.choice, Quot.sound]

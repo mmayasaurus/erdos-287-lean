@@ -1,0 +1,2 @@
+'ConditionedHoles.safe60_allowed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConditionedHoles.allowed_gap_42' depends on axioms: [propext, Classical.choice, Quot.sound]

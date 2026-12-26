@@ -1,0 +1,2 @@
+'universal_lcm_factorization' depends on axioms: [propext, Classical.choice, Quot.sound]
+'universal_fixed_row_support' depends on axioms: [propext, Classical.choice, Quot.sound]

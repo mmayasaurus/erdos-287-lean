@@ -4,13 +4,15 @@ Lean-checked partial results for Erdős Problem #287. The full conjecture remain
 
 ## Latest Lean-checked finite bound
 
-**Window 707 (December 25, 2026): approximately 6.8513762641618931 × 10^3379.** The exact cutoff is `w707U = 13590 * ((6 * 21325589^461 - 1) / 5000)` with natural-number division. The theorem excludes every hypothetical counterexample whose largest denominator is at most this cutoff, without assuming an earlier range.
+**Window 710 (December 25, 2026): approximately 2.1596022996437532 × 10^3380.** The exact cutoff is `w710U = 13590 * ((2 * 1028641997^375) / 5000)` with natural-number division. The theorem excludes every hypothetical counterexample whose largest denominator is at most this cutoff, without assuming an earlier range.
 
-- [Latest theorem](https://github.com/mmayasaurus/erdos-287-lean/blob/main/experiments/W707.lean) and [replay note](https://github.com/mmayasaurus/erdos-287-lean/blob/main/experiments/W707-replay.md).
+- [Latest theorem](https://github.com/mmayasaurus/erdos-287-lean/blob/main/experiments/W710.lean) and [replay note](https://github.com/mmayasaurus/erdos-287-lean/blob/main/experiments/W710-replay.md).
 - Lean 4.37.1 checks the joined theorem using only standard axioms; this is project verification backed by an existing checked dependency chain, not an independent replay or peer-review verdict.
 - Earlier computational certificate: [@sloan111 / Open Math Agents](https://github.com/lefttosolve2/open-math-agents/pull/333331). The project formalized and extended that certificate, then developed additional prime-power windows. The conjecture remains open; the cutoff is finite.
 
 The following sections preserve earlier milestones and structural experiments.
+
+[Actual fixed-precision row support](experiments/FrozenSupportActual.lean), [frozen support and spacing](experiments/FrozenRowUnion.lean), [sharper prime-conditioned spacing](experiments/PrimeAllowed42.lean), [actual frozen modular interpolation](experiments/FrozenRowsPrimeInstantiation.lean), and [prefix reciprocal-mass margin](experiments/FrozenEnvelopeMass.lean). [Scope](experiments/FrozenRows-REPLAY.md).
 
 [Exact residue slide components](experiments/ResidueRunComponents.lean), [canonical labels](experiments/ResidueRunLabels.lean), [cumulative occupancy](experiments/ResidueRunOccupancy.lean), [within-component mass](experiments/ResidueRunMass.lean), [collective move barrier](experiments/CollectiveMoveBarrier.lean), [reciprocal row counterexample](experiments/ReciprocalRowDisconnection.lean), and [adjacent top prime pair](experiments/TopPrimePairWindow.lean). [Scope](experiments/ResidueRunComponents-REPLAY.md).
 
