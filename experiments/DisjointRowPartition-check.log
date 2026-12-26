@@ -1,0 +1,2 @@
+'Erdos287.disjoint_row_partition' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.local_signed_delta_product' depends on axioms: [propext, Classical.choice, Quot.sound]

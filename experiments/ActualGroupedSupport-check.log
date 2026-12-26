@@ -1,0 +1,1 @@
+'Erdos287.high_support_weight_off' depends on axioms: [propext, Classical.choice, Quot.sound]

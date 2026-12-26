@@ -1,0 +1,4 @@
+../../../../restore/sources/PeeledRowPartition.lean:38:8: warning: Unused tactic linter: `exact hij rfl` does not change the goal.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+'Erdos287.peeled_row_partition' depends on axioms: [propext, Classical.choice, Quot.sound]

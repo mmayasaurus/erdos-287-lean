@@ -4,13 +4,15 @@ Lean-checked partial results for Erdős Problem #287. The full conjecture remain
 
 ## Latest Lean-checked finite bound
 
-**Window 756 (December 26, 2026): approximately 1.4514701696443585 × 10^3388.** The exact cutoff is `w756U = 13590 * ((4 * 2528621^529 - 1) / 5000)` with natural-number division. The theorem excludes every hypothetical counterexample whose largest denominator is at most this cutoff, without assuming an earlier range.
+**Window 759 (December 26, 2026): approximately 4.5665514526584037 × 10^3388.** The exact cutoff is `w759U = 13590 * ((6 * 145386253^415) / 5000)` with natural-number division. The theorem excludes every hypothetical counterexample whose largest denominator is at most this cutoff, without assuming an earlier range.
 
-- [Latest theorem](https://github.com/mmayasaurus/erdos-287-lean/blob/main/experiments/W756.lean) and [replay note](https://github.com/mmayasaurus/erdos-287-lean/blob/main/experiments/W756-replay.md).
+- [Latest theorem](https://github.com/mmayasaurus/erdos-287-lean/blob/main/experiments/W759.lean) and [replay note](https://github.com/mmayasaurus/erdos-287-lean/blob/main/experiments/W759-replay.md).
 - Lean 4.37.1 checks the joined theorem using only standard axioms; this is project verification backed by an existing checked dependency chain, not an independent replay or peer-review verdict.
 - Earlier computational certificate: [@sloan111 / Open Math Agents](https://github.com/lefttosolve2/open-math-agents/pull/333331). The project formalized and extended that certificate, then developed additional prime-power windows. The conjecture remains open; the cutoff is finite.
 
 The following sections preserve earlier milestones and structural experiments.
+
+[Actual high-test path transfer](experiments/ActualHighPathTransfer.lean), [tall ordinary row partition and budget](experiments/ActualRowClassBudget.lean), [exceptional contact count](experiments/ExceptionalContactCount.lean), [scope and replay](experiments/ActualHighPathTransfer-REPLAY.md).
 
 [Bounded classified sink-path interpolation](experiments/ActualInterpolationTolerance.lean), [pure primitive row bound](experiments/PrimitivePureRowBudget.lean), [actual sum-one affine cut](experiments/ActualSumOneAffineCut.lean), [scope and replay](experiments/SinkStepBudget-REPLAY.md).
 
