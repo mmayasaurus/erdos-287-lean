@@ -1,0 +1,2 @@
+'Erdos287.short_row_exponent_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.eventually_short_prime_height_bound' depends on axioms: [propext, Classical.choice, Quot.sound]

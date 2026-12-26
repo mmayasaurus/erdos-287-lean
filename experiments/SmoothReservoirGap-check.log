@@ -1,0 +1,1 @@
+'Erdos287.gap_safe_forbidden_pair' depends on axioms: [propext, Classical.choice, Quot.sound]

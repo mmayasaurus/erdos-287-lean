@@ -1,0 +1,2 @@
+'Erdos287.proper_power_card_budget' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.proper_power_height_budget' depends on axioms: [propext, Classical.choice, Quot.sound]

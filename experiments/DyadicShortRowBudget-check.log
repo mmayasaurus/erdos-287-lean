@@ -1,0 +1,11 @@
+../../../../restore/sources/DyadicShortRowBudget.lean:26:44: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+../../../../restore/sources/DyadicShortRowBudget.lean:26:40: warning: Unused tactic linter: `<;>` can be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+../../../../restore/sources/DyadicShortRowBudget.lean:26:44: warning: Unused tactic linter: `ring` is never executed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+'Erdos287.dyadic_row_band' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.dyadic_short_budget' depends on axioms: [propext, Classical.choice, Quot.sound]

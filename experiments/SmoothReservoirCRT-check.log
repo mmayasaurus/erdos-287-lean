@@ -1,0 +1,2 @@
+'Erdos287.consecutive_crt_contact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.no_gap_safe_smooth_reservoir' depends on axioms: [propext, Classical.choice, Quot.sound]

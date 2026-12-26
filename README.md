@@ -4,13 +4,15 @@ Lean-checked partial results for Erdős Problem #287. The full conjecture remain
 
 ## Latest Lean-checked finite bound
 
-**Window 749 (December 26, 2026): approximately 1.1760809134929247 × 10^3387.** The exact cutoff is `w749U = 13590 * ((2 * 32852529421^322 - 1) / 5000)` with natural-number division. The theorem excludes every hypothetical counterexample whose largest denominator is at most this cutoff, without assuming an earlier range.
+**Window 750 (December 26, 2026): approximately 1.9498815744776546 × 10^3387.** The exact cutoff is `w750U = 13590 * ((6 * 4230337^511) / 5000)` with natural-number division. The theorem excludes every hypothetical counterexample whose largest denominator is at most this cutoff, without assuming an earlier range.
 
-- [Latest theorem](https://github.com/mmayasaurus/erdos-287-lean/blob/main/experiments/W749.lean) and [replay note](https://github.com/mmayasaurus/erdos-287-lean/blob/main/experiments/W749-replay.md).
+- [Latest theorem](https://github.com/mmayasaurus/erdos-287-lean/blob/main/experiments/W750.lean) and [replay note](https://github.com/mmayasaurus/erdos-287-lean/blob/main/experiments/W750-replay.md).
 - Lean 4.37.1 checks the joined theorem using only standard axioms; this is project verification backed by an existing checked dependency chain, not an independent replay or peer-review verdict.
 - Earlier computational certificate: [@sloan111 / Open Math Agents](https://github.com/lefttosolve2/open-math-agents/pull/333331). The project formalized and extended that certificate, then developed additional prime-power windows. The conjecture remains open; the cutoff is finite.
 
 The following sections preserve earlier milestones and structural experiments.
+
+[Short prime row estimate](experiments/ActualShortPrimeRows.lean), [proper power budget](experiments/ProperPowerHeightBudget.lean), [combined support](experiments/CombinedHighSupport.lean), [smooth reservoir obstruction](experiments/SmoothReservoirCRT.lean), [scope and replay](experiments/DyadicShortRowBudget-REPLAY.md).
 
 [Explicit elementary divisor growth](experiments/DivisorPowerBudget.lean), [aggregate high Fourier row theorem](experiments/ActualHighFourierFamily.lean), [two-sign mass bound](experiments/TallMixedMassBudget.lean), [scope and replay](experiments/TallRowBudget-REPLAY.md).
 
