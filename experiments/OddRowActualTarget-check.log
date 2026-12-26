@@ -1,0 +1,1 @@
+'Erdos287.eventually_odd_cofactor_targets' depends on axioms: [propext, Classical.choice, Quot.sound]

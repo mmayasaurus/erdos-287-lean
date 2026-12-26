@@ -1,0 +1,3 @@
+'Erdos287.odd_terminal_card' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.odd_row_after_blocking' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.odd_row_eighth_available' depends on axioms: [propext, Classical.choice, Quot.sound]
