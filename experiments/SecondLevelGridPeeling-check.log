@@ -1,0 +1,3 @@
+'Erdos287.row_shared_grid' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.nonzero_rational_grid_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.shared_grid_forces_zero' depends on axioms: [propext, Classical.choice, Quot.sound]

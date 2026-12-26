@@ -1,0 +1,1 @@
+'Erdos287.log_energy_le_dyadic' depends on axioms: [propext, Classical.choice, Quot.sound]

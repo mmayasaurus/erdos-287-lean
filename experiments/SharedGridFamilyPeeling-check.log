@@ -1,0 +1,3 @@
+'Erdos287.sum_den_dvd_common' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.shared_row_neutral' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.shared_grid_peeling' depends on axioms: [propext, Classical.choice, Quot.sound]

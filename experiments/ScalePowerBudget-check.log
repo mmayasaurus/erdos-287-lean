@@ -1,0 +1,2 @@
+'Erdos287.dyadic_divisor_power' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.dyadic_thresholds' depends on axioms: [propext, Classical.choice, Quot.sound]
