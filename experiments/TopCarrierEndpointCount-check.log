@@ -1,0 +1,2 @@
+'Erdos287.high_power_product_pool_card' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.high_top_endpoint_in_pool' depends on axioms: [propext, Classical.choice, Quot.sound]

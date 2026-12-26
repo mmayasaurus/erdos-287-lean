@@ -1,0 +1,1 @@
+'Erdos287.separated_top_core_feasible' depends on axioms: [propext, Classical.choice, Quot.sound]

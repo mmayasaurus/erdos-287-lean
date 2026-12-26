@@ -1,0 +1,1 @@
+'Erdos287.full_precision_outside_exceptions' depends on axioms: [propext, Classical.choice, Quot.sound]

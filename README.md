@@ -4,13 +4,15 @@ Lean-checked partial results for Erdős Problem #287. The full conjecture remain
 
 ## Latest Lean-checked finite bound
 
-**Window 823 (December 26, 2026): approximately 1.6171225593281837 × 10^3401.** The exact cutoff is `w823U = 13590 * ((6 * 9486047078671^262) / 5000)` with natural-number division. The theorem excludes every hypothetical counterexample whose largest denominator is at most this cutoff, without assuming an earlier range.
+**Window 826 (December 26, 2026): approximately 9.4769781690945386 × 10^3401.** The exact cutoff is `w826U = 13590 * ((6 * 3568883^519) / 5000)` with natural-number division. The theorem excludes every hypothetical counterexample whose largest denominator is at most this cutoff, without assuming an earlier range.
 
-- [Latest theorem](https://github.com/mmayasaurus/erdos-287-lean/blob/main/experiments/W823.lean) and [replay note](https://github.com/mmayasaurus/erdos-287-lean/blob/main/experiments/W823-replay.md).
+- [Latest theorem](https://github.com/mmayasaurus/erdos-287-lean/blob/main/experiments/W826.lean) and [replay note](https://github.com/mmayasaurus/erdos-287-lean/blob/main/experiments/W826-replay.md).
 - Lean 4.37.1 checks the joined theorem using only standard axioms; this is project verification backed by an existing checked dependency chain, not an independent replay or peer-review verdict.
 - Earlier computational certificate: [@sloan111 / Open Math Agents](https://github.com/lefttosolve2/open-math-agents/pull/333331). The project formalized and extended that certificate, then developed additional prime-power windows. The conjecture remains open; the cutoff is finite.
 
 The following sections preserve earlier milestones and structural experiments.
+
+[Full-precision small core](experiments/FullPrecisionSmallCore.lean), [growing-prime small core](experiments/GrowingPrimeSmallCoreRate.lean), [conditional arithmetic separation](experiments/FullPrecisionOutsideExceptions.lean), [contact menu dominance](experiments/ContactMenuDominance.lean), [scope and replay](experiments/FullPrecisionSmallCore-REPLAY.md).
 
 [Exact isolated-row decomposition](experiments/HighCoreRowIff.lean), [indexed prime saturation](experiments/IndexedPrimeSaturation.lean), [actual digit sweep](experiments/HighValuationSweep.lean), [polynomial-size exact high-core theorem](experiments/HighSmallCoreTheorem.lean), [scope and replay](experiments/HighSmallCoreTheorem-REPLAY.md).
 

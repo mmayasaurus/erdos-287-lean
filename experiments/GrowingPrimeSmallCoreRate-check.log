@@ -1,0 +1,2 @@
+'Erdos287.eventually_square_sieve_budget' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.eventually_growing_small_core' depends on axioms: [propext, Classical.choice, Quot.sound]

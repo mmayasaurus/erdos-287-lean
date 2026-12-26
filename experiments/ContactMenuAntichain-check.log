@@ -1,0 +1,2 @@
+'Erdos287.maximal_contact_menu_antichain' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.maximal_contact_menu_preserves' depends on axioms: [propext, Classical.choice, Quot.sound]
