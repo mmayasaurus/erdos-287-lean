@@ -1,0 +1,7 @@
+../../../../restore/sources/FrozenGreedyTailEnvelope.lean:9:38: warning: Variable name `hF0` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hF0
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+'GreedyPrefixPack.frozen_greedy_tail' depends on axioms: [propext, Classical.choice, Quot.sound]

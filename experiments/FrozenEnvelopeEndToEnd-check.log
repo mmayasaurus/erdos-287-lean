@@ -1,0 +1,7 @@
+../../../../restore/sources/FrozenEnvelopeEndToEnd.lean:52:4: warning: Unused tactic linter: `change ConditionedHoles.mass v C' y ≤ T` does not change the goal.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+../../../../restore/sources/FrozenEnvelopeEndToEnd.lean:55:4: warning: Unused tactic linter: `change T ≤ ConditionedHoles.mass v C' x` does not change the goal.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+'GreedyPrefixPack.frozen_interior_fine_bracket' depends on axioms: [propext, Classical.choice, Quot.sound]

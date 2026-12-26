@@ -1,0 +1,2 @@
+'GreedyPrefixPack.prefix_card_at_least' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GreedyPrefixPack.greedy_site_prefix' depends on axioms: [propext, Classical.choice, Quot.sound]

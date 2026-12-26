@@ -1,0 +1,21 @@
+../../../../restore/sources/GreedyPrefixPack.lean:32:23: warning: `dif_pos` has been deprecated: Use `dite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  d̵i̵f̵_̵p̵o̵s̵d̲i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+../../../../restore/sources/GreedyPrefixPack.lean:32:34: warning: `dif_pos` has been deprecated: Use `dite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  d̵i̵f̵_̵p̵o̵s̵d̲i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+../../../../restore/sources/GreedyPrefixPack.lean:61:50: warning: `dif_pos` has been deprecated: Use `dite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  d̵i̵f̵_̵p̵o̵s̵d̲i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+'GreedyPrefixPack.min_pack_exists' depends on axioms: [propext, Classical.choice, Quot.sound]
+../../../../restore/sources/GreedyPrefixPack.lean:104:49: warning: This simp argument is unused:
+  Finset.range_orderEmbOfFin
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [sites, f]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'GreedyPrefixPack.independent_pack' depends on axioms: [propext, Classical.choice, Quot.sound]

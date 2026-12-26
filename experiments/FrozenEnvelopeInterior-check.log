@@ -1,0 +1,1 @@
+'GreedyPrefixPack.frozen_interior_bracket' depends on axioms: [propext, Classical.choice, Quot.sound]
