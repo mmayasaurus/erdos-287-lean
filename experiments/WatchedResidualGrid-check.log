@@ -1,0 +1,2 @@
+'Erdos287.watched_prime_power_product_dvd' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.watched_residual_grid' depends on axioms: [propext, Classical.choice, Quot.sound]

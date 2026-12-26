@@ -1,0 +1,3 @@
+'Erdos287.bad_endpoint_pair_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.band_exception_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.eventually_band_exception_count' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,11 @@
+../../../../restore/sources/ResidualGridFromCongruence.lean:31:6: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+../../../../restore/sources/ResidualGridFromCongruence.lean:31:2: warning: Unused tactic linter: `<;>` can be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+../../../../restore/sources/ResidualGridFromCongruence.lean:31:6: warning: Unused tactic linter: `ring` is never executed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+'Erdos287.residual_grid_from_cleared_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.exact_if_residual_grid_small' depends on axioms: [propext, Classical.choice, Quot.sound]
