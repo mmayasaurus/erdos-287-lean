@@ -1,0 +1,16 @@
+../../../../restore/sources/QuantitativePrimeRuns.lean:44:19: warning: `dif_pos` has been deprecated: Use `dite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  d̵i̵f̵_̵p̵o̵s̵d̲i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+../../../../restore/sources/QuantitativePrimeRuns.lean:44:30: warning: `dif_pos` has been deprecated: Use `dite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  d̵i̵f̵_̵p̵o̵s̵d̲i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+../../../../restore/sources/QuantitativePrimeRuns.lean:100:19: warning: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+../../../../restore/sources/QuantitativePrimeRuns.lean:71:4: warning: Try this: intro v hv hv' hpr
+
+Note: This linter can be disabled with `set_option linter.tacticAnalysis.introMerge false`
+'prime_run_grid' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,15 @@
+../../../../restore/sources/RunDisplacement.lean:9:5: warning: Variable name `hg` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hg
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+'Erdos287.run_index_min_defect' depends on axioms: [propext, Classical.choice, Quot.sound]
+../../../../restore/sources/RunDisplacement.lean:19:5: warning: Variable name `hg` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hg
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+'Erdos287.run_index_max_defect' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.run_witness_mass' depends on axioms: [propext, Classical.choice, Quot.sound]
