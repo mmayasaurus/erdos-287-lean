@@ -1,0 +1,2 @@
+'Erdos287.joint_sweep_finish_budget' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.joint_fixed_prime_sparse_feasibility' depends on axioms: [propext, Classical.choice, Quot.sound]

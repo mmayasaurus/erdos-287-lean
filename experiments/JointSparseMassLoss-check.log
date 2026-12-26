@@ -1,0 +1,2 @@
+'Erdos287.sparse_mask_mass_loss' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.joint_growing_prime_mass_loss' depends on axioms: [propext, Classical.choice, Quot.sound]
