@@ -1,0 +1,7 @@
+../../../../restore/sources/JointLargeScaleBudget.lean:11:15: warning: Variable name `hlog` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hlog
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+'Erdos287.joint_real_budget' depends on axioms: [propext, Classical.choice, Quot.sound]
