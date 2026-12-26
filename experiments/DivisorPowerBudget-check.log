@@ -1,0 +1,6 @@
+../../../../restore/sources/DivisorPowerBudget.lean:64:6: warning: `Finset.prod_le_prod'` has been deprecated: Use `Finset.prod_le_prod` instead
+
+Hint: Replace the deprecated name:
+  Finset.prod_le_prod'̵
+'Erdos287.divisor_local_budget' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.divisor_power_budget' depends on axioms: [propext, Classical.choice, Quot.sound]

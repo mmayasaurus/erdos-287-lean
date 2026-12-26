@@ -4,13 +4,15 @@ Lean-checked partial results for Erdős Problem #287. The full conjecture remain
 
 ## Latest Lean-checked finite bound
 
-**Window 748 (December 26, 2026): approximately 5.3788543546916965 × 10^3386.** The exact cutoff is `w748U = 13590 * ((6 * 65516752331^313) / 5000)` with natural-number division. The theorem excludes every hypothetical counterexample whose largest denominator is at most this cutoff, without assuming an earlier range.
+**Window 749 (December 26, 2026): approximately 1.1760809134929247 × 10^3387.** The exact cutoff is `w749U = 13590 * ((2 * 32852529421^322 - 1) / 5000)` with natural-number division. The theorem excludes every hypothetical counterexample whose largest denominator is at most this cutoff, without assuming an earlier range.
 
-- [Latest theorem](https://github.com/mmayasaurus/erdos-287-lean/blob/main/experiments/W748.lean) and [replay note](https://github.com/mmayasaurus/erdos-287-lean/blob/main/experiments/W748-replay.md).
+- [Latest theorem](https://github.com/mmayasaurus/erdos-287-lean/blob/main/experiments/W749.lean) and [replay note](https://github.com/mmayasaurus/erdos-287-lean/blob/main/experiments/W749-replay.md).
 - Lean 4.37.1 checks the joined theorem using only standard axioms; this is project verification backed by an existing checked dependency chain, not an independent replay or peer-review verdict.
 - Earlier computational certificate: [@sloan111 / Open Math Agents](https://github.com/lefttosolve2/open-math-agents/pull/333331). The project formalized and extended that certificate, then developed additional prime-power windows. The conjecture remains open; the cutoff is finite.
 
 The following sections preserve earlier milestones and structural experiments.
+
+[Explicit elementary divisor growth](experiments/DivisorPowerBudget.lean), [aggregate high Fourier row theorem](experiments/ActualHighFourierFamily.lean), [two-sign mass bound](experiments/TallMixedMassBudget.lean), [scope and replay](experiments/TallRowBudget-REPLAY.md).
 
 [Composite inverse rows and explicit cubic Fourier support bound](experiments/CoprimeFourierBudget.lean), [scope and replay](experiments/UnitInverseEnergy-REPLAY.md).
 

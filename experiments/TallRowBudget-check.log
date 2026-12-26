@@ -1,0 +1,14 @@
+../../../../restore/sources/TallRowBudget.lean:8:23: warning: Variable name `hR` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hR
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+../../../../restore/sources/TallRowBudget.lean:8:32: warning: Variable name `hE` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hE
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+'Erdos287.tall_row_support' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.tall_family_support' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,1 @@
+'Erdos287.actual_high_fourier_family' depends on axioms: [propext, Classical.choice, Quot.sound]
