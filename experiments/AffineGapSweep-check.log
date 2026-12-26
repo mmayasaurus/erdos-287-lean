@@ -1,0 +1,2 @@
+'Erdos287.affine_gap_sweep_inconsistent' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.affine_gap_step_shrinks' depends on axioms: [propext, Classical.choice, Quot.sound]

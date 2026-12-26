@@ -1,0 +1,2 @@
+'Erdos287.massCascade_individual' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.massCascade_exclusion' depends on axioms: [propext, Classical.choice, Quot.sound]
