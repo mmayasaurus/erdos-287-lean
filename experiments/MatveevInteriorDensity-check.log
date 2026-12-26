@@ -1,0 +1,1 @@
+'Erdos287.eventually_interior_near_solution_density' depends on axioms: [propext, Classical.choice, Quot.sound]

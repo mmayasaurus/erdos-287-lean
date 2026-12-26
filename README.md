@@ -4,13 +4,15 @@ Lean-checked partial results for Erdős Problem #287. The full conjecture remain
 
 ## Latest Lean-checked finite bound
 
-**Window 842 (December 26, 2026): approximately 1.2374724344849370 × 10^3404.** The exact cutoff is `w842U = 13590 * ((4 * 23223227^462) / 5000)` with natural-number division. The theorem excludes every hypothetical counterexample whose largest denominator is at most this cutoff, without assuming an earlier range.
+**Window 844 (December 26, 2026): approximately 1.4625144093099624 × 10^3404.** The exact cutoff is `w844U = 13590 * ((8 * 3618303113^356 - 1) / 5000)` with natural-number division. The theorem excludes every hypothetical counterexample whose largest denominator is at most this cutoff, without assuming an earlier range.
 
-- [Latest theorem](https://github.com/mmayasaurus/erdos-287-lean/blob/main/experiments/W842.lean) and [replay note](https://github.com/mmayasaurus/erdos-287-lean/blob/main/experiments/W842-replay.md).
+- [Latest theorem](https://github.com/mmayasaurus/erdos-287-lean/blob/main/experiments/W844.lean) and [replay note](https://github.com/mmayasaurus/erdos-287-lean/blob/main/experiments/W844-replay.md).
 - Lean 4.37.1 checks the joined theorem using only standard axioms; this is project verification backed by an existing checked dependency chain, not an independent replay or peer-review verdict.
 - Earlier computational certificate: [@sloan111 / Open Math Agents](https://github.com/lefttosolve2/open-math-agents/pull/333331). The project formalized and extended that certificate, then developed additional prime-power windows. The conjecture remains open; the cutoff is finite.
 
 The following sections preserve earlier milestones and structural experiments.
+
+[Unconditional analytic bridge](experiments/MatveevInteriorUnconditional.lean), [interior near-solution theorem with exceptional pair bound](experiments/MatveevInteriorDensity.lean), [scope, replay and upstream attribution](experiments/MatveevInteriorDensity-REPLAY.md). The pinned Matveev dependency was rebuilt locally from source. This theorem is about approximate mass and watched prime integrality, not exact sum one.
 
 [Exceptional endpoint pair bound](experiments/TopEndpointPairBudget.lean), [rounding on exact residual grids](experiments/ExactGridNearTarget.lean), [watched prime residual grid](experiments/WatchedResidualGrid.lean), [growing residual grid barrier](experiments/ResidualGridLarge.lean), [scope and replay](experiments/ResidualGridLarge-REPLAY.md).
 
