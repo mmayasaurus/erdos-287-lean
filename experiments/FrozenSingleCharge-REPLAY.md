@@ -1,0 +1,5 @@
+# Single-charge and location-weighted frozen arithmetic envelopes
+Lean 4.37.1 staged verification with checked dependencies; all stated theorems report only propext, Classical.choice and Quot.sound.
+FrozenSingleCharge removes the already blocked forced omissions from the separately charged support, so only the number of newly fixed sites is counted. FrozenSingleChargeTransfer joins this sharper span margin with baseline holes, exact row preservation, and conditioned mass interpolation. The compatible frozen class is an explicit hypothesis; no exact sum-one or universal feasibility claim follows.
+FrozenWeightedPrefix, FrozenWeightedMass, FrozenGreedyWeighted, FrozenGreedyTailLocal and FrozenGreedyTailWeighted give location-sensitive weighted prefix and suffix bounds. The actual allowed endpoints can improve these further.
+FrozenProductSupport proves that the support of a product of pairwise coprime prime powers is bounded by the sum of individual support sizes, and fixing that support fixes the cleared numerator residue modulo the product. This establishes why a large modulus alone does not force exact mass rigidity.

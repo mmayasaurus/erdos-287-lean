@@ -1,0 +1,2 @@
+'GreedyPrefixPack.frozen_single_charge_pool' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GreedyPrefixPack.frozen_single_charge_bracket' depends on axioms: [propext, Classical.choice, Quot.sound]

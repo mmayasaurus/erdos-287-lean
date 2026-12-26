@@ -4,13 +4,15 @@ Lean-checked partial results for Erdős Problem #287. The full conjecture remain
 
 ## Latest Lean-checked finite bound
 
-**Window 717 (December 25, 2026): approximately 3.2672368690072062 × 10^3381.** The exact cutoff is `w717U = 13590 * ((6 * 11402431^479) / 5000)` with natural-number division. The theorem excludes every hypothetical counterexample whose largest denominator is at most this cutoff, without assuming an earlier range.
+**Window 720 (December 25, 2026): approximately 6.1828698308495356 × 10^3381.** The exact cutoff is `w720U = 13590 * ((4 * 7678001437^342) / 5000)` with natural-number division. The theorem excludes every hypothetical counterexample whose largest denominator is at most this cutoff, without assuming an earlier range.
 
-- [Latest theorem](https://github.com/mmayasaurus/erdos-287-lean/blob/main/experiments/W717.lean) and [replay note](https://github.com/mmayasaurus/erdos-287-lean/blob/main/experiments/W717-replay.md).
+- [Latest theorem](https://github.com/mmayasaurus/erdos-287-lean/blob/main/experiments/W720.lean) and [replay note](https://github.com/mmayasaurus/erdos-287-lean/blob/main/experiments/W720-replay.md).
 - Lean 4.37.1 checks the joined theorem using only standard axioms; this is project verification backed by an existing checked dependency chain, not an independent replay or peer-review verdict.
 - Earlier computational certificate: [@sloan111 / Open Math Agents](https://github.com/lefttosolve2/open-math-agents/pull/333331). The project formalized and extended that certificate, then developed additional prime-power windows. The conjecture remains open; the cutoff is finite.
 
 The following sections preserve earlier milestones and structural experiments.
+
+[Single-charge frozen margin](experiments/FrozenSingleChargeTransfer.lean), [weighted left envelope](experiments/FrozenGreedyWeighted.lean), [weighted right envelope](experiments/FrozenGreedyTailWeighted.lean), and [joint product support](experiments/FrozenProductSupport.lean). [Scope](experiments/FrozenSingleCharge-REPLAY.md).
 
 [Incremental frozen envelopes](experiments/IncrementalFrozenEnvelope.lean), [span-sensitive mass bound](experiments/FrozenGreedySpan.lean), and [location-dependent prefix control](experiments/FrozenGreedyLocal.lean). [Scope](experiments/IncrementalFrozenEnvelope-REPLAY.md).
 
