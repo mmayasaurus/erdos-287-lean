@@ -1,0 +1,3 @@
+'Erdos287.actual_triple_weights' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.equal_count_triple_grid' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.joint_count_residue_grid' depends on axioms: [propext, Classical.choice, Quot.sound]

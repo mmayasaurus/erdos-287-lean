@@ -1,0 +1,9 @@
+# Exact reserve correction with protected interpolation
+Lean 4.37.1 staged verification using the existing checked dependency chain.
+The finite seed/refinement/width construction is inspired by David Rosa's
+[switches.md](https://github.com/davidautentico/erdos_problems_from_jaen/blob/main/problems/287/proofs/switches.md)
+and [progressions.md](https://github.com/davidautentico/erdos_problems_from_jaen/blob/main/problems/287/proofs/progressions.md).
+ReserveGridExtension verifies exact full interval extension and residue refinement. ReserveHierarchy verifies arbitrary finite hierarchies. ReserveCorrection and ActualReserveFixture verify actual gap-safe reciprocal deletion, including every one of the 63 residual numerators 60..122 on grid 420 in the full interval 9..141. Seed grid 60 is refined by factor 7. This is a repair demonstration, not a sum-one counterexample.
+The protected path chain strengthens the earlier actual high-congruence density theorem to preserve the intersection of its two endpoint masks. If a correction reserve and its neighbors are present in both, all its sites stay clear. ProtectedHighReserveCorrection joins the full uniform density theorem, exact complementary LCM mass grid and certified deletion interval: any fixed-tolerance starting mass in the interval's interior with sufficient margin can be corrected exactly. The existence of the necessary bracketing masks and full clear residue-complete reserve hierarchy at all scales is not proved. No conclusion of Rosa's claimed analytical lifting is assumed.
+KernelMassGrid separately formalizes a coarser affine numerator lattice via a modular pivot and fixed cardinality. KernelGapFixture verifies actual weights for three reciprocal switches, and a simple integer modular sharpening. These are necessary conditions; not sufficient Boolean feasibility.
+All printed axioms are propext, Classical.choice, Quot.sound. Full conjecture open.

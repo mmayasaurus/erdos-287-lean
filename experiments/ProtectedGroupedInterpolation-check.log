@@ -1,0 +1,1 @@
+'Erdos287.protected_grouped_interpolation' depends on axioms: [propext, Classical.choice, Quot.sound]

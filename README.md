@@ -4,13 +4,15 @@ Lean-checked partial results for Erdős Problem #287. The full conjecture remain
 
 ## Latest Lean-checked finite bound
 
-**Window 760 (December 26, 2026): approximately 5.9171920603737474 × 10^3388.** The exact cutoff is `w760U = 13590 * ((2 * 9221768681^340 - 1) / 5000)` with natural-number division. The theorem excludes every hypothetical counterexample whose largest denominator is at most this cutoff, without assuming an earlier range.
+**Window 764 (December 26, 2026): approximately 1.6967318481204200 × 10^3389.** The exact cutoff is `w764U = 13590 * ((4 * 1084381609^375) / 5000)` with natural-number division. The theorem excludes every hypothetical counterexample whose largest denominator is at most this cutoff, without assuming an earlier range.
 
-- [Latest theorem](https://github.com/mmayasaurus/erdos-287-lean/blob/main/experiments/W760.lean) and [replay note](https://github.com/mmayasaurus/erdos-287-lean/blob/main/experiments/W760-replay.md).
+- [Latest theorem](https://github.com/mmayasaurus/erdos-287-lean/blob/main/experiments/W764.lean) and [replay note](https://github.com/mmayasaurus/erdos-287-lean/blob/main/experiments/W764-replay.md).
 - Lean 4.37.1 checks the joined theorem using only standard axioms; this is project verification backed by an existing checked dependency chain, not an independent replay or peer-review verdict.
 - Earlier computational certificate: [@sloan111 / Open Math Agents](https://github.com/lefttosolve2/open-math-agents/pull/333331). The project formalized and extended that certificate, then developed additional prime-power windows. The conjecture remains open; the cutoff is finite.
 
 The following sections preserve earlier milestones and structural experiments.
+
+[Protected high-reserve exact correction](experiments/ProtectedHighReserveCorrection.lean), [finite reserve hierarchy](experiments/ReserveHierarchy.lean), [actual 63-point repair fixture](experiments/ActualReserveFixture.lean), [kernel numerator grid](experiments/KernelMassGrid.lean), [scope and replay](experiments/ProtectedHighReserveCorrection-REPLAY.md).
 
 [Uniform actual high-congruence interpolation](experiments/CanonicalHighMassDensity.lean), [exact crossing criterion](experiments/ExactLatticeCrossing.lean), [resolution barrier](experiments/HighResolutionBarrier.lean), [scope and replay](experiments/CanonicalHighMassDensity-REPLAY.md).
 

@@ -1,0 +1,1 @@
+'Erdos287.interpolation_reserve_bridge' depends on axioms: [propext, Classical.choice, Quot.sound]
