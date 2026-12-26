@@ -4,13 +4,15 @@ Lean-checked partial results for Erdős Problem #287. The full conjecture remain
 
 ## Latest Lean-checked finite bound
 
-**Window 849 (December 26, 2026): approximately 1.2596508855482792 × 10^3405.** The exact cutoff is `w849U = 13590 * ((2 * 3139639^524 - 1) / 5000)` with natural-number division. The theorem excludes every hypothetical counterexample whose largest denominator is at most this cutoff, without assuming an earlier range.
+**Window 855 (December 26, 2026): approximately 1.8492079948316086 × 10^3406.** The exact cutoff is `w855U = 13590 * ((4 * 9932616098827^262) / 5000)` with natural-number division. The theorem excludes every hypothetical counterexample whose largest denominator is at most this cutoff, without assuming an earlier range.
 
-- [Latest theorem](https://github.com/mmayasaurus/erdos-287-lean/blob/main/experiments/W849.lean) and [replay note](https://github.com/mmayasaurus/erdos-287-lean/blob/main/experiments/W849-replay.md).
+- [Latest theorem](https://github.com/mmayasaurus/erdos-287-lean/blob/main/experiments/W855.lean) and [replay note](https://github.com/mmayasaurus/erdos-287-lean/blob/main/experiments/W855-replay.md).
 - Lean 4.37.1 checks the joined theorem using only standard axioms; this is project verification backed by an existing checked dependency chain, not an independent replay or peer-review verdict.
 - Earlier computational certificate: [@sloan111 / Open Math Agents](https://github.com/lefttosolve2/open-math-agents/pull/333331). The project formalized and extended that certificate, then developed additional prime-power windows. The conjecture remains open; the cutoff is finite.
 
 The following sections preserve earlier milestones and structural experiments.
+
+[Arbitrary row grid restriction](experiments/GeneralSharedGridPrune.lean), [automatic exact cascade](experiments/AutomaticCascade90.lean), [order-independent fixed point](experiments/AutomaticGridGreatestFixed.lean), [additional conditional branch](experiments/AutomaticCascade113.lean), [scope and replay](experiments/AutomaticGridGreatestFixed-REPLAY.md).
 
 [Complementary grid modulus](experiments/ActualSharedGridNumerator.lean), [iterated exact pruning](experiments/SharedGridRowPrune.lean), [conditional branch exclusion 286–575](experiments/SharedGridCascade575.lean), [scope and replay](experiments/SharedGridCascade575-REPLAY.md).
 

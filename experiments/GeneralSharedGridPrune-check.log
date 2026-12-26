@@ -1,0 +1,14 @@
+../../../../restore/sources/GeneralSharedGridPrune.lean:8:14: warning: Variable name `hR` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hR
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+../../../../restore/sources/GeneralSharedGridPrune.lean:8:32: warning: Variable name `hD` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hD
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+'Erdos287.arbitrary_row_shared_modulus' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.arbitrary_grid_prune_safe' depends on axioms: [propext, Classical.choice, Quot.sound]

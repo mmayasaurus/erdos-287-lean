@@ -1,0 +1,8 @@
+../../../../restore/sources/AutomaticGridMonotone.lean:9:23: warning: Variable name `hD` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hD
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+'Erdos287.grid_menu_iff_den_dvd' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.auto_grid_prune_monotone' depends on axioms: [propext, Classical.choice, Quot.sound]
