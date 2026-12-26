@@ -4,13 +4,15 @@ Lean-checked partial results for Erdős Problem #287. The full conjecture remain
 
 ## Latest Lean-checked finite bound
 
-**Window 812 (December 26, 2026): approximately 6.6214860584285631 × 10^3398.** The exact cutoff is `w812U = 13590 * ((10 * 917548958387^284) / 5000)` with natural-number division. The theorem excludes every hypothetical counterexample whose largest denominator is at most this cutoff, without assuming an earlier range.
+**Window 816 (December 26, 2026): approximately 8.0012673584454158 × 10^3399.** The exact cutoff is `w816U = 13590 * ((2 * 3984061^515 - 1) / 5000)` with natural-number division. The theorem excludes every hypothetical counterexample whose largest denominator is at most this cutoff, without assuming an earlier range.
 
-- [Latest theorem](https://github.com/mmayasaurus/erdos-287-lean/blob/main/experiments/W812.lean) and [replay note](https://github.com/mmayasaurus/erdos-287-lean/blob/main/experiments/W812-replay.md).
+- [Latest theorem](https://github.com/mmayasaurus/erdos-287-lean/blob/main/experiments/W816.lean) and [replay note](https://github.com/mmayasaurus/erdos-287-lean/blob/main/experiments/W816-replay.md).
 - Lean 4.37.1 checks the joined theorem using only standard axioms; this is project verification backed by an existing checked dependency chain, not an independent replay or peer-review verdict.
 - Earlier computational certificate: [@sloan111 / Open Math Agents](https://github.com/lefttosolve2/open-math-agents/pull/333331). The project formalized and extended that certificate, then developed additional prime-power windows. The conjecture remains open; the cutoff is finite.
 
 The following sections preserve earlier milestones and structural experiments.
+
+[Actual cofactor inclusion-exclusion sieve](experiments/ActualCofactorSieve.lean), [sieved digit correction](experiments/JointActualSievedDigitStep.lean), [complete improved bounded test](experiments/JointSievedCutoff.lean), [joint affine mass grid](experiments/JointAffineMassGrid.lean), [scope and replay](experiments/ActualCofactorSieve-REPLAY.md).
 
 [Joint sparse feasibility](experiments/JointSweepMassBudget.lean), [growing prime set budget](experiments/JointGrowingPrimeBudget.lean), [exact mass loss](experiments/JointSparseMassLoss.lean), [cofactor quotient transfer](experiments/ClearedRowQuotientTransfer.lean), [sieve reserve lower bound](experiments/JointSieveReserveBound.lean), [scope and replay](experiments/JointSparseMassLoss-REPLAY.md).
 

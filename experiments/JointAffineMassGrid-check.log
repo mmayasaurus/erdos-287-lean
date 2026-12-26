@@ -1,0 +1,9 @@
+../../../../restore/sources/JointAffineMassGrid.lean:29:21: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+../../../../restore/sources/JointAffineMassGrid.lean:29:21: warning: Unused tactic linter: `<;>` can be replaced with `;`.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+'Erdos287.joint_affine_mass_grid' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.affine_grid_intersection_obstruction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.affine_grid_range_exclusion' depends on axioms: [propext, Classical.choice, Quot.sound]

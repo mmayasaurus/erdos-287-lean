@@ -1,0 +1,2 @@
+'Erdos287.residue_progression_card' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.residue_progression_error' depends on axioms: [propext, Classical.choice, Quot.sound]

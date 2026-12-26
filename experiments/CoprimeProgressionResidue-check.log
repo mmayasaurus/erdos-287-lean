@@ -1,0 +1,2 @@
+'Erdos287.coprime_progression_residue' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.coprime_progression_error' depends on axioms: [propext, Classical.choice, Quot.sound]

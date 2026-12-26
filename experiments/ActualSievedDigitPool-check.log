@@ -1,0 +1,1 @@
+'Erdos287.actual_sieved_digit_pool' depends on axioms: [propext, Classical.choice, Quot.sound]
