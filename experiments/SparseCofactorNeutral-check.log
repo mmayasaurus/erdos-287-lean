@@ -1,0 +1,17 @@
+../../../../restore/sources/SparseCofactorNeutral.lean:29:22: warning: This simp argument is unused:
+  nsmul_eq_mul
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [Nat.cast_mul, mul_comm]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+../../../../restore/sources/SparseCofactorNeutral.lean:29:48: warning: This simp argument is unused:
+  mul_comm
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [nsmul_eq_mul, Nat.cast_mul]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'Erdos287.signed_cofactor_small_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.sparse_cofactor_neutral' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.sparse_cofactor_mass_neutral' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,2 @@
+'Erdos287.pure_zero_peeling' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.signed_pure_zero_peeling' depends on axioms: [propext, Classical.choice, Quot.sound]

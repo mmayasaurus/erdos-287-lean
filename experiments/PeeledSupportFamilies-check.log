@@ -1,0 +1,2 @@
+'Erdos287.peeled_mixed_family_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.cyclic_site_support_budget' depends on axioms: [propext, Classical.choice, Quot.sound]
