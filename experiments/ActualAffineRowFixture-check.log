@@ -1,0 +1,5 @@
+'Erdos287.actual_affine_menus' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.actual_affine_no_target' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.actual_affine_envelopes_pass' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.actual_affine_geometry' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.actual_affine_all_masks' depends on axioms: [propext, Classical.choice, Quot.sound]

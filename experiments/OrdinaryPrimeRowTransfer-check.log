@@ -1,0 +1,4 @@
+'Erdos287.ordinary_row_image_mem' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.ordinary_row_cofactor_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.ordinary_row_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.ordinary_row_signed_transfer' depends on axioms: [propext, Classical.choice, Quot.sound]

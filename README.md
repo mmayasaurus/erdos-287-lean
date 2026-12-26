@@ -4,13 +4,15 @@ Lean-checked partial results for Erdős Problem #287. The full conjecture remain
 
 ## Latest Lean-checked finite bound
 
-**Window 753 (December 26, 2026): approximately 6.1073286866976440 × 10^3387.** The exact cutoff is `w753U = 13590 * ((6 * 66027291779^313 - 1) / 5000)` with natural-number division. The theorem excludes every hypothetical counterexample whose largest denominator is at most this cutoff, without assuming an earlier range.
+**Window 755 (December 26, 2026): approximately 9.6295688053716592 × 10^3387.** The exact cutoff is `w755U = 13590 * ((6 * 7481152901^343) / 5000)` with natural-number division. The theorem excludes every hypothetical counterexample whose largest denominator is at most this cutoff, without assuming an earlier range.
 
-- [Latest theorem](https://github.com/mmayasaurus/erdos-287-lean/blob/main/experiments/W753.lean) and [replay note](https://github.com/mmayasaurus/erdos-287-lean/blob/main/experiments/W753-replay.md).
+- [Latest theorem](https://github.com/mmayasaurus/erdos-287-lean/blob/main/experiments/W755.lean) and [replay note](https://github.com/mmayasaurus/erdos-287-lean/blob/main/experiments/W755-replay.md).
 - Lean 4.37.1 checks the joined theorem using only standard axioms; this is project verification backed by an existing checked dependency chain, not an independent replay or peer-review verdict.
 - Earlier computational certificate: [@sloan111 / Open Math Agents](https://github.com/lefttosolve2/open-math-agents/pull/333331). The project formalized and extended that certificate, then developed additional prime-power windows. The conjecture remains open; the cutoff is finite.
 
 The following sections preserve earlier milestones and structural experiments.
+
+[Actual passing-mask support transfer](experiments/ActualOrdinaryPeeling.lean), [actual affine residual rejection](experiments/ActualAffineResidualRejection.lean), [scope and replay](experiments/ActualHighPrimeNormalization-REPLAY.md).
 
 [Actual peeled support and mass step](experiments/ActualPeeledSparsity.lean), [affine exact cut grid](experiments/AffineCutFamily.lean), [example](experiments/AffineCutFixture.lean), [sparse target denominator budget](experiments/ResidualTargetGridBudget.lean), [scope and replay](experiments/PeeledActualHighRows-REPLAY.md).
 
