@@ -4,13 +4,15 @@ Lean-checked partial results for Erdős Problem #287. The full conjecture remain
 
 ## Latest Lean-checked finite bound
 
-**Window 728 (December 26, 2026): approximately 1.5068461391675160 × 10^3383.** The exact cutoff is `w728U = 13590 * ((6 * 15149357^471) / 5000)` with natural-number division. The theorem excludes every hypothetical counterexample whose largest denominator is at most this cutoff, without assuming an earlier range.
+**Window 731 (December 26, 2026): approximately 6.7001805529436778 × 10^3383.** The exact cutoff is `w731U = 13590 * ((4 * 293146011787^295) / 5000)` with natural-number division. The theorem excludes every hypothetical counterexample whose largest denominator is at most this cutoff, without assuming an earlier range.
 
-- [Latest theorem](https://github.com/mmayasaurus/erdos-287-lean/blob/main/experiments/W728.lean) and [replay note](https://github.com/mmayasaurus/erdos-287-lean/blob/main/experiments/W728-replay.md).
+- [Latest theorem](https://github.com/mmayasaurus/erdos-287-lean/blob/main/experiments/W731.lean) and [replay note](https://github.com/mmayasaurus/erdos-287-lean/blob/main/experiments/W731-replay.md).
 - Lean 4.37.1 checks the joined theorem using only standard axioms; this is project verification backed by an existing checked dependency chain, not an independent replay or peer-review verdict.
 - Earlier computational certificate: [@sloan111 / Open Math Agents](https://github.com/lefttosolve2/open-math-agents/pull/333331). The project formalized and extended that certificate, then developed additional prime-power windows. The conjecture remains open; the cutoff is finite.
 
 The following sections preserve earlier milestones and structural experiments.
+
+[Rosa-inspired exact high-test reduction](experiments/HighRowAllScaleBridge.lean), [disjoint high-prime rows](experiments/HighPrimeDisjoint.lean), [parity-specific prime anchors](experiments/ParityPrimeAnchors.lean), and [finite discrepancy transfer](experiments/ParityAnchorExceptions.lean). [Scope and attribution](experiments/HighCongruenceReduction-REPLAY.md).
 
 [Bounded interacting core](experiments/FrozenCoreEndToEnd.lean), [exact positive bitset](experiments/FrozenPositiveBitset.lean), and [40-site residual fixture](experiments/FrozenCoreFixture.lean). [Scope](experiments/FrozenCoreBound-REPLAY.md).
 

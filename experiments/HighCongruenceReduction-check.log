@@ -1,0 +1,15 @@
+../../../../restore/sources/HighCongruenceReduction.lean:46:36: warning: This simp argument is unused:
+  Finset.inter_assoc
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [X]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'high_congruence_mask_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+../../../../restore/sources/HighCongruenceReduction.lean:58:5: warning: Variable name `hX` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hX
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+'high_restore_geometry' depends on axioms: [propext, Classical.choice, Quot.sound]
