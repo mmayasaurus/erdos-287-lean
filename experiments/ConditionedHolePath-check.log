@@ -1,0 +1,3 @@
+'ConditionedHoles.min_feasible' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConditionedHoles.left_slide' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConditionedHoles.left_reachable' depends on axioms: [propext, Classical.choice, Quot.sound]

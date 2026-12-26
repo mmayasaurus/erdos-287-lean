@@ -1,0 +1,3 @@
+'ConditionedHoles.residue_allowed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConditionedHoles.allowed_gap_210' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConditionedHoles.prime_conditioned_bracket' depends on axioms: [propext, Classical.choice, Quot.sound]

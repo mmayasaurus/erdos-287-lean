@@ -4,13 +4,15 @@ Lean-checked partial results for Erdős Problem #287. The full conjecture remain
 
 ## Latest Lean-checked finite bound
 
-**Window 702 (December 25, 2026): approximately 1.8763500075747433 × 10^3379.** The exact cutoff is `w702U = 13590 * ((4 * 53034920083^315) / 5000)` with natural-number division. The theorem excludes every hypothetical counterexample whose largest denominator is at most this cutoff, without assuming an earlier range.
+**Window 705 (December 25, 2026): approximately 5.7173172865433894 × 10^3379.** The exact cutoff is `w705U = 13590 * ((8 * 3089892761^356 - 1) / 5000)` with natural-number division. The theorem excludes every hypothetical counterexample whose largest denominator is at most this cutoff, without assuming an earlier range.
 
-- [Latest theorem](https://github.com/mmayasaurus/erdos-287-lean/blob/main/experiments/W702.lean) and [replay note](https://github.com/mmayasaurus/erdos-287-lean/blob/main/experiments/W702-replay.md).
+- [Latest theorem](https://github.com/mmayasaurus/erdos-287-lean/blob/main/experiments/W705.lean) and [replay note](https://github.com/mmayasaurus/erdos-287-lean/blob/main/experiments/W705-replay.md).
 - Lean 4.37.1 checks the joined theorem using only standard axioms; this is project verification backed by an existing checked dependency chain, not an independent replay or peer-review verdict.
 - Earlier computational certificate: [@sloan111 / Open Math Agents](https://github.com/lefttosolve2/open-math-agents/pull/333331). The project formalized and extended that certificate, then developed additional prime-power windows. The conjecture remains open; the cutoff is finite.
 
 The following sections preserve earlier milestones and structural experiments.
+
+[Conditioned hole connectivity](experiments/ConditionedHolePath.lean), [bounded-step mass](experiments/ConditionedConnectivity.lean), [actual conditioned interpolation](experiments/ActualConditionedBracket.lean), [uniform prime-conditioned spacing](experiments/PrimeAllowedSites.lean), and [joint singleton-prime-conditioned example](experiments/ConditionedRemote75.lean). [Scope](experiments/ConditionedHolePath-REPLAY.md).
 
 [Separated phase runs](experiments/PhaseRunCount.lean), [quantitative prime run count](experiments/QuantitativePrimeRuns.lean), [actual two-sided run mass penalty](experiments/ActualRunCountMass.lean), [quantitative mass margin](experiments/PrimeRunMassMargin.lean), [nearby length exclusion](experiments/PrimeRunLengthMargin.lean), and [uniform safe residue](experiments/ForcedHoleCongruence.lean). [Scope](experiments/PhaseRunCount-REPLAY.md).
 

@@ -1,0 +1,7 @@
+'ConditionedRemote75.all_gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConditionedRemote75.all_forced' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConditionedRemote75.high_prime_complete' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConditionedRemote75.rows' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConditionedRemote75.menus' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConditionedRemote75.exclusion' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConditionedRemote75.row_envelopes' depends on axioms: [propext, Classical.choice, Quot.sound]

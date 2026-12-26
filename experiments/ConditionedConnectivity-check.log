@@ -1,0 +1,6 @@
+../../../../restore/sources/ConditionedConnectivity.lean:16:14: warning: `Symmetric` has been deprecated: Use `Std.Symm` instead
+
+Hint: Replace the deprecated name:
+  S̵y̵m̵m̵e̵t̵r̵i̵c̵S̲t̲d̲.̲S̲y̲m̲m̲
+'ConditionedHoles.all_connected' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConditionedHoles.connected_mass_bracket' depends on axioms: [propext, Classical.choice, Quot.sound]
