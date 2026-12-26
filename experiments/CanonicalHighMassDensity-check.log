@@ -1,0 +1,1 @@
+'Erdos287.canonical_high_mass_density' depends on axioms: [propext, Classical.choice, Quot.sound]
