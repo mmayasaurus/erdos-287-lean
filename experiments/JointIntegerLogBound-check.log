@@ -1,0 +1,2 @@
+'Erdos287.logb_two_le_sqrt_large' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.nat_log_height_le_real' depends on axioms: [propext, Classical.choice, Quot.sound]

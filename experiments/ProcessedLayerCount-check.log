@@ -1,0 +1,2 @@
+'Erdos287.processed_layer_card_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.assigned_processed_budget' depends on axioms: [propext, Classical.choice, Quot.sound]

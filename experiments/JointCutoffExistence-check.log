@@ -1,0 +1,3 @@
+'Erdos287.joint_cutoff_exists' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.joint_cutoff_card' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.joint_fixed_prime_bounded_test' depends on axioms: [propext, Classical.choice, Quot.sound]

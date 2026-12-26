@@ -1,0 +1,10 @@
+../../../../restore/sources/JointSweepStep.lean:130:57: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+../../../../restore/sources/JointSweepStep.lean:130:53: warning: Unused tactic linter: `<;>` can be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+../../../../restore/sources/JointSweepStep.lean:130:57: warning: Unused tactic linter: `tauto` is never executed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+'Erdos287.joint_sweep_step' depends on axioms: [propext, Classical.choice, Quot.sound]
