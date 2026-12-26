@@ -1,0 +1,1 @@
+'Erdos287.zero_free_fourier_large_frequency' depends on axioms: [propext, Classical.choice, Quot.sound]

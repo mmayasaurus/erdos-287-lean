@@ -1,0 +1,2 @@
+'Erdos287.inverse_frequency_progression' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.progression_energy_support' depends on axioms: [propext, Classical.choice, Quot.sound]

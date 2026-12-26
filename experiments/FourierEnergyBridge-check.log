@@ -1,0 +1,1 @@
+'Erdos287.zero_free_low_energy_frequency' depends on axioms: [propext, Classical.choice, Quot.sound]

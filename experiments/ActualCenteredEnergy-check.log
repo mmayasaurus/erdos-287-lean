@@ -1,0 +1,2 @@
+'Erdos287.centered_ratio_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.actual_zero_free_low_energy' depends on axioms: [propext, Classical.choice, Quot.sound]

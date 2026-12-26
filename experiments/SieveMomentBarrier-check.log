@@ -1,0 +1,13 @@
+../../../../restore/sources/SieveMomentBarrier.lean:61:10: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+../../../../restore/sources/SieveMomentBarrier.lean:61:6: warning: Unused tactic linter: `<;>` can be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+../../../../restore/sources/SieveMomentBarrier.lean:61:10: warning: Unused tactic linter: `ring` is never executed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+'Erdos287.occupancy_level_necessary' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.occupancy_threshold' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.classical_level_occupancy_barrier' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.occupancy_possible_iff' depends on axioms: [propext, Classical.choice, Quot.sound]

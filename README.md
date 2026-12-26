@@ -4,13 +4,15 @@ Lean-checked partial results for Erdős Problem #287. The full conjecture remain
 
 ## Latest Lean-checked finite bound
 
-**Window 745 (December 26, 2026): approximately 1.7283041461108509 × 10^3386.** The exact cutoff is `w745U = 13590 * ((4 * 1492750729^369) / 5000)` with natural-number division. The theorem excludes every hypothetical counterexample whose largest denominator is at most this cutoff, without assuming an earlier range.
+**Window 746 (December 26, 2026): approximately 2.5351236128042999 × 10^3386.** The exact cutoff is `w746U = 13590 * ((4 * 2691494921^359 - 1) / 5000)` with natural-number division. The theorem excludes every hypothetical counterexample whose largest denominator is at most this cutoff, without assuming an earlier range.
 
-- [Latest theorem](https://github.com/mmayasaurus/erdos-287-lean/blob/main/experiments/W745.lean) and [replay note](https://github.com/mmayasaurus/erdos-287-lean/blob/main/experiments/W745-replay.md).
+- [Latest theorem](https://github.com/mmayasaurus/erdos-287-lean/blob/main/experiments/W746.lean) and [replay note](https://github.com/mmayasaurus/erdos-287-lean/blob/main/experiments/W746-replay.md).
 - Lean 4.37.1 checks the joined theorem using only standard axioms; this is project verification backed by an existing checked dependency chain, not an independent replay or peer-review verdict.
 - Earlier computational certificate: [@sloan111 / Open Math Agents](https://github.com/lefttosolve2/open-math-agents/pull/333331). The project formalized and extended that certificate, then developed additional prime-power windows. The conjecture remains open; the cutoff is finite.
 
 The following sections preserve earlier milestones and structural experiments.
+
+[Exact finite Fourier count](experiments/SubsetFourierExact.lean), [actual inverse-row energy and divisor bound](experiments/InverseFourierDivisorTransfer.lean), and [idealized sieve limitation](experiments/SieveMomentBarrier.lean). [Scope and replay](experiments/SubsetFourierExact-REPLAY.md).
 
 [Pure neutral peeling and mixed core](experiments/SignedBlockPeelingPartition.lean), [aggregate core bound](experiments/PeeledSupportFamilies.lean), [sparse signed cofactor neutrality](experiments/SparseCofactorNeutral.lean), and [contact-degree plus isolated-site bound](experiments/RowDegreeDeficit.lean). [Scope and replay](experiments/PureZeroPeeling-REPLAY.md).
 

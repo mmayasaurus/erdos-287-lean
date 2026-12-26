@@ -1,0 +1,2 @@
+'Erdos287.norm_one_add_exp_double' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.character_norm_from_rep' depends on axioms: [propext, Classical.choice, Quot.sound]

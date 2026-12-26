@@ -1,0 +1,2 @@
+'Erdos287.easy_fourier_gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.inverse_low_energy_easy' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,2 @@
+'Erdos287.centered_cosine_decay' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.finite_cosine_energy_decay' depends on axioms: [propext, Classical.choice, Quot.sound]
