@@ -1,0 +1,19 @@
+../../../../restore/sources/WeightedContactAllScale.lean:11:5: warning: Variable name `hY` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hY
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+../../../../restore/sources/WeightedContactAllScale.lean:11:18: warning: Variable name `hI` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hI
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+../../../../restore/sources/WeightedContactAllScale.lean:57:4: warning: Unused tactic linter: `change
+  highLogWeight Y i * highLogWeight Y (i + 1) =
+    (Real.log i - b i) * (Real.log (i + 1) - b (i + 1))` does not change the goal.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+'Erdos287.contact_weight_exact_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.actual_shifted_divisor_identity' depends on axioms: [propext, Classical.choice, Quot.sound]

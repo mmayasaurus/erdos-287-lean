@@ -1,0 +1,1 @@
+'Erdos287.log_weight_contacts_exclude_list' depends on axioms: [propext, Classical.choice, Quot.sound]

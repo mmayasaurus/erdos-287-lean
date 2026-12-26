@@ -4,13 +4,15 @@ Lean-checked partial results for Erdős Problem #287. The full conjecture remain
 
 ## Latest Lean-checked finite bound
 
-**Window 735 (December 26, 2026): approximately 2.7785512723748063 × 10^3384.** The exact cutoff is `w735U = 13590 * ((6 * 99582499^423 - 1) / 5000)` with natural-number division. The theorem excludes every hypothetical counterexample whose largest denominator is at most this cutoff, without assuming an earlier range.
+**Window 737 (December 26, 2026): approximately 7.4314203041944993 × 10^3384.** The exact cutoff is `w737U = 13590 * ((2 * 1482858491^369) / 5000)` with natural-number division. The theorem excludes every hypothetical counterexample whose largest denominator is at most this cutoff, without assuming an earlier range.
 
-- [Latest theorem](https://github.com/mmayasaurus/erdos-287-lean/blob/main/experiments/W735.lean) and [replay note](https://github.com/mmayasaurus/erdos-287-lean/blob/main/experiments/W735-replay.md).
+- [Latest theorem](https://github.com/mmayasaurus/erdos-287-lean/blob/main/experiments/W737.lean) and [replay note](https://github.com/mmayasaurus/erdos-287-lean/blob/main/experiments/W737-replay.md).
 - Lean 4.37.1 checks the joined theorem using only standard axioms; this is project verification backed by an existing checked dependency chain, not an independent replay or peer-review verdict.
 - Earlier computational certificate: [@sloan111 / Open Math Agents](https://github.com/lefttosolve2/open-math-agents/pull/333331). The project formalized and extended that certificate, then developed additional prime-power windows. The conjecture remains open; the cutoff is finite.
 
 The following sections preserve earlier milestones and structural experiments.
+
+[Affine contact barrier](experiments/AffineContactBarrier.lean), [automatic prime contact fiber bounds](experiments/ActualContactFibers.lean), [weighted original-list reduction](experiments/ActualWeightedContact.lean), and [exact shifted divisor correlation](experiments/WeightedContactAllScale.lean). [Scope and replay](experiments/WeightedContactReduction-REPLAY.md).
 
 [Distinct reciprocal-sum entropy](experiments/ReciprocalEntropySmooth.lean), [smooth LCM factorization](experiments/SmoothGridFactorization.lean), [original-list prime exceptions](experiments/ActualHighPrimeExceptions.lean), and [end-to-end contact reduction](experiments/ActualEntropyContact.lean). [Scope and replay](experiments/ReciprocalEntropySplit-REPLAY.md).
 

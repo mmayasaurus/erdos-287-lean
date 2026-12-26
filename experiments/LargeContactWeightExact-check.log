@@ -1,0 +1,2 @@
+'Erdos287.high_log_weight_value' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.high_log_weight_zero' depends on axioms: [propext, Classical.choice, Quot.sound]

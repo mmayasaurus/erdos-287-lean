@@ -1,0 +1,2 @@
+'Erdos287.left_contact_fiber_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.right_contact_fiber_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
