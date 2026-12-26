@@ -1,0 +1,2 @@
+'ConditionedHoles.monotone_labels_from_prefix_counts' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConditionedHoles.residue_components_prefix_counts' depends on axioms: [propext, Classical.choice, Quot.sound]

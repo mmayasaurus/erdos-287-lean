@@ -1,0 +1,1 @@
+'ConditionedHoles.residue_component_bracket' depends on axioms: [propext, Classical.choice, Quot.sound]

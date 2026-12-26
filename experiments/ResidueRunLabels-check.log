@@ -1,0 +1,23 @@
+../../../../restore/sources/ResidueRunLabels.lean:19:17: warning: This simp argument is unused:
+  Nat.succ_sub_one
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [runLabel]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'ConditionedHoles.canonical_residue_components' depends on axioms: [propext, Classical.choice, Quot.sound]
+../../../../restore/sources/ResidueRunLabels.lean:40:25: warning: This simp argument is unused:
+  exR
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [exL]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+../../../../restore/sources/ResidueRunLabels.lean:44:21: warning: This simp argument is unused:
+  exL
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [exR]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'ConditionedHoles.disconnected_fiber' depends on axioms: [propext, Classical.choice, Quot.sound]
