@@ -4,13 +4,15 @@ Lean-checked partial results for Erdős Problem #287. The full conjecture remain
 
 ## Latest Lean-checked finite bound
 
-**Window 800 (December 26, 2026): approximately 2.2803540021158335 × 10^3396.** The exact cutoff is `w800U = 13590 * ((2 * 89593817^427) / 5000)` with natural-number division. The theorem excludes every hypothetical counterexample whose largest denominator is at most this cutoff, without assuming an earlier range.
+**Window 802 (December 26, 2026): approximately 1.3333862597802561 × 10^3397.** The exact cutoff is `w802U = 13590 * ((6 * 25032389^459 - 1) / 5000)` with natural-number division. The theorem excludes every hypothetical counterexample whose largest denominator is at most this cutoff, without assuming an earlier range.
 
-- [Latest theorem](https://github.com/mmayasaurus/erdos-287-lean/blob/main/experiments/W800.lean) and [replay note](https://github.com/mmayasaurus/erdos-287-lean/blob/main/experiments/W800-replay.md).
+- [Latest theorem](https://github.com/mmayasaurus/erdos-287-lean/blob/main/experiments/W802.lean) and [replay note](https://github.com/mmayasaurus/erdos-287-lean/blob/main/experiments/W802-replay.md).
 - Lean 4.37.1 checks the joined theorem using only standard axioms; this is project verification backed by an existing checked dependency chain, not an independent replay or peer-review verdict.
 - Earlier computational certificate: [@sloan111 / Open Math Agents](https://github.com/lefttosolve2/open-math-agents/pull/333331). The project formalized and extended that certificate, then developed additional prime-power windows. The conjecture remains open; the cutoff is finite.
 
 The following sections preserve earlier milestones and structural experiments.
+
+[Exact dyadic endpoint criterion](experiments/DyadicEndpointIff.lean), [general prime top-two criterion](experiments/PrimeTwoLayerEndpointIff.lean), [constant-size bound](experiments/PrimeTopTwoSize.lean), [scope and replay](experiments/PrimeTwoLayerEndpointIff-REPLAY.md).
 
 [Maximal prime-power row target coverage](experiments/MaximalPrimeRowPrescribed.lean), [dyadic neighbor local limitation](experiments/DyadicNeighborLocalBarrier.lean), [second-layer endpoint exclusion](experiments/SecondDyadicEndpointExclusion.lean), [bounded-multiple contact](experiments/BoundedMultipleContact.lean), [scope and replay](experiments/TerminalTopRowCoverage-REPLAY.md).
 
