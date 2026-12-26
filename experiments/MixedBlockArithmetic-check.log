@@ -1,0 +1,4 @@
+'Erdos287.mixed_mass_change' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.mixed_block_biUnion' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.mixed_block_delta_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.mixed_closed_blocks_pass' depends on axioms: [propext, Classical.choice, Quot.sound]
