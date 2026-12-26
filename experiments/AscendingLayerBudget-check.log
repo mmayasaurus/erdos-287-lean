@@ -1,0 +1,9 @@
+../../../../restore/sources/AscendingLayerBudget.lean:11:40: warning: Variable name `M` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _M
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+'Erdos287.short_cofactor_early_barrier' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.upper_ascending_eligible' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.upper_ascending_candidate_family' depends on axioms: [propext, Classical.choice, Quot.sound]

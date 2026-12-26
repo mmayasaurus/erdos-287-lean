@@ -1,0 +1,1 @@
+'Erdos287.actual_proper_sweep_fixture' depends on axioms: [propext, Classical.choice, Quot.sound]

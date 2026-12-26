@@ -1,0 +1,2 @@
+'Erdos287.power_layer_compact_pool' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.power_layer_sum_scale' depends on axioms: [propext, Classical.choice, Quot.sound]

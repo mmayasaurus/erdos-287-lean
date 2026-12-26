@@ -1,0 +1,3 @@
+'Erdos287.descending_power_protection' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.upper_power_auto_protect' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.upper_layer_preserves_sum' depends on axioms: [propext, Classical.choice, Quot.sound]

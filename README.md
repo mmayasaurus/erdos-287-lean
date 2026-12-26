@@ -4,13 +4,15 @@ Lean-checked partial results for Erdős Problem #287. The full conjecture remain
 
 ## Latest Lean-checked finite bound
 
-**Window 768 (December 26, 2026): approximately 4.4410250406824598 × 10^3389.** The exact cutoff is `w768U = 13590 * ((4 * 3381551^519 - 1) / 5000)` with natural-number division. The theorem excludes every hypothetical counterexample whose largest denominator is at most this cutoff, without assuming an earlier range.
+**Window 770 (December 26, 2026): approximately 1.1585164617256747 × 10^3390.** The exact cutoff is `w770U = 13590 * ((2 * 82983569^428 - 1) / 5000)` with natural-number division. The theorem excludes every hypothetical counterexample whose largest denominator is at most this cutoff, without assuming an earlier range.
 
-- [Latest theorem](https://github.com/mmayasaurus/erdos-287-lean/blob/main/experiments/W768.lean) and [replay note](https://github.com/mmayasaurus/erdos-287-lean/blob/main/experiments/W768-replay.md).
+- [Latest theorem](https://github.com/mmayasaurus/erdos-287-lean/blob/main/experiments/W770.lean) and [replay note](https://github.com/mmayasaurus/erdos-287-lean/blob/main/experiments/W770-replay.md).
 - Lean 4.37.1 checks the joined theorem using only standard axioms; this is project verification backed by an existing checked dependency chain, not an independent replay or peer-review verdict.
 - Earlier computational certificate: [@sloan111 / Open Math Agents](https://github.com/lefttosolve2/open-math-agents/pull/333331). The project formalized and extended that certificate, then developed additional prime-power windows. The conjecture remains open; the cutoff is finite.
 
 The following sections preserve earlier milestones and structural experiments.
+
+[Compact power-layer correction](experiments/UpperLayerCorrection.lean), [actual two-layer proper-power sweep](experiments/ProperSweepGapTransfer.lean), [CRT blocking budget](experiments/ContactPeriodBudget.lean), [ascending grid eligibility](experiments/AscendingLayerBudget.lean), [scope and replay](experiments/UpperLayerCorrection-REPLAY.md).
 
 [Compact digit refinement](experiments/CompactDigitRefinement.lean), [actual 1009 prime-row compression](experiments/CompactOrdinaryFixture.lean), [alternative-site protection](experiments/SparseDigitProtection.lean), [two-site refinement](experiments/PairRefineActual.lean), [scope and replay](experiments/CompactDigitRefinement-REPLAY.md).
 

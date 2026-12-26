@@ -1,0 +1,5 @@
+../../../../restore/sources/UpperLayerCorrection.lean:44:9: warning: `Int.natCast_mod` has been deprecated: Use `Int.natCast_emod` instead
+
+Hint: Replace the deprecated name:
+  Int.natCast_e̲mod
+'Erdos287.upper_layer_compact_correction' depends on axioms: [propext, Classical.choice, Quot.sound]

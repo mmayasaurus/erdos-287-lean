@@ -1,0 +1,8 @@
+../../../../restore/sources/LayerSeedEligibility.lean:9:5: warning: Variable name `hc` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hc
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+'Erdos287.ascending_grid_eligible' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.ascending_layer_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
