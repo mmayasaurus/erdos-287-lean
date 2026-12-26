@@ -1,0 +1,4 @@
+# Protected interpolation with explicit reserve budgets
+Lean 4.37.1 staged verification; replay the new modules in dependency order:
+JointProtectedIntegerBudget, ProtectedBudgetFromCutoff, GrowingProtectedBudget, ProtectedMassCutoff, ProtectedMassOutsideExceptions.
+The number of corrections is bounded by the number of watched primes times log₂ M. On bands 16^r ≤ M < 16^(r+1), the extra reserve bound holds eventually with the same cutoff as the prior small-core proof. The last theorem combines the top-power separation criterion and mass bracket to guarantee a gap-safe list satisfying the watched prime congruences while approximating the given target mass. The arithmetic separation criterion and mass brackets remain explicit hypotheses; this does not prove an exact reciprocal sum of one or settle Erdős #287.

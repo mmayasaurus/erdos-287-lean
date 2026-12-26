@@ -1,0 +1,1 @@
+'Erdos287.protected_mass_outside_exceptions' depends on axioms: [propext, Classical.choice, Quot.sound]

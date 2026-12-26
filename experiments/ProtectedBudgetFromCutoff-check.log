@@ -1,0 +1,2 @@
+'Erdos287.protected_digit_count_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.protected_budget_from_cutoff' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,1 @@
+'Erdos287.protected_mass_from_high' depends on axioms: [propext, Classical.choice, Quot.sound]
