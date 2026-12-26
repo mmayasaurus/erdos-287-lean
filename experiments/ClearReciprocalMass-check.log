@@ -1,0 +1,2 @@
+'Erdos287.reciprocal_shift_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.reciprocal_clear_mass_envelope' depends on axioms: [propext, Classical.choice, Quot.sound]

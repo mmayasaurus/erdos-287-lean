@@ -1,0 +1,3 @@
+'Erdos287.clear_sum_union_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.selected_weight_clear_cover' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.selected_weight_two_thirds' depends on axioms: [propext, Classical.choice, Quot.sound]

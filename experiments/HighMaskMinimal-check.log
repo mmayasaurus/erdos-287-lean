@@ -1,0 +1,3 @@
+'Erdos287.exists_card_min_mask' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.minimal_mask_no_zero_deletion' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.clear_parity_delete_safe' depends on axioms: [propext, Classical.choice, Quot.sound]
