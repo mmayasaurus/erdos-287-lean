@@ -1,0 +1,2 @@
+'Erdos287.finite_offset_binary_repair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.two_digit_then_offset_repair' depends on axioms: [propext, Classical.choice, Quot.sound]

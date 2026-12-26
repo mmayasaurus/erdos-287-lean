@@ -4,13 +4,15 @@ Lean-checked partial results for Erdős Problem #287. The full conjecture remain
 
 ## Latest Lean-checked finite bound
 
-**Window 795 (December 26, 2026): approximately 1.0513966620005148 × 10^3395.** The exact cutoff is `w795U = 13590 * ((2 * 9026203^488 - 1) / 5000)` with natural-number division. The theorem excludes every hypothetical counterexample whose largest denominator is at most this cutoff, without assuming an earlier range.
+**Window 797 (December 26, 2026): approximately 5.2880550912441045 × 10^3395.** The exact cutoff is `w797U = 13590 * ((2 * 4654421749349^268 - 1) / 5000)` with natural-number division. The theorem excludes every hypothetical counterexample whose largest denominator is at most this cutoff, without assuming an earlier range.
 
-- [Latest theorem](https://github.com/mmayasaurus/erdos-287-lean/blob/main/experiments/W795.lean) and [replay note](https://github.com/mmayasaurus/erdos-287-lean/blob/main/experiments/W795-replay.md).
+- [Latest theorem](https://github.com/mmayasaurus/erdos-287-lean/blob/main/experiments/W797.lean) and [replay note](https://github.com/mmayasaurus/erdos-287-lean/blob/main/experiments/W797-replay.md).
 - Lean 4.37.1 checks the joined theorem using only standard axioms; this is project verification backed by an existing checked dependency chain, not an independent replay or peer-review verdict.
 - Earlier computational certificate: [@sloan111 / Open Math Agents](https://github.com/lefttosolve2/open-math-agents/pull/333331). The project formalized and extended that certificate, then developed additional prime-power windows. The conjecture remains open; the cutoff is finite.
 
 The following sections preserve earlier milestones and structural experiments.
+
+[Full binary repair](experiments/ActualFullDyadicRepair.lean), [unconditional odd-endpoint binary feasibility](experiments/DyadicRepairOddEndpoints.lean), [dyadic neighbor factor bound](experiments/DyadicNeighborFactorBound.lean), [scope and replay](experiments/ActualFullDyadicRepair-REPLAY.md).
 
 [Simultaneous mixed-parity ordinary-prime repair](experiments/ActualOddBackboneTargets.lean), [exact combined fixture](experiments/MixedOddRepairFixture.lean), [arithmetic-forced parity anchors](experiments/ActualParityForcedAnchors.lean), [lower dyadic-layer availability](experiments/DyadicInteriorAvailability.lean), [scope and replay](experiments/ActualOddBackboneTargets-REPLAY.md).
 
