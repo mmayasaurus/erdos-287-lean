@@ -1,0 +1,7 @@
+# Bounded sink paths and an actual sum-one affine cut
+
+Lean 4.37.1, staged check with previously compiled dependencies; only standard axioms.
+
+SinkStepBudget, SinkPathMassBridge, BoundedPassingMaskPath, PrimitivePureRowBudget, ActualPathBlockClassification, ActualInterpolationTolerance: every non-singleton strongly connected step consists of mixed blocks. Given an exceptional mixed core E with Q|E|<=4M and a bound Q*s<=M for a remainder of each pure block of size at most s+1, every step of a sink path costs at most (4M+Q)/Q sites. Pure primitive ordinary-prime blocks satisfy the individual tall-row remainder estimate after deleting one member. The classified passing interpolation theorem preserves arithmetic and gap constraints throughout the path and crosses any intermediate mass within (4M+Q)/(Qa). For M<=L*a this is at most 4L/Q+1/a. This is a conditional path theorem: actual partition classification and proper-power group coverage must still be linked to the concrete high test. It is approximate, not exact attainment.
+
+ActualSumOneAffineCut, AffineSumOneEnvelope: genuine endpoints 3 and 10, actual residual 17/30. Cut U={5,6,9} and V={4,7,8}; gap rule implies x>=1/6 and y>=1/8. Separate envelopes and denominator checks pass. Writing x=t/90 and y=u/56 leads to 28t+45u=1428 and 15<=t<=39; hence impossible. The affine proof excludes all gap-valid selections over [3,10] from summing exactly to one. This interval was covered in the previous finite bound; the example illustrates exact target rejection rather than extending coverage.

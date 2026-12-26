@@ -1,0 +1,3 @@
+'Erdos287.remaining_reachable_to_base' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.sink_step_card_budget' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.sink_path_step_budget' depends on axioms: [propext, Classical.choice, Quot.sound]

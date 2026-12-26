@@ -1,0 +1,2 @@
+'Erdos287.primitive_erase_zero_free' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.eventual_pure_tall_block_budget' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,10 @@
+../../../../restore/sources/ActualInterpolationTolerance.lean:34:31: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+../../../../restore/sources/ActualInterpolationTolerance.lean:34:27: warning: Unused tactic linter: `<;>` can be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+../../../../restore/sources/ActualInterpolationTolerance.lean:34:31: warning: Unused tactic linter: `ring` is never executed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+'Erdos287.classified_interpolation_small_error' depends on axioms: [propext, Classical.choice, Quot.sound]

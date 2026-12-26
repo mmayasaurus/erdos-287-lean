@@ -1,0 +1,2 @@
+'Erdos287.block_class_budget' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.classified_passing_interpolation' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,2 @@
+'Erdos287.sum_one_affine_envelope_pass' depends on axioms: [propext]
+'Erdos287.sum_one_affine_local_values' depends on axioms: [propext, Classical.choice, Quot.sound]
