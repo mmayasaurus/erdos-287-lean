@@ -1,0 +1,8 @@
+../../../../restore/sources/ProtectedAllDigitReserve.lean:48:50: warning: This simp argument is unused:
+  Nat.mul_assoc
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [Nat.card_Ioo, Nat.mul_comm, Nat.mul_left_comm]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'Erdos287.preallocate_all_digits' depends on axioms: [propext, Classical.choice, Quot.sound]

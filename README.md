@@ -4,13 +4,15 @@ Lean-checked partial results for Erdős Problem #287. The full conjecture remain
 
 ## Latest Lean-checked finite bound
 
-**Window 826 (December 26, 2026): approximately 9.4769781690945386 × 10^3401.** The exact cutoff is `w826U = 13590 * ((6 * 3568883^519) / 5000)` with natural-number division. The theorem excludes every hypothetical counterexample whose largest denominator is at most this cutoff, without assuming an earlier range.
+**Window 829 (December 26, 2026): approximately 2.2976188795891380 × 10^3402.** The exact cutoff is `w829U = 13590 * ((2 * 28820807^456 - 1) / 5000)` with natural-number division. The theorem excludes every hypothetical counterexample whose largest denominator is at most this cutoff, without assuming an earlier range.
 
-- [Latest theorem](https://github.com/mmayasaurus/erdos-287-lean/blob/main/experiments/W826.lean) and [replay note](https://github.com/mmayasaurus/erdos-287-lean/blob/main/experiments/W826-replay.md).
+- [Latest theorem](https://github.com/mmayasaurus/erdos-287-lean/blob/main/experiments/W829.lean) and [replay note](https://github.com/mmayasaurus/erdos-287-lean/blob/main/experiments/W829-replay.md).
 - Lean 4.37.1 checks the joined theorem using only standard axioms; this is project verification backed by an existing checked dependency chain, not an independent replay or peer-review verdict.
 - Earlier computational certificate: [@sloan111 / Open Math Agents](https://github.com/lefttosolve2/open-math-agents/pull/333331). The project formalized and extended that certificate, then developed additional prime-power windows. The conjecture remains open; the cutoff is finite.
 
 The following sections preserve earlier milestones and structural experiments.
+
+[Protected arbitrary baseline completion](experiments/BaselineProtectedPool.lean), [shared actual digit reserve](experiments/PreallocatedActualDigitPool.lean), [full-precision mass target](experiments/SievedMassTarget.lean), [scope and replay](experiments/SievedMassTarget-REPLAY.md).
 
 [Full-precision small core](experiments/FullPrecisionSmallCore.lean), [growing-prime small core](experiments/GrowingPrimeSmallCoreRate.lean), [conditional arithmetic separation](experiments/FullPrecisionOutsideExceptions.lean), [contact menu dominance](experiments/ContactMenuDominance.lean), [scope and replay](experiments/FullPrecisionSmallCore-REPLAY.md).
 
