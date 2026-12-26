@@ -1,0 +1,2 @@
+'Erdos287.actual_inverse_weight_injective' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.actual_inverse_compact_pool' depends on axioms: [propext, Classical.choice, Quot.sound]

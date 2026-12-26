@@ -1,0 +1,2 @@
+'Erdos287.reserve_interval_entropy' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.reserve_refinement_entropy' depends on axioms: [propext, Classical.choice, Quot.sound]

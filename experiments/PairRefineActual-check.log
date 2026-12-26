@@ -1,0 +1,2 @@
+'Erdos287.two_site_digit_refine' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.blocked_two_site_digit_refine' depends on axioms: [propext, Classical.choice, Quot.sound]

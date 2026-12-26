@@ -1,0 +1,5 @@
+../../../../restore/sources/SparseDigitProtection.lean:31:8: warning: `dif_pos` has been deprecated: Use `dite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  d̵i̵f̵_̵p̵o̵s̵d̲i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+'Erdos287.clear_digit_representatives' depends on axioms: [propext, Classical.choice, Quot.sound]

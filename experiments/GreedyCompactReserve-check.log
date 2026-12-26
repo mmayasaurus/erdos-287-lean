@@ -1,0 +1,1 @@
+'Erdos287.compact_residue_cover' depends on axioms: [propext, Classical.choice, Quot.sound]

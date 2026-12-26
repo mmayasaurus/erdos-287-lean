@@ -1,0 +1,1 @@
+'Erdos287.common_clear_alternatives' depends on axioms: [propext, Classical.choice, Quot.sound]

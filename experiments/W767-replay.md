@@ -1,0 +1,2 @@
+# Window 767
+Lean 4.37.1 staged verification, using the existing checked dependency chain. Run the Lake environment's Lean on W767.lean with its dependencies available; see W767-check.log. The joined theorem is `Erdos287.gap_at_least_three_w767`. Only propext, Classical.choice and Quot.sound are reported. Exact candidate data: W767-hit.json. This is finite coverage, not a complete conjecture or independent replay.
