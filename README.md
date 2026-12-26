@@ -4,13 +4,15 @@ Lean-checked partial results for Erdős Problem #287. The full conjecture remain
 
 ## Latest Lean-checked finite bound
 
-**Window 698 (December 25, 2026): approximately 2.9362675771169803 × 10^3378.** The exact cutoff is `w698U = 13590 * ((6 * 4871183^505 - 1) / 5000)` with natural-number division. The theorem excludes every hypothetical counterexample whose largest denominator is at most this cutoff, without assuming an earlier range.
+**Window 701 (December 25, 2026): approximately 1.4645640186434628 × 10^3379.** The exact cutoff is `w701U = 13590 * ((6 * 12068773^477) / 5000)` with natural-number division. The theorem excludes every hypothetical counterexample whose largest denominator is at most this cutoff, without assuming an earlier range.
 
-- [Latest theorem](https://github.com/mmayasaurus/erdos-287-lean/blob/main/experiments/W698.lean) and [replay note](https://github.com/mmayasaurus/erdos-287-lean/blob/main/experiments/W698-replay.md).
+- [Latest theorem](https://github.com/mmayasaurus/erdos-287-lean/blob/main/experiments/W701.lean) and [replay note](https://github.com/mmayasaurus/erdos-287-lean/blob/main/experiments/W701-replay.md).
 - Lean 4.37.1 checks the joined theorem using only standard axioms; this is project verification backed by an existing checked dependency chain, not an independent replay or peer-review verdict.
 - Earlier computational certificate: [@sloan111 / Open Math Agents](https://github.com/lefttosolve2/open-math-agents/pull/333331). The project formalized and extended that certificate, then developed additional prime-power windows. The conjecture remains open; the cutoff is finite.
 
 The following sections preserve earlier milestones and structural experiments.
+
+[Quantitative block exception transfer](experiments/QuantitativePhaseBlocks.lean), [actual prime grid](experiments/QuantitativePrimePhase.lean), and [reciprocal mass margin](experiments/PrimePhaseMass.lean). [Scope and analytic references](experiments/QuantitativePhaseBlocks-REPLAY.md).
 
 [Moving hole geometry and exact step mass](experiments/HoleInterpolation.lean), [finite mass bracketing](experiments/FiniteMassBracketing.lean), [fixed-cardinality path approximation](experiments/HolePathBracket.lean), [phase defect limit](experiments/HolePhaseDefects.lean), [opposite parity omissions](experiments/ForbiddenParityPhases.lean), [ordinary PNT phase count](experiments/TailPrimePhaseCount.lean), and [two-region arithmetic exclusion](experiments/TwoPhase73.lean). [Scope](experiments/HoleInterpolation-REPLAY.md).
 
