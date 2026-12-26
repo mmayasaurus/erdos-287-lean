@@ -1,0 +1,2 @@
+'Erdos287.numerator_large_prime_budget' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.distinct_numerator_exception_budget' depends on axioms: [propext, Classical.choice, Quot.sound]

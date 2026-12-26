@@ -1,0 +1,8 @@
+../../../../restore/sources/HighMaskZeroFreeBound.lean:9:32: warning: Variable name `hpos` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hpos
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+'Erdos287.zero_free_prefix_injective' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.zero_free_card_bound' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,3 @@
+'Erdos287.exists_card_max_mask' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.maximal_mask_no_zero_omission' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.maximal_mask_row_zero_free' depends on axioms: [propext, Classical.choice, Quot.sound]
