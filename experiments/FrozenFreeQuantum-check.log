@@ -1,0 +1,19 @@
+../../../../restore/sources/FrozenFreeQuantum.lean:5:46: warning: Variable name `hD` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hD
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+'free_site_iff_complement' depends on axioms: [propext]
+'free_reciprocal_quantum' depends on axioms: [propext, Classical.choice, Quot.sound]
+../../../../restore/sources/FrozenFreeQuantum.lean:59:75: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+../../../../restore/sources/FrozenFreeQuantum.lean:59:71: warning: Unused tactic linter: `<;>` can be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+../../../../restore/sources/FrozenFreeQuantum.lean:59:75: warning: Unused tactic linter: `ring` is never executed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+'free_pair_spacing' depends on axioms: [propext, Classical.choice, Quot.sound]
+'free_no_adjacent' depends on axioms: [propext, Classical.choice, Quot.sound]
