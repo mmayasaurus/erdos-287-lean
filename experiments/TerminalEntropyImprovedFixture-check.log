@@ -1,0 +1,1 @@
+'Erdos287.terminal_exception_six_to_one' depends on axioms: [propext, Classical.choice, Quot.sound]

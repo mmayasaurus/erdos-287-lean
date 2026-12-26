@@ -1,0 +1,1 @@
+'Erdos287.narrow_pool_exceptions' depends on axioms: [propext, Classical.choice, Quot.sound]
