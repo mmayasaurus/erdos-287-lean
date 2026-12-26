@@ -1,0 +1,2 @@
+'remote_pair_avoid' depends on axioms: [propext, Classical.choice, Quot.sound]
+'remote_distinct_matching' depends on axioms: [propext, Classical.choice, Quot.sound]

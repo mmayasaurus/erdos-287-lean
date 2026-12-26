@@ -4,13 +4,15 @@ Lean-checked partial results for Erdős Problem #287. The full conjecture remain
 
 ## Latest Lean-checked finite bound
 
-**Window 685 (December 25, 2026): approximately 4.8823981486866615 × 10^3375.** The exact cutoff is `w685U = 13590 * ((4 * 427390001^391 - 1) / 5000)` with natural-number division. The theorem excludes every hypothetical counterexample whose largest denominator is at most this cutoff, without assuming an earlier range.
+**Window 692 (December 25, 2026): approximately 1.9525349290700909 × 10^3377.** The exact cutoff is `w692U = 13590 * ((6 * 8504362409^340) / 5000)` with natural-number division. The theorem excludes every hypothetical counterexample whose largest denominator is at most this cutoff, without assuming an earlier range.
 
-- [Latest theorem](https://github.com/mmayasaurus/erdos-287-lean/blob/main/experiments/W685.lean) and [replay note](https://github.com/mmayasaurus/erdos-287-lean/blob/main/experiments/W685-replay.md).
+- [Latest theorem](https://github.com/mmayasaurus/erdos-287-lean/blob/main/experiments/W692.lean) and [replay note](https://github.com/mmayasaurus/erdos-287-lean/blob/main/experiments/W692-replay.md).
 - Lean 4.37.1 checks the joined theorem using only standard axioms; this is project verification backed by an existing checked dependency chain, not an independent replay or peer-review verdict.
 - Earlier computational certificate: [@sloan111 / Open Math Agents](https://github.com/lefttosolve2/open-math-agents/pull/333331). The project formalized and extended that certificate, then developed additional prime-power windows. The conjecture remains open; the cutoff is finite.
 
 The following sections preserve earlier milestones and structural experiments.
+
+[Generic remote swap geometry](experiments/IndependentGapGeometry.lean), [unconditional gap-cube size](experiments/GapNominations.lean), [remote arithmetic example](experiments/RemoteSwap78.lean), [distinct prime-row matching](experiments/HighPrimeRemotePairs.lean), [actual row geometry](experiments/HighPrimeRemoteGeometry.lean), and [matched-row modular packing](experiments/HighPrimeRemoteMasks.lean). [Scope](experiments/GapCube-REPLAY.md).
 
 [Integer growth threshold](experiments/GreedyIntegerThreshold.lean), [disjoint zero-sum packing](experiments/ZeroFlipPacking.lean), [primitive and exponential mask bounds](experiments/GreedyPackedRows.lean), [signed inverse multiplicity transfer](experiments/ResidueMultiplicityPacking.lean), [gap-safe packing](experiments/GapSafePackedRows.lean), [two-row cube test](experiments/TwoRowCube159.lean), and [rank-conflict dual](experiments/RankConflictDual.lean). [Scope](experiments/PackedRows-REPLAY.md).
 

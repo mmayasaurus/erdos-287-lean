@@ -1,0 +1,5 @@
+'RemoteSwap78.all_gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RemoteSwap78.joint_mask' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RemoteSwap78.row27_straddle' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RemoteSwap78.row25_straddle' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RemoteSwap78.exclusion' depends on axioms: [propext, Classical.choice, Quot.sound]
