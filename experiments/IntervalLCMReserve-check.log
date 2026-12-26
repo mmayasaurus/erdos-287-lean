@@ -1,0 +1,19 @@
+../../../../restore/sources/IntervalLCMReserve.lean:28:35: warning: `Finsupp.add_apply` has been deprecated: Use `add_apply` instead
+
+Note: The updated constant has a different type:
+  ∀ {F : Type u_1} {α : outParam (Type u_2)} {β : outParam (α → Type u_3)} {inst : DFunLike F α β}
+    {inst_1 : (a : α) → Add (β a)} {inst_2 : Add F} [self : IsAddApply F] (f g : F) (x : α), (f + g) x = f x + g x
+instead of
+  ∀ {ι : Type u_1} {M : Type u_3} [inst : AddZeroClass M] (g₁ g₂ : ι →₀ M) (a : ι), (g₁ + g₂) a = g₁ a + g₂ a
+
+Note: The updated constant is in a different namespace. Dot notation may need to be changed (e.g., from `x.add_apply` to `add_apply x`).
+../../../../restore/sources/IntervalLCMReserve.lean:32:78: warning: `Finset.nonempty_iff_ne_empty` has been deprecated: Use `Finset.ne_empty_iff_nonempty` instead
+
+Note: The updated constant has a different type:
+  ∀ {α : Type u_1} {s : Finset α}, s ≠ ∅ ↔ s.Nonempty
+instead of
+  ∀ {α : Type u_1} {s : Finset α}, s.Nonempty ↔ s ≠ ∅
+'Erdos287.product_dvd_lcm_distance' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.bounded_distance_product_dvd' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.distance_product_dvd_factorial' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.interval_product_dvd_lcm_factorial' depends on axioms: [propext, Classical.choice, Quot.sound]

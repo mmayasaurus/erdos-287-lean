@@ -4,13 +4,15 @@ Lean-checked partial results for Erdős Problem #287. The full conjecture remain
 
 ## Latest Lean-checked finite bound
 
-**Window 776 (December 26, 2026): approximately 2.3513562719469174 × 10^3391.** The exact cutoff is `w776U = 13590 * ((4 * 4443403^510) / 5000)` with natural-number division. The theorem excludes every hypothetical counterexample whose largest denominator is at most this cutoff, without assuming an earlier range.
+**Window 780 (December 26, 2026): approximately 1.0093163775560373 × 10^3392.** The exact cutoff is `w780U = 13590 * ((2 * 94401689429^309) / 5000)` with natural-number division. The theorem excludes every hypothetical counterexample whose largest denominator is at most this cutoff, without assuming an earlier range.
 
-- [Latest theorem](https://github.com/mmayasaurus/erdos-287-lean/blob/main/experiments/W776.lean) and [replay note](https://github.com/mmayasaurus/erdos-287-lean/blob/main/experiments/W776-replay.md).
+- [Latest theorem](https://github.com/mmayasaurus/erdos-287-lean/blob/main/experiments/W780.lean) and [replay note](https://github.com/mmayasaurus/erdos-287-lean/blob/main/experiments/W780-replay.md).
 - Lean 4.37.1 checks the joined theorem using only standard axioms; this is project verification backed by an existing checked dependency chain, not an independent replay or peer-review verdict.
 - Earlier computational certificate: [@sloan111 / Open Math Agents](https://github.com/lefttosolve2/open-math-agents/pull/333331). The project formalized and extended that certificate, then developed additional prime-power windows. The conjecture remains open; the cutoff is finite.
 
 The following sections preserve earlier milestones and structural experiments.
+
+[Recursive entropy budget](experiments/RecursiveEntropyBudget.lean), [interval LCM reserve limitation](experiments/NarrowReserveGridBarrier.lean), [delayed terminal choices](experiments/DelayedTerminalChoice.lean), [separate-band criterion](experiments/ActualSeparateBand.lean), [exact example](experiments/SeparateBandFixture.lean), [scope and replay](experiments/RecursiveEntropyBudget-REPLAY.md).
 
 [Terminal signed correction budget](experiments/TerminalSignedBudget.lean), [narrow cofactor entropy](experiments/TerminalNarrowEntropy.lean), [distinct-sum factorization](experiments/TerminalEntropyPrimeFactor.lean), [scope and replay](experiments/TerminalEntropyFactor-REPLAY.md).
 

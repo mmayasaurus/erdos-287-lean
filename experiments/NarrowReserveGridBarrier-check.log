@@ -1,0 +1,11 @@
+../../../../restore/sources/NarrowReserveGridBarrier.lean:13:10: warning: `Finset.prod_le_prod'` has been deprecated: Use `Finset.prod_le_prod` instead
+
+Hint: Replace the deprecated name:
+  Finset.prod_le_prod'̵
+../../../../restore/sources/NarrowReserveGridBarrier.lean:46:43: warning: `div_left_inj'` has been deprecated: Use `div_left_inj₀` instead
+
+Hint: Replace the deprecated name:
+  div_left_inj'̵₀̲
+'Erdos287.narrow_reserve_no_full_numerator_interval' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.narrow_reserve_grid_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.narrow_reserve_grid_not_full' depends on axioms: [propext, Classical.choice, Quot.sound]

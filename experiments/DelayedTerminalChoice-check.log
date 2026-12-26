@@ -1,0 +1,9 @@
+../../../../restore/sources/DelayedTerminalChoice.lean:16:2: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+../../../../restore/sources/DelayedTerminalChoice.lean:16:2: warning: Unused tactic linter: `<;>` can be replaced with `;`.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+'Erdos287.delayed_terminal_difference' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.delayed_terminal_grid_barrier' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.delayed_terminal_example' depends on axioms: [propext, Classical.choice, Quot.sound]
