@@ -1,0 +1,8 @@
+../../../../restore/sources/HighCoreResidueReduction.lean:26:5: warning: Variable name `hC` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hC
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+'Erdos287.isolated_high_geometry' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.high_core_residue_split' depends on axioms: [propext, Classical.choice, Quot.sound]

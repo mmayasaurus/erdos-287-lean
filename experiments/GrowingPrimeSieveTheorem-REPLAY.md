@@ -1,0 +1,6 @@
+# Growing prime sieve and high contact geometry
+Lean 4.37.1 staged checks, standard axioms only.
+JointSievedExplicitRate: uniform budget with R watched primes ≤B. JointSievedSeparatedHigh and HighCorePowerScale: if high carriers have no adjacency and avoid endpoints, high-mask test passes; if M>K², all contact sites combined are bounded by 2r(r−1), and contact sites plus two endpoints give a sufficient geometric cover of size at most 2r(r−1)+2. These statements do not establish that arithmetic constraints on those sites are compatible.
+PrimeCountingQuadratic, JointLogarithmicPrimeRate, GrowingPrimeSieveTheorem: using mathlib's prime number theorem, at sufficiently large r there exist r watched primes ≤r² and for every M≥4^r (and 0<a<M/2), an exact joint full-precision test involving ≤4^r high sites. The explicit parameter budget in JointSievedExplicitRate is sharper than that convenient upper bound.
+HighCoreResidueReduction: arbitrary isolated high choices preserve geometry once the core covers contacts and endpoints; exact residue targets then split into core and isolated contributions. The residue feasibility itself remains open.
+Replay these files in dependency order against the checked earlier modules. The full conjecture is not solved.

@@ -1,0 +1,1 @@
+'Erdos287.high_contact_core_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
