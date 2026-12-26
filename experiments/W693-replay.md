@@ -1,0 +1,2 @@
+# Window 693
+Lean 4.37.1 staged verification, using the existing checked dependency chain. Run the Lake environment's Lean on W693.lean with its dependencies available; see W693-check.log. The joined theorem is `Erdos287.gap_at_least_three_w693`. Only propext, Classical.choice and Quot.sound are reported. Exact candidate data: W693-hit.json. This is finite coverage, not a complete conjecture or independent replay.

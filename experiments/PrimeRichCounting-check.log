@@ -1,0 +1,5 @@
+'rich_count_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'rich_overlap_from_incidence' depends on axioms: [propext, Classical.choice, Quot.sound]
+'weighted_rich_overlap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'disjoint_row_capacity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'weighted_support_overlap' depends on axioms: [propext, Classical.choice, Quot.sound]

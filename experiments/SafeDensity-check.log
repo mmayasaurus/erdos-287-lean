@@ -1,0 +1,4 @@
+'safe_density_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+'safe_density_numeric' depends on axioms: [propext, Classical.choice, Quot.sound]
+'gap_count_identity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'safe_density_actual' depends on axioms: [propext, Classical.choice, Quot.sound]

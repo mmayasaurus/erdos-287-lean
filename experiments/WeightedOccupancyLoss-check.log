@@ -1,0 +1,2 @@
+'hole_mass_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'safe_mass_holes' depends on axioms: [propext, Classical.choice, Quot.sound]

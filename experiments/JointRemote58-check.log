@@ -1,0 +1,5 @@
+'JointRemote58.all_gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'JointRemote58.rows' depends on axioms: [propext, Classical.choice, Quot.sound]
+'JointRemote58.menus' depends on axioms: [propext, Classical.choice, Quot.sound]
+'JointRemote58.exclusion' depends on axioms: [propext, Classical.choice, Quot.sound]
+'JointRemote58.row_envelopes' depends on axioms: [propext, Classical.choice, Quot.sound]
