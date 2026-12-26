@@ -1,0 +1,3 @@
+'adjacentCore_subset' depends on axioms: [propext, Classical.choice, Quot.sound]
+'adjacentCore_independent' depends on axioms: [propext, Classical.choice, Quot.sound]
+'adjacentCore_card' depends on axioms: [propext, Classical.choice, Quot.sound]
