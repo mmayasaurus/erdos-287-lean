@@ -1,0 +1,3 @@
+'Erdos287.subset_target_count_fourier' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.missing_target_large_frequency' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.missing_target_low_energy' depends on axioms: [propext, Classical.choice, Quot.sound]

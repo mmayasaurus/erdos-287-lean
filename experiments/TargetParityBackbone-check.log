@@ -1,0 +1,7 @@
+../../../../restore/sources/TargetParityBackbone.lean:12:13: warning: Variable name `hU` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hU
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+'Erdos287.simultaneous_backbone_targets' depends on axioms: [propext, Classical.choice, Quot.sound]

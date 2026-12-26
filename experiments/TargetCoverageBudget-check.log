@@ -1,0 +1,2 @@
+'Erdos287.inverse_row_full_target_coverage' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.prescribed_row_coverage' depends on axioms: [propext, Classical.choice, Quot.sound]

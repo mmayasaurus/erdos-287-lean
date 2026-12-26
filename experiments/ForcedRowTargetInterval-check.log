@@ -1,0 +1,3 @@
+'Erdos287.forced_row_target_interval' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.forced_row_num_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.forced_row_residue_lower' depends on axioms: [propext, Classical.choice, Quot.sound]

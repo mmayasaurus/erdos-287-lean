@@ -1,0 +1,2 @@
+'Erdos287.forced_row_quota_target' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.quota_fixture' depends on axioms: [propext, Classical.choice, Quot.sound]
