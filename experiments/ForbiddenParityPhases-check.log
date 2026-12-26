@@ -1,0 +1,16 @@
+../../../../restore/sources/ForbiddenParityPhases.lean:22:12: warning: This simp argument is unused:
+  Nat.succ_eq_add_one
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [hodd]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+../../../../restore/sources/ForbiddenParityPhases.lean:26:12: warning: This simp argument is unused:
+  Nat.succ_eq_add_one
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [heven]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'opposite_holes_force_unit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'opposite_block_unit_count' depends on axioms: [propext, Classical.choice, Quot.sound]

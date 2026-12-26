@@ -1,0 +1,4 @@
+'HoleInterpolation.path_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HoleInterpolation.path_bracket' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HoleInterpolation.valid_path_bracket' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HoleInterpolation.fixed_card_path_bracket' depends on axioms: [propext, Classical.choice, Quot.sound]

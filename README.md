@@ -4,13 +4,15 @@ Lean-checked partial results for Erdős Problem #287. The full conjecture remain
 
 ## Latest Lean-checked finite bound
 
-**Window 695 (December 25, 2026): approximately 4.3684533807820976 × 10^3377.** The exact cutoff is `w695U = 13590 * ((6 * 1679627263^366 - 1) / 5000)` with natural-number division. The theorem excludes every hypothetical counterexample whose largest denominator is at most this cutoff, without assuming an earlier range.
+**Window 697 (December 25, 2026): approximately 1.4000814613938829 × 10^3378.** The exact cutoff is `w697U = 13590 * ((4 * 1572287^545 - 1) / 5000)` with natural-number division. The theorem excludes every hypothetical counterexample whose largest denominator is at most this cutoff, without assuming an earlier range.
 
-- [Latest theorem](https://github.com/mmayasaurus/erdos-287-lean/blob/main/experiments/W695.lean) and [replay note](https://github.com/mmayasaurus/erdos-287-lean/blob/main/experiments/W695-replay.md).
+- [Latest theorem](https://github.com/mmayasaurus/erdos-287-lean/blob/main/experiments/W697.lean) and [replay note](https://github.com/mmayasaurus/erdos-287-lean/blob/main/experiments/W697-replay.md).
 - Lean 4.37.1 checks the joined theorem using only standard axioms; this is project verification backed by an existing checked dependency chain, not an independent replay or peer-review verdict.
 - Earlier computational certificate: [@sloan111 / Open Math Agents](https://github.com/lefttosolve2/open-math-agents/pull/333331). The project formalized and extended that certificate, then developed additional prime-power windows. The conjecture remains open; the cutoff is finite.
 
 The following sections preserve earlier milestones and structural experiments.
+
+[Moving hole geometry and exact step mass](experiments/HoleInterpolation.lean), [finite mass bracketing](experiments/FiniteMassBracketing.lean), [fixed-cardinality path approximation](experiments/HolePathBracket.lean), [phase defect limit](experiments/HolePhaseDefects.lean), [opposite parity omissions](experiments/ForbiddenParityPhases.lean), [ordinary PNT phase count](experiments/TailPrimePhaseCount.lean), and [two-region arithmetic exclusion](experiments/TwoPhase73.lean). [Scope](experiments/HoleInterpolation-REPLAY.md).
 
 [Safe-site density](experiments/SafeDensity.lean), [prime alignment limitation](experiments/PrimeAlignmentBarrier.lean), [finite example](experiments/PhaseBarrierCount.lean), [high-prime incidence](experiments/PrimeIncidenceBudget.lean), [row isolation](experiments/RowIsolationBarrier.lean), [rich-row bounds](experiments/PrimeRichCounting.lean), [mass and density](experiments/MassSafeDensity.lean), [omitted mass](experiments/WeightedOccupancyLoss.lean), and [joint remote example](experiments/JointRemote58.lean). [Scope](experiments/PrimeAlignment-REPLAY.md).
 

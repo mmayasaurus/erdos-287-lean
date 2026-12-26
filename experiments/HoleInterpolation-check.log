@@ -1,0 +1,15 @@
+../../../../restore/sources/HoleInterpolation.lean:24:40: warning: Variable name `hk` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hk
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+'HoleInterpolation.pos_sep' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HoleInterpolation.kept_gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HoleInterpolation.kept_card' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HoleInterpolation.slide_stage' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HoleInterpolation.mass_identity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HoleInterpolation.mass_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HoleInterpolation.mass_step_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HoleInterpolation.stage_mass' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HoleInterpolation.final_kept_gap' depends on axioms: [propext, Classical.choice, Quot.sound]
