@@ -1,0 +1,2 @@
+'GreedyPrefixPack.frozen_variable_mass_transfer' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GreedyPrefixPack.frozen_product_target_near' depends on axioms: [propext, Classical.choice, Quot.sound]

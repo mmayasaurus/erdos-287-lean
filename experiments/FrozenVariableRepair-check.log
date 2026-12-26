@@ -1,0 +1,2 @@
+'GreedyPrefixPack.variable_repair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GreedyPrefixPack.independent_hole_keep' depends on axioms: [propext, Classical.choice, Quot.sound]

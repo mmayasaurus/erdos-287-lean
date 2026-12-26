@@ -1,0 +1,2 @@
+'subset_mass_near' depends on axioms: [propext, Classical.choice, Quot.sound]
+'frozen_variable_card_bracket' depends on axioms: [propext, Classical.choice, Quot.sound]
