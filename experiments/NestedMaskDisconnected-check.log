@@ -1,0 +1,3 @@
+'Erdos287.eleven_row_menu' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.eleven_row_no_monotone_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.eleven_row_inverse_data' does not depend on any axioms

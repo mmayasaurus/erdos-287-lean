@@ -4,13 +4,15 @@ Lean-checked partial results for Erdős Problem #287. The full conjecture remain
 
 ## Latest Lean-checked finite bound
 
-**Window 738 (December 26, 2026): approximately 1.7481327424907620 × 10^3385.** The exact cutoff is `w738U = 13590 * ((2 * 97422674653^308 - 1) / 5000)` with natural-number division. The theorem excludes every hypothetical counterexample whose largest denominator is at most this cutoff, without assuming an earlier range.
+**Window 740 (December 26, 2026): approximately 2.6365837483569852 × 10^3385.** The exact cutoff is `w740U = 13590 * ((6 * 4730845116083^267 - 1) / 5000)` with natural-number division. The theorem excludes every hypothetical counterexample whose largest denominator is at most this cutoff, without assuming an earlier range.
 
-- [Latest theorem](https://github.com/mmayasaurus/erdos-287-lean/blob/main/experiments/W738.lean) and [replay note](https://github.com/mmayasaurus/erdos-287-lean/blob/main/experiments/W738-replay.md).
+- [Latest theorem](https://github.com/mmayasaurus/erdos-287-lean/blob/main/experiments/W740.lean) and [replay note](https://github.com/mmayasaurus/erdos-287-lean/blob/main/experiments/W740-replay.md).
 - Lean 4.37.1 checks the joined theorem using only standard axioms; this is project verification backed by an existing checked dependency chain, not an independent replay or peer-review verdict.
 - Earlier computational certificate: [@sloan111 / Open Math Agents](https://github.com/lefttosolve2/open-math-agents/pull/333331). The project formalized and extended that certificate, then developed additional prime-power windows. The conjecture remains open; the cutoff is finite.
 
 The following sections preserve earlier milestones and structural experiments.
+
+[Nested primitive restoration](experiments/NestedPrimitiveChain.lean), [real row connectivity barrier](experiments/ElevenRowActual.lean), [actual S-unit support rank transfer](experiments/ActualSupportRank.lean), and [separator component budget](experiments/SeparatorRankBudget.lean). [Scope and replay](experiments/PassingMaskNested-REPLAY.md).
 
 [Minimal high-test masks](experiments/HighMaskMinimalActual.lean), [zero-sum-free clear parity classes](experiments/MinimalClearRowBound.lean), [reciprocal mass envelope](experiments/ClearReciprocalMass.lean), and [active-site conditional bound](experiments/MinimalMassBarrier.lean). [Scope and replay](experiments/HighMaskMinimal-REPLAY.md).
 

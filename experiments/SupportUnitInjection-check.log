@@ -1,0 +1,3 @@
+'Erdos287.unit_pair_code_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.unit_pair_code_injective' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.unit_pair_menu_budget' depends on axioms: [propext, Classical.choice, Quot.sound]

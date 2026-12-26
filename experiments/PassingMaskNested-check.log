@@ -1,0 +1,3 @@
+'Erdos287.nested_mask_difference_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.nested_restoration_passes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.nested_single_row_restore' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,2 @@
+'Erdos287.primitive_remove_zero_free' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.primitive_reciprocal_mass' depends on axioms: [propext, Classical.choice, Quot.sound]

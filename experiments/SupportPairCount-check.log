@@ -1,0 +1,2 @@
+'Erdos287.adjacent_good_count_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.support_rank_adjacent_budget' depends on axioms: [propext, Classical.choice, Quot.sound]
