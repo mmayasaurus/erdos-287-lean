@@ -1,0 +1,21 @@
+../../../../restore/sources/SharedGridNumerator.lean:7:56: warning: Variable name `hG` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hG
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+../../../../restore/sources/SharedGridNumerator.lean:34:23: warning: Variable name `hD` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hD
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+../../../../restore/sources/SharedGridNumerator.lean:34:32: warning: Variable name `hB` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hB
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+'Erdos287.grid_numerator_divisibility' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.cofactor_shared_grid_modulus' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.cofactor_shared_grid_empty' depends on axioms: [propext, Classical.choice, Quot.sound]

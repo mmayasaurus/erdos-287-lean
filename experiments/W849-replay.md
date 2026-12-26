@@ -1,0 +1,2 @@
+# Window 849
+Lean 4.37.1 staged verification, using the existing checked dependency chain. Run the Lake environment's Lean on W849.lean with its dependencies available; see W849-check.log. The joined theorem is `Erdos287.gap_at_least_three_w849`. Only propext, Classical.choice and Quot.sound are reported. Exact candidate data: W849-hit.json. This is finite coverage, not a complete conjecture or independent replay.

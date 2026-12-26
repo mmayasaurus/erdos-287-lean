@@ -1,0 +1,2 @@
+'Erdos287.branch575_pruned_pool' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.branch575_gap_exclusion' depends on axioms: [propext, Classical.choice, Quot.sound]

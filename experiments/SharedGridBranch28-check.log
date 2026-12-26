@@ -1,0 +1,2 @@
+'Erdos287.row28_ordinary_pass' depends on axioms: [propext, Quot.sound]
+'Erdos287.branch28_shared_grid_exclusion' depends on axioms: [propext, Classical.choice, Quot.sound]

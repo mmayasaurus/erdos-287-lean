@@ -1,0 +1,4 @@
+'Erdos287.shared_grid_menu_contains_actual' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.shared_grid_prune_safe' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.shared_grid_prune_subset' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.shared_grid_iterated_safe' depends on axioms: [propext, Classical.choice, Quot.sound]
