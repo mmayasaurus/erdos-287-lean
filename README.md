@@ -4,13 +4,15 @@ Lean-checked partial results for Erdős Problem #287. The full conjecture remain
 
 ## Latest Lean-checked finite bound
 
-**Window 733 (December 26, 2026): approximately 1.4923474405544940 × 10^3384.** The exact cutoff is `w733U = 13590 * ((6 * 1472032033^369) / 5000)` with natural-number division. The theorem excludes every hypothetical counterexample whose largest denominator is at most this cutoff, without assuming an earlier range.
+**Window 735 (December 26, 2026): approximately 2.7785512723748063 × 10^3384.** The exact cutoff is `w735U = 13590 * ((6 * 99582499^423 - 1) / 5000)` with natural-number division. The theorem excludes every hypothetical counterexample whose largest denominator is at most this cutoff, without assuming an earlier range.
 
-- [Latest theorem](https://github.com/mmayasaurus/erdos-287-lean/blob/main/experiments/W733.lean) and [replay note](https://github.com/mmayasaurus/erdos-287-lean/blob/main/experiments/W733-replay.md).
+- [Latest theorem](https://github.com/mmayasaurus/erdos-287-lean/blob/main/experiments/W735.lean) and [replay note](https://github.com/mmayasaurus/erdos-287-lean/blob/main/experiments/W735-replay.md).
 - Lean 4.37.1 checks the joined theorem using only standard axioms; this is project verification backed by an existing checked dependency chain, not an independent replay or peer-review verdict.
 - Earlier computational certificate: [@sloan111 / Open Math Agents](https://github.com/lefttosolve2/open-math-agents/pull/333331). The project formalized and extended that certificate, then developed additional prime-power windows. The conjecture remains open; the cutoff is finite.
 
 The following sections preserve earlier milestones and structural experiments.
+
+[Distinct reciprocal-sum entropy](experiments/ReciprocalEntropySmooth.lean), [smooth LCM factorization](experiments/SmoothGridFactorization.lean), [original-list prime exceptions](experiments/ActualHighPrimeExceptions.lean), and [end-to-end contact reduction](experiments/ActualEntropyContact.lean). [Scope and replay](experiments/ReciprocalEntropySplit-REPLAY.md).
 
 [Maximal high-test mask](experiments/HighMaskDisjointActual.lean), [zero-sum-free omissions](experiments/HighMaskZeroFreeBound.lean), [distinct numerator exception budget](experiments/HighPrimeExceptionGrowth.lean), and [adjacent contact reduction](experiments/HighExceptionContact.lean). [Scope and replay](experiments/HighMaskMaximal-REPLAY.md).
 

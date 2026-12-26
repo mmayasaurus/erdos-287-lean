@@ -1,0 +1,9 @@
+../../../../restore/sources/ReciprocalEntropyLargePrime.lean:7:40: warning: Variable name `hp` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hp
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+'Erdos287.multiple_sites_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.nonsmooth_card_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.reciprocal_entropy_large_prime' depends on axioms: [propext, Classical.choice, Quot.sound]

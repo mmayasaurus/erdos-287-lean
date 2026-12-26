@@ -1,0 +1,2 @@
+'Erdos287.numerator_values_card' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.numerator_entropy_exception_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
