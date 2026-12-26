@@ -1,0 +1,4 @@
+'Erdos287.cardinality_sliced_row' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.cardinality_lower_threshold' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.cardinality_upper_threshold' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.cardinality_slice_thresholds' depends on axioms: [propext, Classical.choice, Quot.sound]

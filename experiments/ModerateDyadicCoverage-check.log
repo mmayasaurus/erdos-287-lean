@@ -1,0 +1,1 @@
+'Erdos287.dyadic_moderate_target_coverage' depends on axioms: [propext, Classical.choice, Quot.sound]

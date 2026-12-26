@@ -1,0 +1,2 @@
+# Window 788
+Lean 4.37.1 staged verification, using the existing checked dependency chain. Run the Lake environment's Lean on W788.lean with its dependencies available; see W788-check.log. The joined theorem is `Erdos287.gap_at_least_three_w788`. Only propext, Classical.choice and Quot.sound are reported. Exact candidate data: W788-hit.json. This is finite coverage, not a complete conjecture or independent replay.

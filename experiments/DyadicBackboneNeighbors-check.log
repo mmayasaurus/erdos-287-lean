@@ -1,0 +1,1 @@
+'Erdos287.dyadic_neighbor_anchors' depends on axioms: [propext, Classical.choice, Quot.sound]
