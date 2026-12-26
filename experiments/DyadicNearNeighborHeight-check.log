@@ -1,0 +1,2 @@
+'Erdos287.sixth_neighbor_height' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.dyadic_neighbor_height_scale' depends on axioms: [propext, Classical.choice, Quot.sound]

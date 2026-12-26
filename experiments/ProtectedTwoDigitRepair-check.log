@@ -1,0 +1,8 @@
+../../../../restore/sources/ProtectedTwoDigitRepair.lean:44:30: warning: This simp argument is unused:
+  hyx
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [Ne.symm hyx]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'Erdos287.protected_two_low_digits_repair' depends on axioms: [propext, Classical.choice, Quot.sound]

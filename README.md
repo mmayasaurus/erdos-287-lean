@@ -4,13 +4,15 @@ Lean-checked partial results for Erdős Problem #287. The full conjecture remain
 
 ## Latest Lean-checked finite bound
 
-**Window 798 (December 26, 2026): approximately 1.2241418802714883 × 10^3396.** The exact cutoff is `w798U = 13590 * ((4 * 26252821006361^253 - 1) / 5000)` with natural-number division. The theorem excludes every hypothetical counterexample whose largest denominator is at most this cutoff, without assuming an earlier range.
+**Window 800 (December 26, 2026): approximately 2.2803540021158335 × 10^3396.** The exact cutoff is `w800U = 13590 * ((2 * 89593817^427) / 5000)` with natural-number division. The theorem excludes every hypothetical counterexample whose largest denominator is at most this cutoff, without assuming an earlier range.
 
-- [Latest theorem](https://github.com/mmayasaurus/erdos-287-lean/blob/main/experiments/W798.lean) and [replay note](https://github.com/mmayasaurus/erdos-287-lean/blob/main/experiments/W798-replay.md).
+- [Latest theorem](https://github.com/mmayasaurus/erdos-287-lean/blob/main/experiments/W800.lean) and [replay note](https://github.com/mmayasaurus/erdos-287-lean/blob/main/experiments/W800-replay.md).
 - Lean 4.37.1 checks the joined theorem using only standard axioms; this is project verification backed by an existing checked dependency chain, not an independent replay or peer-review verdict.
 - Earlier computational certificate: [@sloan111 / Open Math Agents](https://github.com/lefttosolve2/open-math-agents/pull/333331). The project formalized and extended that certificate, then developed additional prime-power windows. The conjecture remains open; the cutoff is finite.
 
 The following sections preserve earlier milestones and structural experiments.
+
+[Maximal prime-power row target coverage](experiments/MaximalPrimeRowPrescribed.lean), [dyadic neighbor local limitation](experiments/DyadicNeighborLocalBarrier.lean), [second-layer endpoint exclusion](experiments/SecondDyadicEndpointExclusion.lean), [bounded-multiple contact](experiments/BoundedMultipleContact.lean), [scope and replay](experiments/TerminalTopRowCoverage-REPLAY.md).
 
 [Full binary repair](experiments/ActualFullDyadicRepair.lean), [unconditional odd-endpoint binary feasibility](experiments/DyadicRepairOddEndpoints.lean), [dyadic neighbor factor bound](experiments/DyadicNeighborFactorBound.lean), [scope and replay](experiments/ActualFullDyadicRepair-REPLAY.md).
 

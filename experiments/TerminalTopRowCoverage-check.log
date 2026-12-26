@@ -1,0 +1,4 @@
+'Erdos287.maximal_height_lt_prime' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.maximal_row_pool_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.maximal_row_pool_half' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.eventually_maximal_row_targets' depends on axioms: [propext, Classical.choice, Quot.sound]
