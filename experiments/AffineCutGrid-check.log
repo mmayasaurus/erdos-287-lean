@@ -1,0 +1,4 @@
+'Erdos287.rational_grid_integer' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.affine_cut_congruence' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.affine_cut_lattice' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.affine_cut_unique' depends on axioms: [propext, Classical.choice, Quot.sound]

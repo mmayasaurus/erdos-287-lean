@@ -1,0 +1,8 @@
+../../../../restore/sources/ActualPeeledSparsity.lean:50:32: warning: Variable name `hδ` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hδ
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+'Erdos287.actual_peeled_sparsity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.peeled_mass_step' depends on axioms: [propext, Classical.choice, Quot.sound]

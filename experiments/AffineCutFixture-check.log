@@ -1,0 +1,2 @@
+'Erdos287.affine_cut_fixture' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.affine_cut_fixture_strict' depends on axioms: [propext, Classical.choice, Quot.sound]
