@@ -1,0 +1,1 @@
+'Erdos287.eventually_interior_four_base' depends on axioms: [propext, Classical.choice, Quot.sound]

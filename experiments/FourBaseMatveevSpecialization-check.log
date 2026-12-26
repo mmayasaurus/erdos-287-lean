@@ -1,0 +1,19 @@
+../../../../restore/sources/FourBaseMatveevSpecialization.lean:20:4: warning: Try this: 
+  haveI̵
+
+The goal is a proposition, so `have` is preferred over `haveI`.
+The difference between `have` and `haveI` is that `haveI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+../../../../restore/sources/FourBaseMatveevSpecialization.lean:66:8: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+../../../../restore/sources/FourBaseMatveevSpecialization.lean:66:4: warning: Unused tactic linter: `<;>` can be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+../../../../restore/sources/FourBaseMatveevSpecialization.lean:66:8: warning: Unused tactic linter: `ring` is never executed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+'Erdos287.four_base_constant_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.four_base_top_power_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
