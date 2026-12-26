@@ -4,13 +4,15 @@ Lean-checked partial results for Erdős Problem #287. The full conjecture remain
 
 ## Latest Lean-checked finite bound
 
-**Window 713 (December 25, 2026): approximately 6.7952883609403086 × 10^3380.** The exact cutoff is `w713U = 13590 * ((2 * 33733043^449) / 5000)` with natural-number division. The theorem excludes every hypothetical counterexample whose largest denominator is at most this cutoff, without assuming an earlier range.
+**Window 717 (December 25, 2026): approximately 3.2672368690072062 × 10^3381.** The exact cutoff is `w717U = 13590 * ((6 * 11402431^479) / 5000)` with natural-number division. The theorem excludes every hypothetical counterexample whose largest denominator is at most this cutoff, without assuming an earlier range.
 
-- [Latest theorem](https://github.com/mmayasaurus/erdos-287-lean/blob/main/experiments/W713.lean) and [replay note](https://github.com/mmayasaurus/erdos-287-lean/blob/main/experiments/W713-replay.md).
+- [Latest theorem](https://github.com/mmayasaurus/erdos-287-lean/blob/main/experiments/W717.lean) and [replay note](https://github.com/mmayasaurus/erdos-287-lean/blob/main/experiments/W717-replay.md).
 - Lean 4.37.1 checks the joined theorem using only standard axioms; this is project verification backed by an existing checked dependency chain, not an independent replay or peer-review verdict.
 - Earlier computational certificate: [@sloan111 / Open Math Agents](https://github.com/lefttosolve2/open-math-agents/pull/333331). The project formalized and extended that certificate, then developed additional prime-power windows. The conjecture remains open; the cutoff is finite.
 
 The following sections preserve earlier milestones and structural experiments.
+
+[Incremental frozen envelopes](experiments/IncrementalFrozenEnvelope.lean), [span-sensitive mass bound](experiments/FrozenGreedySpan.lean), and [location-dependent prefix control](experiments/FrozenGreedyLocal.lean). [Scope](experiments/IncrementalFrozenEnvelope-REPLAY.md).
 
 [Greedy prefix dominance](experiments/GreedyPrefixDominance.lean), [frozen maximum mass](experiments/FrozenGreedyEnvelope.lean), [frozen minimum mass](experiments/FrozenTwoSidedEnvelope.lean), [interior envelope transfer](experiments/FrozenEnvelopeInterior.lean), and [simultaneous frozen-row interpolation from the original envelope](experiments/FrozenEnvelopeSimultaneous.lean). [Scope](experiments/FrozenGreedy-REPLAY.md).
 

@@ -1,0 +1,8 @@
+../../../../restore/sources/IncrementalFrozenEnvelope.lean:77:4: warning: Unused tactic linter: `change ConditionedHoles.mass v C' y ≤ T` does not change the goal.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+../../../../restore/sources/IncrementalFrozenEnvelope.lean:79:4: warning: Unused tactic linter: `change T ≤ ConditionedHoles.mass v C' x` does not change the goal.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+'GreedyPrefixPack.incremental_frozen_bracket' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GreedyPrefixPack.incremental_frozen_rows_bracket' depends on axioms: [propext, Classical.choice, Quot.sound]
