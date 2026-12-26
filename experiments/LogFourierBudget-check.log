@@ -1,0 +1,2 @@
+'Erdos287.log_fourier_threshold' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.log_inverse_row_budget' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,1 @@
+'Erdos287.coprime_inverse_row_budget' depends on axioms: [propext, Classical.choice, Quot.sound]

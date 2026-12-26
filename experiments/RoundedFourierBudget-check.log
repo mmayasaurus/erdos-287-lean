@@ -1,0 +1,1 @@
+'Erdos287.rounded_fourier_budget' depends on axioms: [propext, Classical.choice, Quot.sound]
