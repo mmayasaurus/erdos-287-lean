@@ -1,0 +1,280 @@
+'Erdos287.fixture_a_actual_mass' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.fixture_b_actual_mass' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+../../../../restore/sources/ActualRowFixtureMass.lean:11:71: warning: This simp argument is unused:
+  A2
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [A1, B1, B2] at hn h
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+../../../../restore/sources/ActualRowFixtureMass.lean:11:74: warning: This simp argument is unused:
+  B2
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [A1, B1, A2] at hn h
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+../../../../restore/sources/ActualRowFixtureMass.lean:13:65: warning: This simp argument is unused:
+  A1
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [B1, A2, B2] at hn h
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+../../../../restore/sources/ActualRowFixtureMass.lean:13:71: warning: This simp argument is unused:
+  A2
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [A1, B1, B2] at hn h
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+../../../../restore/sources/ActualRowFixtureMass.lean:13:74: warning: This simp argument is unused:
+  B2
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [A1, B1, A2] at hn h
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+../../../../restore/sources/ActualRowFixtureMass.lean:15:113: warning: This simp argument is unused:
+  B1
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [A1, A2, B2]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+../../../../restore/sources/ActualRowFixtureMass.lean:15:116: warning: This simp argument is unused:
+  A2
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [A1, B1, B2]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+../../../../restore/sources/ActualRowFixtureMass.lean:15:119: warning: This simp argument is unused:
+  B2
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [A1, B1, A2]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+../../../../restore/sources/ActualRowFixtureMass.lean:17:110: warning: This simp argument is unused:
+  A1
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [B1, A2, B2]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+../../../../restore/sources/ActualRowFixtureMass.lean:17:116: warning: This simp argument is unused:
+  A2
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [A1, B1, B2]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+../../../../restore/sources/ActualRowFixtureMass.lean:17:119: warning: This simp argument is unused:
+  B2
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [A1, B1, A2]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+../../../../restore/sources/ActualRowFixtureMass.lean:11:96: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+../../../../restore/sources/ActualRowFixtureMass.lean:13:96: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+../../../../restore/sources/ActualRowFixtureMass.lean:15:45: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+../../../../restore/sources/ActualRowFixtureMass.lean:15:59: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+../../../../restore/sources/ActualRowFixtureMass.lean:15:87: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+../../../../restore/sources/ActualRowFixtureMass.lean:15:127: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+../../../../restore/sources/ActualRowFixtureMass.lean:17:45: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+../../../../restore/sources/ActualRowFixtureMass.lean:17:59: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+../../../../restore/sources/ActualRowFixtureMass.lean:17:87: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+../../../../restore/sources/ActualRowFixtureMass.lean:17:127: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+../../../../restore/sources/ActualRowFixtureMass.lean:11:96: warning: Unused tactic linter: `(ext n; simp [A1, B1, A2, B2] <;> omega)` is never executed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+../../../../restore/sources/ActualRowFixtureMass.lean:13:96: warning: Unused tactic linter: `(ext n; simp [A1, B1, A2, B2] <;> omega)` is never executed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+../../../../restore/sources/ActualRowFixtureMass.lean:15:12: warning: Unused tactic linter: `(apply Finset.disjoint_left.mpr; intro n hn h; simp [A1, B1, A2, B2] at hn h;
+  omega)` does not change the goal.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+../../../../restore/sources/ActualRowFixtureMass.lean:15:123: warning: Unused tactic linter: `<;>` can be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+../../../../restore/sources/ActualRowFixtureMass.lean:15:127: warning: Unused tactic linter: `omega` is never executed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+../../../../restore/sources/ActualRowFixtureMass.lean:17:12: warning: Unused tactic linter: `(apply Finset.disjoint_left.mpr; intro n hn h; simp [A1, B1, A2, B2] at hn h;
+  omega)` does not change the goal.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+../../../../restore/sources/ActualRowFixtureMass.lean:17:123: warning: Unused tactic linter: `<;>` can be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+../../../../restore/sources/ActualRowFixtureMass.lean:17:127: warning: Unused tactic linter: `omega` is never executed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+../../../../restore/sources/ActualRowFixtureMass.lean:31:65: warning: This simp argument is unused:
+  A1
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [B1, A2, B2] at hn h
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+../../../../restore/sources/ActualRowFixtureMass.lean:31:68: warning: This simp argument is unused:
+  B1
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [A1, A2, B2] at hn h
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+../../../../restore/sources/ActualRowFixtureMass.lean:31:74: warning: This simp argument is unused:
+  B2
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [A1, B1, A2] at hn h
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+../../../../restore/sources/ActualRowFixtureMass.lean:33:65: warning: This simp argument is unused:
+  A1
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [B1, A2, B2] at hn h
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+../../../../restore/sources/ActualRowFixtureMass.lean:33:68: warning: This simp argument is unused:
+  B1
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [A1, A2, B2] at hn h
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+../../../../restore/sources/ActualRowFixtureMass.lean:33:71: warning: This simp argument is unused:
+  A2
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [A1, B1, B2] at hn h
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+../../../../restore/sources/ActualRowFixtureMass.lean:35:110: warning: This simp argument is unused:
+  A1
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [B1, A2, B2]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+../../../../restore/sources/ActualRowFixtureMass.lean:35:113: warning: This simp argument is unused:
+  B1
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [A1, A2, B2]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+../../../../restore/sources/ActualRowFixtureMass.lean:35:119: warning: This simp argument is unused:
+  B2
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [A1, B1, A2]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+../../../../restore/sources/ActualRowFixtureMass.lean:37:110: warning: This simp argument is unused:
+  A1
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [B1, A2, B2]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+../../../../restore/sources/ActualRowFixtureMass.lean:37:113: warning: This simp argument is unused:
+  B1
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [A1, A2, B2]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+../../../../restore/sources/ActualRowFixtureMass.lean:37:116: warning: This simp argument is unused:
+  A2
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [A1, B1, B2]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+../../../../restore/sources/ActualRowFixtureMass.lean:31:96: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+../../../../restore/sources/ActualRowFixtureMass.lean:33:96: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+../../../../restore/sources/ActualRowFixtureMass.lean:35:45: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+../../../../restore/sources/ActualRowFixtureMass.lean:35:59: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+../../../../restore/sources/ActualRowFixtureMass.lean:35:87: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+../../../../restore/sources/ActualRowFixtureMass.lean:35:127: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+../../../../restore/sources/ActualRowFixtureMass.lean:37:45: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+../../../../restore/sources/ActualRowFixtureMass.lean:37:59: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+../../../../restore/sources/ActualRowFixtureMass.lean:37:87: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+../../../../restore/sources/ActualRowFixtureMass.lean:37:127: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+../../../../restore/sources/ActualRowFixtureMass.lean:31:96: warning: Unused tactic linter: `(ext n; simp [A1, B1, A2, B2] <;> omega)` is never executed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+../../../../restore/sources/ActualRowFixtureMass.lean:33:96: warning: Unused tactic linter: `(ext n; simp [A1, B1, A2, B2] <;> omega)` is never executed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+../../../../restore/sources/ActualRowFixtureMass.lean:35:12: warning: Unused tactic linter: `(apply Finset.disjoint_left.mpr; intro n hn h; simp [A1, B1, A2, B2] at hn h;
+  omega)` does not change the goal.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+../../../../restore/sources/ActualRowFixtureMass.lean:35:123: warning: Unused tactic linter: `<;>` can be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+../../../../restore/sources/ActualRowFixtureMass.lean:35:127: warning: Unused tactic linter: `omega` is never executed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+../../../../restore/sources/ActualRowFixtureMass.lean:37:12: warning: Unused tactic linter: `(apply Finset.disjoint_left.mpr; intro n hn h; simp [A1, B1, A2, B2] at hn h;
+  omega)` does not change the goal.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+../../../../restore/sources/ActualRowFixtureMass.lean:37:123: warning: Unused tactic linter: `<;>` can be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+../../../../restore/sources/ActualRowFixtureMass.lean:37:127: warning: Unused tactic linter: `omega` is never executed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+'Erdos287.fixture_a_actual_mass' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.fixture_b_actual_mass' depends on axioms: [propext, Classical.choice, Quot.sound]

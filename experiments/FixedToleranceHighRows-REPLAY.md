@@ -1,0 +1,7 @@
+# Fixed-tolerance support theorem and actual grid fixtures
+
+Lean 4.37.1 staged verification, only standard axioms. Dependency order: ProperPowerDyadicTail, FixedToleranceHighRows, CofactorGridTransfer, ActualSharedGridFixtures, ActualRowFixtureMass.
+
+For any Q>0, the theorem fixed_tolerance_high_rows yields a threshold B0 for B=floor(log2 M). Using t=48Q+2 and k=floor(B/t), for two zero-sum-free inverse-cofactor classes in tall ordinary prime rows p^2>M with height floor(M/p)>=2^k, their combined sizes plus the full heights of the short ordinary prime rows and proper-power carriers d^20>M^11 satisfy Q*total<=4M. This establishes the quantitative fixed-tolerance o(M) support statement for these classes; it does not assert that an arbitrary hypothetical counterexample is itself supported on these classes, nor that approximate mass yields an exact contradiction. Proper-power contribution is bounded with integer powers via exponential domination, not a new analytic hypothesis.
+
+Signed cofactor cancellation transfers actual reciprocal row mass to its cofactor LCM grid. The two genuine gap-valid mask pairs verify the method and its limitation. On [278,780], the rows for 31 and 41 have exact changes -1/252 and -5/1368, incompatible with an integer residual under the shared-grid criterion. On [123,466], two nonzero row changes (-1/140,+1/140) cancel exactly. Both pairs satisfy the gap rule, and the mass difference is rigorously checked. These are not sum-one counterexamples or a solution to the full conjecture.

@@ -1,0 +1,1 @@
+'Erdos287.signed_cofactor_grid' depends on axioms: [propext, Classical.choice, Quot.sound]

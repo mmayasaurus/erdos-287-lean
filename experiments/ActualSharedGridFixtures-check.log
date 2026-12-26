@@ -1,0 +1,7 @@
+'Erdos287.shared_grid_fixture_a' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.fixture_a_gaps' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.fixture_a_mass' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.fixture_a_not_integer_target' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.shared_grid_fixture_b' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.fixture_b_gaps' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.fixture_b_cancellation' depends on axioms: [propext, Classical.choice, Quot.sound]
