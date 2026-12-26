@@ -1,0 +1,4 @@
+'Erdos287.run_pair_actual_members' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.run_pair_distinct' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.run_add_distinct' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.even_run_mass_bound' depends on axioms: [propext, Classical.choice, Quot.sound]

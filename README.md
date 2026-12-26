@@ -4,13 +4,15 @@ Lean-checked partial results for Erdős Problem #287. The full conjecture remain
 
 ## Latest Lean-checked finite bound
 
-**Window 742 (December 26, 2026): approximately 5.6120320825737189 × 10^3385.** The exact cutoff is `w742U = 13590 * ((2 * 1668983^544 - 1) / 5000)` with natural-number division. The theorem excludes every hypothetical counterexample whose largest denominator is at most this cutoff, without assuming an earlier range.
+**Window 743 (December 26, 2026): approximately 6.4050177508644453 × 10^3385.** The exact cutoff is `w743U = 13590 * ((6 * 2251817984329^274) / 5000)` with natural-number division. The theorem excludes every hypothetical counterexample whose largest denominator is at most this cutoff, without assuming an earlier range.
 
-- [Latest theorem](https://github.com/mmayasaurus/erdos-287-lean/blob/main/experiments/W742.lean) and [replay note](https://github.com/mmayasaurus/erdos-287-lean/blob/main/experiments/W742-replay.md).
+- [Latest theorem](https://github.com/mmayasaurus/erdos-287-lean/blob/main/experiments/W743.lean) and [replay note](https://github.com/mmayasaurus/erdos-287-lean/blob/main/experiments/W743-replay.md).
 - Lean 4.37.1 checks the joined theorem using only standard axioms; this is project verification backed by an existing checked dependency chain, not an independent replay or peer-review verdict.
 - Earlier computational certificate: [@sloan111 / Open Math Agents](https://github.com/lefttosolve2/open-math-agents/pull/333331). The project formalized and extended that certificate, then developed additional prime-power windows. The conjecture remains open; the cutoff is finite.
 
 The following sections preserve earlier milestones and structural experiments.
+
+[Constructive sink-block order](experiments/SinkPathMixedActual.lean), [cyclic mixed block budget](experiments/CyclicBlockMixed.lean), [alternating difference runs](experiments/EvenRunMatching.lean), and [deficient-matching grid neutrality](experiments/DeficientRowJointNeutral.lean). [Scope and replay](experiments/SinkReachability-REPLAY.md).
 
 [Mixed gap closure](experiments/MixedGapClosure.lean), [block implication graph](experiments/MixedBlockImplications.lean), [safe block paths](experiments/MixedBlockSafePath.lean), and [exact matched-row mass neutrality](experiments/MatchedRowJointNeutral.lean). [Scope and replay](experiments/MixedGapClosure-REPLAY.md).
 
