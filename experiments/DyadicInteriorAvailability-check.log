@@ -1,0 +1,2 @@
+'Erdos287.interior_odd_multiple' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.lower_dyadic_layer_interior' depends on axioms: [propext, Classical.choice, Quot.sound]
