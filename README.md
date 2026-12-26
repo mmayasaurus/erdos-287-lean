@@ -4,13 +4,15 @@ Lean-checked partial results for Erdős Problem #287. The full conjecture remain
 
 ## Latest Lean-checked finite bound
 
-**Window 764 (December 26, 2026): approximately 1.6967318481204200 × 10^3389.** The exact cutoff is `w764U = 13590 * ((4 * 1084381609^375) / 5000)` with natural-number division. The theorem excludes every hypothetical counterexample whose largest denominator is at most this cutoff, without assuming an earlier range.
+**Window 766 (December 26, 2026): approximately 3.1109060999183826 × 10^3389.** The exact cutoff is `w766U = 13590 * ((4 * 6211937857^346) / 5000)` with natural-number division. The theorem excludes every hypothetical counterexample whose largest denominator is at most this cutoff, without assuming an earlier range.
 
-- [Latest theorem](https://github.com/mmayasaurus/erdos-287-lean/blob/main/experiments/W764.lean) and [replay note](https://github.com/mmayasaurus/erdos-287-lean/blob/main/experiments/W764-replay.md).
+- [Latest theorem](https://github.com/mmayasaurus/erdos-287-lean/blob/main/experiments/W766.lean) and [replay note](https://github.com/mmayasaurus/erdos-287-lean/blob/main/experiments/W766-replay.md).
 - Lean 4.37.1 checks the joined theorem using only standard axioms; this is project verification backed by an existing checked dependency chain, not an independent replay or peer-review verdict.
 - Earlier computational certificate: [@sloan111 / Open Math Agents](https://github.com/lefttosolve2/open-math-agents/pull/333331). The project formalized and extended that certificate, then developed additional prime-power windows. The conjecture remains open; the cutoff is finite.
 
 The following sections preserve earlier milestones and structural experiments.
+
+[Robust blocked digit refinement](experiments/BlockedGroupDigitRefine.lean), [dilation protection](experiments/DilationProtection.lean), [scaled consecutive seed](experiments/ScaledSeedFixture.lean), [240-point exact repair](experiments/CheapActualDigitFixture.lean), [scope and replay](experiments/BlockedGroupDigitRefine-REPLAY.md).
 
 [Protected high-reserve exact correction](experiments/ProtectedHighReserveCorrection.lean), [finite reserve hierarchy](experiments/ReserveHierarchy.lean), [actual 63-point repair fixture](experiments/ActualReserveFixture.lean), [kernel numerator grid](experiments/KernelMassGrid.lean), [scope and replay](experiments/ProtectedHighReserveCorrection-REPLAY.md).
 

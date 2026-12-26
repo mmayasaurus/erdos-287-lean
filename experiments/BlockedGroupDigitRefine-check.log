@@ -1,0 +1,2 @@
+'Erdos287.blocked_group_budget' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.blocked_digit_refine' depends on axioms: [propext, Classical.choice, Quot.sound]

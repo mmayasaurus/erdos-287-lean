@@ -1,0 +1,8 @@
+../../../../restore/sources/ConsecutiveReciprocalReserve.lean:8:48: warning: Variable name `hK` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hK
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+'Erdos287.reciprocal_weight_interval' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.scaled_reciprocal_reserve' depends on axioms: [propext, Classical.choice, Quot.sound]

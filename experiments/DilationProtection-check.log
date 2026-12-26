@@ -1,0 +1,3 @@
+'Erdos287.dilation_fiber_card' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.dilation_protection' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.dilation_chain_protection' depends on axioms: [propext, Classical.choice, Quot.sound]
