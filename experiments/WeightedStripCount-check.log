@@ -1,0 +1,8 @@
+../../../../restore/sources/WeightedStripCount.lean:6:39: warning: Variable name `hP` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hP
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+'Erdos287.periodic_phase_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.weighted_contact_strip' depends on axioms: [propext, Classical.choice, Quot.sound]

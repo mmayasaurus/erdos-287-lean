@@ -1,0 +1,2 @@
+'Erdos287.peng_ratio_model_lower_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.peng_half_insufficient_arbitrary_ratio' depends on axioms: [propext, Classical.choice, Quot.sound]

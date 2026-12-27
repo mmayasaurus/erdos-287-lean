@@ -1,0 +1,1 @@
+'Erdos287.c1268_count31_distinct_phases' depends on axioms: [propext, Classical.choice, Quot.sound]

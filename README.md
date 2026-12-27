@@ -4,13 +4,17 @@ Lean-checked partial results for Erdős Problem #287. The full conjecture remain
 
 ## Latest Lean-checked finite bound
 
-**Window 994 (December 27, 2026): approximately 1.9419594974750745 × 10^3434.** The exact cutoff is `w994U = 13590 * ((6 * 63451967^440) / 5000)` with natural-number division. The theorem excludes every hypothetical counterexample whose largest denominator is at most this cutoff, without assuming an earlier range.
+**Window 997 (December 27, 2026): approximately 5.6799996228098058 × 10^3434.** The exact cutoff is `w997U = 13590 * ((4 * 1944737^546) / 5000)` with natural-number division. The theorem excludes every hypothetical counterexample whose largest denominator is at most this cutoff, without assuming an earlier range.
 
-- [Latest theorem](https://github.com/mmayasaurus/erdos-287-lean/blob/main/experiments/W994.lean) and [replay note](https://github.com/mmayasaurus/erdos-287-lean/blob/main/experiments/W994-replay.md).
+- [Latest theorem](https://github.com/mmayasaurus/erdos-287-lean/blob/main/experiments/W997.lean) and [replay note](https://github.com/mmayasaurus/erdos-287-lean/blob/main/experiments/W997-replay.md).
 - Lean 4.37.1 checks the joined theorem using only standard axioms; this is project verification backed by an existing checked dependency chain, not an independent replay or peer-review verdict.
 - Earlier computational certificate: [@sloan111 / Open Math Agents](https://github.com/lefttosolve2/open-math-agents/pull/333331). The project formalized and extended that certificate, then developed additional prime-power windows. The conjecture remains open; the cutoff is finite.
 
 The following sections preserve earlier milestones and structural experiments.
+
+[Two prime-row phases exclude 12–68](experiments/RowCount1268.lean), [strict phase witnesses](experiments/RowCount1268Witness.lean), [distinct count-31 phases](experiments/RowCount1268Strict.lean), [scope and replay](experiments/RowCount1268-REPLAY.md).
+
+[Weighted periodic contact barrier](experiments/WeightedStripCount.lean), [sieve threshold](experiments/WeightedContactSieveThreshold.lean), [bounded occupancy limitation](experiments/WeightedContactBoundedOccupancy.lean), [Peng audit and scope](experiments/WeightedContactBarrier-REPLAY.md).
 
 [Four-site carry determinant](experiments/FourColumnDeterminant.lean), [actual nonunit-minor fixture](experiments/FourCarryFixture.lean), [scope and replay](experiments/FourCarryFixture-REPLAY.md).
 

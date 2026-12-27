@@ -1,0 +1,2 @@
+'Erdos287.c1268_phase4_bracket' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.c1268_phase3_step_strict' depends on axioms: [propext, Quot.sound]

@@ -1,0 +1,1 @@
+'Erdos287.bounded_contact_edge_cover' depends on axioms: [propext, Classical.choice, Quot.sound]
