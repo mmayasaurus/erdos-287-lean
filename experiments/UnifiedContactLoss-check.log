@@ -1,0 +1,50 @@
+../../../../restore/sources/UnifiedContactLoss.lean:9:5: warning: Variable name `hE` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hE
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+'Erdos287.retained_subpool_budget' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.unified_relative_loss' depends on axioms: [propext, Classical.choice, Quot.sound]
+../../../../restore/sources/UnifiedContactLoss.lean:44:5: warning: Variable name `ha` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _ha
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+../../../../restore/sources/UnifiedContactLoss.lean:44:14: warning: Variable name `hb` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hb
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+../../../../restore/sources/UnifiedContactLoss.lean:45:5: warning: Variable name `hE` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hE
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+'Erdos287.eligible_density_survives' depends on axioms: [propext, Classical.choice, Quot.sound]
+../../../../restore/sources/UnifiedContactLoss.lean:75:5: warning: Variable name `hT` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hT
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+'Erdos287.average_contact_surviving_row' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.column_contact_budget_survivor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.joint_prime_contact_survivor' depends on axioms: [propext, Classical.choice, Quot.sound]
+../../../../restore/sources/UnifiedContactLoss.lean:141:5: warning: Variable name `ha` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _ha
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+../../../../restore/sources/UnifiedContactLoss.lean:141:14: warning: Variable name `hb` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hb
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+'Erdos287.joint_contact_from_full_pool' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.joint_contact_unequal_losses' depends on axioms: [propext, Classical.choice, Quot.sound]
