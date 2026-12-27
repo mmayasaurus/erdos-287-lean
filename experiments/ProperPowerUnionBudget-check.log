@@ -1,0 +1,10 @@
+'Erdos287.proper_power_contact_two_prime_budget' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.finite_contact_union_budget' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.uniform_contact_union_budget' depends on axioms: [propext, Classical.choice, Quot.sound]
+../../../../restore/sources/ProperPowerUnionBudget.lean:101:19: warning: `dif_pos` has been deprecated: Use `dite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  d̵i̵f̵_̵p̵o̵s̵d̲i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+'Erdos287.all_bounded_power_contacts' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.bounded_proper_power_parameters' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.all_proper_power_contacts_below' depends on axioms: [propext, Classical.choice, Quot.sound]
