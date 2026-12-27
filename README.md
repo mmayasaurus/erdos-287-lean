@@ -4,13 +4,15 @@ Lean-checked partial results for Erdős Problem #287. The full conjecture remain
 
 ## Latest Lean-checked finite bound
 
-**Window 1033 (December 27, 2026): approximately 1.3191266765920582 × 10^3442.** The exact cutoff is `w1033U = 13590 * ((2 * 41836819729^324 - 1) / 5000)` with natural-number division. The theorem excludes every hypothetical counterexample whose largest denominator is at most this cutoff, without assuming an earlier range.
+**Window 1036 (December 27, 2026): approximately 3.4767131852764534 × 10^3442.** The exact cutoff is `w1036U = 13590 * ((4 * 228087689707^303) / 5000)` with natural-number division. The theorem excludes every hypothetical counterexample whose largest denominator is at most this cutoff, without assuming an earlier range.
 
-- [Latest theorem](https://github.com/mmayasaurus/erdos-287-lean/blob/main/experiments/W1033.lean) and [replay note](https://github.com/mmayasaurus/erdos-287-lean/blob/main/experiments/W1033-replay.md).
+- [Latest theorem](https://github.com/mmayasaurus/erdos-287-lean/blob/main/experiments/W1036.lean) and [replay note](https://github.com/mmayasaurus/erdos-287-lean/blob/main/experiments/W1036-replay.md).
 - Lean 4.37.1 checks the joined theorem using only standard axioms; this is project verification backed by an existing checked dependency chain, not an independent replay or peer-review verdict.
 - Earlier computational certificate: [@sloan111 / Open Math Agents](https://github.com/lefttosolve2/open-math-agents/pull/333331). The project formalized and extended that certificate, then developed additional prime-power windows. The conjecture remains open; the cutoff is finite.
 
 The following sections preserve earlier milestones and structural experiments.
+
+[Block-complement congruences](experiments/ComplementaryRankPair.lean), [adjacent-menu pruning](experiments/RankMenuAdjacency.lean), [true multi-round cascade 12–69](experiments/Rank1269FullExclusion.lean), [private difference digit](experiments/PrivateDifferenceDigit.lean), [scope and replay](experiments/Rank1269Cascade-REPLAY.md).
 
 [Complementary rank affine filter](experiments/ComplementaryRankAffine.lean), [iterated pruning](experiments/ComplementaryRankIteration.lean), [strict 11–63 fixture](experiments/Rank1163FullExclusion.lean), [three-cofactor omission mass](experiments/ThreeCofactorMass.lean), [log lower bound](experiments/ThreeCofactorLogLower.lean), [Peng audit and replay](experiments/ComplementaryRankAffine-REPLAY.md).
 

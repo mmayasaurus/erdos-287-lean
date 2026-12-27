@@ -1,0 +1,46 @@
+../../../../restore/sources/Rank1269Cascade.lean:13:118: warning: `simp` already closes the goal
+
+Hint: Use `simp` instead of `simpa`:
+  [apply] simp
+
+Note: This linter can be disabled with `set_option linter.unnecessarySimpa false`
+'Erdos287.cascade16_excludes' depends on axioms: [propext, Classical.choice, Quot.sound]
+../../../../restore/sources/Rank1269Cascade.lean:39:122: warning: `simp` already closes the goal
+
+Hint: Use `simp` instead of `simpa`:
+  [apply] simp
+
+Note: This linter can be disabled with `set_option linter.unnecessarySimpa false`
+'Erdos287.cascade17_excludes' depends on axioms: [propext, Classical.choice, Quot.sound]
+../../../../restore/sources/Rank1269Cascade.lean:65:126: warning: `simp` already closes the goal
+
+Hint: Use `simp` instead of `simpa`:
+  [apply] simp
+
+Note: This linter can be disabled with `set_option linter.unnecessarySimpa false`
+../../../../restore/sources/Rank1269Cascade.lean:173:127: warning: `simp` already closes the goal
+
+Hint: Use `simp` instead of `simpa`:
+  [apply] simp
+
+Note: This linter can be disabled with `set_option linter.unnecessarySimpa false`
+../../../../restore/sources/Rank1269Cascade.lean:261:127: warning: `simp` already closes the goal
+
+Hint: Use `simp` instead of `simpa`:
+  [apply] simp
+
+Note: This linter can be disabled with `set_option linter.unnecessarySimpa false`
+'Erdos287.cascade18_excludes' depends on axioms: [propext, Classical.choice, Quot.sound]
+../../../../restore/sources/Rank1269Cascade.lean:305:130: warning: `simp` already closes the goal
+
+Hint: Use `simp` instead of `simpa`:
+  [apply] simp
+
+Note: This linter can be disabled with `set_option linter.unnecessarySimpa false`
+../../../../restore/sources/Rank1269Cascade.lean:503:131: warning: `simp` already closes the goal
+
+Hint: Use `simp` instead of `simpa`:
+  [apply] simp
+
+Note: This linter can be disabled with `set_option linter.unnecessarySimpa false`
+'Erdos287.cascade19_excludes' depends on axioms: [propext, Classical.choice, Quot.sound]
