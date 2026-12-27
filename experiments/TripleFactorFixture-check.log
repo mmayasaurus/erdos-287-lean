@@ -1,0 +1,9 @@
+../../../../restore/sources/TripleFactorFixture.lean:18:13: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+../../../../restore/sources/TripleFactorFixture.lean:18:13: warning: Unused tactic linter: `<;>` can be replaced with `;`.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+'Erdos287.triple_nonzero_quotient_fixture' depends on axioms: [propext, choice, Quot.sound]
+'Erdos287.triple_exact_cancellation_fixture' depends on axioms: [propext, choice, Quot.sound]
+'Erdos287.triple_six_partner_bound' depends on axioms: [propext, choice, Quot.sound]

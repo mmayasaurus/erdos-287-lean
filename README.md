@@ -4,13 +4,15 @@ Lean-checked partial results for Erdős Problem #287. The full conjecture remain
 
 ## Latest Lean-checked finite bound
 
-**Window 922 (December 26, 2026): approximately 3.7918908350695593 × 10^3420.** The exact cutoff is `w922U = 13590 * ((4 * 3555067^522) / 5000)` with natural-number division. The theorem excludes every hypothetical counterexample whose largest denominator is at most this cutoff, without assuming an earlier range.
+**Window 927 (December 27, 2026): approximately 5.6782168955250933 × 10^3421.** The exact cutoff is `w927U = 13590 * ((10 * 18073993356697^258) / 5000)` with natural-number division. The theorem excludes every hypothetical counterexample whose largest denominator is at most this cutoff, without assuming an earlier range.
 
-- [Latest theorem](https://github.com/mmayasaurus/erdos-287-lean/blob/main/experiments/W922.lean) and [replay note](https://github.com/mmayasaurus/erdos-287-lean/blob/main/experiments/W922-replay.md).
+- [Latest theorem](https://github.com/mmayasaurus/erdos-287-lean/blob/main/experiments/W927.lean) and [replay note](https://github.com/mmayasaurus/erdos-287-lean/blob/main/experiments/W927-replay.md).
 - Lean 4.37.1 checks the joined theorem using only standard axioms; this is project verification backed by an existing checked dependency chain, not an independent replay or peer-review verdict.
 - Earlier computational certificate: [@sloan111 / Open Math Agents](https://github.com/lefttosolve2/open-math-agents/pull/333331). The project formalized and extended that certificate, then developed additional prime-power windows. The conjecture remains open; the cutoff is finite.
 
 The following sections preserve earlier milestones and structural experiments.
+
+[Triple signed factorization](experiments/TripleFactorDecoder.lean), [divisor-count partner budget](experiments/TriplePartnerBudget.lean), [actual triple transfer](experiments/ActualTripleFactor.lean), [exact high-prime cancellation](experiments/ActualTripleExact.lean), [scope and replay](experiments/TripleFactorDecoder-REPLAY.md).
 
 [Exact short even-power cycle obstruction](experiments/ReflectionShortExact.lean), [reflection carrier CRT uniqueness](experiments/ReflectionCRTUnique.lean), [excluded equal-square example](experiments/ReflectionActualFourFixture.lean), [reverse order exclusion](experiments/ReflectionCRTReverse.lean), [scope and replay](experiments/ReflectionMod24-REPLAY.md).
 

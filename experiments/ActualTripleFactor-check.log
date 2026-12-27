@@ -1,0 +1,2 @@
+'Erdos287.triple_sign_transform' depends on axioms: [propext]
+'Erdos287.actual_three_carrier_factor' depends on axioms: [propext, choice, Quot.sound]

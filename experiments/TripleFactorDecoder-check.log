@@ -1,0 +1,4 @@
+'Erdos287.triple_signed_factor' depends on axioms: [propext, choice, Quot.sound]
+'Erdos287.triple_signed_exact_factor' depends on axioms: [propext, choice, Quot.sound]
+'Erdos287.triple_factor_partner_unique' depends on axioms: [propext, choice, Quot.sound]
+'Erdos287.triple_partner_card_bound' depends on axioms: [propext, choice, Quot.sound]

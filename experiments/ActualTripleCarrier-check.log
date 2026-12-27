@@ -1,0 +1,34 @@
+../../../../restore/sources/ActualTripleCarrier.lean:48:83: warning: This simp argument is unused:
+  hpu
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [changeSign, hpv, hpw, u, v, w]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+../../../../restore/sources/ActualTripleCarrier.lean:48:87: warning: This simp argument is unused:
+  hpv
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [changeSign, hpu, hpw, u, v, w]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+../../../../restore/sources/ActualTripleCarrier.lean:48:91: warning: This simp argument is unused:
+  hpw
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [changeSign, hpu, hpv, u, v, w]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+../../../../restore/sources/ActualTripleCarrier.lean:49:206: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+../../../../restore/sources/ActualTripleCarrier.lean:49:16: warning: Unused tactic linter: `push_cast` does not change the goal.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+../../../../restore/sources/ActualTripleCarrier.lean:49:202: warning: Unused tactic linter: `<;>` can be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+../../../../restore/sources/ActualTripleCarrier.lean:49:206: warning: Unused tactic linter: `ring` is never executed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+'Erdos287.actual_three_carrier_numerator' depends on axioms: [propext, choice, Quot.sound]

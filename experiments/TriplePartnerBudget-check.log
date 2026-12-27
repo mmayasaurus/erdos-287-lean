@@ -1,0 +1,1 @@
+'Erdos287.triple_partner_budget' depends on axioms: [propext, choice, Quot.sound]

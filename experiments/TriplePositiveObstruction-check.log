@@ -1,0 +1,1 @@
+'Erdos287.positive_three_carrier_impossible' depends on axioms: [propext, Classical.choice, Quot.sound]
