@@ -1,0 +1,1 @@
+'Erdos287.gap_word_perm_modEq' depends on axioms: [propext, Classical.choice, Quot.sound]

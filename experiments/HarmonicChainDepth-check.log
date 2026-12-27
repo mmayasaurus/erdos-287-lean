@@ -1,0 +1,3 @@
+'Erdos287.monochromatic_chain_depth' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.monochromatic_chain_depth_large' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.harmonic_contact_contraction_large' depends on axioms: [propext, Classical.choice, Quot.sound]

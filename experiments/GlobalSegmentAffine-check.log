@@ -1,0 +1,2 @@
+'Erdos287.global_segment_count_affine' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.even_min_segment_weight' depends on axioms: [propext, Classical.choice, Quot.sound]

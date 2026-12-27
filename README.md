@@ -4,13 +4,17 @@ Lean-checked partial results for Erdős Problem #287. The full conjecture remain
 
 ## Latest Lean-checked finite bound
 
-**Window 971 (December 27, 2026): approximately 1.5124384063019910 × 10^3430.** The exact cutoff is `w971U = 13590 * ((4 * 175022148463^305) / 5000)` with natural-number division. The theorem excludes every hypothetical counterexample whose largest denominator is at most this cutoff, without assuming an earlier range.
+**Window 976 (December 27, 2026): approximately 3.7253727906886351 × 10^3431.** The exact cutoff is `w976U = 13590 * ((2 * 22364335222709^257) / 5000)` with natural-number division. The theorem excludes every hypothetical counterexample whose largest denominator is at most this cutoff, without assuming an earlier range.
 
-- [Latest theorem](https://github.com/mmayasaurus/erdos-287-lean/blob/main/experiments/W971.lean) and [replay note](https://github.com/mmayasaurus/erdos-287-lean/blob/main/experiments/W971-replay.md).
+- [Latest theorem](https://github.com/mmayasaurus/erdos-287-lean/blob/main/experiments/W976.lean) and [replay note](https://github.com/mmayasaurus/erdos-287-lean/blob/main/experiments/W976-replay.md).
 - Lean 4.37.1 checks the joined theorem using only standard axioms; this is project verification backed by an existing checked dependency chain, not an independent replay or peer-review verdict.
 - Earlier computational certificate: [@sloan111 / Open Math Agents](https://github.com/lefttosolve2/open-math-agents/pull/333331). The project formalized and extended that certificate, then developed additional prime-power windows. The conjecture remains open; the cutoff is finite.
 
 The following sections preserve earlier milestones and structural experiments.
+
+[Exact fixed-gap-count modulus characterization](experiments/GapWordAffineExact.lean), [actual list transfer](experiments/GapWordListTransfer.lean), [surplus affine collapse](experiments/SurplusAffineCollapse.lean), [odd minimum pair collapse](experiments/MinCountPairCollapse.lean), [segment composition](experiments/GlobalSegmentAffine.lean), [scope and replay](experiments/SurplusAffineCollapse-REPLAY.md).
+
+[Harmonic contact contraction](experiments/AdjacentWeightPairGap.lean), [uniform monochromatic chain depth](experiments/HarmonicChainDepth.lean), [scope and replay](experiments/HarmonicChainDepth-REPLAY.md).
 
 [Minimum-count affine segment constraints](experiments/MinCountAffine.lean), [sharp single-switch paths](experiments/MinCountAffineSharp.lean), [scope and replay](experiments/MinCountAffine-REPLAY.md).
 

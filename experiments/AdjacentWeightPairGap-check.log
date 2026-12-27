@@ -1,0 +1,15 @@
+../../../../restore/sources/AdjacentWeightPairGap.lean:16:2: warning: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+../../../../restore/sources/AdjacentWeightPairGap.lean:9:27: warning: Variable name `hz` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hz
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+'Erdos287.harmonic_contact_contraction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.monotone_ratio_chain' depends on axioms: [propext, Classical.choice, Quot.sound]

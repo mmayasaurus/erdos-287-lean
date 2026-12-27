@@ -1,0 +1,2 @@
+# Bounded monochromatic dependency path
+For a harmonic triple x(y+z)=yz of positive denominators in ratio ≤8, y≥8x/7; adjacency to the deleted singleton X implies 7(X+1)≥8x. For x≥56 this gives 8X≥9x. If all singleton values lie in [a,8a], a>0, a chain of 18 such contractions is impossible. The more general contraction and path multiplication are Lean verified. This does not bound mixed-orientation SCC imbalance by one, and the counting argument for branching SCC patterns is still outside the formalization.

@@ -1,0 +1,1 @@
+'Erdos287.surplus_affine_collapse' depends on axioms: [propext, Classical.choice, Quot.sound]
