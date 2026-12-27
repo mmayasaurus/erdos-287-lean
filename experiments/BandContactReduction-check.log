@@ -1,0 +1,20 @@
+'Erdos287.counterexample_fixed_band' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.counterexample_band_retained_exception' depends on axioms: [propext, Classical.choice, Quot.sound]
+../../../../restore/sources/BandContactReduction.lean:168:4: warning: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+../../../../restore/sources/BandContactReduction.lean:172:4: warning: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+'Erdos287.band_bad_prime_subset' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.band_entropy_contacts_exclude' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -4,13 +4,15 @@ Lean-checked partial results for Erdős Problem #287. The full conjecture remain
 
 ## Latest Lean-checked finite bound
 
-**Window 1016 (December 27, 2026): approximately 1.2008845212718609 × 10^3439.** The exact cutoff is `w1016U = 13590 * ((6 * 2980753^531) / 5000)` with natural-number division. The theorem excludes every hypothetical counterexample whose largest denominator is at most this cutoff, without assuming an earlier range.
+**Window 1021 (December 27, 2026): approximately 6.6008124755973713 × 10^3439.** The exact cutoff is `w1021U = 13590 * ((4 * 378786863381^297 - 1) / 5000)` with natural-number division. The theorem excludes every hypothetical counterexample whose largest denominator is at most this cutoff, without assuming an earlier range.
 
-- [Latest theorem](https://github.com/mmayasaurus/erdos-287-lean/blob/main/experiments/W1016.lean) and [replay note](https://github.com/mmayasaurus/erdos-287-lean/blob/main/experiments/W1016-replay.md).
+- [Latest theorem](https://github.com/mmayasaurus/erdos-287-lean/blob/main/experiments/W1021.lean) and [replay note](https://github.com/mmayasaurus/erdos-287-lean/blob/main/experiments/W1021-replay.md).
 - Lean 4.37.1 checks the joined theorem using only standard axioms; this is project verification backed by an existing checked dependency chain, not an independent replay or peer-review verdict.
 - Earlier computational certificate: [@sloan111 / Open Math Agents](https://github.com/lefttosolve2/open-math-agents/pull/333331). The project formalized and extended that certificate, then developed additional prime-power windows. The conjecture remains open; the cutoff is finite.
 
 The following sections preserve earlier milestones and structural experiments.
+
+[Inverse entropy threshold](experiments/InverseEntropyThreshold.lean), [height improvement](experiments/EntropyInverseGrowthLog.lean), [actual band contact transfer](experiments/BandContactReduction.lean), [inverse-band contact budget](experiments/InverseBandContactBudget.lean), [strict power saving](experiments/EntropyThresholdPowerTransfer.lean), [scope and replay](experiments/InverseBandContactBudget-REPLAY.md).
 
 [Fixed-marker charge bounds](experiments/TerminalEntropyChargeBounds.lean), [strict terminal-band entropy saving](experiments/StrictBandEntropy.lean), [uniform exception transfer](experiments/BandEntropyExceptionTransfer.lean), [single-height numerator budget](experiments/BandHeightNumeratorBudget.lean), [scope and replay](experiments/StrictBandEntropy-REPLAY.md).
 

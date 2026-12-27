@@ -1,0 +1,1 @@
+'Erdos287.band_power_threshold_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
