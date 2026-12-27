@@ -1,0 +1,3 @@
+'Erdos287.short_high_compatible_geometry' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.short_high_compatible_arithmetic' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.short_high_compatible_toggle_fixture' depends on axioms: [propext, Classical.choice, Quot.sound]
