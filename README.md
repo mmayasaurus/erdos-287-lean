@@ -4,13 +4,15 @@ Lean-checked partial results for Erdős Problem #287. The full conjecture remain
 
 ## Latest Lean-checked finite bound
 
-**Window 906 (December 26, 2026): approximately 1.0802316823610389 × 10^3417.** The exact cutoff is `w906U = 13590 * ((2 * 2300497^537 - 1) / 5000)` with natural-number division. The theorem excludes every hypothetical counterexample whose largest denominator is at most this cutoff, without assuming an earlier range.
+**Window 912 (December 26, 2026): approximately 2.1484523959861818 × 10^3418.** The exact cutoff is `w912U = 13590 * ((4 * 15881189711^335 - 1) / 5000)` with natural-number division. The theorem excludes every hypothetical counterexample whose largest denominator is at most this cutoff, without assuming an earlier range.
 
-- [Latest theorem](https://github.com/mmayasaurus/erdos-287-lean/blob/main/experiments/W906.lean) and [replay note](https://github.com/mmayasaurus/erdos-287-lean/blob/main/experiments/W906-replay.md).
+- [Latest theorem](https://github.com/mmayasaurus/erdos-287-lean/blob/main/experiments/W912.lean) and [replay note](https://github.com/mmayasaurus/erdos-287-lean/blob/main/experiments/W912-replay.md).
 - Lean 4.37.1 checks the joined theorem using only standard axioms; this is project verification backed by an existing checked dependency chain, not an independent replay or peer-review verdict.
 - Earlier computational certificate: [@sloan111 / Open Math Agents](https://github.com/lefttosolve2/open-math-agents/pull/333331). The project formalized and extended that certificate, then developed additional prime-power windows. The conjecture remains open; the cutoff is finite.
 
 The following sections preserve earlier milestones and structural experiments.
+
+[Exact chain halo](experiments/HaloChainExact.lean), [eventual complete-reserve obstruction](experiments/EventuallyPrunedReserve.lean), [growing forced omissions](experiments/PrunedReserveMany.lean), [finite arbitrary-grid exclusion](experiments/PrunedReserveFiniteFixture.lean), [scope, attribution and replay](experiments/PrunedReserveHalo-REPLAY.md).
 
 [Alternating representative recovery](experiments/AlternatingCarryComponents.lean), [adaptive integer branch](experiments/CarryFirstFractionalCut.lean), [labeled-component vertex bound](experiments/ComponentLabelsVertex.lean), [one-unit absorption capacity](experiments/OneUnitCapacityConsequence.lean), [scope and replay](experiments/ComponentVertexAbsorption-REPLAY.md).
 

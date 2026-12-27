@@ -1,0 +1,5 @@
+../../../../restore/sources/PrunedReserveEndpointHalo.lean:17:4: warning: Try this: intro n hn hn'
+
+Note: This linter can be disabled with `set_option linter.tacticAnalysis.introMerge false`
+'Erdos287.multiple_halo_double' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.eventually_terminal_grid_halo_count' depends on axioms: [propext, Classical.choice, Quot.sound]

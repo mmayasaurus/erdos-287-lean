@@ -1,0 +1,1 @@
+'Erdos287.eventually_pruned_reserve_many' depends on axioms: [propext, Classical.choice, Quot.sound]
