@@ -21,9 +21,9 @@ This project is directed and maintained by Maya Tobi, with substantial AI-genera
 
 ## Latest Lean-checked finite bound
 
-**Window 1111 (December 27, 2026): approximately 7.5980103641861833 × 10^3456.** The exact cutoff is `w1111U = 13590 * (2 * 13368203^485 / 5000)` with natural-number division. The theorem excludes every hypothetical counterexample whose largest denominator is at most this cutoff, without assuming an earlier range.
+**Window 1113 (December 27, 2026): approximately 1.8529165256911398 × 10^3457.** The exact cutoff is `w1113U = 13590 * (4 * 58863597173363^251 / 5000)` with natural-number division. The theorem excludes every hypothetical counterexample whose largest denominator is at most this cutoff, without assuming an earlier range.
 
-- [Latest theorem](https://github.com/mmayasaurus/erdos-287-lean/blob/main/experiments/W1111.lean) and [replay note](https://github.com/mmayasaurus/erdos-287-lean/blob/main/experiments/W1111-replay.md).
+- [Latest theorem](https://github.com/mmayasaurus/erdos-287-lean/blob/main/experiments/W1113.lean) and [replay note](https://github.com/mmayasaurus/erdos-287-lean/blob/main/experiments/W1113-replay.md).
 - Lean 4.37.1 checks the joined theorem using only standard axioms; this is project verification backed by an existing checked dependency chain, not an independent replay or peer-review verdict.
 - Earlier computational certificate: [@sloan111 / Open Math Agents](https://github.com/lefttosolve2/open-math-agents/pull/333331). The project formalized and extended that certificate, then developed additional prime-power windows. The conjecture remains open; the cutoff is finite.
 
@@ -42,6 +42,8 @@ Window 1106 passed staged Lean verification. The [unified contact-loss averaging
 Windows 1108–1109 passed staged Lean verification. The [smooth-multiplier power-loss theorem](experiments/PowerSmoothLoss.lean) bounds large-base square contamination and small-base threshold power contamination. The [updated peer adapter](experiments/PeerDyadicAdapter1109.lean) verifies the occupied dyadic shell through exponent 11479, crediting Open Math Agents PR #387263. The conditional supply and ordinary-prime estimate remain open.
 
 Window 1110 passed staged Lean verification. The [buffered powersmooth supply transfer](experiments/PowerSmoothBuffer.lean) converts any ordinarily smooth eligible set into a powersmooth set with loss at most 2X/floor(sqrt Y). Ordinary smooth density and prime-contact estimates remain open.
+
+Windows 1112–1113 passed staged Lean verification. The [smooth-product supply counting theorem](experiments/SmoothProductSupply.lean) bounds multiplicity when generating smooth numbers via subsets of large prime factors and cofactors. The requisite prime reciprocal sums and eligible cofactor intervals remain to be established.
 
 The following sections preserve earlier milestones and structural experiments.
 
