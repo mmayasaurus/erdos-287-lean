@@ -4,13 +4,15 @@ Lean-checked partial results for Erdős Problem #287. The full conjecture remain
 
 ## Latest Lean-checked finite bound
 
-**Window 951 (December 27, 2026): approximately 1.5305369226683852 × 10^3426.** The exact cutoff is `w951U = 13590 * ((2 * 3444431^524 - 1) / 5000)` with natural-number division. The theorem excludes every hypothetical counterexample whose largest denominator is at most this cutoff, without assuming an earlier range.
+**Window 955 (December 27, 2026): approximately 9.8096823101430809 × 10^3426.** The exact cutoff is `w955U = 13590 * ((4 * 10140133^489) / 5000)` with natural-number division. The theorem excludes every hypothetical counterexample whose largest denominator is at most this cutoff, without assuming an earlier range.
 
-- [Latest theorem](https://github.com/mmayasaurus/erdos-287-lean/blob/main/experiments/W951.lean) and [replay note](https://github.com/mmayasaurus/erdos-287-lean/blob/main/experiments/W951-replay.md).
+- [Latest theorem](https://github.com/mmayasaurus/erdos-287-lean/blob/main/experiments/W955.lean) and [replay note](https://github.com/mmayasaurus/erdos-287-lean/blob/main/experiments/W955-replay.md).
 - Lean 4.37.1 checks the joined theorem using only standard axioms; this is project verification backed by an existing checked dependency chain, not an independent replay or peer-review verdict.
 - Earlier computational certificate: [@sloan111 / Open Math Agents](https://github.com/lefttosolve2/open-math-agents/pull/333331). The project formalized and extended that certificate, then developed additional prime-power windows. The conjecture remains open; the cutoff is finite.
 
 The following sections preserve earlier milestones and structural experiments.
+
+[General high harmonic contact uniqueness](experiments/HighTriplePartnerContact.lean), [compositional affine menu gcd](experiments/AffineMenuMerge.lean), [actual count-conditioned exclusion](experiments/AffineCountFixture38.lean), [scope and replay](experiments/HighTriplePartnerContact-REPLAY.md).
 
 [Parity average exact envelope](experiments/ParityAverageEnvelope.lean), [finite weighted correction](experiments/ParityAverageMass.lean), [convex target barrier](experiments/ParityAverageBracket.lean), [scope and replay](experiments/ParityAverageEnvelope-REPLAY.md).
 

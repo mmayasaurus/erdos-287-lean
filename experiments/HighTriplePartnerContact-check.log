@@ -1,0 +1,2 @@
+'Erdos287.high_neutral_partner_no_double_contact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.high_neutral_contact_unique' depends on axioms: [propext, Classical.choice, Quot.sound]

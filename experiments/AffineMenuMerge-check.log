@@ -1,0 +1,3 @@
+'Erdos287.affine_menu_union_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.affine_menu_translate_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.affine_menu_union_summary' depends on axioms: [propext, Classical.choice, Quot.sound]
