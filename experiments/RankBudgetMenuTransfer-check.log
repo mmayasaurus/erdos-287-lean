@@ -1,0 +1,33 @@
+../../../../restore/sources/RankBudgetMenuTransfer.lean:20:5: warning: Variable name `hx` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hx
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+../../../../restore/sources/RankBudgetMenuTransfer.lean:33:50: warning: `simp` already closes the goal
+
+Hint: Use `simp` instead of `simpa`:
+  [apply] simp [rank1168Menus]
+
+Note: This linter can be disabled with `set_option linter.unnecessarySimpa false`
+../../../../restore/sources/RankBudgetMenuTransfer.lean:36:53: warning: `simp` already closes the goal
+
+Hint: Use `simp` instead of `simpa`:
+  [apply] simp [rank1168Menus]
+
+Note: This linter can be disabled with `set_option linter.unnecessarySimpa false`
+../../../../restore/sources/RankBudgetMenuTransfer.lean:37:54: warning: `simp` already closes the goal
+
+Hint: Use `simp` instead of `simpa`:
+  [apply] simp [rank1168Menus]
+
+Note: This linter can be disabled with `set_option linter.unnecessarySimpa false`
+../../../../restore/sources/RankBudgetMenuTransfer.lean:42:61: warning: `simp` already closes the goal
+
+Hint: Use `simp` instead of `simpa`:
+  [apply] simp [rank1168Menus]
+
+Note: This linter can be disabled with `set_option linter.unnecessarySimpa false`
+'Erdos287.rank_budget_position_excluded' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.rank_budget_split_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.rank1168_verified_menus_exclude' depends on axioms: [propext, Classical.choice, Quot.sound]

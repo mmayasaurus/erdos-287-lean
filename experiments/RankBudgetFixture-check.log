@@ -1,0 +1,3 @@
+'Erdos287.rank1168_strict_arithmetic' depends on axioms: [propext]
+'Erdos287.rank1168_menu_divisibility' depends on axioms: [propext]
+'Erdos287.rank1168_relaxed_envelope' depends on axioms: [propext]

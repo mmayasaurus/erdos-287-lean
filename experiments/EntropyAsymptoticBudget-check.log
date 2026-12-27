@@ -1,0 +1,2 @@
+'Erdos287.eventually_power_inverse_height' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.eventually_polylog_power_absorb' depends on axioms: [propext, Classical.choice, Quot.sound]
