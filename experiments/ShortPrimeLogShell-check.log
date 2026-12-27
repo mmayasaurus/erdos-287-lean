@@ -1,0 +1,2 @@
+'Erdos287.shifted_harmonic_log_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.finite_short_prime_log_shell' depends on axioms: [propext, Classical.choice, Quot.sound]

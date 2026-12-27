@@ -1,0 +1,29 @@
+../../../../restore/sources/OverlappingPrimePhase.lean:31:84: warning: This simp argument is unused:
+  min_eq_left
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [min_eq_right, he, hnp, hnq]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+../../../../restore/sources/OverlappingPrimePhase.lean:31:96: warning: This simp argument is unused:
+  min_eq_right
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [min_eq_left, he, hnp, hnq]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+../../../../restore/sources/OverlappingPrimePhase.lean:32:84: warning: This simp argument is unused:
+  max_eq_left
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [max_eq_right, he, hnp, hnq]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+../../../../restore/sources/OverlappingPrimePhase.lean:32:96: warning: This simp argument is unused:
+  max_eq_right
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [max_eq_left, he, hnp, hnq]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'Erdos287.overlapping_prime_phase_budget' depends on axioms: [propext, Classical.choice, Quot.sound]

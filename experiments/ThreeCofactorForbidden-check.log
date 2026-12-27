@@ -1,0 +1,1 @@
+'Erdos287.three_cofactor_forbidden' depends on axioms: [propext, Classical.choice, Quot.sound]

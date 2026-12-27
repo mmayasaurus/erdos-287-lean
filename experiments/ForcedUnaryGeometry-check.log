@@ -1,0 +1,1 @@
+'Erdos287.forced_unary_geometry' depends on axioms: [propext, Classical.choice, Quot.sound]

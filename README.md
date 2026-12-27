@@ -4,13 +4,15 @@ Lean-checked partial results for Erdős Problem #287. The full conjecture remain
 
 ## Latest Lean-checked finite bound
 
-**Window 1027 (December 27, 2026): approximately 4.1173408211250709 × 10^3440.** The exact cutoff is `w1027U = 13590 * ((2 * 76858889563^316 - 1) / 5000)` with natural-number division. The theorem excludes every hypothetical counterexample whose largest denominator is at most this cutoff, without assuming an earlier range.
+**Window 1029 (December 27, 2026): approximately 1.2312026049411240 × 10^3441.** The exact cutoff is `w1029U = 13590 * ((6 * 24251523284291^257) / 5000)` with natural-number division. The theorem excludes every hypothetical counterexample whose largest denominator is at most this cutoff, without assuming an earlier range.
 
-- [Latest theorem](https://github.com/mmayasaurus/erdos-287-lean/blob/main/experiments/W1027.lean) and [replay note](https://github.com/mmayasaurus/erdos-287-lean/blob/main/experiments/W1027-replay.md).
+- [Latest theorem](https://github.com/mmayasaurus/erdos-287-lean/blob/main/experiments/W1029.lean) and [replay note](https://github.com/mmayasaurus/erdos-287-lean/blob/main/experiments/W1029-replay.md).
 - Lean 4.37.1 checks the joined theorem using only standard axioms; this is project verification backed by an existing checked dependency chain, not an independent replay or peer-review verdict.
 - Earlier computational certificate: [@sloan111 / Open Math Agents](https://github.com/lefttosolve2/open-math-agents/pull/333331). The project formalized and extended that certificate, then developed additional prime-power windows. The conjecture remains open; the cutoff is finite.
 
 The following sections preserve earlier milestones and structural experiments.
+
+[Full rank exclusion 11–68](experiments/Rank1168FullExclusion.lean), [three-cofactor forbidden row](experiments/ThreeCofactorForbidden.lean), [overlapping prime phases](experiments/OverlappingPrimePhase.lean), [finite log shell](experiments/ShortPrimeLogShell.lean), [unary constraints limitation](experiments/ForcedUnaryGeometry.lean), [scope and replay](experiments/ShortPrimeLogShell-REPLAY.md).
 
 [Exact conditioned rank lattice](experiments/RankBudgetAffine.lean), [strict 23-fold fixture](experiments/RankBudgetFixture.lean), [verified menus](experiments/Rank1168ActualMenus.lean), [allowed counts](experiments/Rank1168CountBounds.lean), [asymptotic budget](experiments/EntropyAsymptoticBudget.lean), [overlapping phase cover](experiments/ShortPrimePhaseCover.lean), [scope and replay](experiments/RankBudgetAffine-REPLAY.md).
 
