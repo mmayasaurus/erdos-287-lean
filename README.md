@@ -4,13 +4,15 @@ Lean-checked partial results for Erdős Problem #287. The full conjecture remain
 
 ## Latest Lean-checked finite bound
 
-**Window 958 (December 27, 2026): approximately 7.8323078168054632 × 10^3427.** The exact cutoff is `w958U = 13590 * ((2 * 5807438839^351 - 1) / 5000)` with natural-number division. The theorem excludes every hypothetical counterexample whose largest denominator is at most this cutoff, without assuming an earlier range.
+**Window 962 (December 27, 2026): approximately 2.4212240128065485 × 10^3428.** The exact cutoff is `w962U = 13590 * ((6 * 1044414089^380) / 5000)` with natural-number division. The theorem excludes every hypothetical counterexample whose largest denominator is at most this cutoff, without assuming an earlier range.
 
-- [Latest theorem](https://github.com/mmayasaurus/erdos-287-lean/blob/main/experiments/W958.lean) and [replay note](https://github.com/mmayasaurus/erdos-287-lean/blob/main/experiments/W958-replay.md).
+- [Latest theorem](https://github.com/mmayasaurus/erdos-287-lean/blob/main/experiments/W962.lean) and [replay note](https://github.com/mmayasaurus/erdos-287-lean/blob/main/experiments/W962-replay.md).
 - Lean 4.37.1 checks the joined theorem using only standard axioms; this is project verification backed by an existing checked dependency chain, not an independent replay or peer-review verdict.
 - Earlier computational certificate: [@sloan111 / Open Math Agents](https://github.com/lefttosolve2/open-math-agents/pull/333331). The project formalized and extended that certificate, then developed additional prime-power windows. The conjecture remains open; the cutoff is finite.
 
 The following sections preserve earlier milestones and structural experiments.
+
+[Larger strict count-conditioned affine exclusion](experiments/AffineStrict1169.lean), [joint determinant congruence](experiments/JointCountMassCongruence.lean), [scope and replay](experiments/AffineStrict1169-REPLAY.md).
 
 [Strict advantage of count-conditioned affine constraints](experiments/AffineCountStrict524.lean), [scope and replay](experiments/AffineCountStrict524-REPLAY.md).
 

@@ -1,0 +1,14 @@
+../../../../restore/sources/JointCountMassCongruence.lean:26:27: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+../../../../restore/sources/JointCountMassCongruence.lean:28:21: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+../../../../restore/sources/JointCountMassCongruence.lean:26:27: warning: Unused tactic linter: `<;>` can be replaced with `;`.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+../../../../restore/sources/JointCountMassCongruence.lean:28:21: warning: Unused tactic linter: `<;>` can be replaced with `;`.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+'Erdos287.joint_count_mass_determinant' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.count_mass_tiny_joint_exclusion' depends on axioms: [propext, Classical.choice, Quot.sound]
