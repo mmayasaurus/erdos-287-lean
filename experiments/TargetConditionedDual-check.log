@@ -1,0 +1,3 @@
+'Erdos287.target_conditioned_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.target_grid_dual_exclusion' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.affine_target_interval' depends on axioms: [propext, Classical.choice, Quot.sound]

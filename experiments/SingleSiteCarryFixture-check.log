@@ -1,0 +1,4 @@
+'Erdos287.one_site_fixture_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.one_site_fixture_gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.one_site_fixture_three_pass' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.one_site_fixture_fourth_reject' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -4,13 +4,15 @@ Lean-checked partial results for Erdős Problem #287. The full conjecture remain
 
 ## Latest Lean-checked finite bound
 
-**Window 892 (December 26, 2026): approximately 4.6014483330286211 × 10^3413.** The exact cutoff is `w892U = 13590 * ((10 * 1141156046339^283 - 1) / 5000)` with natural-number division. The theorem excludes every hypothetical counterexample whose largest denominator is at most this cutoff, without assuming an earlier range.
+**Window 897 (December 26, 2026): approximately 6.2141200957281510 × 10^3414.** The exact cutoff is `w897U = 13590 * ((4 * 31905672889^325) / 5000)` with natural-number division. The theorem excludes every hypothetical counterexample whose largest denominator is at most this cutoff, without assuming an earlier range.
 
-- [Latest theorem](https://github.com/mmayasaurus/erdos-287-lean/blob/main/experiments/W892.lean) and [replay note](https://github.com/mmayasaurus/erdos-287-lean/blob/main/experiments/W892-replay.md).
+- [Latest theorem](https://github.com/mmayasaurus/erdos-287-lean/blob/main/experiments/W897.lean) and [replay note](https://github.com/mmayasaurus/erdos-287-lean/blob/main/experiments/W897-replay.md).
 - Lean 4.37.1 checks the joined theorem using only standard axioms; this is project verification backed by an existing checked dependency chain, not an independent replay or peer-review verdict.
 - Earlier computational certificate: [@sloan111 / Open Math Agents](https://github.com/lefttosolve2/open-math-agents/pull/333331). The project formalized and extended that certificate, then developed additional prime-power windows. The conjecture remains open; the cutoff is finite.
 
 The following sections preserve earlier milestones and structural experiments.
+
+[Target-conditioned weighted dual](experiments/TargetConditionedDual.lean), [protected one-site fractional barrier](experiments/ProtectedEvenConvexBarrier.lean), [four dyadic carries](experiments/DyadicReciprocalCarry.lean), [scope and replay](experiments/SingleSiteConvexBarrier-REPLAY.md).
 
 [Weighted overlapping contact dual](experiments/WeightedContactDual.lean), [actual forced-anchor exclusion](experiments/ForcedDebt171Transfer.lean), [exact mass floor and geometry control](experiments/ForcedDebt171Control.lean), [scope and replay](experiments/WeightedContactDual-REPLAY.md).
 

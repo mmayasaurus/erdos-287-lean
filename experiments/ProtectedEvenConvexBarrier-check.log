@@ -1,0 +1,8 @@
+../../../../restore/sources/ProtectedEvenConvexBarrier.lean:8:24: warning: Variable name `hfI` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hfI
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+'Erdos287.protected_even_gap_and_frozen' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.actual_even_single_fractional' depends on axioms: [propext, Classical.choice, Quot.sound]
