@@ -1,0 +1,6 @@
+'Erdos287.card_positive_multiples_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.telescoping_inverse_square_tail' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.large_square_divisor_loss' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.high_base_power_loss' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.smooth_eligible_after_square_pruning' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.small_base_threshold_power_loss' depends on axioms: [propext, Classical.choice, Quot.sound]

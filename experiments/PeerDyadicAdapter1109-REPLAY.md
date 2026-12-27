@@ -1,0 +1,2 @@
+# Peer dyadic family adapter, updated to W1109
+Credit Open Math Agents PR #387263 and earlier wrapper PeerDyadicAdapter. The set-coverage statement follows from the continuous W1109 theorem. Lean now certifies the entire occupied dyadic shell through e=11479, and shows the mandatory 3*2^11480 is beyond this cutoff. This proves only that finite exponent family and is not an upstream submission. Standard axioms only.
