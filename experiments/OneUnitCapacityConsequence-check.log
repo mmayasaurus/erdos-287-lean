@@ -1,0 +1,2 @@
+'Erdos287.multiple_reserve_one_unit_only' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.one_unit_absorber_example' depends on axioms: [propext, Classical.choice, Quot.sound]

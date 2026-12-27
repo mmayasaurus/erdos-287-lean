@@ -1,0 +1,2 @@
+'Erdos287.component_kernel_exists' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.compressed_component_direction' depends on axioms: [propext, Classical.choice, Quot.sound]

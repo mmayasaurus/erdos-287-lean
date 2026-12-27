@@ -1,0 +1,2 @@
+'Erdos287.multiple_reserve_capacity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.positive_one_grid_unit' depends on axioms: [propext, Classical.choice, Quot.sound]

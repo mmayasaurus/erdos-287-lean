@@ -4,13 +4,15 @@ Lean-checked partial results for Erdős Problem #287. The full conjecture remain
 
 ## Latest Lean-checked finite bound
 
-**Window 903 (December 26, 2026): approximately 1.7602592033263679 × 10^3416.** The exact cutoff is `w903U = 13590 * ((6 * 112690498673^309 - 1) / 5000)` with natural-number division. The theorem excludes every hypothetical counterexample whose largest denominator is at most this cutoff, without assuming an earlier range.
+**Window 906 (December 26, 2026): approximately 1.0802316823610389 × 10^3417.** The exact cutoff is `w906U = 13590 * ((2 * 2300497^537 - 1) / 5000)` with natural-number division. The theorem excludes every hypothetical counterexample whose largest denominator is at most this cutoff, without assuming an earlier range.
 
-- [Latest theorem](https://github.com/mmayasaurus/erdos-287-lean/blob/main/experiments/W903.lean) and [replay note](https://github.com/mmayasaurus/erdos-287-lean/blob/main/experiments/W903-replay.md).
+- [Latest theorem](https://github.com/mmayasaurus/erdos-287-lean/blob/main/experiments/W906.lean) and [replay note](https://github.com/mmayasaurus/erdos-287-lean/blob/main/experiments/W906-replay.md).
 - Lean 4.37.1 checks the joined theorem using only standard axioms; this is project verification backed by an existing checked dependency chain, not an independent replay or peer-review verdict.
 - Earlier computational certificate: [@sloan111 / Open Math Agents](https://github.com/lefttosolve2/open-math-agents/pull/333331). The project formalized and extended that certificate, then developed additional prime-power windows. The conjecture remains open; the cutoff is finite.
 
 The following sections preserve earlier milestones and structural experiments.
+
+[Alternating representative recovery](experiments/AlternatingCarryComponents.lean), [adaptive integer branch](experiments/CarryFirstFractionalCut.lean), [labeled-component vertex bound](experiments/ComponentLabelsVertex.lean), [one-unit absorption capacity](experiments/OneUnitCapacityConsequence.lean), [scope and replay](experiments/ComponentVertexAbsorption-REPLAY.md).
 
 [Integer left inverse](experiments/SparseIntegerLattice.lean), [two-site binary carry](experiments/TwoSiteActualCarry.lean), [three-site limitation](experiments/TripleBinaryCarryBarrier.lean), [arbitrary sparse adaptive carry](experiments/AdaptiveSparseRemainder.lean), [scope and replay](experiments/TwoSiteSparseCarry-REPLAY.md).
 

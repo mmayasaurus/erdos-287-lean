@@ -1,0 +1,1 @@
+'Erdos287.labeled_component_vertex_bound' depends on axioms: [propext, Classical.choice, Quot.sound]

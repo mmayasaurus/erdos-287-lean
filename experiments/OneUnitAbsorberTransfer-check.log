@@ -1,0 +1,2 @@
+'Erdos287.multiple_absorber_mass' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.protected_even_multiple_absorption' depends on axioms: [propext, Classical.choice, Quot.sound]
