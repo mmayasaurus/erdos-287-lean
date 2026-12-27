@@ -4,13 +4,15 @@ Lean-checked partial results for Erdős Problem #287. The full conjecture remain
 
 ## Latest Lean-checked finite bound
 
-**Window 916 (December 26, 2026): approximately 1.9945408073669705 × 10^3419.** The exact cutoff is `w916U = 13590 * ((6 * 5471934133^351 - 1) / 5000)` with natural-number division. The theorem excludes every hypothetical counterexample whose largest denominator is at most this cutoff, without assuming an earlier range.
+**Window 918 (December 26, 2026): approximately 6.0269834399608216 × 10^3419.** The exact cutoff is `w918U = 13590 * ((6 * 3439207^523 - 1) / 5000)` with natural-number division. The theorem excludes every hypothetical counterexample whose largest denominator is at most this cutoff, without assuming an earlier range.
 
-- [Latest theorem](https://github.com/mmayasaurus/erdos-287-lean/blob/main/experiments/W916.lean) and [replay note](https://github.com/mmayasaurus/erdos-287-lean/blob/main/experiments/W916-replay.md).
+- [Latest theorem](https://github.com/mmayasaurus/erdos-287-lean/blob/main/experiments/W918.lean) and [replay note](https://github.com/mmayasaurus/erdos-287-lean/blob/main/experiments/W918-replay.md).
 - Lean 4.37.1 checks the joined theorem using only standard axioms; this is project verification backed by an existing checked dependency chain, not an independent replay or peer-review verdict.
 - Earlier computational certificate: [@sloan111 / Open Math Agents](https://github.com/lefttosolve2/open-math-agents/pull/333331). The project formalized and extended that certificate, then developed additional prime-power windows. The conjecture remains open; the cutoff is finite.
 
 The following sections preserve earlier milestones and structural experiments.
+
+[Mixed-parity omissions outside high support](experiments/TerminalMixedParity.lean), [unique dyadic contact obstruction](experiments/TerminalDyadicGrid.lean), [quantitative prime-band count](experiments/TerminalParityLogCount.lean), [explicit logarithmic budget](experiments/TerminalParityBudget.lean), [scope and replay](experiments/TerminalMixedParity-REPLAY.md).
 
 [Quantitative growing reserve obstruction](experiments/LogarithmicReserveScale.lean), [effective pruned density and conditional absorption](experiments/InteriorRobustAbsorption.lean), [neighbor prime count reductions](experiments/NeighborPrimeCountReduce.lean), [scope and replay](experiments/PrunedRobustAbsorber-REPLAY.md).
 

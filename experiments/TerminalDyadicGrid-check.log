@@ -1,0 +1,2 @@
+'Erdos287.terminal_unique_power' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.terminal_top_power_contact' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,8 @@
+'Erdos287.eventually_prime_half_interval_log_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+../../../../restore/sources/TerminalParityLogCount.lean:86:23: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+../../../../restore/sources/TerminalParityLogCount.lean:86:23: warning: Unused tactic linter: `<;>` can be replaced with `;`.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+'Erdos287.eventually_terminal_parity_log_count' depends on axioms: [propext, choice, Quot.sound]
