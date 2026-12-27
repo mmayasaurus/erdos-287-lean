@@ -1,0 +1,10 @@
+../../../../restore/sources/PowerRootIntervalBudget.lean:47:29: warning: `simp` already closes the goal
+
+Hint: Use `simp` instead of `simpa`:
+  [apply] simp
+
+Note: This linter can be disabled with `set_option linter.unnecessarySimpa false`
+'Erdos287.power_root_range_budget' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.two_prime_power_root_range_budget' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.multiplier_root_witness_budget' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.proper_power_contact_root_budget' depends on axioms: [propext, Classical.choice, Quot.sound]

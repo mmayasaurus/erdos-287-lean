@@ -1,0 +1,3 @@
+# Proper-power multiplier contact budget
+Lean 4.37.1; imports CyclicPowerFiberBudget, UniformMultiplierPrimeHits and Mathlib.Tactic.
+For a positive modulus A, a unit target and an exponent j, an R-element power fiber gives at most (floor(N/A)+1) R coprime integer roots between 0 and N. The proof injects roots into quotient/residue pairs. When A=p^e*l (second distinct odd prime), both ordinary and dyadic carrier cases admit R=2j². The fixed-cofactor signed contact As+σ=m r^j injects into its witnessing roots, provided j>0, σ=±1, m coprime to A and the target unit solves m a=σ. The finite lemma is independent of asymptotic prime distribution. Summing over j and m and comparing to an adequate smooth multiplier supply remain future work. No claim of full conjecture.
