@@ -1,0 +1,2 @@
+'Erdos287.eventually_log2_pow_le_sqrt' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.eventually_polylog_power_contact_fraction' depends on axioms: [propext, Classical.choice, Quot.sound]
