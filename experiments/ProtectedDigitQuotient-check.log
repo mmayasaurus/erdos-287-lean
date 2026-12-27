@@ -1,0 +1,22 @@
+../../../../restore/sources/ProtectedDigitQuotient.lean:11:2: warning: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+../../../../restore/sources/ProtectedDigitQuotient.lean:8:15: warning: Variable name `hc` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hc
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+../../../../restore/sources/ProtectedDigitQuotient.lean:8:24: warning: Variable name `hb` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hb
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+'Erdos287.normalized_digit_inverse' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.scaled_full_subset_coverage' depends on axioms: [propext, Classical.choice, Quot.sound]

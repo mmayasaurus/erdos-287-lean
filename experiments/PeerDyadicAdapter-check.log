@@ -1,0 +1,9 @@
+../../../../restore/sources/PeerDyadicAdapter.lean:64:44: warning: Variable name `he` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _he
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+'Erdos287.w1074_set_coverage_exclusion' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.w1074_dyadic_shell_exclusion' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.w1074_next_dyadic_shell_no_overlap' depends on axioms: [propext, Classical.choice, Quot.sound]
