@@ -1,0 +1,2 @@
+'Erdos287.tilted_centered_major_budget' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.tilted_reserve_lcm_preflight' depends on axioms: [propext, Classical.choice, Quot.sound]

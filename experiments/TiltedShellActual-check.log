@@ -1,0 +1,2 @@
+'Erdos287.reciprocal_centered_rep' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.reciprocal_actual_shell_energy' depends on axioms: [propext, Classical.choice, Quot.sound]

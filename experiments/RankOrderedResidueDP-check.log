@@ -1,0 +1,2 @@
+'Erdos287.ordered_rank_dp_complete' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.ordered_rank_dp_sound' depends on axioms: [propext, Classical.choice, Quot.sound]

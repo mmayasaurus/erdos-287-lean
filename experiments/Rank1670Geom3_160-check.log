@@ -1,0 +1,1 @@
+'Erdos287.geom3_160_pass' depends on axioms: [propext, Classical.choice, Quot.sound]

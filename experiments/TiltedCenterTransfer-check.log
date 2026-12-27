@@ -1,0 +1,2 @@
+'Erdos287.tilted_center_transfer' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.tilted_core_real_positive' depends on axioms: [propext, Classical.choice, Quot.sound]
