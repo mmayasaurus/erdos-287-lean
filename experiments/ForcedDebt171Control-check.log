@@ -1,0 +1,2 @@
+'Erdos287.forced171_strong_gap_control' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.forced171_mass_floor' depends on axioms: [propext, Classical.choice, Quot.sound]

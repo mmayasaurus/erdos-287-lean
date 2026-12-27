@@ -1,0 +1,2 @@
+# Window 891
+Lean 4.37.1 staged verification, using the existing checked dependency chain. Run the Lake environment's Lean on W891.lean with its dependencies available; see W891-check.log. The joined theorem is `Erdos287.gap_at_least_three_w891`. Only propext, Classical.choice and Quot.sound are reported. Exact candidate data: W891-hit.json. This is finite coverage, not a complete conjecture or independent replay.

@@ -1,0 +1,2 @@
+'Erdos287.forced171_actual_menu' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.forced171_actual_exclusion' depends on axioms: [propext, Classical.choice, Quot.sound]
