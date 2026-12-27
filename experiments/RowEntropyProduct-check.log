@@ -1,0 +1,15 @@
+'Erdos287.subset_values_union_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.subset_values_group_product' depends on axioms: [propext, Classical.choice, Quot.sound]
+../../../../restore/sources/RowEntropyProduct.lean:71:25: warning: This simp argument is unused:
+  div_mul_eq_div_div
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [f, Nat.cast_mul, div_eq_mul_inv, mul_comm]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'Erdos287.scaled_pool_entropy' depends on axioms: [propext, Classical.choice, Quot.sound]
+../../../../restore/sources/RowEntropyProduct.lean:115:8: warning: `Finset.prod_le_prod'` has been deprecated: Use `Finset.prod_le_prod` instead
+
+Hint: Replace the deprecated name:
+  Finset.prod_le_prod'̵
+'Erdos287.band_row_entropy' depends on axioms: [propext, Classical.choice, Quot.sound]

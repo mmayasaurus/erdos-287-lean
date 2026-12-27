@@ -1,0 +1,15 @@
+../../../../restore/sources/RowPotentialGrid.lean:21:25: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+../../../../restore/sources/RowPotentialGrid.lean:21:25: warning: Unused tactic linter: `<;>` can be replaced with `;`.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+../../../../restore/sources/RowPotentialGrid.lean:36:21: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+../../../../restore/sources/RowPotentialGrid.lean:36:21: warning: Unused tactic linter: `<;>` can be replaced with `;`.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+'Erdos287.row_potential_chain' depends on axioms: [propext]
+'Erdos287.row_potential_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.row_potential_zero' depends on axioms: [propext]
