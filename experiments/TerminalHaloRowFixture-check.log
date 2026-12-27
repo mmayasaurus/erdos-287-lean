@@ -1,0 +1,2 @@
+'Erdos287.terminal_halo_row_fixture' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.terminal_halo_row_individual_control' depends on axioms: [propext, Classical.choice, Quot.sound]

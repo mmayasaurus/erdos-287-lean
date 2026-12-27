@@ -1,0 +1,2 @@
+'Erdos287.cross_block_grid_compensation' depends on axioms: [propext, choice, Quot.sound]
+'Erdos287.signed_difference_grid' depends on axioms: [propext, choice, Quot.sound]

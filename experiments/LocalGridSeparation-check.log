@@ -1,0 +1,2 @@
+'Erdos287.terminal_masks_local_separation' depends on axioms: [propext, choice, Quot.sound]
+'Erdos287.local_mixed_switch_fixture' depends on axioms: [propext, choice, Quot.sound]

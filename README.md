@@ -4,13 +4,15 @@ Lean-checked partial results for Erdős Problem #287. The full conjecture remain
 
 ## Latest Lean-checked finite bound
 
-**Window 918 (December 26, 2026): approximately 6.0269834399608216 × 10^3419.** The exact cutoff is `w918U = 13590 * ((6 * 3439207^523 - 1) / 5000)` with natural-number division. The theorem excludes every hypothetical counterexample whose largest denominator is at most this cutoff, without assuming an earlier range.
+**Window 919 (December 26, 2026): approximately 1.1226381847482844 × 10^3420.** The exact cutoff is `w919U = 13590 * ((6 * 17510579^472) / 5000)` with natural-number division. The theorem excludes every hypothetical counterexample whose largest denominator is at most this cutoff, without assuming an earlier range.
 
-- [Latest theorem](https://github.com/mmayasaurus/erdos-287-lean/blob/main/experiments/W918.lean) and [replay note](https://github.com/mmayasaurus/erdos-287-lean/blob/main/experiments/W918-replay.md).
+- [Latest theorem](https://github.com/mmayasaurus/erdos-287-lean/blob/main/experiments/W919.lean) and [replay note](https://github.com/mmayasaurus/erdos-287-lean/blob/main/experiments/W919-replay.md).
 - Lean 4.37.1 checks the joined theorem using only standard axioms; this is project verification backed by an existing checked dependency chain, not an independent replay or peer-review verdict.
 - Earlier computational certificate: [@sloan111 / Open Math Agents](https://github.com/lefttosolve2/open-math-agents/pull/333331). The project formalized and extended that certificate, then developed additional prime-power windows. The conjecture remains open; the cutoff is finite.
 
 The following sections preserve earlier milestones and structural experiments.
+
+[Exact local signed denominator](experiments/LocalSignedGrid.lean), [cross-block compensation](experiments/CrossBlockGrid.lean), [terminal mask separation](experiments/LocalGridSeparation.lean), [joint halo-row test](experiments/TerminalHaloRowGeneric.lean), [actual three-row example](experiments/TerminalHaloRowFixture.lean), [scope and replay](experiments/LocalSignedGrid-REPLAY.md).
 
 [Mixed-parity omissions outside high support](experiments/TerminalMixedParity.lean), [unique dyadic contact obstruction](experiments/TerminalDyadicGrid.lean), [quantitative prime-band count](experiments/TerminalParityLogCount.lean), [explicit logarithmic budget](experiments/TerminalParityBudget.lean), [scope and replay](experiments/TerminalMixedParity-REPLAY.md).
 
