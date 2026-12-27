@@ -1,0 +1,4 @@
+'Erdos287.three_site_all_binary_quotients' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.three_site_fractional_mass' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.three_site_nonbinary_reject' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.tight_gap_two_site_fixture' depends on axioms: [propext, Classical.choice, Quot.sound]

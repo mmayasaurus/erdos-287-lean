@@ -1,0 +1,2 @@
+'Erdos287.carry_digit_separates' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.two_site_four_adaptive_dyadic' depends on axioms: [propext, Classical.choice, Quot.sound]
