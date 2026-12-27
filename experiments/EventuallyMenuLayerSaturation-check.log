@@ -1,0 +1,1 @@
+'Erdos287.eventually_modular_menu_layers' depends on axioms: [propext, Classical.choice, Quot.sound]

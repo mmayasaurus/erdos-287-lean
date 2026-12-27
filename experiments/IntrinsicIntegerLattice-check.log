@@ -1,0 +1,4 @@
+'Erdos287.int_step_ref_invariant' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.int_step_restrict' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.integer_lattice_safe' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.integer_lattice_mono' depends on axioms: [propext, Classical.choice, Quot.sound]

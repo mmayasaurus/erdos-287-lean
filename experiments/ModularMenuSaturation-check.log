@@ -1,0 +1,2 @@
+'Erdos287.modular_prescribed_completion' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.modular_menu_retains_layer' depends on axioms: [propext, Classical.choice, Quot.sound]
