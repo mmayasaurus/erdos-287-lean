@@ -1,0 +1,2 @@
+'Erdos287.singleton_lt_half' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.actual_harmonic_chain_depth' depends on axioms: [propext, Classical.choice, Quot.sound]

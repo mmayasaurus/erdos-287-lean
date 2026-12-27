@@ -1,0 +1,2 @@
+# Sharper monochromatic harmonic-contact path bound
+The reciprocal singleton potential Φ(x)=M/x drops by at least 1−M/[a(a+1)] on a reverse monochromatic dependency edge. A harmonic singleton with distinct partners ≤M satisfies 2x<M. For a≥100 and M/a≤7.4, an arbitrary six-edge monochromatic path is impossible, as checked in InverseHarmonicTransfer. The earlier bound of 17 edges is thus sharpened to five. The graph-counting consequence for a one-minority SCC (at most 79 blocks) is a separate mathematical estimate not yet formalized. Mixed cycles are not excluded.

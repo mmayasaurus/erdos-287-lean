@@ -1,0 +1,2 @@
+'Erdos287.chosen_marginals_card' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.anchor_marginal_quota' depends on axioms: [propext, Classical.choice, Quot.sound]

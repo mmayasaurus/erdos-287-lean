@@ -1,0 +1,44 @@
+../../../../restore/sources/WindowFractionalTransfer.lean:41:15: warning: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+../../../../restore/sources/WindowFractionalTransfer.lean:41:25: warning: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+../../../../restore/sources/WindowFractionalTransfer.lean:41:36: warning: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+../../../../restore/sources/WindowFractionalTransfer.lean:41:46: warning: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+../../../../restore/sources/WindowFractionalTransfer.lean:41:56: warning: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+../../../../restore/sources/WindowFractionalTransfer.lean:35:10: warning: This simp argument is unused:
+  he
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [show k ≠ 0 by omega, show 1 ≤ k by omega, show i + 1 ≤ i + k by omega, show i + k < i + 1 + k by omega]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+../../../../restore/sources/WindowFractionalTransfer.lean:35:31: warning: This simp argument is unused:
+  show 1 ≤ k by omega
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [he, show k ≠ 0 by omega, show i + 1 ≤ i + k by omega, show i + k < i + 1 + k by omega]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+../../../../restore/sources/WindowFractionalTransfer.lean:37:40: warning: This simp argument is unused:
+  show j < i + k by omega
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [he, he', hc, show i ≤ j by omega, show i + 1 ≤ j by omega, show j < i + 1 + k by omega]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'Erdos287.window_coeff_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.window_coeff_binary' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.window_watched_mix' depends on axioms: [propext, Classical.choice, Quot.sound]

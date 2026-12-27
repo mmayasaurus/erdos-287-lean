@@ -4,13 +4,19 @@ Lean-checked partial results for Erdős Problem #287. The full conjecture remain
 
 ## Latest Lean-checked finite bound
 
-**Window 976 (December 27, 2026): approximately 3.7253727906886351 × 10^3431.** The exact cutoff is `w976U = 13590 * ((2 * 22364335222709^257) / 5000)` with natural-number division. The theorem excludes every hypothetical counterexample whose largest denominator is at most this cutoff, without assuming an earlier range.
+**Window 981 (December 27, 2026): approximately 1.4330252498614066 × 10^3432.** The exact cutoff is `w981U = 13590 * ((6 * 95266277^430 - 1) / 5000)` with natural-number division. The theorem excludes every hypothetical counterexample whose largest denominator is at most this cutoff, without assuming an earlier range.
 
-- [Latest theorem](https://github.com/mmayasaurus/erdos-287-lean/blob/main/experiments/W976.lean) and [replay note](https://github.com/mmayasaurus/erdos-287-lean/blob/main/experiments/W976-replay.md).
+- [Latest theorem](https://github.com/mmayasaurus/erdos-287-lean/blob/main/experiments/W981.lean) and [replay note](https://github.com/mmayasaurus/erdos-287-lean/blob/main/experiments/W981-replay.md).
 - Lean 4.37.1 checks the joined theorem using only standard axioms; this is project verification backed by an existing checked dependency chain, not an independent replay or peer-review verdict.
 - Earlier computational certificate: [@sloan111 / Open Math Agents](https://github.com/lefttosolve2/open-math-agents/pull/333331). The project formalized and extended that certificate, then developed additional prime-power windows. The conjecture remains open; the cutoff is finite.
 
 The following sections preserve earlier milestones and structural experiments.
+
+[Sharper inverse harmonic potential](experiments/InverseHarmonicDepth.lean), [actual six-edge impossibility](experiments/InverseHarmonicTransfer.lean), [two largest-partner edges](experiments/TwoLargePartnerEdges.lean), [scope and replay](experiments/InverseHarmonicTransfer-REPLAY.md).
+
+[Fixed-count fractional window witness](experiments/WindowCompleteBarrier.lean), [exact grid bracketing](experiments/ProtectedWindowInterpolation.lean), [scope and replay](experiments/ProtectedWindowInterpolation-REPLAY.md).
+
+[Sorted marginal budget test](experiments/SurplusBudget.lean), [actual anchor marginal costs](experiments/AnchorMarginalCosts.lean), [quota exclusion](experiments/AnchorMarginalQuota.lean), [scope and replay](experiments/AnchorMarginalQuota-REPLAY.md).
 
 [Exact fixed-gap-count modulus characterization](experiments/GapWordAffineExact.lean), [actual list transfer](experiments/GapWordListTransfer.lean), [surplus affine collapse](experiments/SurplusAffineCollapse.lean), [odd minimum pair collapse](experiments/MinCountPairCollapse.lean), [segment composition](experiments/GlobalSegmentAffine.lean), [scope and replay](experiments/SurplusAffineCollapse-REPLAY.md).
 

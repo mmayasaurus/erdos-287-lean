@@ -1,0 +1,2 @@
+'Erdos287.two_largest_partner_edges_impossible' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.minority_layer_budget' depends on axioms: [propext, Classical.choice, Quot.sound]

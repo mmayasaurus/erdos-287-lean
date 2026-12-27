@@ -1,0 +1,9 @@
+../../../../restore/sources/AnchorMarginalCosts.lean:10:16: warning: Variable name `hlo` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hlo
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+'Erdos287.anchor_mass_marginal_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.anchor_marginal_strict' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.anchor_marginal_global' depends on axioms: [propext, Classical.choice, Quot.sound]

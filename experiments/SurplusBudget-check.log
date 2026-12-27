@@ -1,0 +1,9 @@
+../../../../restore/sources/SurplusBudget.lean:57:5: warning: Variable name `hsub` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hsub
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+'Erdos287.sorted_marginal_min' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.quota_budget_exclusion' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.sorted_marginals_prefix' depends on axioms: [propext, Classical.choice, Quot.sound]
