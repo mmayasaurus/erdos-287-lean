@@ -1,0 +1,2 @@
+# Window 1013
+Lean 4.37.1 staged verification, using the existing checked dependency chain. Run the Lake environment's Lean on W1013.lean with its dependencies available; see W1013-check.log. The joined theorem is `Erdos287.gap_at_least_three_w1013`. Only propext, Classical.choice and Quot.sound are reported. Exact candidate data: W1013-hit.json. This is finite coverage, not a complete conjecture or independent replay.

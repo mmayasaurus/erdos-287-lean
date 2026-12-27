@@ -1,0 +1,5 @@
+'Erdos287.uniform_band_value_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.band_height_exception_union' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.actual_cofactors_strict_band' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.actual_selected_prime_band_exception' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.uniform_band_height_exception_bound' depends on axioms: [propext, Classical.choice, Quot.sound]

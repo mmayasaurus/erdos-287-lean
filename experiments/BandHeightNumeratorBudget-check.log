@@ -1,0 +1,2 @@
+'Erdos287.band_height_numerator_upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.strict_band_uniform_exception_one_height' depends on axioms: [propext, Classical.choice, Quot.sound]

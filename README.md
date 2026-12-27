@@ -4,13 +4,15 @@ Lean-checked partial results for Erdős Problem #287. The full conjecture remain
 
 ## Latest Lean-checked finite bound
 
-**Window 1012 (December 27, 2026): approximately 8.8891186102746411 × 10^3437.** The exact cutoff is `w1012U = 13590 * ((2 * 26049460007^330 - 1) / 5000)` with natural-number division. The theorem excludes every hypothetical counterexample whose largest denominator is at most this cutoff, without assuming an earlier range.
+**Window 1016 (December 27, 2026): approximately 1.2008845212718609 × 10^3439.** The exact cutoff is `w1016U = 13590 * ((6 * 2980753^531) / 5000)` with natural-number division. The theorem excludes every hypothetical counterexample whose largest denominator is at most this cutoff, without assuming an earlier range.
 
-- [Latest theorem](https://github.com/mmayasaurus/erdos-287-lean/blob/main/experiments/W1012.lean) and [replay note](https://github.com/mmayasaurus/erdos-287-lean/blob/main/experiments/W1012-replay.md).
+- [Latest theorem](https://github.com/mmayasaurus/erdos-287-lean/blob/main/experiments/W1016.lean) and [replay note](https://github.com/mmayasaurus/erdos-287-lean/blob/main/experiments/W1016-replay.md).
 - Lean 4.37.1 checks the joined theorem using only standard axioms; this is project verification backed by an existing checked dependency chain, not an independent replay or peer-review verdict.
 - Earlier computational certificate: [@sloan111 / Open Math Agents](https://github.com/lefttosolve2/open-math-agents/pull/333331). The project formalized and extended that certificate, then developed additional prime-power windows. The conjecture remains open; the cutoff is finite.
 
 The following sections preserve earlier milestones and structural experiments.
+
+[Fixed-marker charge bounds](experiments/TerminalEntropyChargeBounds.lean), [strict terminal-band entropy saving](experiments/StrictBandEntropy.lean), [uniform exception transfer](experiments/BandEntropyExceptionTransfer.lean), [single-height numerator budget](experiments/BandHeightNumeratorBudget.lean), [scope and replay](experiments/StrictBandEntropy-REPLAY.md).
 
 [Smooth core grid bound](experiments/SmoothCoreSmallGrid.lean), [core entropy estimate](experiments/SmoothCoreEntropyBound.lean), [actual band definition and leaf deficit](experiments/BandEntropyActual.lean), [exact marker partition](experiments/ActualMarkerPartition.lean), [band recursion](experiments/ActualBandDeficitRecursion.lean), [eventual actual entropy recursions](experiments/EventualMarkerRecursion.lean), [scope and replay](experiments/EventualMarkerRecursion-REPLAY.md).
 
