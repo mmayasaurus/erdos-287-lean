@@ -12,6 +12,8 @@ Lean-checked partial results for Erdős Problem #287. The full conjecture remain
 
 The following sections preserve earlier milestones and structural experiments.
 
+[Exact short even-power cycle obstruction](experiments/ReflectionShortExact.lean), [reflection carrier CRT uniqueness](experiments/ReflectionCRTUnique.lean), [excluded equal-square example](experiments/ReflectionActualFourFixture.lean), [reverse order exclusion](experiments/ReflectionCRTReverse.lean), [scope and replay](experiments/ReflectionMod24-REPLAY.md).
+
 [Two-carrier exact reflection](experiments/TwoCarrierReflection.lean), [arbitrary changed-run cycle obstruction](experiments/ReflectionRunCycle.lean), [alternating prime-power discrepancy](experiments/ReflectionCycleArithmetic.lean), [sparse residual mass gap](experiments/SparseRowGap.lean), [scope and replay](experiments/TwoCarrierReflection-REPLAY.md).
 
 [Exact local signed denominator](experiments/LocalSignedGrid.lean), [cross-block compensation](experiments/CrossBlockGrid.lean), [terminal mask separation](experiments/LocalGridSeparation.lean), [joint halo-row test](experiments/TerminalHaloRowGeneric.lean), [actual three-row example](experiments/TerminalHaloRowFixture.lean), [scope and replay](experiments/LocalSignedGrid-REPLAY.md).

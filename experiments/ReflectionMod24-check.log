@@ -1,0 +1,4 @@
+'Erdos287.prime_square_mod24' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.prime_even_power_mod24' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.signed_center_mod24' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.reflection_small_discrepancy_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
