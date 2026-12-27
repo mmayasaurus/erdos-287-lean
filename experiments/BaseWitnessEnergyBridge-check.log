@@ -1,0 +1,1 @@
+'Erdos287.base_witness_energy_bridge' depends on axioms: [propext, Classical.choice, Quot.sound]

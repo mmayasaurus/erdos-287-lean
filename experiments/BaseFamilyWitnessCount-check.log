@@ -1,0 +1,1 @@
+'Erdos287.base_family_witness_count' depends on axioms: [propext, Classical.choice, Quot.sound]
