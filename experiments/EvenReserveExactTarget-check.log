@@ -1,0 +1,7 @@
+../../../../restore/sources/EvenReserveExactTarget.lean:10:14: warning: Variable name `hH` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hH
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+'Erdos287.even_reserve_exact_target' depends on axioms: [propext, Classical.choice, Quot.sound]

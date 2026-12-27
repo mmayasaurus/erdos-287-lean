@@ -1,0 +1,2 @@
+'Erdos287.normalized_step_grid_upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.normalized_step_coprime_of_full_grid' depends on axioms: [propext, Classical.choice, Quot.sound]

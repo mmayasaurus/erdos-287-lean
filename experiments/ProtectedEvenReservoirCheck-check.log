@@ -1,0 +1,2 @@
+'Erdos287.even_reserve_grid_necessary' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.reserveTest_exclusion' depends on axioms: [propext, Classical.choice, Quot.sound]
