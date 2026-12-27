@@ -1,0 +1,1 @@
+'Erdos287.four_column_primitive_det' depends on axioms: [propext, Classical.choice, Quot.sound]

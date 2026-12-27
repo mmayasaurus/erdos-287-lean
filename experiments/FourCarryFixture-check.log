@@ -1,0 +1,14 @@
+../../../../restore/sources/FourCarryFixture.lean:24:23: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+../../../../restore/sources/FourCarryFixture.lean:26:24: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+../../../../restore/sources/FourCarryFixture.lean:24:23: warning: Unused tactic linter: `simpa using dvd_neg.mpr h2` is never executed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+../../../../restore/sources/FourCarryFixture.lean:26:24: warning: Unused tactic linter: `simpa using dvd_neg.mpr h25` is never executed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+'Erdos287.four_joint_carry_4_7_9_11' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.four_fixture_minor_data' depends on axioms: [propext, Classical.choice, Quot.sound]

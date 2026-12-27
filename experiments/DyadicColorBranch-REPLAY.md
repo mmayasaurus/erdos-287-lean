@@ -1,0 +1,2 @@
+# Dyadic contact branching
+For an odd site, two distinct adjacent neighbors have opposite divisibility by four. W990 ensures the even pair in a cyclic harmonic block has matching dyadic divisibility. Therefore any two distinct neighboring blocks contacting the odd site belong to different dyadic classes, restricting allowed branching even in mixed-orientation SCCs. This does not rule out simple cycles with only one contact at each site.

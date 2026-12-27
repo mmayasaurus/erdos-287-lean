@@ -1,0 +1,2 @@
+'Erdos287.odd_two_neighbors_color' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.different_contact_block_colors' depends on axioms: [propext, Classical.choice, Quot.sound]
