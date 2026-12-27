@@ -1,0 +1,2 @@
+'Erdos287.eventually_marker_conditions' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.eventual_actual_entropy_recursions' depends on axioms: [propext, Classical.choice, Quot.sound]

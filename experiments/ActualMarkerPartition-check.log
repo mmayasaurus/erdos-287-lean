@@ -1,0 +1,16 @@
+'Erdos287.marker_row_mem' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.marker_partition' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.marker_row_inter_scaled' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.marker_row_entropy_scaled' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.actual_marker_sep' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.marker_complement_free' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.marker_overlap_partition' depends on axioms: [propext, Classical.choice, Quot.sound]
+../../../../restore/sources/ActualMarkerPartition.lean:162:4: warning: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+'Erdos287.actual_marker_entropy_exact' depends on axioms: [propext, Classical.choice, Quot.sound]

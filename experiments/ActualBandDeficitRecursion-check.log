@@ -1,0 +1,2 @@
+'Erdos287.actual_full_entropy_recursion' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.actual_band_entropy_deficit_recursion' depends on axioms: [propext, Classical.choice, Quot.sound]
