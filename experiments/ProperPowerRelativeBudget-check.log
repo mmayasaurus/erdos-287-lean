@@ -1,0 +1,15 @@
+../../../../restore/sources/ProperPowerRelativeBudget.lean:24:56: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+../../../../restore/sources/ProperPowerRelativeBudget.lean:24:56: warning: Unused tactic linter: `<;>` can be replaced with `;`.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+'Erdos287.power_contact_relative_budget' depends on axioms: [propext, Classical.choice, Quot.sound]
+../../../../restore/sources/ProperPowerRelativeBudget.lean:59:64: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+../../../../restore/sources/ProperPowerRelativeBudget.lean:59:64: warning: Unused tactic linter: `<;>` can be replaced with `;`.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+'Erdos287.proper_power_contact_fraction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.eventually_power_contact_relative_budget' depends on axioms: [propext, Classical.choice, Quot.sound]

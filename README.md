@@ -21,9 +21,9 @@ This project is directed and maintained by Maya Tobi, with substantial AI-genera
 
 ## Latest Lean-checked finite bound
 
-**Window 1101 (December 27, 2026): approximately 1.1083359209845877 × 10^3455.** The exact cutoff is `w1101U = 13590 * (6 * 797314319^388 / 5000)` with natural-number division. The theorem excludes every hypothetical counterexample whose largest denominator is at most this cutoff, without assuming an earlier range.
+**Window 1103 (December 27, 2026): approximately 2.3609448222762112 × 10^3455.** The exact cutoff is `w1103U = 13590 * (6 * 3584137^527 / 5000)` with natural-number division. The theorem excludes every hypothetical counterexample whose largest denominator is at most this cutoff, without assuming an earlier range.
 
-- [Latest theorem](https://github.com/mmayasaurus/erdos-287-lean/blob/main/experiments/W1101.lean) and [replay note](https://github.com/mmayasaurus/erdos-287-lean/blob/main/experiments/W1101-replay.md).
+- [Latest theorem](https://github.com/mmayasaurus/erdos-287-lean/blob/main/experiments/W1103.lean) and [replay note](https://github.com/mmayasaurus/erdos-287-lean/blob/main/experiments/W1103-replay.md).
 - Lean 4.37.1 checks the joined theorem using only standard axioms; this is project verification backed by an existing checked dependency chain, not an independent replay or peer-review verdict.
 - Earlier computational certificate: [@sloan111 / Open Math Agents](https://github.com/lefttosolve2/open-math-agents/pull/333331). The project formalized and extended that certificate, then developed additional prime-power windows. The conjecture remains open; the cutoff is finite.
 
@@ -32,6 +32,8 @@ Window 1096 and 1097 passed staged Lean 4.37.1 verification, with only standard 
 Windows 1098 and 1099 passed staged Lean checks with only standard axioms. The [uniform proper-power contact budget](experiments/ProperPowerUnionBudget.lean) now bounds all signed contacts over cofactor and exponent ranges jointly, without prime-distribution assumptions. The ordinary-prime and smooth-supply steps are not yet established.
 
 Windows 1100–1101 passed staged Lean verification. The [prime-local label color budget](experiments/PengLocalResidueColor.lean) extends the dyadic template barrier to arbitrary primes and complete cross-group families. This is a constraint on Peng-style templates; it does not improve the claimed asymptotic cutoff.
+
+Windows 1102–1103 passed staged Lean verification. The [relative proper-power contact budget](experiments/ProperPowerRelativeBudget.lean) proves a vanishing-fraction conclusion under explicit pool-size and scale hypotheses. The supply and ordinary-prime estimate remain unresolved.
 
 The following sections preserve earlier milestones and structural experiments.
 
