@@ -1,0 +1,4 @@
+'Erdos287.path15_nonempty' does not depend on any axioms
+'Erdos287.path15_subrelation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.path15_symmetric' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.path15_consistency' depends on axioms: [propext, Classical.choice, Quot.sound]
