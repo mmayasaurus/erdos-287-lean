@@ -1,0 +1,3 @@
+'Erdos287.protected_effective_loss' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.effective_hit_union' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.effective_dense_absorber_transfer' depends on axioms: [propext, Classical.choice, Quot.sound]

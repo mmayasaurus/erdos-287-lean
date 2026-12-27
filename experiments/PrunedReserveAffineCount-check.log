@@ -1,0 +1,2 @@
+'Erdos287.pruned_count_affine_residue' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.count_reserve_affine_forbid' depends on axioms: [propext, Classical.choice, Quot.sound]

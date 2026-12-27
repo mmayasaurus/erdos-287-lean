@@ -1,0 +1,2 @@
+'Erdos287.effective_pruned_gap_sum_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.effective_loss_fixture' depends on axioms: [propext, Classical.choice, Quot.sound]

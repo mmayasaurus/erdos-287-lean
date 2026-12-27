@@ -1,0 +1,15 @@
+../../../../restore/sources/EffectivePrimeHitCounting.lean:9:45: warning: Variable name `hK` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hK
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+../../../../restore/sources/EffectivePrimeHitCounting.lean:21:32: warning: This simp argument is unused:
+  Nat.mul_mod
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [Nat.ModEq, Nat.add_mod]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'Erdos287.neighbor_prime_cofactor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.direct_prime_cofactor' depends on axioms: [propext, Classical.choice, Quot.sound]

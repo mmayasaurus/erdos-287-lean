@@ -1,0 +1,16 @@
+../../../../restore/sources/NeighborHitMinus.lean:4:51: warning: Variable name `hK` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hK
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+../../../../restore/sources/NeighborHitMinus.lean:18:20: warning: This simp argument is unused:
+  Nat.mul_mod
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [Nat.ModEq]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'Erdos287.neighbor_prime_cofactor_minus' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.neighbor_plus_injective' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.neighbor_minus_injective' does not depend on any axioms

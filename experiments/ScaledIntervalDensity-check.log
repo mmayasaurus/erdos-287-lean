@@ -1,0 +1,2 @@
+'Erdos287.interior_cofactor_card_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.interior_reserve_density' depends on axioms: [propext, Classical.choice, Quot.sound]
