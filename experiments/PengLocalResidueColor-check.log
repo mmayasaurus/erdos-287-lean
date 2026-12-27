@@ -1,0 +1,3 @@
+'Erdos287.peng_same_local_color_forbids_edge' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.peng_local_clique_budget' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.peng_group_color_budget' depends on axioms: [propext, Classical.choice, Quot.sound]
