@@ -12,6 +12,8 @@ Lean-checked partial results for Erdős Problem #287. The full conjecture remain
 
 The following sections preserve earlier milestones and structural experiments.
 
+[Strict advantage of count-conditioned affine constraints](experiments/AffineCountStrict524.lean), [scope and replay](experiments/AffineCountStrict524-REPLAY.md).
+
 [Peng fixed template exact contact](experiments/PengTemplateContact.lean), [independent menu sum gcd](experiments/AffineMenuAdd.lean), [scope and replay](experiments/PengTemplateContact-REPLAY.md).
 
 [General high harmonic contact uniqueness](experiments/HighTriplePartnerContact.lean), [compositional affine menu gcd](experiments/AffineMenuMerge.lean), [actual count-conditioned exclusion](experiments/AffineCountFixture38.lean), [scope and replay](experiments/HighTriplePartnerContact-REPLAY.md).
