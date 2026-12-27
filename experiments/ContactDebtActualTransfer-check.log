@@ -1,0 +1,1 @@
+'Erdos287.debt171_actual_menu' depends on axioms: [propext, Classical.choice, Quot.sound]

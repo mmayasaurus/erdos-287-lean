@@ -1,0 +1,5 @@
+'Erdos287.debt171_local' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.debt171_dual_exclusion' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.debt171_mass_witness' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.debt171_contact_witness' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.debt171_plain_cost_passes' depends on axioms: [propext, Classical.choice, Quot.sound]

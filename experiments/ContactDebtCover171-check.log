@@ -1,0 +1,9 @@
+../../../../restore/sources/ContactDebtCover171.lean:22:37: warning: `simp` already closes the goal
+
+Hint: Use `simp` instead of `simpa`:
+  [apply] simp [f, hiS]
+
+Note: This linter can be disabled with `set_option linter.unnecessarySimpa false`
+'Erdos287.debt171_cover_card' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.debt171_count_cover' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.debt171_actual_exclusion' depends on axioms: [propext, Classical.choice, Quot.sound]

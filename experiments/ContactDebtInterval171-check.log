@@ -1,0 +1,2 @@
+'Erdos287.debt171_mass_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.debt171_core_upper' depends on axioms: [propext, Classical.choice, Quot.sound]
