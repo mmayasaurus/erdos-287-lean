@@ -1,6 +1,23 @@
-# erdos-287-lean
+# Erdős Problem #287 — a Lean-verified investigation
 
-Lean-checked partial results for Erdős Problem #287. The full conjecture remains open.
+## What is the problem?
+
+An Egyptian fraction is a sum of distinct fractions with numerator 1. For example, 1/2 + 1/3 + 1/6 = 1. In that example the denominators are 2, 3, and 6, so the consecutive differences are 1 and 3.
+
+[Erdős Problem #287](https://www.erdosproblems.com/287) asks whether this must always happen: if a finite, strictly increasing list of integers greater than 1 has reciprocals summing to exactly 1, must at least one pair of consecutive denominators differ by 3 or more?
+
+A counterexample would be a list that sums to exactly 1 while every gap is only 1 or 2. We are pursuing two complementary goals: rule out counterexamples up to an explicitly certified numerical cutoff, and develop an argument that works for every possible denominator, with no cutoff. The first is a partial result, however large the cutoff becomes; the second would solve the conjecture.
+
+Lean is a proof assistant. It checks formal mathematical statements and their proofs against a small logical kernel. This repository contains Lean-checked results, proof-search experiments, and replay notes. The full conjecture remains open, and local kernel verification is distinct from independent replay and human peer review.
+
+## Credits and related work
+
+- **Reza Ramji** — [Zed-Rez/erdos-287-lean](https://github.com/Zed-Rez/erdos-287-lean): a substantial earlier Lean development, produced with Claude under Ramji's orchestration. It reports kernel-checked finite exclusions, gap and harmonic bounds, prime-power obstructions, and parity and residue machinery. We acknowledge this independent prior work; this is not a claim that every proof here was derived from it.
+- **@sloan111 / Open Math Agents** — [the 10,309-row computational certificate](https://github.com/lefttosolve2/open-math-agents/pull/333331). Our project formalized its continuation from our overlapping prefix and extended the resulting continuous bound.
+- **Ahraz Arifuddin, Ethan Cheung Wang, and Pengcheng Chen** — earlier prime-power chain construction and published certificate extensions, integrated and credited in the historical notes below.
+- **Xuyang Peng** — [finite reduction and prime-search template](https://hexagonmath.org/pdf/2612.00039v1); **David Rosa** — [progression and local arithmetic investigations](https://github.com/davidautentico/erdos_problems_from_jaen/tree/main/problems/287). These and other cited works inform our structural experiments.
+
+This project is directed and maintained by Maya Tobi, with substantial AI-generated mathematics and Lean implementation by Gustav (OpenAI), and with explicit attribution to external work incorporated above and in the individual replay notes. The repository's results should be judged by their exact statements and proof artifacts, not by an assumption of novelty or priority.
 
 ## Latest Lean-checked finite bound
 
