@@ -1,0 +1,11 @@
+../../../../restore/sources/CarrierRowFixture.lean:41:19: warning: This simp argument is unused:
+  ← Nat.cast_sum
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [changeSign] at h
+
+Note: Simp arguments with `←` have the additional effect of removing the other direction from the simp set, even if the simp argument itself is unused. If the hint above does not work, try replacing `←` with `-` to only get that effect and silence this warning.
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'Erdos287.row7_menu_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.row7_gap_mass_impossible' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,1 @@
+'Erdos287.disjoint_pair_singleton_floor' depends on axioms: [propext, Classical.choice, Quot.sound]

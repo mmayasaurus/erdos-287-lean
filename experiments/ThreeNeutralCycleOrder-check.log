@@ -1,0 +1,2 @@
+'Erdos287.three_neutral_cycle_singleton_order' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.actual_three_neutral_cycle_order' depends on axioms: [propext, Classical.choice, Quot.sound]
