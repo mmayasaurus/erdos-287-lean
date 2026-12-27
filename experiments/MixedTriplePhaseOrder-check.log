@@ -1,0 +1,2 @@
+'Erdos287.mixed_phase_edge_rank' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.mixed_phase_threshold' depends on axioms: [propext, Classical.choice, Quot.sound]

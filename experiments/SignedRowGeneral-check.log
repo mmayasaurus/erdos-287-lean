@@ -1,0 +1,11 @@
+../../../../restore/sources/SignedRowGeneral.lean:50:48: warning: This simp argument is unused:
+  hpos
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [changeSign]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+../../../../restore/sources/SignedRowGeneral.lean:50:58: warning: Unused tactic linter: `push_cast` does not change the goal.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+'Erdos287.actual_signed_row_numerator' depends on axioms: [propext, choice, Quot.sound]

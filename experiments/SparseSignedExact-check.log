@@ -1,0 +1,21 @@
+../../../../restore/sources/SparseSignedExact.lean:12:58: warning: `Int.ofNat_nonneg` has been deprecated: Use `Int.natCast_nonneg` instead
+
+Hint: Replace the deprecated name:
+  I̵n̵t̵.̵o̵f̵N̵a̵t̵_̵n̵o̵n̵n̵e̵g̵I̲n̲t̲.̲n̲a̲t̲C̲a̲s̲t̲_̲n̲o̲n̲n̲e̲g̲
+../../../../restore/sources/SparseSignedExact.lean:12:58: warning: `Int.ofNat_nonneg` has been deprecated: Use `Int.natCast_nonneg` instead
+
+Hint: Replace the deprecated name:
+  I̵n̵t̵.̵o̵f̵N̵a̵t̵_̵n̵o̵n̵n̵e̵g̵I̲n̲t̲.̲n̲a̲t̲C̲a̲s̲t̲_̲n̲o̲n̲n̲e̲g̲
+../../../../restore/sources/SparseSignedExact.lean:12:43: warning: This simp argument is unused:
+  abs_of_nonneg (Int.ofNat_nonneg _)
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [changeSign]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+../../../../restore/sources/SparseSignedExact.lean:35:32: warning: `Int.ofNat_nonneg` has been deprecated: Use `Int.natCast_nonneg` instead
+
+Hint: Replace the deprecated name:
+  I̵n̵t̵.̵o̵f̵N̵a̵t̵_̵n̵o̵n̵n̵e̵g̵I̲n̲t̲.̲n̲a̲t̲C̲a̲s̲t̲_̲n̲o̲n̲n̲e̲g̲
+'Erdos287.sparse_signed_numerator_abs_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.actual_sparse_signed_numerator_zero' depends on axioms: [propext, Classical.choice, Quot.sound]

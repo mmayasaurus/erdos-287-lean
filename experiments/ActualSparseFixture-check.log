@@ -1,0 +1,2 @@
+'Erdos287.sparse_occupancy_2003' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.exact_four_carrier_fixture' depends on axioms: [propext, Classical.choice, Quot.sound]
