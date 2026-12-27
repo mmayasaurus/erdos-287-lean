@@ -1,0 +1,20 @@
+../../../../restore/sources/HighTripleDoubleContact.lean:63:66: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+../../../../restore/sources/HighTripleDoubleContact.lean:64:65: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+../../../../restore/sources/HighTripleDoubleContact.lean:63:66: warning: Unused tactic linter: `<;>` can be replaced with `;`.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+../../../../restore/sources/HighTripleDoubleContact.lean:64:65: warning: Unused tactic linter: `<;>` can be replaced with `;`.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+../../../../restore/sources/HighTripleDoubleContact.lean:83:5: warning: Variable name `hp` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hp
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+'Erdos287.high_triple_double_contact_impossible' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.high_neutral_triple_no_double_contact' depends on axioms: [propext, Classical.choice, Quot.sound]

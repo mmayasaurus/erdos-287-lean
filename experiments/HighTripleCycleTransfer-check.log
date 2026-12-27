@@ -1,0 +1,1 @@
+'Erdos287.high_mixed_triple_no_two_cycle' depends on axioms: [propext, Classical.choice, Quot.sound]

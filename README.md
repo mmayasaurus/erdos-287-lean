@@ -4,13 +4,15 @@ Lean-checked partial results for Erdős Problem #287. The full conjecture remain
 
 ## Latest Lean-checked finite bound
 
-**Window 935 (December 27, 2026): approximately 1.7261001278810239 × 10^3423.** The exact cutoff is `w935U = 13590 * ((6 * 10995197^486 - 1) / 5000)` with natural-number division. The theorem excludes every hypothetical counterexample whose largest denominator is at most this cutoff, without assuming an earlier range.
+**Window 937 (December 27, 2026): approximately 2.3623684125724290 × 10^3423.** The exact cutoff is `w937U = 13590 * ((4 * 34529263^454) / 5000)` with natural-number division. The theorem excludes every hypothetical counterexample whose largest denominator is at most this cutoff, without assuming an earlier range.
 
-- [Latest theorem](https://github.com/mmayasaurus/erdos-287-lean/blob/main/experiments/W935.lean) and [replay note](https://github.com/mmayasaurus/erdos-287-lean/blob/main/experiments/W935-replay.md).
+- [Latest theorem](https://github.com/mmayasaurus/erdos-287-lean/blob/main/experiments/W937.lean) and [replay note](https://github.com/mmayasaurus/erdos-287-lean/blob/main/experiments/W937-replay.md).
 - Lean 4.37.1 checks the joined theorem using only standard axioms; this is project verification backed by an existing checked dependency chain, not an independent replay or peer-review verdict.
 - Earlier computational certificate: [@sloan111 / Open Math Agents](https://github.com/lefttosolve2/open-math-agents/pull/333331). The project formalized and extended that certificate, then developed additional prime-power windows. The conjecture remains open; the cutoff is finite.
 
 The following sections preserve earlier milestones and structural experiments.
+
+[High-prime double-contact obstruction](experiments/HighTripleDoubleContact.lean), [two-edge mixed-cycle transfer](experiments/HighTripleCycleTransfer.lean), [odd carrier pair mass floor](experiments/OddCarrierPairFloor.lean), [scope and replay](experiments/HighTripleDoubleContact-REPLAY.md).
 
 [General maximal signed row transfer](experiments/SignedRowGeneral.lean), [arbitrary sparse exact mass zero](experiments/SparseSignedMass.lean), [positive occupancy floor](experiments/SparseRowAggregate.lean), [actual four-carrier factorization](experiments/ActualQuadrupleTransfer.lean), [mixed triple cycle and safe phases](experiments/MixedTriplePhaseOrder.lean), [scope and replay](experiments/SignedRowGeneral-REPLAY.md).
 

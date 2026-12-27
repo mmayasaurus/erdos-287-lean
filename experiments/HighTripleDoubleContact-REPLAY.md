@@ -1,0 +1,6 @@
+# Double-contact obstruction for high-prime neutral triples
+Lean 4.37.1 staged checks, standard axioms. Replay HighTripleDoubleContact, HighTripleCycleTransfer, OddCarrierPairFloor in that order after the W935 structural modules.
+
+If p*q exceeds M, a harmonic triple pa, pc, pe (a<c,e; c != e) below M cannot have its singleton and either of its partners both adjacent to multiples of the prime q. Two contacts force a+c=q (for the contacted partner c). The harmonic identity then implies c-a divides ac; primality forces c-a=1, and the remaining cofactor bound forces a repeated partner. HighTripleCycleTransfer applies this to an actual two-edge dependency cycle between opposite-orientation blocks. It does not exclude cycles with three or more blocks, nor establish global neutral triple decomposability.
+
+OddCarrierPairFloor proves a separate interaction bound: two omitted carriers at odd distance 2k+1 force the interior mass to exceed the left-omitted alternating floor by the last interior weight, for any nonnegative decreasing weights. Different rows' intervals may overlap, so these bounds cannot be summed without disjointness or a weighted accounting argument. No claim of a new world theorem or full conjecture resolution.
