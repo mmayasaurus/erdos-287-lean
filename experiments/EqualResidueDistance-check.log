@@ -1,0 +1,2 @@
+'Erdos287.equal_column_interval_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.reduced_fraction_carry' depends on axioms: [propext, Classical.choice, Quot.sound]

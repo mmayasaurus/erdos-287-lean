@@ -1,0 +1,21 @@
+../../../../restore/sources/EqualResidueColumns.lean:8:5: warning: Variable name `hu` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hu
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+../../../../restore/sources/EqualResidueColumns.lean:8:16: warning: Variable name `hv` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hv
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+../../../../restore/sources/EqualResidueColumns.lean:43:39: warning: Variable name `hvM` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hvM
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+'Erdos287.equal_column_spacing' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.equal_column_interval_spacing' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.quotient_remainder_columns_injective' depends on axioms: [propext, Classical.choice, Quot.sound]

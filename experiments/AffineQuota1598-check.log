@@ -1,0 +1,2 @@
+'Erdos287.c1598_quota_exclusion' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.c1598_actual_exclusion' depends on axioms: [propext, Classical.choice, Quot.sound]

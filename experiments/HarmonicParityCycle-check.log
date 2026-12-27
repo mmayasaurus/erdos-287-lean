@@ -1,0 +1,3 @@
+'Erdos287.harmonic_three_parity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.cycle_parity_conservation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.same_entry_parity' depends on axioms: [propext, Classical.choice, Quot.sound]

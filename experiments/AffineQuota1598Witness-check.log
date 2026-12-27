@@ -1,0 +1,2 @@
+'Erdos287.c1598_count44_pass_envelope_old_residue' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.c1598_positive_surplus_budget' depends on axioms: [propext, Classical.choice, Quot.sound]
