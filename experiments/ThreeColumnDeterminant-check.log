@@ -1,0 +1,2 @@
+'Erdos287.three_column_primitive_det' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.normalized_three_det_bound' depends on axioms: [propext, Classical.choice, Quot.sound]

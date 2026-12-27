@@ -1,0 +1,1 @@
+'Erdos287.harmonic_cycle_upper_dyadic_invariant' depends on axioms: [propext, Classical.choice, Quot.sound]

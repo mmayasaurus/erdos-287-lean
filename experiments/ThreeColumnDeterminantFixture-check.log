@@ -1,0 +1,2 @@
+'Erdos287.three_det_unit_forces_denominator' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.three_floor_primitive_bound' depends on axioms: [propext, Classical.choice, Quot.sound]

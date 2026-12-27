@@ -1,0 +1,3 @@
+'Erdos287.harmonic_pair_modulus' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.harmonic_partner_singleton_modulus' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.paired_high_dyadic_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
