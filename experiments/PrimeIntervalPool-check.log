@@ -1,0 +1,2 @@
+'Erdos287.halfPrimePool_card' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.eventually_halfPrimePool_large' depends on axioms: [propext, Classical.choice, Quot.sound]
