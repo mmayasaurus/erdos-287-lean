@@ -1,0 +1,2 @@
+'Erdos287.rank1163_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.rank1163_only_counts' depends on axioms: [propext, Classical.choice, Quot.sound]
