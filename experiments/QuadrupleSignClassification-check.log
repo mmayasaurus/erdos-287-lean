@@ -1,0 +1,19 @@
+../../../../restore/sources/QuadrupleSignClassification.lean:27:68: warning: This simp argument is unused:
+  neg_div
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [signedRecip] at h ⊢
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+../../../../restore/sources/QuadrupleSignClassification.lean:27:88: warning: Unused tactic linter: `try` can be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+../../../../restore/sources/QuadrupleSignClassification.lean:43:50: warning: This simp argument is unused:
+  neg_div
+
+Hint: Omit it from the simp argument list.
+  [apply] simp_all [signedRecip]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'Erdos287.narrow_quad_sign_pattern' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.narrow_quad_shared_factor' depends on axioms: [propext, Classical.choice, Quot.sound]

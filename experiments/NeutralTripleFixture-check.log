@@ -1,0 +1,3 @@
+'Erdos287.triple_order_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.triple_order_dependency_fixture' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.triple_order_good_first' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,6 @@
+../../../../restore/sources/QuadrupleCoprime.lean:65:11: warning: `div_left_inj'` has been deprecated: Use `div_left_inj₀` instead
+
+Hint: Replace the deprecated name:
+  div_left_inj'̵₀̲
+'Erdos287.coprime_pair_sum_den' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.quadruple_coprime_pairs_rigid' depends on axioms: [propext, Classical.choice, Quot.sound]

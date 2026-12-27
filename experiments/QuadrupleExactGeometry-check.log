@@ -1,0 +1,3 @@
+'Erdos287.quadruple_exact_factor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.narrow_quad_no_singleton' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.ordered_quad_pairing' depends on axioms: [propext, Classical.choice, Quot.sound]
