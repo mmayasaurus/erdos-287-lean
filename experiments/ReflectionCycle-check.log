@@ -1,0 +1,4 @@
+'Erdos287.adjacent_changes_opposite' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.reflection_pair_flips' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.adjacent_changes_bit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.reflection_cycle_even' depends on axioms: [propext, Classical.choice, Quot.sound]

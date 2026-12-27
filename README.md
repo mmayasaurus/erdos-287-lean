@@ -4,13 +4,15 @@ Lean-checked partial results for Erdős Problem #287. The full conjecture remain
 
 ## Latest Lean-checked finite bound
 
-**Window 920 (December 26, 2026): approximately 2.0197850482111249 × 10^3420.** The exact cutoff is `w920U = 13590 * ((4 * 44867134699^321) / 5000)` with natural-number division. The theorem excludes every hypothetical counterexample whose largest denominator is at most this cutoff, without assuming an earlier range.
+**Window 922 (December 26, 2026): approximately 3.7918908350695593 × 10^3420.** The exact cutoff is `w922U = 13590 * ((4 * 3555067^522) / 5000)` with natural-number division. The theorem excludes every hypothetical counterexample whose largest denominator is at most this cutoff, without assuming an earlier range.
 
-- [Latest theorem](https://github.com/mmayasaurus/erdos-287-lean/blob/main/experiments/W920.lean) and [replay note](https://github.com/mmayasaurus/erdos-287-lean/blob/main/experiments/W920-replay.md).
+- [Latest theorem](https://github.com/mmayasaurus/erdos-287-lean/blob/main/experiments/W922.lean) and [replay note](https://github.com/mmayasaurus/erdos-287-lean/blob/main/experiments/W922-replay.md).
 - Lean 4.37.1 checks the joined theorem using only standard axioms; this is project verification backed by an existing checked dependency chain, not an independent replay or peer-review verdict.
 - Earlier computational certificate: [@sloan111 / Open Math Agents](https://github.com/lefttosolve2/open-math-agents/pull/333331). The project formalized and extended that certificate, then developed additional prime-power windows. The conjecture remains open; the cutoff is finite.
 
 The following sections preserve earlier milestones and structural experiments.
+
+[Two-carrier exact reflection](experiments/TwoCarrierReflection.lean), [arbitrary changed-run cycle obstruction](experiments/ReflectionRunCycle.lean), [alternating prime-power discrepancy](experiments/ReflectionCycleArithmetic.lean), [sparse residual mass gap](experiments/SparseRowGap.lean), [scope and replay](experiments/TwoCarrierReflection-REPLAY.md).
 
 [Exact local signed denominator](experiments/LocalSignedGrid.lean), [cross-block compensation](experiments/CrossBlockGrid.lean), [terminal mask separation](experiments/LocalGridSeparation.lean), [joint halo-row test](experiments/TerminalHaloRowGeneric.lean), [actual three-row example](experiments/TerminalHaloRowFixture.lean), [scope and replay](experiments/LocalSignedGrid-REPLAY.md).
 

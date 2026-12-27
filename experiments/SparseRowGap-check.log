@@ -1,0 +1,5 @@
+../../../../restore/sources/SparseRowGap.lean:20:18: warning: `Finset.prod_le_prod'` has been deprecated: Use `Finset.prod_le_prod` instead
+
+Hint: Replace the deprecated name:
+  Finset.prod_le_prod'̵
+'Erdos287.sparse_signed_mass_gap' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,1 @@
+'Erdos287.reflection_prime_power_sum_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
