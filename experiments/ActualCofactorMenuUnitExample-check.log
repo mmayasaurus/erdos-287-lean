@@ -1,0 +1,9 @@
+../../../../restore/sources/ActualCofactorMenuUnitExample.lean:24:17: warning: `Finset.nonempty_iff_ne_empty` has been deprecated: Use `Finset.ne_empty_iff_nonempty` instead
+
+Note: The updated constant has a different type:
+  ∀ {α : Type u_1} {s : Finset α}, s ≠ ∅ ↔ s.Nonempty
+instead of
+  ∀ {α : Type u_1} {s : Finset α}, s.Nonempty ↔ s ≠ ∅
+'Erdos287.unitExample_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.unitExample_hole' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.unitExample_nontrivial' depends on axioms: [propext, Classical.choice, Quot.sound]

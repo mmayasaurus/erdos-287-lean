@@ -1,0 +1,2 @@
+'Erdos287.normalized_menu_mem' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.composite_coverage_avoids_step_prime' depends on axioms: [propext, Classical.choice, Quot.sound]

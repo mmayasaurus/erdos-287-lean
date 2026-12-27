@@ -1,0 +1,17 @@
+../../../../restore/sources/MaximalLCMCarrier.lean:22:6: warning: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+../../../../restore/sources/MaximalLCMCarrier.lean:56:4: warning: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+'Erdos287.prime_power_lcm_carrier' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.maximal_lcm_cleared_unit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.noncarrier_cleared_divisible' depends on axioms: [propext, Classical.choice, Quot.sound]

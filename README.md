@@ -4,13 +4,15 @@ Lean-checked partial results for Erdős Problem #287. The full conjecture remain
 
 ## Latest Lean-checked finite bound
 
-**Window 870 (December 26, 2026): approximately 2.5615447781144912 × 10^3409.** The exact cutoff is `w870U = 13590 * ((6 * 9962063^487) / 5000)` with natural-number division. The theorem excludes every hypothetical counterexample whose largest denominator is at most this cutoff, without assuming an earlier range.
+**Window 872 (December 26, 2026): approximately 9.4668671360043355 × 10^3409.** The exact cutoff is `w872U = 13590 * ((6 * 12164661163^338 - 1) / 5000)` with natural-number division. The theorem excludes every hypothetical counterexample whose largest denominator is at most this cutoff, without assuming an earlier range.
 
-- [Latest theorem](https://github.com/mmayasaurus/erdos-287-lean/blob/main/experiments/W870.lean) and [replay note](https://github.com/mmayasaurus/erdos-287-lean/blob/main/experiments/W870-replay.md).
+- [Latest theorem](https://github.com/mmayasaurus/erdos-287-lean/blob/main/experiments/W872.lean) and [replay note](https://github.com/mmayasaurus/erdos-287-lean/blob/main/experiments/W872-replay.md).
 - Lean 4.37.1 checks the joined theorem using only standard axioms; this is project verification backed by an existing checked dependency chain, not an independent replay or peer-review verdict.
 - Earlier computational certificate: [@sloan111 / Open Math Agents](https://github.com/lefttosolve2/open-math-agents/pull/333331). The project formalized and extended that certificate, then developed additional prime-power windows. The conjecture remains open; the cutoff is finite.
 
 The following sections preserve earlier milestones and structural experiments.
+
+[Actual terminal-row saturation](experiments/TerminalRowLCMSaturation.lean), [integer unit-step criterion](experiments/UnitStepCriterion.lean), [unit-step menu hole](experiments/ActualCofactorMenuUnitExample.lean), [scope and replay](experiments/TerminalRowLCMSaturation-REPLAY.md).
 
 [Integer difference lattice](experiments/IntrinsicIntegerLattice.lean), [combined mass envelope](experiments/IntegerLatticeEnvelope.lean), [strict fixture](experiments/IntegerEnvelopeFixture.lean), [large-row grid-layer persistence](experiments/EventuallyMenuLayerSaturation.lean), [scope and replay](experiments/EventuallyMenuGridBarrier-REPLAY.md).
 

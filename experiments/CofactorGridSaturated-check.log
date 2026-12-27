@@ -1,0 +1,1 @@
+'Erdos287.actual_cofactor_grid_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
