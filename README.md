@@ -4,13 +4,15 @@ Lean-checked partial results for Erdős Problem #287. The full conjecture remain
 
 ## Latest Lean-checked finite bound
 
-**Window 1042 (December 27, 2026): approximately 4.6867079476339088 × 10^3443.** The exact cutoff is `w1042U = 13590 * ((8 * 741507614873^290 - 1) / 5000)` with natural-number division. The theorem excludes every hypothetical counterexample whose largest denominator is at most this cutoff, without assuming an earlier range.
+**Window 1048 (December 27, 2026): approximately 3.7704954124878854 × 10^3444.** The exact cutoff is `w1048U = 13590 * ((4 * 151157653^421) / 5000)` with natural-number division. The theorem excludes every hypothetical counterexample whose largest denominator is at most this cutoff, without assuming an earlier range.
 
-- [Latest theorem](https://github.com/mmayasaurus/erdos-287-lean/blob/main/experiments/W1042.lean) and [replay note](https://github.com/mmayasaurus/erdos-287-lean/blob/main/experiments/W1042-replay.md).
+- [Latest theorem](https://github.com/mmayasaurus/erdos-287-lean/blob/main/experiments/W1048.lean) and [replay note](https://github.com/mmayasaurus/erdos-287-lean/blob/main/experiments/W1048-replay.md).
 - Lean 4.37.1 checks the joined theorem using only standard axioms; this is project verification backed by an existing checked dependency chain, not an independent replay or peer-review verdict.
 - Earlier computational certificate: [@sloan111 / Open Math Agents](https://github.com/lefttosolve2/open-math-agents/pull/333331). The project formalized and extended that certificate, then developed additional prime-power windows. The conjecture remains open; the cutoff is finite.
 
 The following sections preserve earlier milestones and structural experiments.
+
+[Strict three-rank fixture 12–62](experiments/Rank1262FullExclusion.lean), [pair support](experiments/Rank1262PairSupport.lean), [sparse rank residue convolution](experiments/RankBlockResidueFold.lean), [frequency-specific pruning](experiments/FrequencyWitnessPruning.lean), [Croot audit and replay](experiments/Rank1262Menus-REPLAY.md).
 
 [Strict two-rank fixture 11–62](experiments/Rank1162FullExclusion.lean), [private quotient uniqueness](experiments/PrivateQuotientUnique.lean), [actual conditioned row target](experiments/PrivateDigitActualTarget.lean), [unconditional fixed-constant shell](experiments/WeakPNTFixedShell.lean), [diverging normalized defect](experiments/WeakPNTDivergingDefect.lean), [scope and replay](experiments/Rank1162Menus-REPLAY.md).
 
