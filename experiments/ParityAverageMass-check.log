@@ -1,0 +1,2 @@
+'Erdos287.forced_halo_mass_upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.parity_average_mass_bracket' depends on axioms: [propext, Classical.choice, Quot.sound]

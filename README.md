@@ -4,13 +4,15 @@ Lean-checked partial results for Erdős Problem #287. The full conjecture remain
 
 ## Latest Lean-checked finite bound
 
-**Window 945 (December 27, 2026): approximately 1.0460468866708016 × 10^3425.** The exact cutoff is `w945U = 13590 * ((2 * 11884133^484 - 1) / 5000)` with natural-number division. The theorem excludes every hypothetical counterexample whose largest denominator is at most this cutoff, without assuming an earlier range.
+**Window 949 (December 27, 2026): approximately 6.9962029783822795 × 10^3425.** The exact cutoff is `w949U = 13590 * ((2 * 29808576181^327 - 1) / 5000)` with natural-number division. The theorem excludes every hypothetical counterexample whose largest denominator is at most this cutoff, without assuming an earlier range.
 
-- [Latest theorem](https://github.com/mmayasaurus/erdos-287-lean/blob/main/experiments/W945.lean) and [replay note](https://github.com/mmayasaurus/erdos-287-lean/blob/main/experiments/W945-replay.md).
+- [Latest theorem](https://github.com/mmayasaurus/erdos-287-lean/blob/main/experiments/W949.lean) and [replay note](https://github.com/mmayasaurus/erdos-287-lean/blob/main/experiments/W949-replay.md).
 - Lean 4.37.1 checks the joined theorem using only standard axioms; this is project verification backed by an existing checked dependency chain, not an independent replay or peer-review verdict.
 - Earlier computational certificate: [@sloan111 / Open Math Agents](https://github.com/lefttosolve2/open-math-agents/pull/333331). The project formalized and extended that certificate, then developed additional prime-power windows. The conjecture remains open; the cutoff is finite.
 
 The following sections preserve earlier milestones and structural experiments.
+
+[Parity average exact envelope](experiments/ParityAverageEnvelope.lean), [finite weighted correction](experiments/ParityAverageMass.lean), [convex target barrier](experiments/ParityAverageBracket.lean), [scope and replay](experiments/ParityAverageEnvelope-REPLAY.md).
 
 [Disjoint two-site and forced singleton mass floor](experiments/CarrierPairCertificate.lean), [actual row 7 interval exclusion](experiments/CarrierRowFixture.lean), [three-block cycle order](experiments/ThreeNeutralCycleOrder.lean), [scope and replay](experiments/CarrierPairCertificate-REPLAY.md).
 
