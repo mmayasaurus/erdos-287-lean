@@ -1,0 +1,10 @@
+../../../../restore/sources/MarkerLogBound.lean:30:29: warning: This simp argument is unused:
+  nsmul_eq_mul
+
+Hint: Omit it from the simp argument list.
+  [apply] simp
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'Erdos287.eventually_lcm_log_two' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.grid_entropy_log_upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.marker_log_small_numerator' depends on axioms: [propext, Classical.choice, Quot.sound]

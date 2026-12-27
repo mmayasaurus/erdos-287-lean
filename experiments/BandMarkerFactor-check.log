@@ -1,0 +1,3 @@
+'Erdos287.marker_subset_product' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.inherited_band_child' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.fixed_leaf_missing_one' depends on axioms: [propext, Classical.choice, Quot.sound]

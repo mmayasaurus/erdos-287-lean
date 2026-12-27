@@ -1,0 +1,11 @@
+'Erdos287.missing_site_entropy_loss' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.entropy_leaf_charge' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.factorized_entropy_deficit' depends on axioms: [propext, Classical.choice, Quot.sound]
+../../../../restore/sources/BandEntropyCharge.lean:86:35: warning: Variable name `hc` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hc
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+'Erdos287.recursive_local_entropy_deficit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.recursive_charged_entropy_deficit' depends on axioms: [propext, Classical.choice, Quot.sound]
