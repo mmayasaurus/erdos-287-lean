@@ -4,13 +4,17 @@ Lean-checked partial results for Erdős Problem #287. The full conjecture remain
 
 ## Latest Lean-checked finite bound
 
-**Window 964 (December 27, 2026): approximately 5.9404749277464155 × 10^3428.** The exact cutoff is `w964U = 13590 * ((6 * 20334491^469) / 5000)` with natural-number division. The theorem excludes every hypothetical counterexample whose largest denominator is at most this cutoff, without assuming an earlier range.
+**Window 971 (December 27, 2026): approximately 1.5124384063019910 × 10^3430.** The exact cutoff is `w971U = 13590 * ((4 * 175022148463^305) / 5000)` with natural-number division. The theorem excludes every hypothetical counterexample whose largest denominator is at most this cutoff, without assuming an earlier range.
 
-- [Latest theorem](https://github.com/mmayasaurus/erdos-287-lean/blob/main/experiments/W964.lean) and [replay note](https://github.com/mmayasaurus/erdos-287-lean/blob/main/experiments/W964-replay.md).
+- [Latest theorem](https://github.com/mmayasaurus/erdos-287-lean/blob/main/experiments/W971.lean) and [replay note](https://github.com/mmayasaurus/erdos-287-lean/blob/main/experiments/W971-replay.md).
 - Lean 4.37.1 checks the joined theorem using only standard axioms; this is project verification backed by an existing checked dependency chain, not an independent replay or peer-review verdict.
 - Earlier computational certificate: [@sloan111 / Open Math Agents](https://github.com/lefttosolve2/open-math-agents/pull/333331). The project formalized and extended that certificate, then developed additional prime-power windows. The conjecture remains open; the cutoff is finite.
 
 The following sections preserve earlier milestones and structural experiments.
+
+[Minimum-count affine segment constraints](experiments/MinCountAffine.lean), [sharp single-switch paths](experiments/MinCountAffineSharp.lean), [scope and replay](experiments/MinCountAffine-REPLAY.md).
+
+[Quantitative terminal smooth correction obstruction](experiments/SmoothTailMassBarrier.lean), [actual gap-list transfer](experiments/SmoothTailGapTransfer.lean), [Croot audit and scope](experiments/SmoothTailMassBarrier-REPLAY.md).
 
 [Larger strict count-conditioned affine exclusion](experiments/AffineStrict1169.lean), [joint determinant congruence](experiments/JointCountMassCongruence.lean), [scope and replay](experiments/AffineStrict1169-REPLAY.md).
 

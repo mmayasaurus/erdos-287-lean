@@ -1,0 +1,3 @@
+'Erdos287.odd_min_path_gaps' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.odd_min_path_end' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.odd_min_path_switch' depends on axioms: [propext, Classical.choice, Quot.sound]

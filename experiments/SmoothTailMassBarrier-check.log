@@ -1,0 +1,13 @@
+../../../../restore/sources/SmoothTailMassBarrier.lean:8:18: warning: Variable name `hT` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hT
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+../../../../restore/sources/SmoothTailMassBarrier.lean:9:22: warning: Variable name `hd` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hd
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+'smooth_tail_mass_barrier' depends on axioms: [propext, Classical.choice, Quot.sound]

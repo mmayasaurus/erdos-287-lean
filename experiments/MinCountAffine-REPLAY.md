@@ -1,0 +1,2 @@
+# Minimum-count affine lattice (December 27)
+For odd-width free anchor segments, every minimum-cardinality path uses one of adjacent denominator pairs at each interior index. Thus all such paths have a common integer mass remainder if the pair differences are divisible by the chosen modulus. Even-width minimum-cardinality paths are uniquely alternating. This is local, applies at arbitrary scale under the stated cardinality and gap hypotheses, and does not assert that every hypothetical counterexample must minimize its count.

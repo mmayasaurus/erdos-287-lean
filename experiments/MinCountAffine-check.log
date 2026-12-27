@@ -1,0 +1,3 @@
+'Erdos287.even_min_count_index' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.odd_min_count_index' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.odd_min_count_affine' depends on axioms: [propext, Classical.choice, Quot.sound]

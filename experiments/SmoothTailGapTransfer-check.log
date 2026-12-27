@@ -1,0 +1,1 @@
+'Erdos287.smooth_tail_gap_transfer' depends on axioms: [propext, Classical.choice, Quot.sound]
