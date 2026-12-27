@@ -1,0 +1,3 @@
+'Erdos287.peng_neighbor_quadratic' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.peng_all_pair_degree' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.peng_degree_to_lcm' depends on axioms: [propext, Classical.choice, Quot.sound]

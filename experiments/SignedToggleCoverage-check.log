@@ -1,0 +1,4 @@
+'Erdos287.signed_toggle_full_coverage' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.independent_even_pools' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.protected_multiplier_average' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.bounded_toggle_mass' depends on axioms: [propext, Classical.choice, Quot.sound]

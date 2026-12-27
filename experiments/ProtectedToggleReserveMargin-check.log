@@ -1,0 +1,3 @@
+'Erdos287.toggle_mass_budget' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.toggle_residual_interior' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.reserve_neighbors_survive' depends on axioms: [propext, Classical.choice, Quot.sound]

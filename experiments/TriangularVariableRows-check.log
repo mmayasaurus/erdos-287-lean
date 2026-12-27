@@ -1,0 +1,2 @@
+'Erdos287.triangular_dependent_selection' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.triangular_dependent_toggle' depends on axioms: [propext, Classical.choice, Quot.sound]

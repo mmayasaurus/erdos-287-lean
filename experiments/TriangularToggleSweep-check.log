@@ -1,0 +1,2 @@
+'Erdos287.triangular_pool_selection' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.triangular_signed_repair' depends on axioms: [propext, Classical.choice, Quot.sound]

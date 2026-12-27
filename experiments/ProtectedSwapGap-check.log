@@ -1,0 +1,3 @@
+'Erdos287.toggle_sum_delta' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.gap_safe_independent_toggle' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.actual_triangular_gap_repair' depends on axioms: [propext, Classical.choice, Quot.sound]
