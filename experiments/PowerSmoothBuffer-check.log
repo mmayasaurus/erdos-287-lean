@@ -1,0 +1,12 @@
+'Erdos287.threshold_power_divides' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.high_proper_power_divisor_budget' depends on axioms: [propext, Classical.choice, Quot.sound]
+../../../../restore/sources/PowerSmoothBuffer.lean:78:4: warning: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+'Erdos287.ordinary_smooth_to_power_smooth_pool' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.ordinary_smooth_buffer_sqrt' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.power_smooth_density_retained' depends on axioms: [propext, Classical.choice, Quot.sound]
