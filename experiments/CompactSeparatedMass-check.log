@@ -1,0 +1,2 @@
+'Erdos287.initialized_separated_mass_repair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.compact_toggle_mass_budget' depends on axioms: [propext, Classical.choice, Quot.sound]

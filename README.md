@@ -4,13 +4,15 @@ Lean-checked partial results for Erdős Problem #287. The full conjecture remain
 
 ## Latest Lean-checked finite bound
 
-**Window 1081 (December 27, 2026): approximately 4.3816044857378135 × 10^3451.** The exact cutoff is `w1081U = 13590 * (6 * 13010293^485 / 5000)` with natural-number division. The theorem excludes every hypothetical counterexample whose largest denominator is at most this cutoff, without assuming an earlier range.
+**Window 1085 (December 27, 2026): approximately 4.3026367474614024 × 10^3452.** The exact cutoff is `w1085U = 13590 * (4 * 575969593^394 / 5000)` with natural-number division. The theorem excludes every hypothetical counterexample whose largest denominator is at most this cutoff, without assuming an earlier range.
 
-- [Latest theorem](https://github.com/mmayasaurus/erdos-287-lean/blob/main/experiments/W1081.lean) and [replay note](https://github.com/mmayasaurus/erdos-287-lean/blob/main/experiments/W1081-replay.md).
+- [Latest theorem](https://github.com/mmayasaurus/erdos-287-lean/blob/main/experiments/W1085.lean) and [replay note](https://github.com/mmayasaurus/erdos-287-lean/blob/main/experiments/W1085-replay.md).
 - Lean 4.37.1 checks the joined theorem using only standard axioms; this is project verification backed by an existing checked dependency chain, not an independent replay or peer-review verdict.
 - Earlier computational certificate: [@sloan111 / Open Math Agents](https://github.com/lefttosolve2/open-math-agents/pull/333331). The project formalized and extended that certificate, then developed additional prime-power windows. The conjecture remains open; the cutoff is finite.
 
 The following sections preserve earlier milestones and structural experiments.
+
+[Initialized separated-site digit repair](experiments/InitializedSeparatedDigitRepair.lean), [mass budget and integrated repair](experiments/CompactSeparatedMass.lean), [scope and replay](experiments/InitializedSeparatedDigitRepair-REPLAY.md).
 
 [Prime-only divisor logarithmic budget](experiments/PrimeDivisorLogBudget.lean), [arbitrary target Fourier budget](experiments/PrimePoolFourierBudget.lean), [Croot audit and scope](experiments/PrimePoolFourierBudget-REPLAY.md).
 

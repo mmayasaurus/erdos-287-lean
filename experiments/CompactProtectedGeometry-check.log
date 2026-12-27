@@ -1,0 +1,4 @@
+'Erdos287.compact_gap_safe_independent_toggle' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.compact_signed_toggle_full_coverage' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.compact_signed_weight_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.compact_toggle_sum_delta' depends on axioms: [propext, Classical.choice, Quot.sound]
