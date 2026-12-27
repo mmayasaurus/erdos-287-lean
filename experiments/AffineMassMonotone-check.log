@@ -1,0 +1,2 @@
+'Erdos287.affine_mass_prune_rebase_mono' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.affine_mass_sweep_mono' depends on axioms: [propext, Classical.choice, Quot.sound]

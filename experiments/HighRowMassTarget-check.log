@@ -1,0 +1,9 @@
+../../../../restore/sources/HighRowMassTarget.lean:22:46: warning: Variable name `ha` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _ha
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+'Erdos287.actual_high_row_mass_cascade' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.highCascade_gap_choices' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.highCascade_optional_card' depends on axioms: [propext, Classical.choice, Quot.sound]

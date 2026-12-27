@@ -1,0 +1,2 @@
+'Erdos287.affine_mass_rounds_safe' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.affine_mass_rounds_fixed' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,5 @@
+../../../../restore/sources/HighRowMassTransfer.lean:42:14: warning: Unused tactic linter: `dsimp [highCascadeCofactors] at h` does not change the goal.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+'Erdos287.highCascade_actual_mass' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.highCascade_prime_row' depends on axioms: [propext, Classical.choice, Quot.sound]

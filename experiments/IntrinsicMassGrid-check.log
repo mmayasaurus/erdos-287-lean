@@ -1,0 +1,3 @@
+'Erdos287.mass_grid_reference_independent' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.mass_grid_restrict' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.affine_mass_prune_ref_invariant' depends on axioms: [propext, Classical.choice, Quot.sound]

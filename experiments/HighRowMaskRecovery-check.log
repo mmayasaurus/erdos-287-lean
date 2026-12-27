@@ -1,0 +1,3 @@
+'Erdos287.highCascade_actual_masks' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.highCascade_witness_pass' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.highCascade_witness_target' depends on axioms: [propext, Classical.choice, Quot.sound]
