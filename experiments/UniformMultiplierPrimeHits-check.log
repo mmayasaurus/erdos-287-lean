@@ -1,0 +1,3 @@
+'Erdos287.multiplier_contact_coprime' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.multiplier_contact_unique_prime' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.multiplier_contact_reduced_class' depends on axioms: [propext, Classical.choice, Quot.sound]

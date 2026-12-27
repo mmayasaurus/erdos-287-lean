@@ -1,0 +1,90 @@
+../../../../restore/sources/CyclicPowerFiberBudget.lean:37:2: warning: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+../../../../restore/sources/CyclicPowerFiberBudget.lean:38:2: warning: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+../../../../restore/sources/CyclicPowerFiberBudget.lean:35:5: warning: Variable name `he` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _he
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+'Erdos287.cyclic_power_fiber_budget' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.odd_prime_power_unit_fiber_budget' depends on axioms: [propext, Classical.choice, Quot.sound]
+../../../../restore/sources/CyclicPowerFiberBudget.lean:87:6: warning: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+../../../../restore/sources/CyclicPowerFiberBudget.lean:86:4: warning: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+../../../../restore/sources/CyclicPowerFiberBudget.lean:77:41: warning: Variable name `hl2` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hl2
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+'Erdos287.product_power_fiber_budget' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.odd_two_prime_power_fiber_budget' depends on axioms: [propext, Classical.choice, Quot.sound]
+../../../../restore/sources/CyclicPowerFiberBudget.lean:104:2: warning: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+../../../../restore/sources/CyclicPowerFiberBudget.lean:105:2: warning: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+../../../../restore/sources/CyclicPowerFiberBudget.lean:106:2: warning: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+../../../../restore/sources/CyclicPowerFiberBudget.lean:107:2: warning: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+'Erdos287.dyadic_unit_fiber_budget' depends on axioms: [propext, Classical.choice, Quot.sound]
+../../../../restore/sources/CyclicPowerFiberBudget.lean:140:4: warning: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+'Erdos287.dyadic_two_prime_power_fiber_budget' depends on axioms: [propext, Classical.choice, Quot.sound]

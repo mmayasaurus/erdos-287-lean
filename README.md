@@ -4,13 +4,15 @@ Lean-checked partial results for Erdős Problem #287. The full conjecture remain
 
 ## Latest Lean-checked finite bound
 
-**Window 1090 (December 27, 2026): approximately 3.1849150228723084 × 10^3453.** The exact cutoff is `w1090U = 13590 * (4 * 228814609^413 / 5000)` with natural-number division. The theorem excludes every hypothetical counterexample whose largest denominator is at most this cutoff, without assuming an earlier range.
+**Window 1095 (December 27, 2026): approximately 1.2052393748488019 × 10^3454.** The exact cutoff is `w1095U = 13590 * (2 * 2169773^545 / 5000)` with natural-number division. The theorem excludes every hypothetical counterexample whose largest denominator is at most this cutoff, without assuming an earlier range.
 
-- [Latest theorem](https://github.com/mmayasaurus/erdos-287-lean/blob/main/experiments/W1090.lean) and [replay note](https://github.com/mmayasaurus/erdos-287-lean/blob/main/experiments/W1090-replay.md).
+- [Latest theorem](https://github.com/mmayasaurus/erdos-287-lean/blob/main/experiments/W1095.lean) and [replay note](https://github.com/mmayasaurus/erdos-287-lean/blob/main/experiments/W1095-replay.md).
 - Lean 4.37.1 checks the joined theorem using only standard axioms; this is project verification backed by an existing checked dependency chain, not an independent replay or peer-review verdict.
 - Earlier computational certificate: [@sloan111 / Open Math Agents](https://github.com/lefttosolve2/open-math-agents/pull/333331). The project formalized and extended that certificate, then developed additional prime-power windows. The conjecture remains open; the cutoff is finite.
 
 The following sections preserve earlier milestones and structural experiments.
+
+[Uniform multiplier contact arithmetic](experiments/UniformMultiplierPrimeHits.lean), [prime-power unit-root budgets](experiments/CyclicPowerFiberBudget.lean), [Croot multiplier audit and scope](experiments/UniformMultiplierPrimeHits-REPLAY.md).
 
 [High-row initialization obstruction](experiments/ShortHighBaselineFixture.lean), [compatible protected reserve](experiments/ShortHighCompatibleFixture.lean), [prime-contact linear forms](experiments/PrimeContactLinearForms.lean), [scope and replay](experiments/ShortHighCompatibleFixture-REPLAY.md).
 
