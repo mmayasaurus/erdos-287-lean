@@ -4,13 +4,15 @@ Lean-checked partial results for Erdős Problem #287. The full conjecture remain
 
 ## Latest Lean-checked finite bound
 
-**Window 1061 (December 27, 2026): approximately 4.7449825216248803 × 10^3446.** The exact cutoff is `w1061U = 13590 * ((6 * 2174204363^369 - 1) / 5000)` with natural-number division. The theorem excludes every hypothetical counterexample whose largest denominator is at most this cutoff, without assuming an earlier range.
+**Window 1065 (December 27, 2026): approximately 3.4360158910516584 × 10^3447.** The exact cutoff is `w1065U = 13590 * ((6 * 4000853^522 - 1) / 5000)` with natural-number division. The theorem excludes every hypothetical counterexample whose largest denominator is at most this cutoff, without assuming an earlier range.
 
-- [Latest theorem](https://github.com/mmayasaurus/erdos-287-lean/blob/main/experiments/W1061.lean) and [replay note](https://github.com/mmayasaurus/erdos-287-lean/blob/main/experiments/W1061-replay.md).
+- [Latest theorem](https://github.com/mmayasaurus/erdos-287-lean/blob/main/experiments/W1065.lean) and [replay note](https://github.com/mmayasaurus/erdos-287-lean/blob/main/experiments/W1065-replay.md).
 - Lean 4.37.1 checks the joined theorem using only standard axioms; this is project verification backed by an existing checked dependency chain, not an independent replay or peer-review verdict.
 - Earlier computational certificate: [@sloan111 / Open Math Agents](https://github.com/lefttosolve2/open-math-agents/pull/333331). The project formalized and extended that certificate, then developed additional prime-power windows. The conjecture remains open; the cutoff is finite.
 
 The following sections preserve earlier milestones and structural experiments.
+
+[Complete 16–70 five-rank exclusion](experiments/Rank1670FullExclusion.lean), [weighted character decay](experiments/WeightedEnergyDecay.lean), [weighted minor-arc bridge](experiments/WeightedMinorArcBridge.lean), [conditional exact protected completion](experiments/ProtectedTiltedCompletion.lean), [scope and replay](experiments/ProtectedTiltedCompletion-REPLAY.md).
 
 [Complete 14–62 exclusion](experiments/Rank1462FullExclusion.lean), [LCM minor arc bridge](experiments/LCMMinorArcBridge.lean), [base-family witness count](experiments/BaseFamilyWitnessCount.lean), [conditional modular target](experiments/AllFrequencyLCMTarget.lean), [scope and sieve audit](experiments/Rank1462OtherCounts-REPLAY.md).
 

@@ -1,0 +1,2 @@
+'Erdos287.weighted_subset_target_fourier' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.weighted_major_minor_target' depends on axioms: [propext, Classical.choice, Quot.sound]

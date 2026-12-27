@@ -1,0 +1,3 @@
+'Erdos287.residue_target_exact_below' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.reserve_residue_exact_mass' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.protected_two_reserve_exact' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,76 @@
+'Erdos287.rank1670_exclude9' depends on axioms: [propext, Classical.choice, Quot.sound]
+../../../../restore/sources/Rank1670Blocks.lean:99:93: warning: This simp argument is unused:
+  add_assoc
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [A, rank1670Block10, v, Finset.sum_insert]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+../../../../restore/sources/Rank1670Blocks.lean:104:23: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+../../../../restore/sources/Rank1670Blocks.lean:104:23: warning: Unused tactic linter: `<;>` can be replaced with `;`.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+'Erdos287.rank1670_actual_menus10' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.rank1670_exclude10' depends on axioms: [propext, Classical.choice, Quot.sound]
+../../../../restore/sources/Rank1670Blocks.lean:154:93: warning: This simp argument is unused:
+  add_assoc
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [A, rank1670Block11, v, Finset.sum_insert]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+../../../../restore/sources/Rank1670Blocks.lean:159:23: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+../../../../restore/sources/Rank1670Blocks.lean:159:23: warning: Unused tactic linter: `<;>` can be replaced with `;`.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+'Erdos287.rank1670_actual_menus11' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.rank1670_exclude11' depends on axioms: [propext, Classical.choice, Quot.sound]
+../../../../restore/sources/Rank1670Blocks.lean:209:93: warning: This simp argument is unused:
+  add_assoc
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [A, rank1670Block12, v, Finset.sum_insert]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+../../../../restore/sources/Rank1670Blocks.lean:214:23: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+../../../../restore/sources/Rank1670Blocks.lean:214:23: warning: Unused tactic linter: `<;>` can be replaced with `;`.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+'Erdos287.rank1670_actual_menus12' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.rank1670_exclude12' depends on axioms: [propext, Classical.choice, Quot.sound]
+../../../../restore/sources/Rank1670Blocks.lean:264:93: warning: This simp argument is unused:
+  add_assoc
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [A, rank1670Block13, v, Finset.sum_insert]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+../../../../restore/sources/Rank1670Blocks.lean:269:23: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+../../../../restore/sources/Rank1670Blocks.lean:269:23: warning: Unused tactic linter: `<;>` can be replaced with `;`.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+'Erdos287.rank1670_actual_menus13' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.rank1670_exclude13' depends on axioms: [propext, Classical.choice, Quot.sound]
+../../../../restore/sources/Rank1670Blocks.lean:319:93: warning: This simp argument is unused:
+  add_assoc
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [A, rank1670Block14, v, Finset.sum_insert]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+../../../../restore/sources/Rank1670Blocks.lean:324:23: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+../../../../restore/sources/Rank1670Blocks.lean:324:23: warning: Unused tactic linter: `<;>` can be replaced with `;`.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+'Erdos287.rank1670_actual_menus14' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.rank1670_exclude14' depends on axioms: [propext, Classical.choice, Quot.sound]
