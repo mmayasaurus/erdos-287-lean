@@ -1,0 +1,2 @@
+'Erdos287.eventual_poly_lt_binary' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.eventual_uniform_physical_scale' depends on axioms: [propext, Classical.choice, Quot.sound]

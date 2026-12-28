@@ -1,0 +1,1 @@
+'Erdos287.eventual_uniform_physical_scale_margin' depends on axioms: [propext, Classical.choice, Quot.sound]

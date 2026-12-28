@@ -1,0 +1,11 @@
+../../../../restore/sources/PengFiniteMomentBarrier.lean:13:42: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+../../../../restore/sources/PengFiniteMomentBarrier.lean:13:38: warning: Unused tactic linter: `<;>` can be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+../../../../restore/sources/PengFiniteMomentBarrier.lean:13:42: warning: Unused tactic linter: `ring` is never executed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+'Erdos287.finite_pair_correction_no_gain' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.finite_pair_classical_barrier' depends on axioms: [propext, Classical.choice, Quot.sound]

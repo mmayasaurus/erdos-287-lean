@@ -1,0 +1,1 @@
+'Erdos287.eventual_physical_rows_in_power_band' depends on axioms: [propext, Classical.choice, Quot.sound]
