@@ -1,0 +1,1 @@
+'Erdos287.prime_band_pair_sweep_menu' depends on axioms: [propext, Classical.choice, Quot.sound]

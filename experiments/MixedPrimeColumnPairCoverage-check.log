@@ -1,0 +1,20 @@
+../../../../restore/sources/MixedPrimeColumnPairCoverage.lean:22:2: warning: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+../../../../restore/sources/MixedPrimeColumnPairCoverage.lean:23:2: warning: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+../../../../restore/sources/MixedPrimeColumnPairCoverage.lean:35:4: warning: Unused tactic linter: `change (↑(w q / (b : ℤ)) : ZMod p) = u * (q : ZMod p)⁻¹` does not change the goal.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+'Erdos287.mixed_prime_column_pair_coverage' depends on axioms: [propext, Classical.choice, Quot.sound]

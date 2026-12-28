@@ -21,9 +21,9 @@ This project is directed and maintained by Maya Tobi, with substantial AI-genera
 
 ## Latest Lean-checked finite bound
 
-**Window 1179 (December 28, 2026): approximately 1.5409213456692908 × 10^3470.** The exact cutoff is `w1179U = 13590 * ((4 * 2520545267^369 - 1) / 5000)` with natural-number division. The theorem excludes every hypothetical counterexample whose largest denominator is at most this cutoff, without assuming an earlier range.
+**Window 1180 (December 28, 2026): approximately 3.4618668470666886 × 10^3470.** The exact cutoff is `w1180U = 13590 * ((6 * 15236017^483) / 5000)` with natural-number division. The theorem excludes every hypothetical counterexample whose largest denominator is at most this cutoff, without assuming an earlier range.
 
-- [Latest theorem](https://github.com/mmayasaurus/erdos-287-lean/blob/main/experiments/W1179.lean) and [replay note](https://github.com/mmayasaurus/erdos-287-lean/blob/main/experiments/W1179-replay.md).
+- [Latest theorem](https://github.com/mmayasaurus/erdos-287-lean/blob/main/experiments/W1180.lean) and [replay note](https://github.com/mmayasaurus/erdos-287-lean/blob/main/experiments/W1180-replay.md).
 - Lean 4.37.1 checks the joined theorem using only standard axioms; this is project verification backed by an existing checked dependency chain, not an independent replay or peer-review verdict.
 - Earlier computational certificate: [@sloan111 / Open Math Agents](https://github.com/lefttosolve2/open-math-agents/pull/333331). The project formalized and extended that certificate, then developed additional prime-power windows. The conjecture remains open; the cutoff is finite.
 
@@ -122,6 +122,8 @@ W1175 and W1176 join new plus/minus certificates, extending the continuous range
 W1177: [nested prime-digit pair repair](experiments/PairRepairNestedDigitMass.lean) controls both exact modular arithmetic and reciprocal mass. A sufficiently large disjoint protected reserve of nonzero normalized switches covers any prime digit, preserving earlier divisibility from the baseline and with mass shift at most K·|E|/a², at fixed deletion count. [Mixed-layer switches](experiments/MixedPairDigit.lean) work even for p=2, whereas equal-layer dyadic switches provably cannot repair their next digit. Existence of sufficient jointly protected pairs and exact residual equality remains open.
 
 W1178–W1179: [simultaneous pair sweep](experiments/PrimeBandPairSweep.lean) clears an entire ordered prime-power band with fixed omission count and bounded mass change. [Exact target bridge](experiments/PrimeBandPairExact.lean) gives conditional exact equality if the residual grid and baseline satisfy explicit inequalities. The [supply barrier](experiments/PairSupplyCapacityBarrier.lean) shows the linear pair-count criterion requires (p−1)p^j ≤ M, so cannot handle some large prime rows. Initial high compatibility, joint supply and the grid conditions remain unproved together. All checks are staged Lean 4.37.1 with standard axioms only.
+
+W1180: [mixed-layer Fourier coverage](experiments/MixedPrimeColumnPairCoverage.lean) transfers Croot-inspired inverse-prime coverage to binary pair choices, removing the linear p−1 supply assumption from the [conditional exact-grid bridge](experiments/PrimeBandPairExactMenu.lean). Sorting and close partner disjointness are verified, but sufficient globally protected partners and all exact-grid hypotheses remain unproved together.
 
 The following sections preserve earlier milestones and structural experiments.
 

@@ -1,0 +1,1 @@
+'Erdos287.signed_pair_menu_orientation' depends on axioms: [propext, Classical.choice, Quot.sound]

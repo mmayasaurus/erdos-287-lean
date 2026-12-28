@@ -1,0 +1,13 @@
+../../../../restore/sources/MixedColumnPartnerMatching.lean:9:5: warning: Variable name `hQ` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hQ
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+../../../../restore/sources/MixedColumnPartnerMatching.lean:9:13: warning: Variable name `hs` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hs
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+'Erdos287.mixed_column_partner_disjoint' depends on axioms: [propext, Classical.choice, Quot.sound]
