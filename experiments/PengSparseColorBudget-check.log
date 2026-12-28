@@ -1,0 +1,4 @@
+'Erdos287.sparse_group_color_budget' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.peng_sparse_group_color_budget' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.sparse_group_label_budget' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.peng_local_color_fiber_width' depends on axioms: [propext, Classical.choice, Quot.sound]
