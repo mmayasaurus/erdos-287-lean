@@ -1,0 +1,1 @@
+'Erdos287.cubic_weight_capacity' depends on axioms: [propext, Classical.choice, Quot.sound]

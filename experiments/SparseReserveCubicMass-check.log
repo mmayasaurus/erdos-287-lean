@@ -1,0 +1,1 @@
+'Erdos287.safe_three_stage_mass' depends on axioms: [propext, Classical.choice, Quot.sound]
