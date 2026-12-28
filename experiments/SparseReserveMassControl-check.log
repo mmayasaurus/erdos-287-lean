@@ -1,0 +1,2 @@
+'Erdos287.safe_even_reserve_delete' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.sparse_safe_reserve_mass_bracket' depends on axioms: [propext, Classical.choice, Quot.sound]
