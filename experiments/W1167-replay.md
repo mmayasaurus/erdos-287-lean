@@ -1,0 +1,1 @@
+Lean 4.37.1, pinned Mathlib v4.37.1. W1167 imports W1166 and verifies the prime-power minus-one companion-pair certificate, preceding overlap, continuous interval theorem and original-list gap theorem. Check log reports only propext, Classical.choice, Quot.sound.

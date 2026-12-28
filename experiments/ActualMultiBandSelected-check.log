@@ -1,0 +1,1 @@
+'Erdos287.eventual_actual_multiband_selected' depends on axioms: [propext, Classical.choice, Quot.sound]

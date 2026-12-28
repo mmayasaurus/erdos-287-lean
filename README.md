@@ -21,9 +21,9 @@ This project is directed and maintained by Maya Tobi, with substantial AI-genera
 
 ## Latest Lean-checked finite bound
 
-**Window 1166 (December 28, 2026): approximately 2.2398053891162408 × 10^3467.** The exact cutoff is `w1166U = 13590 * ((2 * 15040303^483 - 1) / 5000)` with natural-number division. The theorem excludes every hypothetical counterexample whose largest denominator is at most this cutoff, without assuming an earlier range.
+**Window 1167 (December 28, 2026): approximately 5.6989504942858117 × 10^3467.** The exact cutoff is `w1167U = 13590 * ((6 * 399801713^403 - 1) / 5000)` with natural-number division. The theorem excludes every hypothetical counterexample whose largest denominator is at most this cutoff, without assuming an earlier range.
 
-- [Latest theorem](https://github.com/mmayasaurus/erdos-287-lean/blob/main/experiments/W1166.lean) and [replay note](https://github.com/mmayasaurus/erdos-287-lean/blob/main/experiments/W1166-replay.md).
+- [Latest theorem](https://github.com/mmayasaurus/erdos-287-lean/blob/main/experiments/W1167.lean) and [replay note](https://github.com/mmayasaurus/erdos-287-lean/blob/main/experiments/W1167-replay.md).
 - Lean 4.37.1 checks the joined theorem using only standard axioms; this is project verification backed by an existing checked dependency chain, not an independent replay or peer-review verdict.
 - Earlier computational certificate: [@sloan111 / Open Math Agents](https://github.com/lefttosolve2/open-math-agents/pull/333331). The project formalized and extended that certificate, then developed additional prime-power windows. The conjecture remains open; the cutoff is finite.
 
@@ -104,6 +104,8 @@ Window 1162 passed staged Lean checks. [Uniform omitted-prime-column density](ex
 Windows 1163–1164 passed staged Lean checks. [Actual high-quotient product omission density](experiments/HighQuotientProductDensity.lean) combines scalar normalization, automatic high-row disjointness, maximal-mask zero-free columns and bounded product multiplicity. It obtains vanishing relative omitted-site density in the stated represented product families at polynomial cofactor heights, conditional on passing high congruence. A global contact/supply bound and exact mass remain unresolved.
 
 Window 1166 adds a variable-band Fourier omission bound, uniform over fixed polynomial scales, and a bounded-multiplicity aggregation across disjoint prime bands with different multiplier pools. Under explicit supply counts, logarithmically many bands yield positive proportional represented supply. The high quotient omission bound is now verified across such families; neither universal coverage nor exact mass follows yet. [Staged replay](experiments/MultiBandPositiveSupply-REPLAY.md).
+
+Window 1167 realizes the multiband supply in actual denominator geometry, including parity and coprimality. Explicit disjoint dyadic prime bands give positive proportional selected supply under the stated intermediate high-row height and precision conditions. A separate bound counts all omitted products with a column prime in these bands (not just rectangular sub-pools), with relative density tending to zero at any cofactor height under the precision condition. Remaining products and the exact sum are still open. [Staged replay](experiments/ActualMultiBandDensity-REPLAY.md).
 
 The following sections preserve earlier milestones and structural experiments.
 
