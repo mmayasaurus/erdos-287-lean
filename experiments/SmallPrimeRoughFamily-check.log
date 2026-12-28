@@ -1,0 +1,38 @@
+../../../../restore/sources/SmallPrimeRoughFamily.lean:7:5: warning: Variable name `hW` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hW
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+../../../../restore/sources/SmallPrimeRoughFamily.lean:8:45: warning: Variable name `hUV` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hUV
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+'Erdos287.rough_family_actual_linear' depends on axioms: [propext, Classical.choice, Quot.sound]
+../../../../restore/sources/SmallPrimeRoughFamily.lean:177:25: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+../../../../restore/sources/SmallPrimeRoughFamily.lean:177:39: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+../../../../restore/sources/SmallPrimeRoughFamily.lean:179:26: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+../../../../restore/sources/SmallPrimeRoughFamily.lean:179:40: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+../../../../restore/sources/SmallPrimeRoughFamily.lean:177:25: warning: Unused tactic linter: `<;>` can be replaced with `;`.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+../../../../restore/sources/SmallPrimeRoughFamily.lean:177:39: warning: Unused tactic linter: `<;>` can be replaced with `;`.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+../../../../restore/sources/SmallPrimeRoughFamily.lean:179:26: warning: Unused tactic linter: `<;>` can be replaced with `;`.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+../../../../restore/sources/SmallPrimeRoughFamily.lean:179:40: warning: Unused tactic linter: `<;>` can be replaced with `;`.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+'Erdos287.rough_family_protected_linear' depends on axioms: [propext, Classical.choice, Quot.sound]

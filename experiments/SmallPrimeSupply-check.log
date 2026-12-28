@@ -1,0 +1,4 @@
+'Erdos287.rough_linear_menu_parameters' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.eventual_rough_eligible_supply_all' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.eventual_rough_physical_linear_menu' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.eventual_rough_actual_linear_menu' depends on axioms: [propext, Classical.choice, Quot.sound]
