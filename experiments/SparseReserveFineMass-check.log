@@ -1,0 +1,2 @@
+'Erdos287.pair_mass_difference_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.safe_pair_fine_bracket' depends on axioms: [propext, Classical.choice, Quot.sound]

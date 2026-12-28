@@ -21,9 +21,9 @@ This project is directed and maintained by Maya Tobi, with substantial AI-genera
 
 ## Latest Lean-checked finite bound
 
-**Window 1172 (December 28, 2026): approximately 7.0241786248405483 × 10^3468.** The exact cutoff is `w1172U = 13590 * ((2 * 126783817^428 - 1) / 5000)` with natural-number division. The theorem excludes every hypothetical counterexample whose largest denominator is at most this cutoff, without assuming an earlier range.
+**Window 1173 (December 28, 2026): approximately 1.5190224209641499 × 10^3469.** The exact cutoff is `w1173U = 13590 * (6 * 22253191^472 / 5000)` with natural-number division. The theorem excludes every hypothetical counterexample whose largest denominator is at most this cutoff, without assuming an earlier range.
 
-- [Latest theorem](https://github.com/mmayasaurus/erdos-287-lean/blob/main/experiments/W1172.lean) and [replay note](https://github.com/mmayasaurus/erdos-287-lean/blob/main/experiments/W1172-replay.md).
+- [Latest theorem](https://github.com/mmayasaurus/erdos-287-lean/blob/main/experiments/W1173.lean) and [replay note](https://github.com/mmayasaurus/erdos-287-lean/blob/main/experiments/W1173-replay.md).
 - Lean 4.37.1 checks the joined theorem using only standard axioms; this is project verification backed by an existing checked dependency chain, not an independent replay or peer-review verdict.
 - Earlier computational certificate: [@sloan111 / Open Math Agents](https://github.com/lefttosolve2/open-math-agents/pull/333331). The project formalized and extended that certificate, then developed additional prime-power windows. The conjecture remains open; the cutoff is finite.
 
@@ -112,6 +112,8 @@ Window 1169 combines classical Turán variance counting, a wide polynomial prime
 Window 1170 proves a global sparse-high-mask lifting theorem: if a gap-safe high-congruence passing mask exists, there is also one with at most M/R omissions for every fixed R at sufficiently large scale above the specified power-separated cutoff. The proof aggregates all ordinary-prime rows, controls short rows and proper powers, and restores inactive sites by maximality. It does not prove the initial feasibility condition or exact reciprocal sum. [Staged replay](experiments/HighMaskSparseLift-REPLAY.md).
 
 Window 1172 combines the sparse high-mask lift with an actual positive-density gap-safe even powersmooth reserve. Arbitrary subsets can be deleted while preserving high congruence. Under explicit relative width, endpoint and cutoff conditions, initial high feasibility alone yields a mass interval of fixed width near the full harmonic sum, and in a narrow harmonic strip above one it yields a high-pass gap-safe sum in [1,1+1/a]. This is not exact equality; initial feasibility and complementary grid resolution remain open. [Staged replay](experiments/SparseHighTargetOne-REPLAY.md).
+
+Window 1173 obtains quadratic reciprocal-mass resolution from actual dense safe reserves: disjoint bounded-distance pairs refine coarse deletion error to K/a² on a fixed-width shifted interval, preserving the original gap geometry and high arithmetic test. Initial high feasibility, target placement within that shifted interval and exact complementary-grid resolution remain open. [Staged replay](experiments/SparseHighFineMass-REPLAY.md).
 
 The following sections preserve earlier milestones and structural experiments.
 
