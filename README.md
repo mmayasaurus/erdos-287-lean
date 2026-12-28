@@ -21,9 +21,9 @@ This project is directed and maintained by Maya Tobi, with substantial AI-genera
 
 ## Latest Lean-checked finite bound
 
-**Window 1169 (December 28, 2026): approximately 1.4853421375567255 × 10^3468.** The exact cutoff is `w1169U = 13590 * ((6 * 109969450937^314 - 1) / 5000)` with natural-number division. The theorem excludes every hypothetical counterexample whose largest denominator is at most this cutoff, without assuming an earlier range.
+**Window 1170 (December 28, 2026): approximately 2.9119984884589408 × 10^3468.** The exact cutoff is `w1170U = 13590 * (6 * 17318947^479 / 5000)` with natural-number division. The theorem excludes every hypothetical counterexample whose largest denominator is at most this cutoff, without assuming an earlier range.
 
-- [Latest theorem](https://github.com/mmayasaurus/erdos-287-lean/blob/main/experiments/W1169.lean) and [replay note](https://github.com/mmayasaurus/erdos-287-lean/blob/main/experiments/W1169-replay.md).
+- [Latest theorem](https://github.com/mmayasaurus/erdos-287-lean/blob/main/experiments/W1170.lean) and [replay note](https://github.com/mmayasaurus/erdos-287-lean/blob/main/experiments/W1170-replay.md).
 - Lean 4.37.1 checks the joined theorem using only standard axioms; this is project verification backed by an existing checked dependency chain, not an independent replay or peer-review verdict.
 - Earlier computational certificate: [@sloan111 / Open Math Agents](https://github.com/lefttosolve2/open-math-agents/pull/333331). The project formalized and extended that certificate, then developed additional prime-power windows. The conjecture remains open; the cutoff is finite.
 
@@ -108,6 +108,8 @@ Window 1166 adds a variable-band Fourier omission bound, uniform over fixed poly
 Window 1167 realizes the multiband supply in actual denominator geometry, including parity and coprimality. Explicit disjoint dyadic prime bands give positive proportional selected supply under the stated intermediate high-row height and precision conditions. A separate bound counts all omitted products with a column prime in these bands (not just rectangular sub-pools), with relative density tending to zero at any cofactor height under the precision condition. Remaining products and the exact sum are still open. [Staged replay](experiments/ActualMultiBandDensity-REPLAY.md).
 
 Window 1169 combines classical Turán variance counting, a wide polynomial prime-band reciprocal mass bound, and the high-quotient Fourier estimate. Under explicit height and quotient precision cutoffs, the fraction of *all* omitted exact-valuation sites in a high prime-power row is arbitrarily small, rather than just sites divisible by a chosen column prime. This is a conditional all-scale structural result; short or low-precision rows, initial compatibility and exact sum remain open. [Staged replay](experiments/ActualWideRowOmission-REPLAY.md).
+
+Window 1170 proves a global sparse-high-mask lifting theorem: if a gap-safe high-congruence passing mask exists, there is also one with at most M/R omissions for every fixed R at sufficiently large scale above the specified power-separated cutoff. The proof aggregates all ordinary-prime rows, controls short rows and proper powers, and restores inactive sites by maximality. It does not prove the initial feasibility condition or exact reciprocal sum. [Staged replay](experiments/HighMaskSparseLift-REPLAY.md).
 
 The following sections preserve earlier milestones and structural experiments.
 

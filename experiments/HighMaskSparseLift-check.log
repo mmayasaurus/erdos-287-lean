@@ -1,0 +1,1 @@
+'Erdos287.eventual_sparse_high_mask_lift' depends on axioms: [propext, Classical.choice, Quot.sound]

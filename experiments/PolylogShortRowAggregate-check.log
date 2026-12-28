@@ -1,0 +1,2 @@
+'Erdos287.eventual_polylog_below_dyadic_fraction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.eventual_polylog_short_prime_budget' depends on axioms: [propext, Classical.choice, Quot.sound]
