@@ -1,0 +1,9 @@
+'Erdos287.partner_factor_average' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.partner_factor_budget_exists' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.partner_reciprocal_square_tail' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.partner_large_prime_square_budget' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.partner_reciprocal_sum_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+../../../../restore/sources/RoughPartnerBudget.lean:209:47: warning: Unused tactic linter: `norm_num at hd` does not change the goal.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+'Erdos287.rough_partner_supply' depends on axioms: [propext, Classical.choice, Quot.sound]

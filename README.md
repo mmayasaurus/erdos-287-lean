@@ -21,9 +21,9 @@ This project is directed and maintained by Maya Tobi, with substantial AI-genera
 
 ## Latest Lean-checked finite bound
 
-**Window 1184 (December 28, 2026): approximately 2.0542162183167340 × 10^3471.** The exact cutoff is `w1184U = 13590 * ((2 * 5161044539017^273 - 1) / 5000)` with natural-number division. The theorem excludes every hypothetical counterexample whose largest denominator is at most this cutoff, without assuming an earlier range.
+**Window 1186 (December 28, 2026): approximately 5.5238763849871441 × 10^3471.** The exact cutoff is `w1186U = 13590 * ((4 * 552500059^397) / 5000)` with natural-number division. The theorem excludes every hypothetical counterexample whose largest denominator is at most this cutoff, without assuming an earlier range.
 
-- [Latest theorem](https://github.com/mmayasaurus/erdos-287-lean/blob/main/experiments/W1184.lean) and [replay note](https://github.com/mmayasaurus/erdos-287-lean/blob/main/experiments/W1184-replay.md).
+- [Latest theorem](https://github.com/mmayasaurus/erdos-287-lean/blob/main/experiments/W1186.lean) and [replay note](https://github.com/mmayasaurus/erdos-287-lean/blob/main/experiments/W1186-replay.md).
 - Lean 4.37.1 checks the joined theorem using only standard axioms; this is project verification backed by an existing checked dependency chain, not an independent replay or peer-review verdict.
 - Earlier computational certificate: [@sloan111 / Open Math Agents](https://github.com/lefttosolve2/open-math-agents/pull/333331). The project formalized and extended that certificate, then developed additional prime-power windows. The conjecture remains open; the cutoff is finite.
 
@@ -128,6 +128,8 @@ W1180: [mixed-layer Fourier coverage](experiments/MixedPrimeColumnPairCoverage.l
 W1181: [dyadic partner Fourier menu](experiments/DyadicPartnerFourierMenu.lean) constructs actual close, even lower-layer partners on a powers-of-two grid under explicit scale and exception-budget conditions. Each destroyed local window costs H distinct unusable sites; the surviving disjoint choices give Fourier coverage. Global protected placement and the exact target remain open.
 
 W1183–W1184: [prime dyadic partner contact](experiments/PrimeDyadicPartnerContact.lean) shows that odd-prime quotients on the dyadic partner grid permit the earlier two-prime-slope contact sieve. [Common partner contact budget](experiments/CommonPartnerContactBudget.lean) combines four exclusion budgets at one shared multiplier. Short-window prime supply and global placement remain open.
+
+W1185–W1186 extend the joined finite range. `SelbergManyPrimeDensity.lean` generalizes the contact sieve to arbitrary sets of odd prime factors with reciprocal mass at most 1/4; `RoughPartnerBudget.lean` proves actual composite-or-prime partner supply in sufficiently long progressions 1 mod 210. Aggregate cross-layer contact and matching, and exact sum, remain unresolved.
 
 The following sections preserve earlier milestones and structural experiments.
 

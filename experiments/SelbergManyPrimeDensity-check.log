@@ -1,0 +1,5 @@
+'Erdos287.odd_prime_set_loss' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.odd_squarefree_many_prime_density' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.dyadic_squarefree_many_prime' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.many_prime_totient_log_budget' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.many_prime_progression_sieve' depends on axioms: [propext, Classical.choice, Quot.sound]
