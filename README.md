@@ -21,9 +21,9 @@ This project is directed and maintained by Maya Tobi, with substantial AI-genera
 
 ## Latest Lean-checked finite bound
 
-**Window 1126 (December 27, 2026): approximately 3.6606170839944447 × 10^3459.** The exact cutoff is `w1126U = 13590 * (6 * 1236337097011^286 / 5000)` with natural-number division. The theorem excludes every hypothetical counterexample whose largest denominator is at most this cutoff, without assuming an earlier range.
+**Window 1127 (December 27, 2026): approximately 4.0602652534264114 × 10^3459.** The exact cutoff is `w1127U = 13590 * (6 * 32980141^460 / 5000)` with natural-number division. The theorem excludes every hypothetical counterexample whose largest denominator is at most this cutoff, without assuming an earlier range.
 
-- [Latest theorem](https://github.com/mmayasaurus/erdos-287-lean/blob/main/experiments/W1126.lean) and [replay note](https://github.com/mmayasaurus/erdos-287-lean/blob/main/experiments/W1126-replay.md).
+- [Latest theorem](https://github.com/mmayasaurus/erdos-287-lean/blob/main/experiments/W1127.lean) and [replay note](https://github.com/mmayasaurus/erdos-287-lean/blob/main/experiments/W1127-replay.md).
 - Lean 4.37.1 checks the joined theorem using only standard axioms; this is project verification backed by an existing checked dependency chain, not an independent replay or peer-review verdict.
 - Earlier computational certificate: [@sloan111 / Open Math Agents](https://github.com/lefttosolve2/open-math-agents/pull/333331). The project formalized and extended that certificate, then developed additional prime-power windows. The conjecture remains open; the cutoff is finite.
 
@@ -64,6 +64,8 @@ Windows 1114–1115 passed staged Lean verification. The [uniform parity-cofacto
 - [Arbitrarily many prime bands](experiments/ManyBandProductSupply.lean): recursive mass and product-geometry theorems with a conditional supply transfer; concrete exponent designs remain to be chosen.
 
 - [Indexed exponent-band design](experiments/IndexedBandDesign.lean): explicit separated bands for any fixed exponent parameter, with positive exponent slack and uniform product reciprocal mass. Supply transfer remains unfinished.
+
+- [General indexed ordinary-smooth supply](experiments/IndexedBandGeometry.lean): actual positive-density supply for arbitrary fixed root thresholds at dyadic scales, with explicit interval width. Full prime-power pruning and arbitrary-endpoint transfer remain open.
 
 The following sections preserve earlier milestones and structural experiments.
 
