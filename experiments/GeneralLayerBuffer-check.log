@@ -1,0 +1,23 @@
+../../../../restore/sources/GeneralLayerBuffer.lean:40:14: warning: Variable name `hq` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hq
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+../../../../restore/sources/GeneralLayerBuffer.lean:40:23: warning: Variable name `hL` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hL
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+'Erdos287.eventual_general_odd_buffer_supply' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.buffer_threshold_physical' depends on axioms: [propext, Classical.choice, Quot.sound]
+../../../../restore/sources/GeneralLayerBuffer.lean:68:5: warning: Variable name `hD` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hD
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+'Erdos287.eventual_general_layer_margin' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.root_depth_for_layer' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.protected_supply_below_any_layer' depends on axioms: [propext, Classical.choice, Quot.sound]
