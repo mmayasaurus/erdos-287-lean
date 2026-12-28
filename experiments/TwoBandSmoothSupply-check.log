@@ -1,0 +1,44 @@
+../../../../restore/sources/TwoBandSmoothSupply.lean:17:36: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+../../../../restore/sources/TwoBandSmoothSupply.lean:17:36: warning: Unused tactic linter: `<;>` can be replaced with `;`.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+'Erdos287.dyadicPrimeBand_geometry' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.dyadicPrimeBand_disjoint' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.dyadicPrimeBand_erase_mass' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.eventual_erased_band_mass' depends on axioms: [propext, Classical.choice, Quot.sound]
+../../../../restore/sources/TwoBandSmoothSupply.lean:131:57: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+../../../../restore/sources/TwoBandSmoothSupply.lean:134:57: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+../../../../restore/sources/TwoBandSmoothSupply.lean:131:23: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+../../../../restore/sources/TwoBandSmoothSupply.lean:134:23: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+../../../../restore/sources/TwoBandSmoothSupply.lean:131:23: warning: Unused tactic linter: `<;>` can be replaced with `;`.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+../../../../restore/sources/TwoBandSmoothSupply.lean:131:53: warning: Unused tactic linter: `<;>` can be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+../../../../restore/sources/TwoBandSmoothSupply.lean:131:57: warning: Unused tactic linter: `ring` is never executed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+../../../../restore/sources/TwoBandSmoothSupply.lean:134:23: warning: Unused tactic linter: `<;>` can be replaced with `;`.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+../../../../restore/sources/TwoBandSmoothSupply.lean:134:53: warning: Unused tactic linter: `<;>` can be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+../../../../restore/sources/TwoBandSmoothSupply.lean:134:57: warning: Unused tactic linter: `ring` is never executed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+'Erdos287.twoBandFamily_mass' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.eventual_twoBandFamily_mass' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.twoBandFamily_geometry' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.eventual_twoBand_smooth_supply' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -21,9 +21,9 @@ This project is directed and maintained by Maya Tobi, with substantial AI-genera
 
 ## Latest Lean-checked finite bound
 
-**Window 1118 (December 27, 2026): approximately 8.4207400819588700 × 10^3457.** The exact cutoff is `w1118U = 13590 * ((6 * 8733547^498 - 1) / 5000)` with natural-number division. The theorem excludes every hypothetical counterexample whose largest denominator is at most this cutoff, without assuming an earlier range.
+**Window 1119 (December 27, 2026): approximately 1.4596476278037107 × 10^3458.** The exact cutoff is `w1119U = 13590 * (2 * 379514357^403 / 5000)` with natural-number division. The theorem excludes every hypothetical counterexample whose largest denominator is at most this cutoff, without assuming an earlier range.
 
-- [Latest theorem](https://github.com/mmayasaurus/erdos-287-lean/blob/main/experiments/W1118.lean) and [replay note](https://github.com/mmayasaurus/erdos-287-lean/blob/main/experiments/W1118-replay.md).
+- [Latest theorem](https://github.com/mmayasaurus/erdos-287-lean/blob/main/experiments/W1119.lean) and [replay note](https://github.com/mmayasaurus/erdos-287-lean/blob/main/experiments/W1119-replay.md).
 - Lean 4.37.1 checks the joined theorem using only standard axioms; this is project verification backed by an existing checked dependency chain, not an independent replay or peer-review verdict.
 - Earlier computational certificate: [@sloan111 / Open Math Agents](https://github.com/lefttosolve2/open-math-agents/pull/333331). The project formalized and extended that certificate, then developed additional prime-power windows. The conjecture remains open; the cutoff is finite.
 
@@ -50,6 +50,8 @@ Windows 1114–1115 passed staged Lean verification. The [uniform parity-cofacto
 - [Positive reciprocal prime mass in fixed power bands](experiments/PrimeDyadicReciprocalMass.lean): disjoint dyadic shells give a uniform positive mass using weak PNT; a step toward the smooth repair supply, not a full lifting theorem.
 
 - [Prime-band product mass and smooth supply](experiments/PrimeBandProductMass.lean): reciprocal mass multiplies across disjoint bands, with a quantitative cofactor-rounding bound and a verified transfer to the count of smooth, parity-compatible multipliers under explicit hypotheses.
+
+- [Uniform two-band smooth supply](experiments/TwoBandSmoothSupply.lean): a positive-density supply of smooth multipliers of either parity, coprime to any prescribed odd prime, in sufficiently wide intervals; weak PNT supplies the prime bands. Protected repair application remains open.
 
 The following sections preserve earlier milestones and structural experiments.
 
