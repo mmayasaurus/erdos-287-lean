@@ -21,9 +21,9 @@ This project is directed and maintained by Maya Tobi, with substantial AI-genera
 
 ## Latest Lean-checked finite bound
 
-**Window 1122 (December 27, 2026): approximately 5.4220568166086464 × 10^3458.** The exact cutoff is `w1122U = 13590 * (6 * 2598347^539 / 5000)` with natural-number division. The theorem excludes every hypothetical counterexample whose largest denominator is at most this cutoff, without assuming an earlier range.
+**Window 1123 (December 27, 2026): approximately 1.4220094687319171 × 10^3459.** The exact cutoff is `w1123U = 13590 * (4 * 46522633^451 / 5000)` with natural-number division. The theorem excludes every hypothetical counterexample whose largest denominator is at most this cutoff, without assuming an earlier range.
 
-- [Latest theorem](https://github.com/mmayasaurus/erdos-287-lean/blob/main/experiments/W1122.lean) and [replay note](https://github.com/mmayasaurus/erdos-287-lean/blob/main/experiments/W1122-replay.md).
+- [Latest theorem](https://github.com/mmayasaurus/erdos-287-lean/blob/main/experiments/W1123.lean) and [replay note](https://github.com/mmayasaurus/erdos-287-lean/blob/main/experiments/W1123-replay.md).
 - Lean 4.37.1 checks the joined theorem using only standard axioms; this is project verification backed by an existing checked dependency chain, not an independent replay or peer-review verdict.
 - Earlier computational certificate: [@sloan111 / Open Math Agents](https://github.com/lefttosolve2/open-math-agents/pull/333331). The project formalized and extended that certificate, then developed additional prime-power windows. The conjecture remains open; the cutoff is finite.
 
@@ -58,6 +58,8 @@ Windows 1114–1115 passed staged Lean verification. The [uniform parity-cofacto
 - [Arbitrary-scale buffered powersmooth supply](experiments/DyadicSmoothTransfer.lean): every sufficiently large endpoint supplies a uniform positive density of p-free, parity-compatible integers with bounded prime powers in fixed-relative-width intervals. Exact repair still open.
 
 - [Cube-root powersmooth supply](experiments/ThirdPowerSmoothTransfer.lean): positive density of parity-compatible, p-free multipliers at arbitrary scales with maximum prime powers at cube-root scale, via three disjoint prime bands. Protected repair remains open.
+
+- [Croot-style buffer threshold](experiments/CrootBufferThreshold.lean): exact sufficient inequality for protecting high prime-power layers using cube-root smooth supply and small cofactors; polynomial slack above the quarter-power boundary suffices. Ordinary-prime contacts remain open.
 
 The following sections preserve earlier milestones and structural experiments.
 

@@ -1,0 +1,28 @@
+../../../../restore/sources/CrootBufferThreshold.lean:11:5: warning: Variable name `hD` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hD
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+../../../../restore/sources/CrootBufferThreshold.lean:11:14: warning: Variable name `hq` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hq
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+../../../../restore/sources/CrootBufferThreshold.lean:44:18: warning: Variable name `hε` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hε
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+'Erdos287.buffer_threshold_of_power_budget' depends on axioms: [propext]
+'Erdos287.cube_buffer_protects_layer' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.protected_multiplier_arithmetic' depends on axioms: [propext, Classical.choice, Quot.sound]
+../../../../restore/sources/CrootBufferThreshold.lean:61:45: warning: Variable name `hd` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hd
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+'Erdos287.eventual_cube_buffer_margin' depends on axioms: [propext, Classical.choice, Quot.sound]
