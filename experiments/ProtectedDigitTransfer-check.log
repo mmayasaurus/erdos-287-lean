@@ -1,0 +1,12 @@
+../../../../restore/sources/ProtectedDigitTransfer.lean:9:2: warning: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+'Erdos287.protected_inverse_reduction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.protected_full_prime_digit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.protected_layer_unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.protected_earlier_power_absent' depends on axioms: [propext, Classical.choice, Quot.sound]

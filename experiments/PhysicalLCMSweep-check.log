@@ -1,0 +1,1 @@
+'Erdos287.physical_lcm_sweep' depends on axioms: [propext, Classical.choice, Quot.sound]

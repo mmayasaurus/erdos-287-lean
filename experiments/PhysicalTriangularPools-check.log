@@ -1,0 +1,2 @@
+'Erdos287.physical_lcm_digit_menu' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.physical_triangular_layer_pools' depends on axioms: [propext, Classical.choice, Quot.sound]

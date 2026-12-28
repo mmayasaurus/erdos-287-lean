@@ -21,9 +21,9 @@ This project is directed and maintained by Maya Tobi, with substantial AI-genera
 
 ## Latest Lean-checked finite bound
 
-**Window 1155 (December 28, 2026): approximately 4.5597427691947954 × 10^3465.** The exact cutoff is `w1155U = 13590 * ((2 * 1641430513^376 - 1) / 5000)` with natural-number division. The theorem excludes every hypothetical counterexample whose largest denominator is at most this cutoff, without assuming an earlier range.
+**Window 1157 (December 28, 2026): approximately 6.7680219660308361 × 10^3465.** The exact cutoff is `w1157U = 13590 * (2 * 8484758603^349 / 5000)` with natural-number division. The theorem excludes every hypothetical counterexample whose largest denominator is at most this cutoff, without assuming an earlier range.
 
-- [Latest theorem](https://github.com/mmayasaurus/erdos-287-lean/blob/main/experiments/W1155.lean) and [replay note](https://github.com/mmayasaurus/erdos-287-lean/blob/main/experiments/W1155-replay.md).
+- [Latest theorem](https://github.com/mmayasaurus/erdos-287-lean/blob/main/experiments/W1157.lean) and [replay note](https://github.com/mmayasaurus/erdos-287-lean/blob/main/experiments/W1157-replay.md).
 - Lean 4.37.1 checks the joined theorem using only standard axioms; this is project verification backed by an existing checked dependency chain, not an independent replay or peer-review verdict.
 - Earlier computational certificate: [@sloan111 / Open Math Agents](https://github.com/lefttosolve2/open-math-agents/pull/333331). The project formalized and extended that certificate, then developed additional prime-power windows. The conjecture remains open; the cutoff is finite.
 
@@ -92,6 +92,8 @@ Windows 1150–1151 passed staged Lean checks. [Physical protected residue suppl
 Windows 1152–1153 passed staged Lean checks. [Uniform physical residue rows](experiments/UniformPhysicalResidueRows.lean) proves the protected physical pool supply at any fixed positive power lower layer and sufficiently large fixed polylogarithmic separation from the endpoint. [The endpoint mass bound](experiments/PhysicalEndpointMass.lean) proves the required endpoint ratio for any sum-one subset at M≥50. [Peng's finite pair correction](experiments/PengFiniteMomentBarrier.lean) cannot alone overcome the classical distribution level under its stated occupancy bound. The short-row, starting-pattern and exact-sum challenges remain open.
 
 Windows 1154–1155 passed staged Lean checks. [Uniform physical residue rows for all primes](experiments/UniformPhysicalResidueRowsAll.lean) includes the dyadic row with odd multiplier and even physical sites. [Short-row baseline protection](experiments/ProtectedShortRowBaseline.lean) proves both neighbors of all such protected sites remain selected when omissions are confined to short rows, so even repairs preserve the gap rule jointly. Establishing the baseline, the untreated layers, and exact mass remains open.
+
+Windows 1156–1157 passed staged Lean checks. [Physical LCM sweep from columns](experiments/PhysicalLCMSweepFromColumns.lean) connects the actual protected prime-power columns to normalized universal-LCM numerator digits, proves pairwise disjointness and descending preservation of earlier digits, and verifies joint gap-preserving correction conditional on the compatible baseline and initial-prefix arithmetic. Short-row feasibility, unhandled layers and exact mass remain open.
 
 The following sections preserve earlier milestones and structural experiments.
 
