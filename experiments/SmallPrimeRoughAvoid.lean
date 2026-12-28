@@ -1,0 +1,111 @@
+import SmallPrimeRoughFamily
+import ForbiddenPairBudget
+import ProtectedHighCarrierLayer
+open scoped BigOperators
+namespace Erdos287
+theorem rough_family_actual_linear_avoid (M p j e W Y H T U V D N:ℕ)
+    (hp:p.Prime) (hj:0<j∧j≤Nat.log p M) (he:0<e)
+    (hW:1<W)
+    (J E:Finset ℕ) (t:ℕ→ℕ) (hEn:E.Nonempty) (hUV:U≤V)
+    (hE:∀ s∈E,0<s∧U≤s∧s≤V∧(p=2∨s%2=0)∧s.Coprime p∧boundedPrimePowers s Y)
+    (hD:0<D) (hden:8*(V-U+1)≤D*E.card)
+    (S:Finset ℕ) (hS:8*S.card≤E.card)
+    (hJ:∀ q∈J,q.Prime∧W<q∧q≤2*W∧q.Coprime p)
+    (ht:∀ q∈J,0<t q∧Odd (t q)∧t q≤T∧
+       p^j*q<2^e*t q∧2^e*t q≤p^j*q+2^e*(210*H+1))
+    (hdt:2^e≤T) (hbuf:Y*T<p^j)
+    (hsep:2*(2^e*(210*H+1))<p^j)
+    (hM:2*p^j*V*W+V*2^e*(210*H+1)≤M)
+    (A B:ℕ→Finset ℕ)
+    (hA:∀ q∈J,D*(A q).card≤V-U+1)
+    (hB:∀ q∈J,D*(B q).card≤V-U+1)
+    (hN0:2*N≤J.card)
+    (hNp:p≤N+1):
+    ∃ s∈E,∃ G⊆J,∃ f:ℕ → ℕ,
+      N≤G.card∧
+      (∀ q∈G,f q=s*(2^e*t q))∧
+      (∀ q∈G,s∉A q∪B q∧p^j*(s*q)∉S∧f q∉S∧
+        (p^j*(s*q)).factorization p=j∧
+        f q≤p^j*(s*q)+s*2^e*(210*H+1)∧p^j*(s*q)<f q∧f q≤M∧f q%2=0∧(p^j*(s*q))%2=0∧
+              (∀ r:ℕ,r.Prime → r^((f q).factorization r)<p^j))∧
+      (↑(G.image (fun q=>(p^j*(s*q),f q))):Set (ℕ×ℕ)).PairwiseDisjoint (fun v=>({v.1,v.2}:Finset ℕ)) ∧
+      (∀ v∈G.image (fun q=>(p^j*(s*q),f q)),(↑(p^(Nat.log p M-j):ℕ):ℤ)∣
+        ((Nat.lcmUpto M/v.1:ℕ):ℤ)-(Nat.lcmUpto M/v.2:ℕ)) ∧
+      ∀ z:ZMod p,∃ F⊆G.image (fun q=>(p^j*(s*q),f q)),∑ v∈F,
+        (↑((((Nat.lcmUpto M/v.1:ℕ):ℤ)-(Nat.lcmUpto M/v.2:ℕ))/(p^(Nat.log p M-j):ℕ)):ZMod p)=z := by
+  classical
+  obtain ⟨s,hs,hG⟩:=rough_family_avoid_prior_sites E J S (V-U+1) D A B (fun q=>p^j*q) (fun q=>2^e*t q) hEn hD hden hS hA hB
+    (fun q hq=>mul_pos (pow_pos hp.pos _) (hJ q hq).1.pos)
+    (fun q hq=>mul_pos (pow_pos (by decide) _) (ht q hq).1)
+  let G:=J.filter (fun q=>s∉A q∪B q∧p^j*q*s∉S∧2^e*t q*s∉S)
+  let f:=fun q=>s*(2^e*t q)
+  let L:=s*2^e*(210*H+1)
+  have hGsub:G⊆J:=Finset.filter_subset _ _
+  have hNG:N≤G.card:=by change J.card≤2*G.card at hG;omega
+  obtain ⟨hs0,hsU,hsV,hse,hsc,hsm⟩:=hE s hs
+  have hL:2*L<p^j*s:=by
+    have hh:=Nat.mul_lt_mul_of_pos_right hsep hs0
+    dsimp [L]
+    nlinarith only [hh]
+  have hg:∀ q∈G,p^j*(s*q)<f q∧f q≤p^j*(s*q)+L∧f q%2=0∧
+       (∀ r:ℕ,r.Prime → r^((f q).factorization r)<p^j):=by
+    intro q hq
+    obtain ⟨ht0,hto,htT,h1,h2⟩:=ht q (hGsub hq)
+    have htodd:t q%2=1:=by obtain ⟨v,hv⟩:=hto;omega
+    have hlow:=Nat.mul_lt_mul_of_pos_left h1 hs0
+    have hhi:=Nat.mul_le_mul_left s h2
+    refine ⟨by dsimp [f];nlinarith only [hlow],by dsimp [f,L];nlinarith only [hhi],?_,?_⟩
+    · apply Nat.mod_eq_zero_of_dvd
+      exact dvd_mul_of_dvd_right (dvd_mul_of_dvd_left (dvd_pow_self 2 he.ne') _) _
+    · intro r hr
+      exact ((bounded_prime_powers_mul s (2^e*t q) Y T hs0.ne'
+        (Nat.mul_pos (pow_pos (by decide) _) ht0).ne' hsm
+        (dyadic_odd_power_bound e (t q) T ht0 htodd hdt htT)) r hr).trans_lt hbuf
+  obtain ⟨hinj,hdis⟩:=mixed_column_partner_disjoint G (p^j) s L f (pow_pos hp.pos _) hs0 hL
+    (fun q hq=>⟨(hg q hq).2.1,by have hh:=(hg q hq).1;omega⟩)
+  have heq:∀ q∈G,(min (p^j*(s*q)) (f q),max (p^j*(s*q)) (f q))=(p^j*(s*q),f q):=by
+    intro q hq
+    have hh: p^j*(s*q)≤f q:=(hg q hq).1.le
+    simp [min_eq_left hh,max_eq_right hh]
+  have hdis':(↑(G.image (fun q=>(p^j*(s*q),f q))):Set (ℕ×ℕ)).PairwiseDisjoint (fun v=>({v.1,v.2}:Finset ℕ)):=by
+    have hh:G.image (fun q=>(min (p^j*(s*q)) (f q),max (p^j*(s*q)) (f q)))=G.image (fun q=>(p^j*(s*q),f q)):=Finset.image_congr heq
+    rwa [←hh]
+  have hJG:∀ q∈G,q.Prime∧W<q∧q≤2*W∧q.Coprime p∧p^j*(s*q)≤M∧
+      0<f q∧f q≤M∧(f q).factorization p<j:=by
+    intro q hq
+    obtain ⟨hqP,hlo,hhi,hcop⟩:=hJ q (hGsub hq)
+    obtain ⟨h1,h2,h3,hval⟩:=hg q hq
+    have hbound:p^j*(s*q)≤2*p^j*V*W:=by
+      have hh:=Nat.mul_le_mul_left (p^j) (Nat.mul_le_mul hsV hhi)
+      nlinarith only [hh]
+    have hLb:L≤V*2^e*(210*H+1):=Nat.mul_le_mul_right _ (Nat.mul_le_mul_right _ hsV)
+    have hfM:f q≤M:=by omega
+    have hfv:(f q).factorization p<j:=by
+      by_contra! hn
+      exact (not_lt_of_ge (Nat.pow_le_pow_right hp.pos hn)) (hval p hp)
+    exact ⟨hqP,hlo,hhi,hcop,h1.le.trans hfM,by omega,hfM,hfv⟩
+  obtain ⟨hd,hf⟩:=mixed_column_linear_menu M p j s hp hs0 hsc hj G f
+    (fun q hq=>by
+      obtain ⟨hqp,_,_,hcop,hM,hf0,hfM,hfv⟩:=hJG q hq
+      exact ⟨hqp.pos,hcop,hM,hf0,hfM,hfv⟩) (by omega)
+  refine ⟨s,hs,G,hGsub,f,hNG,(fun q _=>rfl),?_,hdis',hd,hf⟩
+  intro q hq
+  have hpar:(p^j*(s*q))%2=0:=by
+    apply Nat.mod_eq_zero_of_dvd
+    rcases hse with rfl|h
+    · exact dvd_mul_of_dvd_left (dvd_pow_self 2 hj.1.ne') _
+    · exact dvd_mul_of_dvd_right (dvd_mul_of_dvd_left (Nat.dvd_of_mod_eq_zero h) _) _
+  have hgq: s∉A q∪B q∧p^j*q*s∉S∧2^e*t q*s∉S:=(Finset.mem_filter.mp hq).2
+  have hact:p^j*(s*q)∉S:=by simpa [Nat.mul_comm, Nat.mul_left_comm, Nat.mul_assoc] using hgq.2.1
+  have hpart:f q∉S:=by simpa [f,Nat.mul_comm, Nat.mul_left_comm, Nat.mul_assoc] using hgq.2.2
+  have hval:(p^j*(s*q)).factorization p=j:=by
+    have hc:s*q≠0:=(mul_pos hs0 (hJ q (hGsub hq)).1.pos).ne'
+    have hcop:(s*q).Coprime p:=Nat.Coprime.mul_left hsc (hJ q (hGsub hq)).2.2.2
+    rw [Nat.factorization_mul (pow_pos hp.pos _).ne' hc,Finsupp.add_apply,Nat.factorization_pow,
+      Finsupp.smul_apply,smul_eq_mul,Nat.Prime.factorization_self hp,mul_one,
+      Nat.factorization_eq_zero_of_not_dvd (hp.coprime_iff_not_dvd.mp hcop.symm),add_zero]
+  exact ⟨hgq.1,hact,hpart,hval,(hg q hq).2.1,(hg q hq).1,(hJG q hq).2.2.2.2.2.2.1,(hg q hq).2.2.1,hpar,(hg q hq).2.2.2⟩
+
+
+#print axioms rough_family_actual_linear_avoid
+end Erdos287

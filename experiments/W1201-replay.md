@@ -1,0 +1,1 @@
+Window 1201: q=6*3016753^536+1, plus-family using GeneralPowerWindow, prior W1200. Generated from W1201-hit.json; staged Lean 4.37.1 verification against prior checked dependencies. Prime, window and joined theorem use only propext, Classical.choice, Quot.sound. Exact cutoff 13590*((6*3016753^536)/5000).

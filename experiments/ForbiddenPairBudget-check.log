@@ -1,0 +1,2 @@
+'Erdos287.multiplier_forbidden_card' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.rough_family_avoid_prior_sites' depends on axioms: [propext, Classical.choice, Quot.sound]
