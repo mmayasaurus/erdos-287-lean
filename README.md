@@ -21,9 +21,9 @@ This project is directed and maintained by Maya Tobi, with substantial AI-genera
 
 ## Latest Lean-checked finite bound
 
-**Window 1199 (December 28, 2026): approximately 7.0614446456362009 × 10^3473.** The exact cutoff is `w1199U = 13590 * ((6 * 146566169957^311 - 1) / 5000)` with natural-number division. The theorem excludes every hypothetical counterexample whose largest denominator is at most this cutoff, without assuming an earlier range.
+**Window 1200 (December 28, 2026): approximately 9.6575433974992022 × 10^3473.** The exact cutoff is `w1200U = 13590 * ((6 * 54257507^449 - 1) / 5000)` with natural-number division. The theorem excludes every hypothetical counterexample whose largest denominator is at most this cutoff, without assuming an earlier range.
 
-- [Latest theorem](https://github.com/mmayasaurus/erdos-287-lean/blob/main/experiments/W1199.lean) and [replay note](https://github.com/mmayasaurus/erdos-287-lean/blob/main/experiments/W1199-replay.md).
+- [Latest theorem](https://github.com/mmayasaurus/erdos-287-lean/blob/main/experiments/W1200.lean) and [replay note](https://github.com/mmayasaurus/erdos-287-lean/blob/main/experiments/W1200-replay.md).
 - Lean 4.37.1 checks the joined theorem using only standard axioms; this is project verification backed by an existing checked dependency chain, not an independent replay or peer-review verdict.
 - Earlier computational certificate: [@sloan111 / Open Math Agents](https://github.com/lefttosolve2/open-math-agents/pull/333331). The project formalized and extended that certificate, then developed additional prime-power windows. The conjecture remains open; the cutoff is finite.
 
@@ -142,6 +142,8 @@ W1193–W1194 extend the joined range. `RoughSupplyAssembly.lean` assembles actu
 W1197 extends the joined finite range. `RoughAmbientMenu.lean` proves the earlier ambient-scale requirements follow for separated intermediate exponential bands of odd prime powers with sufficiently large base primes. It is an all-scale local supply theorem for those bands, not a solution to the conjecture; cross-row matching, smaller/larger rows, starting compatibility and exact sum remain open.
 
 W1198–W1199 extend the finite range. `SmallPrimeAmbientMenu.lean` and its dependencies supply actual protected mixed-layer pairs for smaller base primes, including 2, in separated intermediate bands, using Cauchy–Davenport instead of the large-base Fourier criterion. The remaining base-prime-size gap, cross-layer matching, starting compatibility and exact sum are open.
+
+**W1200 structural result:** [AllPrimeAmbientMenu](experiments/AllPrimeAmbientMenu.lean) combines the large-prime Fourier and wider small-prime linear menus, covering every prime base in the separated intermediate scale band with protected local pairs and complete next-digit coverage. The global matching and exact-sum problems remain open. See [replay notes](experiments/AllPrimeAmbientMenu-REPLAY.md).
 
 The following sections preserve earlier milestones and structural experiments.
 

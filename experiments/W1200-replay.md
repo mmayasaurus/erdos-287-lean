@@ -1,0 +1,1 @@
+Window 1200: q=6*54257507^449-1, minus-family using CompanionPair, prior W1199. Generated from W1200-hit.json; staged Lean 4.37.1 verification against prior checked dependencies. Prime, window and joined theorem use only propext, Classical.choice, Quot.sound.
