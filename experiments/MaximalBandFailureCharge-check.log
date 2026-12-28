@@ -1,0 +1,2 @@
+'Erdos287.weighted_failed_row_charge' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.localized_failed_row_charge' depends on axioms: [propext, Classical.choice, Quot.sound]

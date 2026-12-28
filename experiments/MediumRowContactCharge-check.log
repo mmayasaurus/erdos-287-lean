@@ -1,0 +1,3 @@
+'Erdos287.blocked_sites_card' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.aggregate_row_contact_charge' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.heavy_blocked_row_budget' depends on axioms: [propext, Classical.choice, Quot.sound]
