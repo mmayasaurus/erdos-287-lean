@@ -1,0 +1,1 @@
+Window 1195: q=2*2416157^544-1, minus-family using CompanionPair, prior W1194. Generated from W1195-hit.json; staged Lean 4.37.1 verification against prior checked dependencies. Prime, window and joined theorem use only propext, Classical.choice, Quot.sound.
