@@ -1,0 +1,1 @@
+'Erdos287.threshold_lifting_from_columns' depends on axioms: [propext, Classical.choice, Quot.sound]

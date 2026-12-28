@@ -1,0 +1,7 @@
+../../../../restore/sources/ThresholdSweep.lean:12:5: warning: Variable name `hCB` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hCB
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+'Erdos287.threshold_sweep_from_high_test' depends on axioms: [propext, Classical.choice, Quot.sound]

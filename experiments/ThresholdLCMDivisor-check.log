@@ -1,0 +1,26 @@
+../../../../restore/sources/ThresholdLCMDivisor.lean:11:59: warning: `Finsupp.add_apply` has been deprecated: Use `add_apply` instead
+
+Note: The updated constant has a different type:
+  ∀ {F : Type u_1} {α : outParam (Type u_2)} {β : outParam (α → Type u_3)} {inst : DFunLike F α β}
+    {inst_1 : (a : α) → Add (β a)} {inst_2 : Add F} [self : IsAddApply F] (f g : F) (x : α), (f + g) x = f x + g x
+instead of
+  ∀ {ι : Type u_1} {M : Type u_3} [inst : AddZeroClass M] (g₁ g₂ : ι →₀ M) (a : ι), (g₁ + g₂) a = g₁ a + g₂ a
+
+Note: The updated constant is in a different namespace. Dot notation may need to be changed (e.g., from `x.add_apply` to `add_apply x`).
+../../../../restore/sources/ThresholdLCMDivisor.lean:39:5: warning: Variable name `hj` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hj
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+../../../../restore/sources/ThresholdLCMDivisor.lean:59:2: warning: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+'Erdos287.threshold_lcm_divisor_val' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.threshold_lcm_preserved' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.threshold_prefix_automatic' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.threshold_active_short' depends on axioms: [propext, Classical.choice, Quot.sound]
