@@ -1,0 +1,1 @@
+'Erdos287.eventual_fixed_polynomial_band_log' depends on axioms: [propext, Classical.choice, Quot.sound]

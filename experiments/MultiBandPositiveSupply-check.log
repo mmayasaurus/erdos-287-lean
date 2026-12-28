@@ -1,0 +1,7 @@
+../../../../restore/sources/MultiBandPositiveSupply.lean:11:32: warning: Variable name `hη` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hη
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+'Erdos287.multiband_positive_supply' depends on axioms: [propext, Classical.choice, Quot.sound]
