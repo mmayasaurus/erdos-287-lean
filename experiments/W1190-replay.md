@@ -1,0 +1,1 @@
+Window 1190: q=2*63292699^445-1, minus-family using CompanionPair, prior W1189. Generated from W1190-hit.json; staged Lean 4.37.1 verification against prior checked dependencies. Prime, window and joined theorem use only propext, Classical.choice, Quot.sound.
