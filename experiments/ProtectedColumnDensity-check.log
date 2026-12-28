@@ -1,0 +1,3 @@
+'Erdos287.common_multiplier_column_density' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.common_multiplier_joint_contact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.eventual_common_protected_multiplier' depends on axioms: [propext, Classical.choice, Quot.sound]

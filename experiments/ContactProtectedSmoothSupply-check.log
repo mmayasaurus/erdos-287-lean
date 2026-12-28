@@ -1,0 +1,5 @@
+'Erdos287.eventual_smooth_contact_supply' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.properNeighborBad_card' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.no_large_prime_power_neighbor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.eventual_actual_protected_smooth_supply' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.protected_neighbor_prime_power_height' depends on axioms: [propext, Classical.choice, Quot.sound]
