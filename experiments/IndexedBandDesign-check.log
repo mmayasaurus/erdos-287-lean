@@ -1,0 +1,32 @@
+../../../../restore/sources/IndexedBandDesign.lean:35:32: warning: Variable name `hD` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hD
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+../../../../restore/sources/IndexedBandDesign.lean:50:22: warning: This simp argument is unused:
+  Nat.succ_sub_one
+
+Hint: Omit it from the simp argument list.
+  [apply] simp
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+../../../../restore/sources/IndexedBandDesign.lean:53:32: warning: Variable name `hD` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hD
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+../../../../restore/sources/IndexedBandDesign.lean:68:22: warning: This simp argument is unused:
+  Nat.succ_sub_one
+
+Hint: Omit it from the simp argument list.
+  [apply] simp
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'Erdos287.exponentBandDesign_valid' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.exponentBandDesign_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.sum_design_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.sum_design_upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.exponentBandDesign_slack' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.eventual_indexed_band_mass' depends on axioms: [propext, Classical.choice, Quot.sound]
