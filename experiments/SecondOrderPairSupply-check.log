@@ -1,0 +1,1 @@
+'Erdos287.second_order_pair_supply' depends on axioms: [propext, Classical.choice, Quot.sound]

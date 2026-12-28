@@ -1,0 +1,1 @@
+'Erdos287.sparse_reserve_small_pair_fraction' depends on axioms: [propext, Classical.choice, Quot.sound]

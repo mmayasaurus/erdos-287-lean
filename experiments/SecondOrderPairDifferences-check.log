@@ -1,0 +1,2 @@
+'Erdos287.equal_gap_pair_difference_formula' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.equal_gap_pair_difference_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
