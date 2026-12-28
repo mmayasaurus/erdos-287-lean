@@ -21,9 +21,9 @@ This project is directed and maintained by Maya Tobi, with substantial AI-genera
 
 ## Latest Lean-checked finite bound
 
-**Window 1201 (December 28, 2026): approximately 1.7607936571007421 × 10^3474.** The exact cutoff is `w1201U = 13590 * ((6 * 3016753^536) / 5000)` with natural-number division. The theorem excludes every hypothetical counterexample whose largest denominator is at most this cutoff, without assuming an earlier range.
+**Window 1203 (December 28, 2026): approximately 2.8943009914092026 × 10^3474.** The exact cutoff is `w1203U = 13590 * ((10 * 783301737467^292) / 5000)` with natural-number division. The theorem excludes every hypothetical counterexample whose largest denominator is at most this cutoff, without assuming an earlier range.
 
-- [Latest theorem](https://github.com/mmayasaurus/erdos-287-lean/blob/main/experiments/W1201.lean) and [replay note](https://github.com/mmayasaurus/erdos-287-lean/blob/main/experiments/W1201-replay.md).
+- [Latest theorem](https://github.com/mmayasaurus/erdos-287-lean/blob/main/experiments/W1203.lean) and [replay note](https://github.com/mmayasaurus/erdos-287-lean/blob/main/experiments/W1203-replay.md).
 - Lean 4.37.1 checks the joined theorem using only standard axioms; this is project verification backed by an existing checked dependency chain, not an independent replay or peer-review verdict.
 - Earlier computational certificate: [@sloan111 / Open Math Agents](https://github.com/lefttosolve2/open-math-agents/pull/333331). The project formalized and extended that certificate, then developed additional prime-power windows. The conjecture remains open; the cutoff is finite.
 
@@ -146,6 +146,8 @@ W1198–W1199 extend the finite range. `SmallPrimeAmbientMenu.lean` and its depe
 **W1200 structural result:** [AllPrimeAmbientMenu](experiments/AllPrimeAmbientMenu.lean) combines the large-prime Fourier and wider small-prime linear menus, covering every prime base in the separated intermediate scale band with protected local pairs and complete next-digit coverage. The global matching and exact-sum problems remain open. See [replay notes](experiments/AllPrimeAmbientMenu-REPLAY.md).
 
 **W1201 structural result:** [ForbiddenPairBudget](experiments/ForbiddenPairBudget.lean) proves that previous denominator sites can be avoided at a quantitative cost in the multiplier supply. The [linear](experiments/SmallPrimeRoughAvoid.lean) and [Fourier](experiments/LargePrimeRoughAvoid.lean) local menus retain complete residue coverage under the strengthened budget, with exact active valuation and displacement bounds. Global allocation is still open. [Replay notes](experiments/ForbiddenPairBudget-REPLAY.md).
+
+**W1203 structural result:** [AllPrimeAmbientAvoid](experiments/AllPrimeAmbientAvoid.lean) establishes full next-digit menus avoiding any polynomially sized forbidden set on separated intermediate scales, with actual prime and multiplier supply, exact active valuation, and lower partners. Allocation across exponentially many rows remains open. [Replay notes](experiments/AllPrimeAmbientAvoid-REPLAY.md).
 
 The following sections preserve earlier milestones and structural experiments.
 

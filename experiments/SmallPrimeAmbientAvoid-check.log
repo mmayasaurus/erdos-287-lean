@@ -1,0 +1,1 @@
+'Erdos287.eventual_rough_ambient_linear_wide_menu_avoid' depends on axioms: [propext, Classical.choice, Quot.sound]
