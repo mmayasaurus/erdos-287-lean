@@ -1,0 +1,1 @@
+'Erdos287.eventual_protected_prime_residue_pool_all' depends on axioms: [propext, Classical.choice, Quot.sound]
