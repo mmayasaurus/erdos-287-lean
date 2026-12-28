@@ -1,0 +1,1 @@
+'Erdos287.eventual_physical_protected_residue_supply' depends on axioms: [propext, Classical.choice, Quot.sound]
