@@ -1,0 +1,1 @@
+Window 1181: q=2*13809517^486-1, minus-family using CompanionPair, prior W1180. Generated from W1181-hit.json; checked using Lean 4.37.1 pinned mathlib and prior verified compiled checkpoint. Prime, window and joined theorem axioms: propext, Classical.choice, Quot.sound. Staged replay, not independent clean rebuild.

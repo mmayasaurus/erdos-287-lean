@@ -1,0 +1,40 @@
+../../../../restore/sources/DyadicPartnerConstruction.lean:12:63: warning: `Finsupp.add_apply` has been deprecated: Use `add_apply` instead
+
+Note: The updated constant has a different type:
+  ∀ {F : Type u_1} {α : outParam (Type u_2)} {β : outParam (α → Type u_3)} {inst : DFunLike F α β}
+    {inst_1 : (a : α) → Add (β a)} {inst_2 : Add F} [self : IsAddApply F] (f g : F) (x : α), (f + g) x = f x + g x
+instead of
+  ∀ {ι : Type u_1} {M : Type u_3} [inst : AddZeroClass M] (g₁ g₂ : ι →₀ M) (a : ι), (g₁ + g₂) a = g₁ a + g₂ a
+
+Note: The updated constant is in a different namespace. Dot notation may need to be changed (e.g., from `x.add_apply` to `add_apply x`).
+../../../../restore/sources/DyadicPartnerConstruction.lean:13:26: warning: `Finsupp.smul_apply` has been deprecated: Use `smul_apply` instead
+
+Note: The updated constant has a different type:
+  ∀ {M : Type u_1} {F : Type u_2} {α : outParam (Type u_3)} {β : outParam (α → Type u_4)} {inst : DFunLike F α β}
+    {inst_1 : (a : α) → SMul M (β a)} {inst_2 : SMul M F} [self : IsSMulApply M F] (f : F) (n : M) (x : α),
+    (n • f) x = n • f x
+instead of
+  ∀ {α : Type u_1} {M : Type u_2} {R : Type u_4} [inst : Zero M] [inst_1 : SMulZeroClass R M] (b : R) (v : α →₀ M)
+    (a : α), (b • v) a = b • v a
+
+Note: The updated constant is in a different namespace. Dot notation may need to be changed (e.g., from `x.smul_apply` to `smul_apply x`).
+../../../../restore/sources/DyadicPartnerConstruction.lean:28:5: warning: Variable name `hQ` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hQ
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+../../../../restore/sources/DyadicPartnerConstruction.lean:28:21: warning: Variable name `hq` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hq
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+../../../../restore/sources/DyadicPartnerConstruction.lean:30:5: warning: Variable name `hlo` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hlo
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+'Erdos287.dyadic_odd_power_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.dyadic_nearby_partner' depends on axioms: [propext, Classical.choice, Quot.sound]
