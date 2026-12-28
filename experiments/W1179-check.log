@@ -1,0 +1,3 @@
+'Erdos287.w1179PrimeQ' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.w1179Window' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.gap_at_least_three_w1179' depends on axioms: [propext, Classical.choice, Quot.sound]

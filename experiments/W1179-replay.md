@@ -1,0 +1,1 @@
+Window 1179: q=4*2520545267^369-1, minus-family using CompanionPair, prior W1178. Generated from W1179-hit.json; checked using Lean 4.37.1 pinned mathlib and prior verified compiled checkpoint. Prime, window and joined theorem axioms: propext, Classical.choice, Quot.sound. Staged replay, not independent clean rebuild.
