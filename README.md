@@ -21,9 +21,9 @@ This project is directed and maintained by Maya Tobi, with substantial AI-genera
 
 ## Latest Lean-checked finite bound
 
-**Window 1192 (December 28, 2026): approximately 3.7778316733746829 × 10^3472.** The exact cutoff is `w1192U = 13590 * ((4 * 5675063^514) / 5000)` with natural-number division. The theorem excludes every hypothetical counterexample whose largest denominator is at most this cutoff, without assuming an earlier range.
+**Window 1194 (December 28, 2026): approximately 8.6509692462567051 × 10^3472.** The exact cutoff is `w1194U = 13590 * ((2 * 2226989^547) / 5000)` with natural-number division. The theorem excludes every hypothetical counterexample whose largest denominator is at most this cutoff, without assuming an earlier range.
 
-- [Latest theorem](https://github.com/mmayasaurus/erdos-287-lean/blob/main/experiments/W1192.lean) and [replay note](https://github.com/mmayasaurus/erdos-287-lean/blob/main/experiments/W1192-replay.md).
+- [Latest theorem](https://github.com/mmayasaurus/erdos-287-lean/blob/main/experiments/W1194.lean) and [replay note](https://github.com/mmayasaurus/erdos-287-lean/blob/main/experiments/W1194-replay.md).
 - Lean 4.37.1 checks the joined theorem using only standard axioms; this is project verification backed by an existing checked dependency chain, not an independent replay or peer-review verdict.
 - Earlier computational certificate: [@sloan111 / Open Math Agents](https://github.com/lefttosolve2/open-math-agents/pull/333331). The project formalized and extended that certificate, then developed additional prime-power windows. The conjecture remains open; the cutoff is finite.
 
@@ -136,6 +136,8 @@ W1187–W1188 extend the finite range; the rough dyadic partner construction and
 W1189–W1190 extend the joined range. `RoughFamilyFourierMenu.lean` connects rough partner supply, actual interval contact bounds, common multiplier averaging, pair disjointness within a row, and exact Fourier residue coverage under explicit hypotheses. Individual partner choices and the shared multiplier are conclusions. Global matching, starting compatibility, and exact sum remain open.
 
 W1191–W1192 extend the joined range. `RoughUniformGeometry.lean` constructs a fourth-root rough partner window and the physical multiplier band, and discharges the ordinary and proper-power sieve parameters using explicit size inequalities. Smooth supply and matching across different layers still need to be assembled.
+
+W1193–W1194 extend the joined range. `RoughSupplyAssembly.lean` assembles actual prime-column and smooth multiplier supply, physical rough partner geometry, ordinary/proper-power contacts, and next-digit Fourier coverage for odd active primes under explicit ambient scale inequalities. Global cross-row matching, the dyadic active prime, starting compatibility and exact sum remain open.
 
 The following sections preserve earlier milestones and structural experiments.
 
