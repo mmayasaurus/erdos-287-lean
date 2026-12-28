@@ -21,9 +21,9 @@ This project is directed and maintained by Maya Tobi, with substantial AI-genera
 
 ## Latest Lean-checked finite bound
 
-**Window 1136 (December 28, 2026): approximately 1.7879853780273177 × 10^3462.** The exact cutoff is `w1136U = 13590 * (4 * 783814414129^291 / 5000)` with natural-number division. The theorem excludes every hypothetical counterexample whose largest denominator is at most this cutoff, without assuming an earlier range.
+**Window 1139 (December 28, 2026): approximately 6.5271895915842728 × 10^3462.** The exact cutoff is `w1139U = 13590 * (6 * 40543123^455 / 5000)` with natural-number division. The theorem excludes every hypothetical counterexample whose largest denominator is at most this cutoff, without assuming an earlier range.
 
-- [Latest theorem](https://github.com/mmayasaurus/erdos-287-lean/blob/main/experiments/W1136.lean) and [replay note](https://github.com/mmayasaurus/erdos-287-lean/blob/main/experiments/W1136-replay.md).
+- [Latest theorem](https://github.com/mmayasaurus/erdos-287-lean/blob/main/experiments/W1139.lean) and [replay note](https://github.com/mmayasaurus/erdos-287-lean/blob/main/experiments/W1139-replay.md).
 - Lean 4.37.1 checks the joined theorem using only standard axioms; this is project verification backed by an existing checked dependency chain, not an independent replay or peer-review verdict.
 - Earlier computational certificate: [@sloan111 / Open Math Agents](https://github.com/lefttosolve2/open-math-agents/pull/333331). The project formalized and extended that certificate, then developed additional prime-power windows. The conjecture remains open; the cutoff is finite.
 
@@ -78,6 +78,8 @@ Windows 1131–1133 passed staged Lean 4.37.1 checks. The [Selberg sieve coordin
 Windows 1134–1135 passed staged Lean 4.37.1 checks. The [finite Selberg progression bound](experiments/SelbergProgression.lean) controls prime values by a reciprocal-totient sum and explicit level error. A uniform logarithmic lower bound for that sum remains to be applied to ordinary-prime contacts.
 
 Window 1136 passed staged Lean 4.37.1 checks. The [uniform logarithmic prime progression estimate](experiments/SelbergOddSquarefree.lean) obtains an explicit bound 81X/k for X≥2^(8k), k≥32, with the contact slope's coprimality structure. The aggregate ordinary-contact bound remains to be proved.
+
+Windows 1137–1139 passed staged Lean 4.37.1 checks. The [ordinary-prime contact aggregation theorem](experiments/OrdinaryContactProgression.lean) proves a relative loss bound over both signs and all small cofactors for the actual two-prime slope. The scale and repair-supply integration remains open.
 
 The following sections preserve earlier milestones and structural experiments.
 
