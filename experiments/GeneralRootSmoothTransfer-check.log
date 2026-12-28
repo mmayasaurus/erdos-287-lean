@@ -1,0 +1,29 @@
+../../../../restore/sources/GeneralRootSmoothTransfer.lean:23:14: warning: Variable name `hUV` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hUV
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+../../../../restore/sources/GeneralRootSmoothTransfer.lean:23:24: warning: Variable name `hC` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hC
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+../../../../restore/sources/GeneralRootSmoothTransfer.lean:24:28: warning: Variable name `hρ` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hρ
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+'Erdos287.eventual_indexed_rational_supply' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.general_buffer_interval' depends on axioms: [propext, Classical.choice, Quot.sound]
+../../../../restore/sources/GeneralRootSmoothTransfer.lean:79:23: warning: Variable name `hC` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hC
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+'Erdos287.dyadic_general_sandwich' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.general_width_of_relative' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.eventual_general_root_buffer_supply' depends on axioms: [propext, Classical.choice, Quot.sound]
