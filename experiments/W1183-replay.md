@@ -1,0 +1,1 @@
+Window 1183: q=2*11471383349^345+1, plus-family, prior W1182. Generated from W1183-hit.json; staged Lean 4.37.1 verification against the prior checked dependencies. Prime, window and joined theorem use only propext, Classical.choice, Quot.sound.

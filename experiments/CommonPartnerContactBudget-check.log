@@ -1,0 +1,1 @@
+'Erdos287.common_partner_contact_budget' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,2 @@
+'Erdos287.prime_dyadic_partner' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.prime_dyadic_partner_contact_bound' depends on axioms: [propext, Classical.choice, Quot.sound]

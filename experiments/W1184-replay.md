@@ -1,0 +1,1 @@
+Window 1184: q=2*5161044539017^273-1, minus-family using CompanionPair, prior W1183. Generated from W1184-hit.json; staged Lean 4.37.1 verification against the prior checked dependencies. Prime, window and joined theorem use only propext, Classical.choice, Quot.sound.
