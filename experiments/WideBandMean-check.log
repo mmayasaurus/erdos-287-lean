@@ -1,0 +1,8 @@
+'Erdos287.wide_band_geometry' depends on axioms: [propext, Classical.choice, Quot.sound]
+../../../../restore/sources/WideBandMean.lean:65:94: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+../../../../restore/sources/WideBandMean.lean:65:94: warning: Unused tactic linter: `<;>` can be replaced with `;`.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+'Erdos287.protected_column_reciprocal_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
