@@ -21,9 +21,9 @@ This project is directed and maintained by Maya Tobi, with substantial AI-genera
 
 ## Latest Lean-checked finite bound
 
-**Window 1115 (December 27, 2026): approximately 4.1441691773723131 × 10^3457.** The exact cutoff is `w1115U = 13590 * (2 * 2334771217^369 / 5000)` with natural-number division. The theorem excludes every hypothetical counterexample whose largest denominator is at most this cutoff, without assuming an earlier range.
+**Window 1116 (December 27, 2026): approximately 4.4714788203365134 × 10^3457.** The exact cutoff is `w1116U = 13590 * (2 * 88497587^435 / 5000)` with natural-number division. The theorem excludes every hypothetical counterexample whose largest denominator is at most this cutoff, without assuming an earlier range.
 
-- [Latest theorem](https://github.com/mmayasaurus/erdos-287-lean/blob/main/experiments/W1115.lean) and [replay note](https://github.com/mmayasaurus/erdos-287-lean/blob/main/experiments/W1115-replay.md).
+- [Latest theorem](https://github.com/mmayasaurus/erdos-287-lean/blob/main/experiments/W1116.lean) and [replay note](https://github.com/mmayasaurus/erdos-287-lean/blob/main/experiments/W1116-replay.md).
 - Lean 4.37.1 checks the joined theorem using only standard axioms; this is project verification backed by an existing checked dependency chain, not an independent replay or peer-review verdict.
 - Earlier computational certificate: [@sloan111 / Open Math Agents](https://github.com/lefttosolve2/open-math-agents/pull/333331). The project formalized and extended that certificate, then developed additional prime-power windows. The conjecture remains open; the cutoff is finite.
 
@@ -46,6 +46,8 @@ Window 1110 passed staged Lean verification. The [buffered powersmooth supply tr
 Windows 1112–1113 passed staged Lean verification. The [smooth-product supply counting theorem](experiments/SmoothProductSupply.lean) bounds multiplicity when generating smooth numbers via subsets of large prime factors and cofactors. The requisite prime reciprocal sums and eligible cofactor intervals remain to be established.
 
 Windows 1114–1115 passed staged Lean verification. The [uniform parity-cofactor supply theorem](experiments/ParityCofactorSupply.lean) counts compatible coprime cofactors in arbitrary intervals, and transfers through our smooth-product counting bridge. The prime-subset reciprocal-sum lower bound remains open.
+
+- [Positive reciprocal prime mass in fixed power bands](experiments/PrimeDyadicReciprocalMass.lean): disjoint dyadic shells give a uniform positive mass using weak PNT; a step toward the smooth repair supply, not a full lifting theorem.
 
 The following sections preserve earlier milestones and structural experiments.
 

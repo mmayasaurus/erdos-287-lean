@@ -1,0 +1,10 @@
+'Erdos287.eventually_prime_half_interval_log_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.eventually_half_pool_reciprocal_mass' depends on axioms: [propext, Classical.choice, Quot.sound]
+../../../../restore/sources/PrimeDyadicReciprocalMass.lean:121:40: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+../../../../restore/sources/PrimeDyadicReciprocalMass.lean:121:40: warning: Unused tactic linter: `<;>` can be replaced with `;`.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+'Erdos287.dyadic_band_reciprocal_mass' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.eventual_power_band_reciprocal_mass' depends on axioms: [propext, Classical.choice, Quot.sound]
