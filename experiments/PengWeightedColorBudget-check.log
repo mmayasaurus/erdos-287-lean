@@ -1,0 +1,6 @@
+'Erdos287.weighted_sparse_group_label_budget' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.peng_weighted_color_width' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.valuation_width_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.peng_weighted_color_width_simple' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.peng_sparse_width_height' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.peng_dyadic_height_from_width' depends on axioms: [propext, Classical.choice, Quot.sound]
