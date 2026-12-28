@@ -1,0 +1,1 @@
+'Erdos287.eventual_scaled_poly' depends on axioms: [propext, Classical.choice, Quot.sound]

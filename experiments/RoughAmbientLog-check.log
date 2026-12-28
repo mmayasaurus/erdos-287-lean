@@ -1,0 +1,1 @@
+'Erdos287.rough_ambient_log_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
