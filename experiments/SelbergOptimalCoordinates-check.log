@@ -1,0 +1,5 @@
+'Erdos287.upper_divisor_coordinates' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.selberg_prescribe_coordinates' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.upper_divisor_coordinates_normalized' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.selberg_attain_reciprocal_main' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.selberg_level_error_budget' depends on axioms: [propext, Classical.choice, Quot.sound]

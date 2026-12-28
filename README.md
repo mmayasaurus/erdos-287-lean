@@ -21,9 +21,9 @@ This project is directed and maintained by Maya Tobi, with substantial AI-genera
 
 ## Latest Lean-checked finite bound
 
-**Window 1130 (December 27, 2026): approximately 2.925333280108164 × 10^3460.** The exact cutoff is `w1130U = 13590 * (6 * 32561923918169^256 / 5000)` with natural-number division. The theorem excludes every hypothetical counterexample whose largest denominator is at most this cutoff, without assuming an earlier range.
+**Window 1133 (December 27, 2026): approximately 2.4331862892565212 × 10^3461.** The exact cutoff is `w1133U = 13590 * (4 * 47563323921583^253 / 5000)` with natural-number division. The theorem excludes every hypothetical counterexample whose largest denominator is at most this cutoff, without assuming an earlier range.
 
-- [Latest theorem](https://github.com/mmayasaurus/erdos-287-lean/blob/main/experiments/W1130.lean) and [replay note](https://github.com/mmayasaurus/erdos-287-lean/blob/main/experiments/W1130-replay.md).
+- [Latest theorem](https://github.com/mmayasaurus/erdos-287-lean/blob/main/experiments/W1133.lean) and [replay note](https://github.com/mmayasaurus/erdos-287-lean/blob/main/experiments/W1133-replay.md).
 - Lean 4.37.1 checks the joined theorem using only standard axioms; this is project verification backed by an existing checked dependency chain, not an independent replay or peer-review verdict.
 - Earlier computational certificate: [@sloan111 / Open Math Agents](https://github.com/lefttosolve2/open-math-agents/pull/333331). The project formalized and extended that certificate, then developed additional prime-power windows. The conjecture remains open; the cutoff is finite.
 
@@ -72,6 +72,8 @@ Windows 1114–1115 passed staged Lean verification. The [uniform parity-cofacto
 - [General protected-layer buffer](experiments/GeneralLayerBuffer.lean): any fixed positive layer exponent admits a sufficiently deep powersmooth supply and physical buffer margin, including odd multipliers for the dyadic layer. Contact and exact-sum constraints remain open.
 
 Window 1130 passed staged Lean 4.37.1 checks. The [weighted Peng template budget](experiments/PengWeightedColorBudget.lean) proves a necessary width-height tradeoff for sparse contact graphs, summing valuation-dependent capacities; it does not improve the far-tail cutoff.
+
+Windows 1131–1133 passed staged Lean 4.37.1 checks. The [Selberg sieve coordinate and error bound](experiments/SelbergOptimalCoordinates.lean) extends Mathlib's diagonal identity using classical Möbius inversion, attaining the reciprocal main term with explicit weights and a uniform remainder budget. The prime-contact application still needs the arithmetic progression estimates.
 
 The following sections preserve earlier milestones and structural experiments.
 
