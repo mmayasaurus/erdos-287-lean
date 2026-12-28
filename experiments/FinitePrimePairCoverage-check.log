@@ -1,0 +1,16 @@
+../../../../restore/sources/FinitePrimePairCoverage.lean:39:2: warning: Try this: 
+  haveI̵
+
+The goal is a proposition, so `have` is preferred over `haveI`.
+The difference between `have` and `haveI` is that `haveI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+../../../../restore/sources/FinitePrimePairCoverage.lean:21:60: warning: This simp argument is unused:
+  haw
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [Ne.symm haw]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'Erdos287.finite_prime_pair_coverage' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -21,9 +21,9 @@ This project is directed and maintained by Maya Tobi, with substantial AI-genera
 
 ## Latest Lean-checked finite bound
 
-**Window 1176 (December 28, 2026): approximately 5.6585146388509702 × 10^3469.** The exact cutoff is `w1176U = 13590 * ((2 * 262993613^412 - 1) / 5000)` with natural-number division. The theorem excludes every hypothetical counterexample whose largest denominator is at most this cutoff, without assuming an earlier range.
+**Window 1177 (December 28, 2026): approximately 1.1901153504127100 × 10^3470.** The exact cutoff is `w1177U = 13590 * ((4 * 22664238577^335) / 5000)` with natural-number division. The theorem excludes every hypothetical counterexample whose largest denominator is at most this cutoff, without assuming an earlier range.
 
-- [Latest theorem](https://github.com/mmayasaurus/erdos-287-lean/blob/main/experiments/W1176.lean) and [replay note](https://github.com/mmayasaurus/erdos-287-lean/blob/main/experiments/W1176-replay.md).
+- [Latest theorem](https://github.com/mmayasaurus/erdos-287-lean/blob/main/experiments/W1177.lean) and [replay note](https://github.com/mmayasaurus/erdos-287-lean/blob/main/experiments/W1177-replay.md).
 - Lean 4.37.1 checks the joined theorem using only standard axioms; this is project verification backed by an existing checked dependency chain, not an independent replay or peer-review verdict.
 - Earlier computational certificate: [@sloan111 / Open Math Agents](https://github.com/lefttosolve2/open-math-agents/pull/333331). The project formalized and extended that certificate, then developed additional prime-power windows. The conjecture remains open; the cutoff is finite.
 
@@ -118,6 +118,8 @@ Window 1173 obtains quadratic reciprocal-mass resolution from actual dense safe 
 Window 1174 places one within the quadratic mass-resolution interval under the stated fixed harmonic excess and initial high-pass feasibility conditions. It also verifies second finite differences, dense disjoint four-site equal-gap supply, and compatible crossed-deletion switches, giving the ingredients for cubic precision. No cubic target theorem or exact solution is claimed. [Staged replay](experiments/SparseHighQuadraticOne-REPLAY.md).
 
 W1175 and W1176 join new plus/minus certificates, extending the continuous range. [Cubic target theorem](experiments/SparseHighCubicOne.lean): under the stated initial high compatibility and scale/interval assumptions, three disjoint correction reserves give a gap-safe high-compatible mass within K/a³ above 1. The four-site equal-gap corrections have verified capacity and preserve all protected arithmetic checks. Exact equality and initial compatibility remain open; all new modules passed staged Lean 4.37.1 checks with standard axioms only.
+
+W1177: [nested prime-digit pair repair](experiments/PairRepairNestedDigitMass.lean) controls both exact modular arithmetic and reciprocal mass. A sufficiently large disjoint protected reserve of nonzero normalized switches covers any prime digit, preserving earlier divisibility from the baseline and with mass shift at most K·|E|/a², at fixed deletion count. [Mixed-layer switches](experiments/MixedPairDigit.lean) work even for p=2, whereas equal-layer dyadic switches provably cannot repair their next digit. Existence of sufficient jointly protected pairs and exact residual equality remains open.
 
 The following sections preserve earlier milestones and structural experiments.
 

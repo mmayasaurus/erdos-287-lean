@@ -1,0 +1,1 @@
+'Erdos287.safe_pair_repair_digit_mass' depends on axioms: [propext, Classical.choice, Quot.sound]

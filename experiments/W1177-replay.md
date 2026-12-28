@@ -1,0 +1,1 @@
+Window 1177: q=4*22664238577^335+1, plus-family, prior W1176. Generated from W1177-hit.json; checked using Lean 4.37.1 pinned mathlib and prior verified compiled checkpoint. Prime, window and joined theorem axioms: propext, Classical.choice, Quot.sound. Staged replay, not independent clean rebuild.
