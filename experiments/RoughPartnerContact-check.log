@@ -1,0 +1,9 @@
+'Erdos287.rough_prime_progression_dyadic' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.rough_contact_relative_loss' depends on axioms: [propext, Classical.choice, Quot.sound]
+../../../../restore/sources/RoughPartnerContact.lean:187:12: warning: `Finset.prod_le_prod'` has been deprecated: Use `Finset.prod_le_prod` instead
+
+Hint: Replace the deprecated name:
+  Finset.prod_le_prod'̵
+'Erdos287.rough_partner_slope_avoidance' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.rough_partner_factor_card' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.rough_partner_actual_contact' depends on axioms: [propext, Classical.choice, Quot.sound]

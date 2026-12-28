@@ -1,0 +1,21 @@
+'Erdos287.dyadic_factor_power_contact_budget' depends on axioms: [propext, Classical.choice, Quot.sound]
+../../../../restore/sources/RoughPartnerProperPowers.lean:84:21: warning: `dif_pos` has been deprecated: Use `dite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  d̵i̵f̵_̵p̵o̵s̵d̲i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+'Erdos287.rough_all_bounded_power_contacts' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.rough_all_proper_power_contacts' depends on axioms: [propext, Classical.choice, Quot.sound]
+../../../../restore/sources/RoughPartnerProperPowers.lean:126:14: warning: Variable name `hC` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hC
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+'Erdos287.rough_dyadic_relative_power_budget' depends on axioms: [propext, Classical.choice, Quot.sound]
+../../../../restore/sources/RoughPartnerProperPowers.lean:174:64: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+../../../../restore/sources/RoughPartnerProperPowers.lean:174:64: warning: Unused tactic linter: `<;>` can be replaced with `;`.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+'Erdos287.rough_partner_power_fraction' depends on axioms: [propext, Classical.choice, Quot.sound]
