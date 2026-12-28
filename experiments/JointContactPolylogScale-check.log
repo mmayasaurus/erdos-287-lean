@@ -1,0 +1,2 @@
+'Erdos287.eventual_joint_contact_fraction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.joint_contact_density_in_interval' depends on axioms: [propext, Classical.choice, Quot.sound]
