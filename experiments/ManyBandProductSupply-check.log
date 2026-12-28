@@ -1,0 +1,5 @@
+'Erdos287.bandProductFamily_subset' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.bandProductFamily_mass' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.bandProductFamily_geometry' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.eventually_many_band_mass' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.many_band_supply_transfer' depends on axioms: [propext, Classical.choice, Quot.sound]
