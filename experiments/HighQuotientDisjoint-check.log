@@ -1,0 +1,8 @@
+../../../../restore/sources/HighQuotientDisjoint.lean:7:5: warning: Variable name `hB` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hB
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+'Erdos287.high_quotient_other_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.high_quotient_all_other_rows_zero' depends on axioms: [propext, Classical.choice, Quot.sound]

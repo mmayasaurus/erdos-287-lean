@@ -21,9 +21,9 @@ This project is directed and maintained by Maya Tobi, with substantial AI-genera
 
 ## Latest Lean-checked finite bound
 
-**Window 1162 (December 28, 2026): approximately 7.2364392906862195 × 10^3466.** The exact cutoff is `w1162U = 13590 * (6 * 36890549^458 / 5000)` with natural-number division. The theorem excludes every hypothetical counterexample whose largest denominator is at most this cutoff, without assuming an earlier range.
+**Window 1164 (December 28, 2026): approximately 1.6165306195408130 × 10^3467.** The exact cutoff is `w1164U = 13590 * (6 * 2935027467139^278 / 5000)` with natural-number division. The theorem excludes every hypothetical counterexample whose largest denominator is at most this cutoff, without assuming an earlier range.
 
-- [Latest theorem](https://github.com/mmayasaurus/erdos-287-lean/blob/main/experiments/W1162.lean) and [replay note](https://github.com/mmayasaurus/erdos-287-lean/blob/main/experiments/W1162-replay.md).
+- [Latest theorem](https://github.com/mmayasaurus/erdos-287-lean/blob/main/experiments/W1164.lean) and [replay note](https://github.com/mmayasaurus/erdos-287-lean/blob/main/experiments/W1164-replay.md).
 - Lean 4.37.1 checks the joined theorem using only standard axioms; this is project verification backed by an existing checked dependency chain, not an independent replay or peer-review verdict.
 - Earlier computational certificate: [@sloan111 / Open Math Agents](https://github.com/lefttosolve2/open-math-agents/pull/333331). The project formalized and extended that certificate, then developed additional prime-power windows. The conjecture remains open; the cutoff is finite.
 
@@ -100,6 +100,8 @@ Windows 1158–1159 passed staged Lean checks. [Threshold lifting](experiments/T
 Windows 1160–1161 passed staged Lean checks. [Unordered threshold lifting](experiments/ThresholdLiftingUnordered.lean) constructs the complete descending layer family internally. [Localized intermediate-row contact accounting](experiments/MaximalBandFailureCharge.lean) charges actual relevant holes rather than every possible cofactor; each hole can block at most two distinct sites. [Maximal-mask missing residue](experiments/MediumRowZeroFree.lean) is a structural restriction for disjoint support rows. Quantitative medium-row supply and exact mass remain open.
 
 Window 1162 passed staged Lean checks. [Uniform omitted-prime-column density](experiments/PrimeHoleUniformDensity.lean) proves a vanishing relative size for zero-sum-free subsets of the polynomial-scale prime columns under the stated modulus bounds, using the previously checked Fourier coverage theorem. [Scalar zero-free transfer](experiments/PrimeHoleZeroFreeScalar.lean) connects this arithmetic restriction to maximal masks under disjoint row support. It does not bound all holes or settle medium-row supply or exact mass.
+
+Windows 1163–1164 passed staged Lean checks. [Actual high-quotient product omission density](experiments/HighQuotientProductDensity.lean) combines scalar normalization, automatic high-row disjointness, maximal-mask zero-free columns and bounded product multiplicity. It obtains vanishing relative omitted-site density in the stated represented product families at polynomial cofactor heights, conditional on passing high congruence. A global contact/supply bound and exact mass remain unresolved.
 
 The following sections preserve earlier milestones and structural experiments.
 

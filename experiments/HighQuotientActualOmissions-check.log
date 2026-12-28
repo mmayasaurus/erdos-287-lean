@@ -1,0 +1,1 @@
+'Erdos287.high_quotient_actual_omissions_zero_free' depends on axioms: [propext, Classical.choice, Quot.sound]

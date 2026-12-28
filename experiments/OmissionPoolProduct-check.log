@@ -1,0 +1,10 @@
+../../../../restore/sources/OmissionPoolProduct.lean:7:5: warning: Variable name `hE` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hE
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+'Erdos287.coprime_column_product_injective' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.smooth_column_avoidance' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.omitted_product_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.collision_free_omission_rate' depends on axioms: [propext, Classical.choice, Quot.sound]
