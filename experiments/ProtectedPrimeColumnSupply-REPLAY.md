@@ -1,0 +1,2 @@
+# Actual protected prime columns from Weak PNT
+Lean 4.37.1 staged verification, standard axioms only. For W→∞ take primes in (W,2W] excluding the row prime; the weak PNT half-interval estimate gives at least W/(5 log(2W)) after that deletion. Apply the common smooth multiplier theorem to retain at least W/(10 log(2W)) actual odd prime columns, each avoiding every signed ordinary/proper-power contact with cofactor ≤K. The explicit width and physical scale remain assumptions.

@@ -21,9 +21,9 @@ This project is directed and maintained by Maya Tobi, with substantial AI-genera
 
 ## Latest Lean-checked finite bound
 
-**Window 1146 (December 28, 2026): approximately 2.0896751861959390 × 10^3464.** The exact cutoff is `w1146U = 13590 * (2 * 6378011^509 / 5000)` with natural-number division. The theorem excludes every hypothetical counterexample whose largest denominator is at most this cutoff, without assuming an earlier range.
+**Window 1149 (December 28, 2026): approximately 5.5443751475481448 × 10^3464.** The exact cutoff is `w1149U = 13590 * (4 * 80911097^438 / 5000)` with natural-number division. The theorem excludes every hypothetical counterexample whose largest denominator is at most this cutoff, without assuming an earlier range.
 
-- [Latest theorem](https://github.com/mmayasaurus/erdos-287-lean/blob/main/experiments/W1146.lean) and [replay note](https://github.com/mmayasaurus/erdos-287-lean/blob/main/experiments/W1146-replay.md).
+- [Latest theorem](https://github.com/mmayasaurus/erdos-287-lean/blob/main/experiments/W1149.lean) and [replay note](https://github.com/mmayasaurus/erdos-287-lean/blob/main/experiments/W1149-replay.md).
 - Lean 4.37.1 checks the joined theorem using only standard axioms; this is project verification backed by an existing checked dependency chain, not an independent replay or peer-review verdict.
 - Earlier computational certificate: [@sloan111 / Open Math Agents](https://github.com/lefttosolve2/open-math-agents/pull/333331). The project formalized and extended that certificate, then developed additional prime-power windows. The conjecture remains open; the cutoff is finite.
 
@@ -84,6 +84,8 @@ Windows 1137–1139 passed staged Lean 4.37.1 checks. The [ordinary-prime contac
 Windows 1140–1142 passed staged Lean 4.37.1 checks. The [joint contact scale](experiments/JointContactPolylogScale.lean) combines the two prime-neighbor loss estimates and proves a density retention theorem without independence. The physical smooth supply and arithmetic repair integration remain open.
 
 Windows 1143–1146 passed staged Lean 4.37.1 checks. The [protected smooth supply](experiments/ContactProtectedSmoothSupply.lean) and [common multiplier column theorem](experiments/ProtectedColumnDensity.lean) combine smoothness, both contact bounds, and averaging over prime columns. Their scale hypotheses remain explicit; exact-sum construction is open.
+
+Windows 1147–1149 passed staged Lean 4.37.1 checks. The [actual protected prime-power residue pool](experiments/ProtectedPrimeTargetCoverage.lean) combines weak PNT, shared multiplier protection, and the Fourier criterion to realize every row residue under explicit scale assumptions. It does not yet settle exact gap-two repair or the conjecture.
 
 The following sections preserve earlier milestones and structural experiments.
 

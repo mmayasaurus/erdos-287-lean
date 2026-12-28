@@ -1,0 +1,5 @@
+'Erdos287.protected_prime_target_coverage' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.protected_prime_target_from_density' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.eventual_log_column_scale' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.eventual_protected_fourier_slack' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.eventual_protected_prime_residue_pool' depends on axioms: [propext, Classical.choice, Quot.sound]
