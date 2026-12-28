@@ -1,0 +1,23 @@
+../../../../restore/sources/ThreeBandSmoothSupply.lean:70:23: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+../../../../restore/sources/ThreeBandSmoothSupply.lean:73:23: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+../../../../restore/sources/ThreeBandSmoothSupply.lean:76:23: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+../../../../restore/sources/ThreeBandSmoothSupply.lean:70:23: warning: Unused tactic linter: `<;>` can be replaced with `;`.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+../../../../restore/sources/ThreeBandSmoothSupply.lean:73:23: warning: Unused tactic linter: `<;>` can be replaced with `;`.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+../../../../restore/sources/ThreeBandSmoothSupply.lean:76:23: warning: Unused tactic linter: `<;>` can be replaced with `;`.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+'Erdos287.bandPair_mass' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.threeBandFamily_mass' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.eventual_threeBandFamily_mass' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.threeBandFamily_geometry' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.eventual_threeBand_smooth_supply' depends on axioms: [propext, Classical.choice, Quot.sound]

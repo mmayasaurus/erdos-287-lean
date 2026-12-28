@@ -21,9 +21,9 @@ This project is directed and maintained by Maya Tobi, with substantial AI-genera
 
 ## Latest Lean-checked finite bound
 
-**Window 1121 (December 27, 2026): approximately 3.0885028321436589 × 10^3458.** The exact cutoff is `w1121U = 13590 * ((4 * 105180137^431 - 1) / 5000)` with natural-number division. The theorem excludes every hypothetical counterexample whose largest denominator is at most this cutoff, without assuming an earlier range.
+**Window 1122 (December 27, 2026): approximately 5.4220568166086464 × 10^3458.** The exact cutoff is `w1122U = 13590 * (6 * 2598347^539 / 5000)` with natural-number division. The theorem excludes every hypothetical counterexample whose largest denominator is at most this cutoff, without assuming an earlier range.
 
-- [Latest theorem](https://github.com/mmayasaurus/erdos-287-lean/blob/main/experiments/W1121.lean) and [replay note](https://github.com/mmayasaurus/erdos-287-lean/blob/main/experiments/W1121-replay.md).
+- [Latest theorem](https://github.com/mmayasaurus/erdos-287-lean/blob/main/experiments/W1122.lean) and [replay note](https://github.com/mmayasaurus/erdos-287-lean/blob/main/experiments/W1122-replay.md).
 - Lean 4.37.1 checks the joined theorem using only standard axioms; this is project verification backed by an existing checked dependency chain, not an independent replay or peer-review verdict.
 - Earlier computational certificate: [@sloan111 / Open Math Agents](https://github.com/lefttosolve2/open-math-agents/pull/333331). The project formalized and extended that certificate, then developed additional prime-power windows. The conjecture remains open; the cutoff is finite.
 
@@ -56,6 +56,8 @@ Windows 1114–1115 passed staged Lean verification. The [uniform parity-cofacto
 - [Sparse Peng template color budget](experiments/PengSparseColorBudget.lean): graph independence controls the local color incidences, and residue spacing bounds fiber multiplicity. Necessary constraints, not an improved far-tail cutoff.
 
 - [Arbitrary-scale buffered powersmooth supply](experiments/DyadicSmoothTransfer.lean): every sufficiently large endpoint supplies a uniform positive density of p-free, parity-compatible integers with bounded prime powers in fixed-relative-width intervals. Exact repair still open.
+
+- [Cube-root powersmooth supply](experiments/ThirdPowerSmoothTransfer.lean): positive density of parity-compatible, p-free multipliers at arbitrary scales with maximum prime powers at cube-root scale, via three disjoint prime bands. Protected repair remains open.
 
 The following sections preserve earlier milestones and structural experiments.
 

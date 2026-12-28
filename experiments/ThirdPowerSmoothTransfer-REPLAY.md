@@ -1,0 +1,2 @@
+# Arbitrary-scale cube-root powersmooth supply
+Lean 4.37.1 staged verification. The three-band method extends the earlier square-root threshold to the cube-root scale. For any fixed C>0 and all sufficiently large V, there exists Y with Y^3 ≤ 2^30 V, and uniformly for each positive interval [U,V] with V≤C(V−U), parity ε and odd prime p, at least (V−U)/1,000,000,000 integers have the requested parity, are coprime to p, and have all maximal prime powers ≤Y. All prime-supply and floor geometry conditions are discharged. Remaining protected repair constraints are open.

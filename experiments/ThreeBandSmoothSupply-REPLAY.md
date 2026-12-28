@@ -1,0 +1,2 @@
+# Three disjoint prime bands
+Lean 4.37.1 staged verification. Bands of dyadic shell indices [5n,6n], [7n,8n], [9n,10n] have uniformly positive reciprocal mass even after removing an arbitrary prescribed prime. Their product family has products between 2^(20n) and 2^(24n), each prime in [2^(4n),2^(10n)] excluding 2 and p. The product mass multiplies exactly and gives positive-density ordinarily smooth parity-compatible p-free multipliers for V≤2^(30n), width≥8*2^(24n).

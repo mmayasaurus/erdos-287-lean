@@ -1,0 +1,17 @@
+../../../../restore/sources/ThirdPowerSmoothTransfer.lean:40:14: warning: Variable name `hUV` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hUV
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+'Erdos287.eventual_threeBand_rational_supply' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.threeBand_smooth_buffer_interval' depends on axioms: [propext, Classical.choice, Quot.sound]
+../../../../restore/sources/ThirdPowerSmoothTransfer.lean:99:17: warning: Variable name `hC` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hC
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+'Erdos287.dyadic_thirty_sandwich' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.threeBand_width_of_relative' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.eventual_third_power_buffer_supply' depends on axioms: [propext, Classical.choice, Quot.sound]
