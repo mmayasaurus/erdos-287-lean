@@ -1,0 +1,2 @@
+'Erdos287.FreeLayerLift.full13_actual' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.FreeLayerLift.enlarged_three_repair' depends on axioms: [propext, Classical.choice, Quot.sound]

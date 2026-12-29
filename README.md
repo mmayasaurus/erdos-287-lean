@@ -21,9 +21,9 @@ This project is directed and maintained by Maya Tobi, with substantial AI-genera
 
 ## Latest Lean-checked finite bound
 
-**Window 1285 (December 29, 2026): approximately 8.8594888806982687 × 10^3487.** The exact cutoff is `w1285U = 13590 * ((6 * 60658357^448) / 5000)` with natural-number division. The theorem excludes every hypothetical counterexample whose largest denominator is at most this cutoff, without assuming an earlier range.
+**Window 1286 (December 29, 2026): approximately 1.2073958508862101 × 10^3488.** The exact cutoff is `w1286U = 13590 * ((6 * 3292403^535 - 1) / 5000)` with natural-number division. The theorem excludes every hypothetical counterexample whose largest denominator is at most this cutoff, without assuming an earlier range.
 
-- [Latest theorem](https://github.com/mmayasaurus/erdos-287-lean/blob/main/experiments/W1285.lean) and [replay note](https://github.com/mmayasaurus/erdos-287-lean/blob/main/experiments/W1285-replay.md).
+- [Latest theorem](https://github.com/mmayasaurus/erdos-287-lean/blob/main/experiments/W1286.lean) and [replay note](https://github.com/mmayasaurus/erdos-287-lean/blob/main/experiments/W1286-replay.md).
 - Lean 4.37.1 checks the joined theorem using only standard axioms; this is project verification backed by an existing checked dependency chain, not an independent replay or peer-review verdict.
 - Earlier computational certificate: [@sloan111 / Open Math Agents](https://github.com/lefttosolve2/open-math-agents/pull/333331). The project formalized and extended that certificate, then developed additional prime-power windows. The conjecture remains open; the cutoff is finite.
 
@@ -216,6 +216,8 @@ The [prime-disjoint contact product theorem](experiments/CompactPrimeFactorProdu
 **Joint protected menus (W1284).** [General join](experiments/CompactJointMenus.lean) and [three-row fixture](experiments/CompactJointMenuFixture.lean) show that 14 protected sites suffice to clear 13², 17², and 19² simultaneously under the stated starting conditions, without disturbing each other's residues or breaking the gap rule. [Replay](experiments/CompactJointMenuFixture-REPLAY.md).
 
 **Seven protected menus (W1285).** [Seven-row construction](experiments/CompactSevenMenus.lean) and [protection theorem](experiments/CompactSevenProtection.lean) jointly clear seven prime squares using 38 sites, preserving previously satisfied large-prime powers, under the explicit starting conditions. [Replay](experiments/CompactSevenProtection-REPLAY.md).
+
+**Top-digit repair and coupled menus (W1286).** [Full 13-square repair](experiments/CompactTopDigitRepair.lean) removes one initial divisibility assumption. [Single-edge geometry and coupled residue count](experiments/CompactCoupledTop.lean) show that a 26-site pool has one adjacency, leaving 144 of 169 independently possible pairs of top residues. [Replay](experiments/CompactTopDigitRepair-REPLAY.md).
 
 The following sections preserve earlier milestones and structural experiments.
 
