@@ -1,0 +1,2 @@
+'Erdos287.reciprocal_pair_factor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.reciprocal_pair_factor_converse' depends on axioms: [propext, Classical.choice, Quot.sound]
