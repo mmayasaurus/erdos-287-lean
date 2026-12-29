@@ -1,0 +1,6 @@
+../../../../restore/sources/SplitCompositeContact.lean:51:18: warning: `dif_pos` has been deprecated: Use `dite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  d̵i̵f̵_̵p̵o̵s̵d̲i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+'Erdos287.composite_small_exponent_contacts' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.large_exponent_contact_budget' depends on axioms: [propext, Classical.choice, Quot.sound]

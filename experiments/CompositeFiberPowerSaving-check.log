@@ -1,0 +1,16 @@
+../../../../restore/sources/CompositeFiberPowerSaving.lean:24:21: warning: `Finset.prod_le_prod'` has been deprecated: Use `Finset.prod_le_prod` instead
+
+Hint: Replace the deprecated name:
+  Finset.prod_le_prod'̵
+../../../../restore/sources/CompositeFiberPowerSaving.lean:25:34: warning: `Finset.prod_le_prod_of_subset_of_one_le'` has been deprecated: Use `Finset.prod_le_prod_of_subset_of_one_le` instead
+
+Hint: Replace the deprecated name:
+  Finset.prod_le_prod_of_subset_of_one_le'̵
+../../../../restore/sources/CompositeFiberPowerSaving.lean:9:18: warning: Variable name `hk` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hk
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+'Erdos287.composite_factor_power_saving' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.composite_fiber_power_saving' depends on axioms: [propext, Classical.choice, Quot.sound]
