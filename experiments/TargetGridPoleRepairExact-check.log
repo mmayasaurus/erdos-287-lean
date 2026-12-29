@@ -1,0 +1,1 @@
+'Erdos287.tg_repair_exact' depends on axioms: [propext, Classical.choice, Quot.sound]

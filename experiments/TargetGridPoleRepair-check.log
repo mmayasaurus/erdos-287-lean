@@ -1,0 +1,4 @@
+'Erdos287.tg_repair_omits_pole' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.tg_repair_geometry' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.tg_repair_protected' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.tg_repair_high' depends on axioms: [propext, Classical.choice, Quot.sound]
