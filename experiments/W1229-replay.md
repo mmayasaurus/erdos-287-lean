@@ -1,0 +1,1 @@
+Window 1229: q=6*469237930687^298-1, minus-family CompanionPair, prior W1228. Generated from W1229-hit.json; Lean 4.37.1, standard axioms only. Exact cutoff 13590 * ((6 * 469237930687^298 - 1) / 5000).
