@@ -1,0 +1,1 @@
+'Erdos287.rough_family_avoid_slope_sites' depends on axioms: [propext, Classical.choice, Quot.sound]

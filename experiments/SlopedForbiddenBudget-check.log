@@ -1,0 +1,3 @@
+'Erdos287.multiplier_forbidden_divisible_card' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.multiplier_neighbor_forbidden_card' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.multiplier_prev_neighbor_forbidden_card' depends on axioms: [propext, Classical.choice, Quot.sound]

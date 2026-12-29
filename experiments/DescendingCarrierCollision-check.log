@@ -1,0 +1,15 @@
+../../../../restore/sources/DescendingCarrierCollision.lean:9:5: warning: Variable name `hp` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hp
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+../../../../restore/sources/DescendingCarrierCollision.lean:36:30: warning: Variable name `hp` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hp
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+'Erdos287.isolated_active_sites_ne' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.lower_partner_avoids_earlier_active' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.lower_pair_avoids_earlier_active_set' depends on axioms: [propext, Classical.choice, Quot.sound]
