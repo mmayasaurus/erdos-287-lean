@@ -1,0 +1,15 @@
+../../../../restore/sources/ExceptionalSeparatedSweepMass.lean:1:0: error: unknown module prefix 'SeparatedSweepCardBudget'
+
+No directory 'SeparatedSweepCardBudget' or file 'SeparatedSweepCardBudget.olean' in the search path entries:
+/workspace/scratch/ed2ca45a4e08/s/.lake/packages/mathlib/.lake/packages/Cli/.lake/build/lib/lean
+/workspace/scratch/ed2ca45a4e08/s/.lake/packages/mathlib/.lake/packages/batteries/.lake/build/lib/lean
+/workspace/scratch/ed2ca45a4e08/s/.lake/packages/mathlib/.lake/packages/Qq/.lake/build/lib/lean
+/workspace/scratch/ed2ca45a4e08/s/.lake/packages/mathlib/.lake/packages/aesop/.lake/build/lib/lean
+/workspace/scratch/ed2ca45a4e08/s/.lake/packages/mathlib/.lake/packages/proofwidgets/.lake/build/lib/lean
+/workspace/scratch/ed2ca45a4e08/s/.lake/packages/mathlib/.lake/packages/importGraph/.lake/build/lib/lean
+/workspace/scratch/ed2ca45a4e08/s/.lake/packages/mathlib/.lake/packages/LeanSearchClient/.lake/build/lib/lean
+/workspace/scratch/ed2ca45a4e08/s/.lake/packages/mathlib/.lake/packages/plausible/.lake/build/lib/lean
+/workspace/scratch/ed2ca45a4e08/s/.lake/packages/mathlib/.lake/build/lib/lean
+/workspace/scratch/ed2ca45a4e08/s/.toolchain/lib/lean
+/workspace/scratch/ed2ca45a4e08/s/.lake/packages/mathlib/../../../../restore/.checked
+/workspace/scratch/ed2ca45a4e08/s/.toolchain/lib/lean

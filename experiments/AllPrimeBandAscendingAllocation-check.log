@@ -1,0 +1,1 @@
+'Erdos287.eventual_separated_all_band_disjoint_menus' depends on axioms: [propext, Classical.choice, Quot.sound]

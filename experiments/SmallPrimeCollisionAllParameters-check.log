@@ -1,0 +1,3 @@
+'Erdos287.rough_linear_menu_parameters_avoid_layer_collision_all' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
