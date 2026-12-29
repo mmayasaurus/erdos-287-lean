@@ -21,9 +21,9 @@ This project is directed and maintained by Maya Tobi, with substantial AI-genera
 
 ## Latest Lean-checked finite bound
 
-**Window 1278 (December 29, 2026): approximately 3.6699961965340913 × 10^3486.** The exact cutoff is `w1278U = 13590 * ((8 * 2800531427173^280 - 1) / 5000)` with natural-number division. The theorem excludes every hypothetical counterexample whose largest denominator is at most this cutoff, without assuming an earlier range.
+**Window 1280 (December 29, 2026): approximately 9.8806251838892140 × 10^3486.** The exact cutoff is `w1280U = 13590 * ((2 * 174481039^423 - 1) / 5000)` with natural-number division. The theorem excludes every hypothetical counterexample whose largest denominator is at most this cutoff, without assuming an earlier range.
 
-- [Latest theorem](https://github.com/mmayasaurus/erdos-287-lean/blob/main/experiments/W1278.lean) and [replay note](https://github.com/mmayasaurus/erdos-287-lean/blob/main/experiments/W1278-replay.md).
+- [Latest theorem](https://github.com/mmayasaurus/erdos-287-lean/blob/main/experiments/W1280.lean) and [replay note](https://github.com/mmayasaurus/erdos-287-lean/blob/main/experiments/W1280-replay.md).
 - Lean 4.37.1 checks the joined theorem using only standard axioms; this is project verification backed by an existing checked dependency chain, not an independent replay or peer-review verdict.
 - Earlier computational certificate: [@sloan111 / Open Math Agents](https://github.com/lefttosolve2/open-math-agents/pull/333331). The project formalized and extended that certificate, then developed additional prime-power windows. The conjecture remains open; the cutoff is finite.
 
@@ -212,6 +212,8 @@ The [generic grid contact logic](experiments/PrimeGridContactLogic.lean) transfe
 The [prime-disjoint contact product theorem](experiments/CompactPrimeFactorProduct.lean), inspired by Chen's exceptional-numerator prime-budget argument, now multiplies the smaller prime in each disjoint contact pair to lower-bound the reduced denominator. [The 47-contact fixture](experiments/Compact47ContactFixture.lean) is now verified: every gap-safe reciprocal sum spanning [350,1600] has reduced denominator at least 4.5179 × 10^123. This finite result uses 94 distinct primes.
 
 The following sections preserve earlier milestones and structural experiments.
+
+Windows 1279–1280 passed staged checks. [Gap-safe free-layer lifting](experiments/CompactFreeGapLift.lean) allows replacement on separated, neighbor-protected sites with full prime-power residue coverage, and preserves any other modulus that divides all adjustable weights. The [13-power example](experiments/CompactFreeGapFixture.lean) checks conditional gap-safe lifting with up to 78 blocked sites. The availability of such a protected pool in general remains open.
 
 Windows 1277–1278 passed staged checks. A [free-layer lifting limitation](experiments/CompactFreeLayerGeometry.lean) proves that any top-row numerator passing modulo p lifts to the whole prime power when the interval contains a full top-power block and lower sites remain freely adjustable. The [robust fixture](experiments/CompactFreeLayerFixture.lean) certifies the 90-site valuation-one layer of 13 and its 78-site exception budget. This does not establish simultaneous gap-safe choices.
 
