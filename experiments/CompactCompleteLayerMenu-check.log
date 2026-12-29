@@ -1,0 +1,9 @@
+../../../../restore/sources/CompactCompleteLayerMenu.lean:9:37: warning: Variable name `hp` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hp
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+'Erdos287.FreeLayerLift.complete_layer_menu' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.FreeLayerLift.complete_layer_gap_repair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.FreeLayerLift.complete_multirow_gap_repair' depends on axioms: [propext, Classical.choice, Quot.sound]
