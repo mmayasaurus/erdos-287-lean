@@ -1,0 +1,25 @@
+../../../../restore/sources/LargePrimeProtectedTag.lean:100:25: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+../../../../restore/sources/LargePrimeProtectedTag.lean:100:39: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+../../../../restore/sources/LargePrimeProtectedTag.lean:102:26: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+../../../../restore/sources/LargePrimeProtectedTag.lean:102:40: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+../../../../restore/sources/LargePrimeProtectedTag.lean:100:25: warning: Unused tactic linter: `<;>` can be replaced with `;`.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+../../../../restore/sources/LargePrimeProtectedTag.lean:100:39: warning: Unused tactic linter: `<;>` can be replaced with `;`.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+../../../../restore/sources/LargePrimeProtectedTag.lean:102:26: warning: Unused tactic linter: `<;>` can be replaced with `;`.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+../../../../restore/sources/LargePrimeProtectedTag.lean:102:40: warning: Unused tactic linter: `<;>` can be replaced with `;`.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+'Erdos287.rough_family_protected_fourier_dyadic_tag' depends on axioms: [propext, Classical.choice, Quot.sound]

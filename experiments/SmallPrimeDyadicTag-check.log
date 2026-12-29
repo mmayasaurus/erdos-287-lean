@@ -1,0 +1,13 @@
+../../../../restore/sources/SmallPrimeDyadicTag.lean:9:5: warning: Variable name `hW` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hW
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+../../../../restore/sources/SmallPrimeDyadicTag.lean:10:45: warning: Variable name `hUV` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hUV
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+'Erdos287.rough_family_actual_linear_dyadic_tag' depends on axioms: [propext, Classical.choice, Quot.sound]

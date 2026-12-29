@@ -1,0 +1,1 @@
+'Erdos287.eventual_rough_tagged_eligible_supply' depends on axioms: [propext, Classical.choice, Quot.sound]

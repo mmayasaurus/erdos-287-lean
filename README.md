@@ -21,9 +21,9 @@ This project is directed and maintained by Maya Tobi, with substantial AI-genera
 
 ## Latest Lean-checked finite bound
 
-**Window 1211 (December 28, 2026): approximately 1.8559425910834821 × 10^3475.** The exact cutoff is `w1211U = 13590 * ((6 * 10777111^494) / 5000)` with natural-number division. The theorem excludes every hypothetical counterexample whose largest denominator is at most this cutoff, without assuming an earlier range.
+**Window 1213 (December 28, 2026): approximately 4.1151792971371450 × 10^3475.** The exact cutoff is `w1213U = 13590 * ((6 * 27141859859^333 - 1) / 5000)` with natural-number division. The theorem excludes every hypothetical counterexample whose largest denominator is at most this cutoff, without assuming an earlier range.
 
-- [Latest theorem](https://github.com/mmayasaurus/erdos-287-lean/blob/main/experiments/W1211.lean) and [replay note](https://github.com/mmayasaurus/erdos-287-lean/blob/main/experiments/W1211-replay.md).
+- [Latest theorem](https://github.com/mmayasaurus/erdos-287-lean/blob/main/experiments/W1213.lean) and [replay note](https://github.com/mmayasaurus/erdos-287-lean/blob/main/experiments/W1213-replay.md).
 - Lean 4.37.1 checks the joined theorem using only standard axioms; this is project verification backed by an existing checked dependency chain, not an independent replay or peer-review verdict.
 - Earlier computational certificate: [@sloan111 / Open Math Agents](https://github.com/lefttosolve2/open-math-agents/pull/333331). The project formalized and extended that certificate, then developed additional prime-power windows. The conjecture remains open; the cutoff is finite.
 
@@ -158,6 +158,8 @@ W1198–W1199 extend the finite range. `SmallPrimeAmbientMenu.lean` and its depe
 **W1210 structural result:** [SparseLowerBandSweep](experiments/SparseLowerBandSweep.lean) proves a conditional repair avoiding arbitrary sparse holes. However [SparseStartImpossible](experiments/SparseStartImpossible.lean) proves that high compatibility forces too many prime holes for that global sparsity hypothesis. This identifies a rigorous obstruction to this shortcut; local structured contact control remains necessary. [Replay notes](experiments/SparseLowerBandSweep-REPLAY.md).
 
 **W1211 structural result:** [ExceptionalLowerBandSweep](experiments/ExceptionalLowerBandSweep.lean) reserves only long-cofactor high omissions rather than all holes; [SlopedForbiddenBudget](experiments/SlopedForbiddenBudget.lean) counts only sites on a relevant slope and [DescendingCarrierCollision](experiments/DescendingCarrierCollision.lean) proves that higher active sites cannot collide with lower pairs. Exceptional-size and partner allocation bounds remain open. [Replay notes](experiments/ExceptionalLowerBandSweep-REPLAY.md).
+
+**W1213 structural result:** [AllOddPrimeTaggedMenu](experiments/AllOddPrimeTaggedMenu.lean) supplies protected local menus for odd prime rows with exact two-adic active and partner tags, reducing forbidden-site budgets to the relevant tag classes. Distinct tags are disjoint automatically. Same-tag allocation and dyadic row coordination remain open. [Replay notes](experiments/AllOddPrimeTaggedMenu-REPLAY.md).
 
 The following sections preserve earlier milestones and structural experiments.
 
