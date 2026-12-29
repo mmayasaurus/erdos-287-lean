@@ -1,0 +1,2 @@
+'Erdos287.FreeLayerLift.bounded_pool_card' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.FreeLayerLift.bounded_joint_repair' depends on axioms: [propext, Classical.choice, Quot.sound]

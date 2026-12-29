@@ -235,6 +235,8 @@ The [prime-disjoint contact product theorem](experiments/CompactPrimeFactorProdu
 
 **Bounded-ratio row supply (W1298).** At endpoints in the prescribed power bands, every digit of the four fixed primes has a full-residue menu of at most six even protected sites strictly inside the interval from ceil(B/5) to B. Finite menus plus periodic CRT shifts give uniform supply. The full repair and mass approximation are still open. [Proof](experiments/CompactBoundedSites.lean) · [Replay](experiments/CompactBoundedSites-REPLAY.md).
 
+**Bounded-ratio conditional mass repair (December 29).** The four prime-power menus now join into an exact simultaneous repair; the pool has at most six sites per digit. Under two explicit mass inequalities for the initial interval, greedy selection and the repair yield a gap-safe list with all four full divisibility constraints and mass error at most (1+6 sum of exponents)/ceil(B/5). The two mass inequalities are not yet formally discharged. [Proof](experiments/CompactBoundedNearOne.lean) · [Replay](experiments/CompactBoundedNearOne-REPLAY.md).
+
 The following sections preserve earlier milestones and structural experiments.
 
 Windows 1281–1282 passed staged checks. [Residue-specific neighbor budgets](experiments/CompactResidueProtection.lean) charge at most one free site per omitted neighbor and combine this with the CRT cap. The [23 protected sites](experiments/CompactResidueProtectionFixture.lean) on [350,1600] guarantee conditional 13² gap-safe repair when all omissions carry a prime factor at least 100 and the top-digit test passes. Global starting compatibility and exact unit sum remain open.
