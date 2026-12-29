@@ -1,0 +1,10 @@
+../../../../restore/sources/CompactSparseOrdinal.lean:27:42: warning: Variable name `hab` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hab
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+'Erdos287.FreeLayerLift.TopMenuFamily.ordinal_reserve_interval' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Erdos287.FreeLayerLift.TopMenuFamily.ordinal_reserve_upper' depends on axioms: [propext, Classical.choice, Quot.sound]

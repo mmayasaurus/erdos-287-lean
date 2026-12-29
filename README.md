@@ -21,9 +21,9 @@ This project is directed and maintained by Maya Tobi, with substantial AI-genera
 
 ## Latest Lean-checked finite bound
 
-**Window 1305 (December 29, 2026): approximately 4.1539271180575622 × 10^3490.** The exact cutoff is `w1305U = 13590 * ((6 * 30760673^466 - 1) / 5000)` with natural-number division. The theorem excludes every hypothetical counterexample whose largest denominator is at most this cutoff, without assuming an earlier range.
+**Window 1307 (December 29, 2026): approximately 1.0746675828075937 × 10^3491.** The exact cutoff is `w1307U = 13590 * (4 * 480374023^402 / 5000)` with natural-number division. The theorem excludes every hypothetical counterexample whose largest denominator is at most this cutoff, without assuming an earlier range.
 
-- [Latest theorem](https://github.com/mmayasaurus/erdos-287-lean/blob/main/experiments/W1305.lean) and [replay note](https://github.com/mmayasaurus/erdos-287-lean/blob/main/experiments/W1305-replay.md).
+- [Latest theorem](https://github.com/mmayasaurus/erdos-287-lean/blob/main/experiments/W1307.lean) and [replay note](https://github.com/mmayasaurus/erdos-287-lean/blob/main/experiments/W1307-replay.md).
 - Lean 4.37.1 checks the joined theorem using only standard axioms; this is project verification backed by an existing checked dependency chain, not an independent replay or peer-review verdict.
 - Earlier computational certificate: [@sloan111 / Open Math Agents](https://github.com/lefttosolve2/open-math-agents/pull/333331). The project formalized and extended that certificate, then developed additional prime-power windows. The conjecture remains open; the cutoff is finite.
 
@@ -246,6 +246,8 @@ The [prime-disjoint contact product theorem](experiments/CompactPrimeFactorProdu
 **Unbounded number of cleared primes (W1303).** Fourier concentration plus distinct inverse residues certifies a sparse progression menu at every sufficiently large new prime. Infinitude of primes permits extending any certified family. For every n and N, there is a gap-safe list on a bounded-ratio interval with B>N, mass within 1/(N+1) of one, and full prime-power divisibility for a family of 25+n primes containing the original 25. The new primes may be sparse; this neither clears every prime below a growing cutoff nor proves exact equality. [Proof](experiments/CompactSparseUnbounded.lean) · [Replay](experiments/CompactSparseUnbounded-REPLAY.md).
 
 Windows 1304–1305 passed staged Lean checks. The [whole-prime-band theorem](experiments/CompactSparseBandUnbounded.lean) extends the sparse-prime construction to every prime in [10x,11x] for every sufficiently large fixed x, retaining all previous targets, with the quantitative count |P| log(11x) ≥ x/2. For arbitrarily large endpoints A it clears all target prime-powers while producing gap-safe reciprocal sums arbitrarily close to 1. This does not control every prime up to A or prove exact equality.
+
+Windows 1306–1307 passed staged Lean checks. The [fixed reserve construction](experiments/CompactOrdinalPrimeReserve-REPLAY.md) verifies a cubic inverse-residue coverage threshold, compatible menus for arbitrary nonreserve prime targets conditional on supply, and explicit counts for a sparse ordinal prime reserve. The remaining analytic supply estimate and exact equality are open.
 
 The following sections preserve earlier milestones and structural experiments.
 

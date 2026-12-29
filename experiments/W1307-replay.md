@@ -1,0 +1,1 @@
+W1307 forward prime-power candidate 4*480374023^402+1, seed 28784046. Exact cutoff 13590*(4*480374023^402/5000) with natural division, approximately 1.0746675828075937e3491. Staged Lean 4.37.1 check with W1306 and GeneralPowerWindow; standard axioms only. No independent clean replay claimed.

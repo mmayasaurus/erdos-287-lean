@@ -1,0 +1,1 @@
+'Erdos287.FreeLayerLift.inverse_full_cube' depends on axioms: [propext, Classical.choice, Quot.sound]
