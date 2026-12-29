@@ -1,0 +1,1 @@
+Lean 4.37.1 staged replay after W1283. W1284 checked the prime 6*9697603^499+1, window, overlap and original gap theorem. Cutoff 13590*((6*9697603^499)/5000), approximately 3.6135728143690318 × 10^3487. Standard axioms only.
