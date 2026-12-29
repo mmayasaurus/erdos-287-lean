@@ -1,0 +1,1 @@
+W1314 reverse prime-power candidate 2*8547584227681^270-1, seed28784055. Exact U=13590*((2*8547584227681^270-1)/5000), approximately 2.1527543851583611e3492. Lean 4.37.1 staged check using W1313 and CompanionPair/ReversePowerWindow, standard axioms.

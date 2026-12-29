@@ -1,0 +1,1 @@
+W1315 forward prime-power candidate 6*81335033167^320+1, seed28784054. Exact U=13590*(6*81335033167^320/5000), approximately 3.1713786316076773e3492. Lean 4.37.1 staged check using W1314 and GeneralPowerWindow, standard axioms.
