@@ -1,0 +1,1 @@
+Window 1226: q=4*71531886320351^251-1, minus-family CompanionPair, prior W1225. Generated from W1226-hit.json; Lean 4.37.1, standard axioms only. Exact cutoff 13590 * ((4 * 71531886320351^251 - 1) / 5000).

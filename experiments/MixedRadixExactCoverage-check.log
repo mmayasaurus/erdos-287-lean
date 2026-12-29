@@ -1,0 +1,2 @@
+'Erdos287.complete_interval_add_digit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.digit_complete_interval' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,1 @@
+'Erdos287.mr_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
