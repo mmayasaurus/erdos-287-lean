@@ -1,0 +1,6 @@
+../../../../restore/sources/CompactBoundedMenus.lean:48:19: warning: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+'Erdos287.FreeLayerLift.bandK_props' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.FreeLayerLift.bandK_cover' depends on axioms: [propext, Classical.choice, Quot.sound]
