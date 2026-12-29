@@ -1,0 +1,19 @@
+../../../../restore/sources/CompactFreeLayerLift.lean:35:58: warning: This simp argument is unused:
+  hwi
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [Ne.symm hwi]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+../../../../restore/sources/CompactFreeLayerLift.lean:46:2: warning: Try this: 
+  haveI̵
+
+The goal is a proposition, so `have` is preferred over `haveI`.
+The difference between `have` and `haveI` is that `haveI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+'Erdos287.FreeLayerLift.free_residue_cover' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.FreeLayerLift.free_layer_lift' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.FreeLayerLift.valuation_weight' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.FreeLayerLift.actual_free_layers' depends on axioms: [propext, Classical.choice, Quot.sound]
