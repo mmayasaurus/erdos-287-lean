@@ -21,9 +21,9 @@ This project is directed and maintained by Maya Tobi, with substantial AI-genera
 
 ## Latest Lean-checked finite bound
 
-**Window 1289 (December 29, 2026): approximately 5.1240606666882767 × 10^3488.** The exact cutoff is `w1289U = 13590 * ((6 * 100361812757^317) / 5000)` with natural-number division. The theorem excludes every hypothetical counterexample whose largest denominator is at most this cutoff, without assuming an earlier range.
+**Window 1292 (December 29, 2026): approximately 1.0802667385624929 × 10^3489.** The exact cutoff is `w1292U = 13590 * ((6 * 89389091053127^250 - 1) / 5000)` with natural-number division. The theorem excludes every hypothetical counterexample whose largest denominator is at most this cutoff, without assuming an earlier range.
 
-- [Latest theorem](https://github.com/mmayasaurus/erdos-287-lean/blob/main/experiments/W1289.lean) and [replay note](https://github.com/mmayasaurus/erdos-287-lean/blob/main/experiments/W1289-replay.md).
+- [Latest theorem](https://github.com/mmayasaurus/erdos-287-lean/blob/main/experiments/W1292.lean) and [replay note](https://github.com/mmayasaurus/erdos-287-lean/blob/main/experiments/W1292-replay.md).
 - Lean 4.37.1 checks the joined theorem using only standard axioms; this is project verification backed by an existing checked dependency chain, not an independent replay or peer-review verdict.
 - Earlier computational certificate: [@sloan111 / Open Math Agents](https://github.com/lefttosolve2/open-math-agents/pull/333331). The project formalized and extended that certificate, then developed additional prime-power windows. The conjecture remains open; the cutoff is finite.
 
@@ -224,6 +224,8 @@ The [prime-disjoint contact product theorem](experiments/CompactPrimeFactorProdu
 **Full three-row modular coverage (W1288).** [33-site wider construction](experiments/CompactFullThreeRows.lean) removes the prior arithmetic assumptions for the three prime squares; [existence theorem](experiments/CompactFullThreeWitness.lean) starts from the full interval and preserves the gap rule. This is not an exact sum-one witness. [Replay](experiments/CompactFullThreeRows-REPLAY.md).
 
 **Complete multi-layer menus (W1289).** [Arbitrary-exponent joint repair](experiments/CompactCompleteLayerMenu.lean) and [actual denominator transfer](experiments/CompactActualMenuLayers.lean) lift the exact local digit menus to any number of prime-power rows without a starting divisibility condition, assuming protected geometry, disjointness and complete residue coverage. [Replay](experiments/CompactCompleteLayerMenu-REPLAY.md).
+
+**Cofactor digit menus (W1292).** [Cofactor transfer](experiments/CompactCofactorMenu.lean), [actual lift](experiments/CompactCofactorActualLift.lean), [four-row fixture](experiments/CompactFourCofactorFixture.lean) and [partial existence theorem](experiments/CompactFourCofactorWitness.lean) clear four prime squares without explicitly calculating the large interval LCM. [Replay](experiments/CompactFourCofactorFixture-REPLAY.md).
 
 The following sections preserve earlier milestones and structural experiments.
 
