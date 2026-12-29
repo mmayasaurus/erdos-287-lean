@@ -21,9 +21,9 @@ This project is directed and maintained by Maya Tobi, with substantial AI-genera
 
 ## Latest Lean-checked finite bound
 
-**Window 1244 (December 29, 2026): approximately 3.1676193364985403 × 10^3481.** The exact cutoff is `w1244U = 13590 * ((2 * 44674592740247^255) / 5000)` with natural-number division. The theorem excludes every hypothetical counterexample whose largest denominator is at most this cutoff, without assuming an earlier range.
+**Window 1246 (December 29, 2026): approximately 6.9393738407431514 × 10^3481.** The exact cutoff is `w1246U = 13590 * ((2 * 4948057^520 - 1) / 5000)` with natural-number division. The theorem excludes every hypothetical counterexample whose largest denominator is at most this cutoff, without assuming an earlier range.
 
-- [Latest theorem](https://github.com/mmayasaurus/erdos-287-lean/blob/main/experiments/W1244.lean) and [replay note](https://github.com/mmayasaurus/erdos-287-lean/blob/main/experiments/W1243-replay.md).
+- [Latest theorem](https://github.com/mmayasaurus/erdos-287-lean/blob/main/experiments/W1246.lean) and [replay note](https://github.com/mmayasaurus/erdos-287-lean/blob/main/experiments/W1243-replay.md).
 - Lean 4.37.1 checks the joined theorem using only standard axioms; this is project verification backed by an existing checked dependency chain, not an independent replay or peer-review verdict.
 - Earlier computational certificate: [@sloan111 / Open Math Agents](https://github.com/lefttosolve2/open-math-agents/pull/333331). The project formalized and extended that certificate, then developed additional prime-power windows. The conjecture remains open; the cutoff is finite.
 
@@ -196,6 +196,8 @@ Windows 1237–1240 passed staged Lean verification. The [half-scale all-power g
 Windows 1242–1243 passed staged Lean verification. The larger [350,1600] half-scale target-grid experiment now has checked geometry and [high arithmetic](experiments/LargePoleGridHighFast.lean); final grid coverage is not yet claimed.
 
 Window 1244 passed staged Lean verification, as did [the complete larger grid](experiments/LargePoleGridStrength.lean): 21,078 consecutive exact rational sums from gap-safe subsets of [350,1600], each denominator's prime powers at most 800. The target bracket also passed Lean; no exact sum-one claim. [Replay](experiments/LargePoleGrid-REPLAY.md).
+
+Windows 1245–1246 passed staged Lean verification. A [replacement baseline](experiments/MultiPoleRepairData.lean) preserves the upper-half arithmetic test while targeting 13 singleton lower prime carriers; its geometry and full grid transfer are still being checked.
 
 The following sections preserve earlier milestones and structural experiments.
 
