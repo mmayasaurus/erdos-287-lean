@@ -1,0 +1,5 @@
+'Erdos287.CompactPole.pk127_single3' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.CompactPole.pk127_single9' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.CompactPole.packet_hyperedge' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.CompactPole.pkIndependent' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.CompactPole.pkCombined' depends on axioms: [propext, Classical.choice, Quot.sound]
