@@ -1,0 +1,1 @@
+'Erdos287.CompactPole.ecCombined' depends on axioms: [propext, Classical.choice, Quot.sound]
