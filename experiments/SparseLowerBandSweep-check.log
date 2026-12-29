@@ -1,0 +1,1 @@
+'Erdos287.eventual_sparse_lower_band_sweep' depends on axioms: [propext, Classical.choice, Quot.sound]
