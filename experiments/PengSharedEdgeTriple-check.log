@@ -1,0 +1,1 @@
+'Erdos287.peng_three_edge_translation' depends on axioms: [propext, Classical.choice, Quot.sound]

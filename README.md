@@ -21,9 +21,9 @@ This project is directed and maintained by Maya Tobi, with substantial AI-genera
 
 ## Latest Lean-checked finite bound
 
-**Window 1255 (December 29, 2026): approximately 8.3958530897054235 × 10^3482.** The exact cutoff is `w1255U = 13590 * ((2 * 580966782763^296 - 1) / 5000)` with natural-number division. The theorem excludes every hypothetical counterexample whose largest denominator is at most this cutoff, without assuming an earlier range.
+**Window 1257 (December 29, 2026): approximately 1.2751029347027911 × 10^3483.** The exact cutoff is `w1257U = 13590 * ((8 * 74402319908093^251) / 5000)` with natural-number division. The theorem excludes every hypothetical counterexample whose largest denominator is at most this cutoff, without assuming an earlier range.
 
-- [Latest theorem](https://github.com/mmayasaurus/erdos-287-lean/blob/main/experiments/W1255.lean) and [replay note](https://github.com/mmayasaurus/erdos-287-lean/blob/main/experiments/W1255-replay.md).
+- [Latest theorem](https://github.com/mmayasaurus/erdos-287-lean/blob/main/experiments/W1257.lean) and [replay note](https://github.com/mmayasaurus/erdos-287-lean/blob/main/experiments/W1257-replay.md).
 - Lean 4.37.1 checks the joined theorem using only standard axioms; this is project verification backed by an existing checked dependency chain, not an independent replay or peer-review verdict.
 - Earlier computational certificate: [@sloan111 / Open Math Agents](https://github.com/lefttosolve2/open-math-agents/pull/333331). The project formalized and extended that certificate, then developed additional prime-power windows. The conjecture remains open; the cutoff is finite.
 
@@ -204,6 +204,8 @@ Window 1248 passed staged Lean verification. Rebuilding the lower-prime grid joi
 The rebuilt 16-packet grid now has a checked exact transfer and excludes every multiple of the 20 designated primes: [RebuiltGridOmissions.lean](experiments/RebuiltGridOmissions.lean). All 10,378 points are gap-safe, with prime powers at most 800; this does not establish exact sum 1.
 
 The two residual sites 547 and 1094 in the rebuilt grid baseline are verified in [RebuiltGridSites.lean](experiments/RebuiltGridSites.lean). The obstruction proof is still under investigation. [RebuiltGridBracketFast.lean](experiments/RebuiltGridBracketFast.lean) verifies that the full grid interval strictly brackets 1, using 13 small floor-sum checks. This does not prove that 1 belongs to the grid.
+
+A fresh audit of Peng's Lemma 2.2 gives [the exact CRT compatibility test for shared edge factors](experiments/PengSharedEdgeCRT.lean) and [a three-edge extension](experiments/PengSharedEdgeTriple.lean); this removes an unnecessary local collision avoidance assumption but does not improve the full analytic cutoff.
 
 The following sections preserve earlier milestones and structural experiments.
 

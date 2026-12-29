@@ -1,0 +1,2 @@
+'Erdos287.shared_edge_fixture' depends on axioms: [propext]
+'Erdos287.shared_edge_incompatible' depends on axioms: [propext, Classical.choice, Quot.sound]
