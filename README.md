@@ -195,7 +195,7 @@ Windows 1237–1240 passed staged Lean verification. The [half-scale all-power g
 
 Windows 1242–1243 passed staged Lean verification. The larger [350,1600] half-scale target-grid experiment now has checked geometry and [high arithmetic](experiments/LargePoleGridHighFast.lean); final grid coverage is not yet claimed.
 
-Window 1244 passed staged Lean verification, as did [the complete larger grid](experiments/LargePoleGridStrength.lean): 21,078 consecutive exact rational sums from gap-safe subsets of [350,1600], each denominator's prime powers at most 800. The target bracket verification remains pending. No exact sum-one claim.
+Window 1244 passed staged Lean verification, as did [the complete larger grid](experiments/LargePoleGridStrength.lean): 21,078 consecutive exact rational sums from gap-safe subsets of [350,1600], each denominator's prime powers at most 800. The target bracket also passed Lean; no exact sum-one claim. [Replay](experiments/LargePoleGrid-REPLAY.md).
 
 The following sections preserve earlier milestones and structural experiments.
 
