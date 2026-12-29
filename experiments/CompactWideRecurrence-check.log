@@ -1,0 +1,2 @@
+'CompactWideRecurrence.recurrence_indices' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CompactWideRecurrence.recurrence_ratio' depends on axioms: [propext, Classical.choice, Quot.sound]

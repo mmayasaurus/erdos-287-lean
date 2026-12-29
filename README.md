@@ -21,9 +21,9 @@ This project is directed and maintained by Maya Tobi, with substantial AI-genera
 
 ## Latest Lean-checked finite bound
 
-**Window 1295 (December 29, 2026): approximately 1.9959954867831654 × 10^3489.** The exact cutoff is `w1295U = 13590 * ((2 * 21326413^476 - 1) / 5000)` with natural-number division. The theorem excludes every hypothetical counterexample whose largest denominator is at most this cutoff, without assuming an earlier range.
+**Window 1297 (December 29, 2026): approximately 3.5367602125640887 × 10^3489.** The exact cutoff is `w1297U = 13590 * ((2 * 7374673^508 - 1) / 5000)` with natural-number division. The theorem excludes every hypothetical counterexample whose largest denominator is at most this cutoff, without assuming an earlier range.
 
-- [Latest theorem](https://github.com/mmayasaurus/erdos-287-lean/blob/main/experiments/W1295.lean) and [replay note](https://github.com/mmayasaurus/erdos-287-lean/blob/main/experiments/W1295-replay.md).
+- [Latest theorem](https://github.com/mmayasaurus/erdos-287-lean/blob/main/experiments/W1297.lean) and [replay note](https://github.com/mmayasaurus/erdos-287-lean/blob/main/experiments/W1297-replay.md).
 - Lean 4.37.1 checks the joined theorem using only standard axioms; this is project verification backed by an existing checked dependency chain, not an independent replay or peer-review verdict.
 - Earlier computational certificate: [@sloan111 / Open Math Agents](https://github.com/lefttosolve2/open-math-agents/pull/333331). The project formalized and extended that certificate, then developed additional prime-power windows. The conjecture remains open; the cutoff is finite.
 
@@ -230,6 +230,8 @@ The [prime-disjoint contact product theorem](experiments/CompactPrimeFactorProdu
 **Symbolic fixed-prime repair (W1293).** [Even cofactor supply](experiments/CompactEvenMenuSupply.lean), [full fixed-prime repair](experiments/CompactEvenMenuRepair.lean) and [large endpoint](experiments/CompactEvenMenuEndpoint.lean) clear all powers of 13, 17, 19 and 23 under explicit endpoint conditions. A concrete 130-digit endpoint checks without expanding its interval. Arbitrarily large endpoint recurrence remains pending. [Replay](experiments/CompactEvenMenuSupply-REPLAY.md).
 
 **Arbitrarily large four-prime modular feasibility (W1295).** Finite pigeonhole on normalized multiplicative power bins proves that the endpoint conditions for 13, 17, 19 and 23 recur unboundedly. `CompactEvenRecurrence.even_arbitrarily_large` (namespace `Erdos287.FreeLayerLift`) constructs a gap-safe set with those four full prime-power divisibility constraints at some endpoint beyond any specified bound. This does not enforce the other prime constraints or reciprocal sum 1. [Proof](experiments/CompactEvenRecurrence.lean) · [Replay](experiments/CompactEvenRecurrence-REPLAY.md).
+
+**Unbounded 25-prime feasibility (W1297).** The earlier four-prime construction extends to every prime from 13 through 113. Twenty-five complete inverse-cofactor menus are jointly cross-coprime and even. The recurrence theorem works beyond any prescribed endpoint bound. [Proof](experiments/CompactExpandedRecurrence.lean) · [Replay](experiments/CompactExpandedRecurrence-REPLAY.md). This does not establish exact sum 1 or the remaining prime constraints.
 
 The following sections preserve earlier milestones and structural experiments.
 
