@@ -1,0 +1,2 @@
+'Erdos287.CompactPole.disjoint_prime_disjunction_product' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.CompactPole.disjoint_prime_disjunction_den_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
