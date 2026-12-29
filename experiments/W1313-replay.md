@@ -1,0 +1,1 @@
+W1313 reverse prime-power candidate 2*12905539^491-1, seed28784053. Exact cutoff 13590*((2*12905539^491-1)/5000), natural division, approximately 1.3377282745176311e3492. Staged Lean 4.37.1 check using W1312, CompanionPair and ReversePowerWindow, standard axioms only.

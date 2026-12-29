@@ -1,0 +1,14 @@
+../../../../restore/sources/CompactDescendingTop.lean:27:21: warning: `dif_pos` has been deprecated: Use `dite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  d̵i̵f̵_̵p̵o̵s̵d̲i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+../../../../restore/sources/CompactDescendingTop.lean:58:2: warning: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+'Erdos287.FreeLayerLift.DescendingTopFamily.bandK_props' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.FreeLayerLift.DescendingTopFamily.bandK_cover' depends on axioms: [propext, Classical.choice, Quot.sound]

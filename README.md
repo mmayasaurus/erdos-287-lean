@@ -21,9 +21,9 @@ This project is directed and maintained by Maya Tobi, with substantial AI-genera
 
 ## Latest Lean-checked finite bound
 
-**Window 1311 (December 29, 2026): approximately 5.9287558678321063 × 10^3491.** The exact cutoff is `w1311U = 13590 * ((6 * 22790112937^337 - 1) / 5000)` with natural-number division. The theorem excludes every hypothetical counterexample whose largest denominator is at most this cutoff, without assuming an earlier range.
+**Window 1313 (December 29, 2026): approximately 1.3377282745176311 × 10^3492.** The exact cutoff is `w1313U = 13590 * ((2 * 12905539^491 - 1) / 5000)` with natural-number division. The theorem excludes every hypothetical counterexample whose largest denominator is at most this cutoff, without assuming an earlier range.
 
-- [Latest theorem](https://github.com/mmayasaurus/erdos-287-lean/blob/main/experiments/W1311.lean) and [replay note](https://github.com/mmayasaurus/erdos-287-lean/blob/main/experiments/W1311-replay.md).
+- [Latest theorem](https://github.com/mmayasaurus/erdos-287-lean/blob/main/experiments/W1313.lean) and [replay note](https://github.com/mmayasaurus/erdos-287-lean/blob/main/experiments/W1313-replay.md).
 - Lean 4.37.1 checks the joined theorem using only standard axioms; this is project verification backed by an existing checked dependency chain, not an independent replay or peer-review verdict.
 - Earlier computational certificate: [@sloan111 / Open Math Agents](https://github.com/lefttosolve2/open-math-agents/pull/333331). The project formalized and extended that certificate, then developed additional prime-power windows. The conjecture remains open; the cutoff is finite.
 
@@ -252,6 +252,8 @@ Windows 1306–1307 passed staged Lean checks. The [fixed reserve construction](
 Windows 1308–1309 passed staged Lean checks. The [fixed density-one target theorem](experiments/CompactDensityOneTargets.lean) proves that the reserve prime set has relative density zero among primes, and every finite initial segment of the fixed complementary target set can be cleared simultaneously, retaining gap safety and arbitrarily small mass error. This does not clear a density-one fraction up to the constructed denominator endpoint, and exact equality remains open.
 
 Windows 1310–1311 passed staged Lean checks. [Effective recurrence and rational denominator results](experiments/CompactEffectiveNearOne-REPLAY.md) give a single convergent sequence whose reduced denominators eventually avoid every fixed density-one target prime, and an explicit upper endpoint bound for each finite target menu family and approximation error. Exact equality remains open.
+
+Windows 1312–1313 passed staged Lean checks. The [descending-prime theorem](experiments/CompactCofiniteTargets.lean) replaces the sparse reserve by ordered repair: there exists a fixed threshold X such that every finite set of primes from X upward can be cleared simultaneously, with gap safety and arbitrarily small mass error. The finitely many smaller primes, endpoint-scale coverage and exact equality remain open.
 
 The following sections preserve earlier milestones and structural experiments.
 
