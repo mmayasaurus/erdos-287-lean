@@ -1,0 +1,1 @@
+W1310 forward prime-power candidate 10*29869478309443^259+1, seed28784050. Exact cutoff 13590*(10*29869478309443^259/5000), natural division, approximately 3.2976726731859784e3491. Staged Lean 4.37.1 check using W1309 and GeneralPowerWindow, standard axioms only.
