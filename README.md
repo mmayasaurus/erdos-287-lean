@@ -21,9 +21,9 @@ This project is directed and maintained by Maya Tobi, with substantial AI-genera
 
 ## Latest Lean-checked finite bound
 
-**Window 1282 (December 29, 2026): approximately 2.4162149234265881 × 10^3487.** The exact cutoff is `w1282U = 13590 * ((2 * 2558582870243^281) / 5000)` with natural-number division. The theorem excludes every hypothetical counterexample whose largest denominator is at most this cutoff, without assuming an earlier range.
+**Window 1283 (December 29, 2026): approximately 2.5117557492614509 × 10^3487.** The exact cutoff is `w1283U = 13590 * ((6 * 6059909^514) / 5000)` with natural-number division. The theorem excludes every hypothetical counterexample whose largest denominator is at most this cutoff, without assuming an earlier range.
 
-- [Latest theorem](https://github.com/mmayasaurus/erdos-287-lean/blob/main/experiments/W1282.lean) and [replay note](https://github.com/mmayasaurus/erdos-287-lean/blob/main/experiments/W1282-replay.md).
+- [Latest theorem](https://github.com/mmayasaurus/erdos-287-lean/blob/main/experiments/W1283.lean) and [replay note](https://github.com/mmayasaurus/erdos-287-lean/blob/main/experiments/W1283-replay.md).
 - Lean 4.37.1 checks the joined theorem using only standard axioms; this is project verification backed by an existing checked dependency chain, not an independent replay or peer-review verdict.
 - Earlier computational certificate: [@sloan111 / Open Math Agents](https://github.com/lefttosolve2/open-math-agents/pull/333331). The project formalized and extended that certificate, then developed additional prime-power windows. The conjecture remains open; the cutoff is finite.
 
@@ -210,6 +210,8 @@ A fresh audit of Peng's Lemma 2.2 gives [the exact CRT compatibility test for sh
 The [generic grid contact logic](experiments/PrimeGridContactLogic.lean) transfers two conditional omission facts into an obstruction to the grid condition across adjacent sites. A dependency-light replay of the existing pole lemmas now verifies the arithmetic instantiation: [the interval grid obstruction](experiments/CompactIntervalGridObstruction.lean) forbids all targets with denominator dividing 4324320 on [350,1600], and [the prime disjunction](experiments/CompactPrimeGridDisjunction.lean) shows every gap-safe sum there has reduced denominator divisible by 1093 or 547. This is finite, not an all-scale exclusion.
 
 The [prime-disjoint contact product theorem](experiments/CompactPrimeFactorProduct.lean), inspired by Chen's exceptional-numerator prime-budget argument, now multiplies the smaller prime in each disjoint contact pair to lower-bound the reduced denominator. [The 47-contact fixture](experiments/Compact47ContactFixture.lean) is now verified: every gap-safe reciprocal sum spanning [350,1600] has reduced denominator at least 4.5179 × 10^123. This finite result uses 94 distinct primes.
+
+**Protected four-site repair (W1283).** [Exact menu](experiments/CompactFourSiteRepair.lean) and [high-prime preservation](experiments/CompactFourSiteProtection.lean) verify a conditional 13² correction with only four adjustable sites in the interval 350–1600, preserving every previously satisfied prime-power constraint with base ≥48. Initial compatibility and exact sum remain open. [Replay notes](experiments/CompactFourSiteProtection-REPLAY.md).
 
 The following sections preserve earlier milestones and structural experiments.
 

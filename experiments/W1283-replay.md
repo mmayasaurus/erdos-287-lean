@@ -1,0 +1,1 @@
+Lean 4.37.1 staged replay after W1282. W1283.lean checked the prime, window, overlap, and original list theorem with standard axioms only. Candidate 6*6059909^514+1; new endpoint 13590*((6*6059909^514)/5000), approximately 2.5117557492614509 × 10^3487.
