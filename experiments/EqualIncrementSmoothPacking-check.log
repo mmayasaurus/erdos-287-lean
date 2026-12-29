@@ -1,0 +1,1 @@
+'Erdos287.equal_pair_smooth' depends on axioms: [propext, Classical.choice, Quot.sound]

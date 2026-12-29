@@ -21,9 +21,9 @@ This project is directed and maintained by Maya Tobi, with substantial AI-genera
 
 ## Latest Lean-checked finite bound
 
-**Window 1222 (December 28, 2026): approximately 1.0241303620471467 × 10^3478.** The exact cutoff is `w1222U = 13590 * ((2 * 8449729^502 - 1) / 5000)` with natural-number division. The theorem excludes every hypothetical counterexample whose largest denominator is at most this cutoff, without assuming an earlier range.
+**Window 1223 (December 28, 2026): approximately 1.2799782540420978 × 10^3478.** The exact cutoff is `w1223U = 13590 * ((4 * 18802123^478) / 5000)` with natural-number division. The theorem excludes every hypothetical counterexample whose largest denominator is at most this cutoff, without assuming an earlier range.
 
-- [Latest theorem](https://github.com/mmayasaurus/erdos-287-lean/blob/main/experiments/W1222.lean) and [replay note](https://github.com/mmayasaurus/erdos-287-lean/blob/main/experiments/W1222-replay.md).
+- [Latest theorem](https://github.com/mmayasaurus/erdos-287-lean/blob/main/experiments/W1223.lean) and [replay note](https://github.com/mmayasaurus/erdos-287-lean/blob/main/experiments/W1223-replay.md).
 - Lean 4.37.1 checks the joined theorem using only standard axioms; this is project verification backed by an existing checked dependency chain, not an independent replay or peer-review verdict.
 - Earlier computational certificate: [@sloan111 / Open Math Agents](https://github.com/lefttosolve2/open-math-agents/pull/333331). The project formalized and extended that certificate, then developed additional prime-power windows. The conjecture remains open; the cutoff is finite.
 
@@ -172,6 +172,8 @@ Window 1218 extends the simultaneous repair allocation to all prime powers, incl
 W1219 and W1220 extend the continuous finite exclusion by two prime-power certificates. The [sharp grid addition theorem](experiments/SharpGridMerge.lean), adapting Li–Zhang's grid merger via the classical two-generator Frobenius conductor, proves optimal endpoint trim for two complete translated arithmetic grids. An [actual seven-switch fixture](experiments/JointSwitchGridSparsity.lean) has 128 distinct masses but not even two consecutive grid points; thus grid membership is insufficient for exact-sum coverage. Both are Lean-checked; full conjecture remains open.
 
 W1221–W1222 provide two further contiguous prime-power exclusions. The [protected complete-grid theorem](experiments/ProtectedCompleteGrid.lean) now transfers sharp grid merging to actual gap-safe protected pair choices preserving high-prime constraints. The [100–730 fixture](experiments/ProtectedCompleteGridFixture.lean) realizes 24 consecutive exact corrections from ten independent pairs. The [factor-pair parametrization](experiments/ReciprocalPairDivisorParam.lean) helps generate repeated reciprocal increments; all checked in Lean. Exact target equality and uniform large-scale supply remain open.
+
+W1223 extends the finite bound. The [scaled equal-increment packing](experiments/EqualIncrementIntegerPacking.lean) gives arbitrarily many disjoint even pairs of identical reciprocal increment at suitable scales; [smooth protection](experiments/EqualIncrementSmoothPacking.lean) controls their maximal prime powers. A complementary [divisor-count bound](experiments/EqualIncrementSparseObstruction.lean) shows that a single increment family has vanishing total correction width at large scales. Mixed step lengths and actual mask availability remain necessary. All are Lean-checked.
 
 The following sections preserve earlier milestones and structural experiments.
 

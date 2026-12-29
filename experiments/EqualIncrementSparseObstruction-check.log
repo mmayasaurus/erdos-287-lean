@@ -1,0 +1,7 @@
+../../../../restore/sources/EqualIncrementSparseObstruction.lean:10:45: warning: Variable name `hm` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hm
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+'Erdos287.equal_increment_mass_vanishes' depends on axioms: [propext, Classical.choice, Quot.sound]
