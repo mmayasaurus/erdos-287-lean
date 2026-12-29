@@ -1,0 +1,1 @@
+'Erdos287.mixed_bridge_smaller_than_pair' depends on axioms: [propext, Classical.choice, Quot.sound]
