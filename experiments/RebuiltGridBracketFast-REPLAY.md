@@ -1,0 +1,1 @@
+Lean 4.37.1 staged verification of the exact bracket for the rebuilt grid. Thirteen separately checked 100-site-or-smaller list calculations establish the floor sum at denominator 10^10, with a symbolic transfer to rbBase. The rational mass interval strictly brackets 1, but the target need not lie on the discrete grid. Three standard axioms only.
