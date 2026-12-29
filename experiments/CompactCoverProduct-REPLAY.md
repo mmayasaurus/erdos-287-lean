@@ -1,0 +1,1 @@
+Lean 4.37.1 staged verification, three standard axioms. The product of distinct prime divisors in disjoint vertex groups divides the rational sum denominator. Each group may be certified by any lower bound on its contact-cover products. Inspired by the prime factor budget audit in Chen 2611.01291v1; classical graph cover method, no novelty claim.
