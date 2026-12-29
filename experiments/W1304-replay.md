@@ -1,0 +1,1 @@
+Window 1304: forward prime-power candidate 4*1363488703^382+1, seed 28784044. Exact U=13590*(4*1363488703^382/5000), natural division, approximately 2.9730297396785102e3490. Lean 4.37.1 staged check using previously verified W1303 and GeneralPowerWindow; prime, window and complete gap theorem have only the three standard axioms. Not a clean replay.

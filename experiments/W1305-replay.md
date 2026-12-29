@@ -1,0 +1,1 @@
+Window 1305: reverse prime-power candidate 6*30760673^466-1, seed 28784045. Exact U=13590*((6*30760673^466-1)/5000), natural division, approximately 4.1539271180575622e3490. Lean 4.37.1 staged check using W1304 and CompanionPair/ReversePowerWindow; not an independent replay.
