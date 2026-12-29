@@ -21,9 +21,9 @@ This project is directed and maintained by Maya Tobi, with substantial AI-genera
 
 ## Latest Lean-checked finite bound
 
-**Window 1300 (December 29, 2026): approximately 1.2913373725208042 × 10^3490.** The exact cutoff is `w1300U = 13590 * ((4 * 8365636714663^270) / 5000)` with natural-number division. The theorem excludes every hypothetical counterexample whose largest denominator is at most this cutoff, without assuming an earlier range.
+**Window 1302 (December 29, 2026): approximately 2.1681400491204179 × 10^3490.** The exact cutoff is `w1302U = 13590 * ((2 * 11389023211^347 - 1) / 5000)` with natural-number division. The theorem excludes every hypothetical counterexample whose largest denominator is at most this cutoff, without assuming an earlier range.
 
-- [Latest theorem](https://github.com/mmayasaurus/erdos-287-lean/blob/main/experiments/W1300.lean) and [replay note](https://github.com/mmayasaurus/erdos-287-lean/blob/main/experiments/W1300-replay.md).
+- [Latest theorem](https://github.com/mmayasaurus/erdos-287-lean/blob/main/experiments/W1302.lean) and [replay note](https://github.com/mmayasaurus/erdos-287-lean/blob/main/experiments/W1302-replay.md).
 - Lean 4.37.1 checks the joined theorem using only standard axioms; this is project verification backed by an existing checked dependency chain, not an independent replay or peer-review verdict.
 - Earlier computational certificate: [@sloan111 / Open Math Agents](https://github.com/lefttosolve2/open-math-agents/pull/333331). The project formalized and extended that certificate, then developed additional prime-power windows. The conjecture remains open; the cutoff is finite.
 
@@ -240,6 +240,8 @@ The [prime-disjoint contact product theorem](experiments/CompactPrimeFactorProdu
 **Unconditional bounded-ratio near-one family (December 29).** For every N there is an endpoint B>N and a gap-safe list in [ceil(B/5),B] with reciprocal mass within 1/(N+1) of one, whose LCM-normalized numerator satisfies all four full prime-power divisibilities (13,17,19,23). The initial mass inequalities are now proved using rational subdivision bounds. This is partial modular feasibility and approximation, not exact equality. [Proof](experiments/CompactBoundedUnconditional.lean) · [Replay](experiments/CompactBoundedUnconditional-REPLAY.md).
 
 **Unconditional 25-prime near-one family (W1300).** A dyadic smooth multiplier scales the checked 25 top menus into the narrow interval. Lean proves that for every N, some B>N and a gap-safe list in [ceil(B/5),B] satisfy all 25 full prime-power divisibilities for primes 13 through 113, with reciprocal sum within 1/(N+1) of one. This neither ensures exact equality nor controls all primes. [Proof](experiments/CompactExpandedUnconditional.lean) · [Replay](experiments/CompactExpandedUnconditional-REPLAY.md).
+
+**Arbitrary finite menu families (W1302).** The narrow-band near-one construction now works for any finite family of primes with certified cross-coprime even top menus covering the inverse-residue subset sums. The number of primes and menu-cardinality cap are parameters, not fixed constants. Proving such menu supply for arbitrary or growing prime sets and achieving exact equality remain open. [Proof](experiments/CompactGenericUnconditional.lean) · [Replay](experiments/CompactGenericUnconditional-REPLAY.md).
 
 The following sections preserve earlier milestones and structural experiments.
 
