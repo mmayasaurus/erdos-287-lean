@@ -209,7 +209,7 @@ A fresh audit of Peng's Lemma 2.2 gives [the exact CRT compatibility test for sh
 
 The [generic grid contact logic](experiments/PrimeGridContactLogic.lean) transfers two conditional omission facts into an obstruction to the grid condition across adjacent sites. A dependency-light replay of the existing pole lemmas now verifies the arithmetic instantiation: [the interval grid obstruction](experiments/CompactIntervalGridObstruction.lean) forbids all targets with denominator dividing 4324320 on [350,1600], and [the prime disjunction](experiments/CompactPrimeGridDisjunction.lean) shows every gap-safe sum there has reduced denominator divisible by 1093 or 547. This is finite, not an all-scale exclusion.
 
-The [prime-disjoint contact product theorem](experiments/CompactPrimeFactorProduct.lean), inspired by Chen's exceptional-numerator prime-budget argument, now multiplies the smaller prime in each disjoint contact pair to lower-bound the reduced denominator. A larger concrete test is in progress.
+The [prime-disjoint contact product theorem](experiments/CompactPrimeFactorProduct.lean), inspired by Chen's exceptional-numerator prime-budget argument, now multiplies the smaller prime in each disjoint contact pair to lower-bound the reduced denominator. [The 47-contact fixture](experiments/Compact47ContactFixture.lean) is now verified: every gap-safe reciprocal sum spanning [350,1600] has reduced denominator at least 4.5179 × 10^123. This finite result uses 94 distinct primes.
 
 The following sections preserve earlier milestones and structural experiments.
 
