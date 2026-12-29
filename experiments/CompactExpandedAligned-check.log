@@ -1,0 +1,1 @@
+'Erdos287.FreeLayerLift.Expanded.bounded_aligned_endpoints' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,2 @@
+'Erdos287.FreeLayerLift.Expanded.topK_props' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.FreeLayerLift.Expanded.top_cover' depends on axioms: [propext, Classical.choice, Quot.sound]
