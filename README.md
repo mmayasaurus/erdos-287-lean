@@ -21,9 +21,9 @@ This project is directed and maintained by Maya Tobi, with substantial AI-genera
 
 ## Latest Lean-checked finite bound
 
-**Window 1226 (December 28, 2026): approximately 3.2789028093468834 × 10^3478.** The exact cutoff is `w1226U = 13590 * ((4 * 71531886320351^251 - 1) / 5000)` with natural-number division. The theorem excludes every hypothetical counterexample whose largest denominator is at most this cutoff, without assuming an earlier range.
+**Window 1227 (December 28, 2026): approximately 8.1642489192790482 × 10^3478.** The exact cutoff is `w1227U = 13590 * ((6 * 4209103^525) / 5000)` with natural-number division. The theorem excludes every hypothetical counterexample whose largest denominator is at most this cutoff, without assuming an earlier range.
 
-- [Latest theorem](https://github.com/mmayasaurus/erdos-287-lean/blob/main/experiments/W1226.lean) and [replay note](https://github.com/mmayasaurus/erdos-287-lean/blob/main/experiments/W1226-replay.md).
+- [Latest theorem](https://github.com/mmayasaurus/erdos-287-lean/blob/main/experiments/W1227.lean) and [replay note](https://github.com/mmayasaurus/erdos-287-lean/blob/main/experiments/W1227-replay.md).
 - Lean 4.37.1 checks the joined theorem using only standard axioms; this is project verification backed by an existing checked dependency chain, not an independent replay or peer-review verdict.
 - Earlier computational certificate: [@sloan111 / Open Math Agents](https://github.com/lefttosolve2/open-math-agents/pull/333331). The project formalized and extended that certificate, then developed additional prime-power windows. The conjecture remains open; the cutoff is finite.
 
@@ -176,6 +176,8 @@ W1221–W1222 provide two further contiguous prime-power exclusions. The [protec
 W1223 extends the finite bound. The [scaled equal-increment packing](experiments/EqualIncrementIntegerPacking.lean) gives arbitrarily many disjoint even pairs of identical reciprocal increment at suitable scales; [smooth protection](experiments/EqualIncrementSmoothPacking.lean) controls their maximal prime powers. A complementary [divisor-count bound](experiments/EqualIncrementSparseObstruction.lean) shows that a single increment family has vanishing total correction width at large scales. Mixed step lengths and actual mask availability remain necessary. All are Lean-checked.
 
 W1225–W1226 extend continuous coverage. [Mixed-step coverage](experiments/MixedRadixProtectedPairs.lean) combines independent protected pairs with varied weights, preserving the high arithmetic checks and gap rule. The [22-pair fixture](experiments/MixedRadixProtectedFixture.lean) proves 1,441 consecutive exact corrections on a 1/48048 grid without enumerating millions of masks. General digit ladders and coarse-grid refinement also pass Lean. Actual starting compatibility and sufficient fine-grid supply remain open.
+
+W1227 extends the finite frontier. [Protected packet choices](experiments/ProtectedPacketRadix.lean) combine several sites into each switch, yielding a [verified 87-point correction run](experiments/ProtectedPacketFixture.lean) at spacing 1/14414400, 300 times finer than the preceding 22-pair grid and finer than any single positive pair increment in this interval. The Peng discrete occupancy audit is also verified; it does not improve the far-tail cutoff. Uniform supply, compatibility and exact target remain open.
 
 The following sections preserve earlier milestones and structural experiments.
 

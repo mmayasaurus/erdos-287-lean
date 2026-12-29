@@ -1,0 +1,9 @@
+../../../../restore/sources/FineGridPairBarrier.lean:45:4: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+../../../../restore/sources/FineGridPairBarrier.lean:45:4: warning: Unused tactic linter: `<;>` can be replaced with `;`.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+'Erdos287.reciprocal_switch_floor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.no_microscopic_positive_switch_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.balanced_reciprocal_switch' depends on axioms: [propext, Classical.choice, Quot.sound]
