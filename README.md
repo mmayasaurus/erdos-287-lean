@@ -21,9 +21,9 @@ This project is directed and maintained by Maya Tobi, with substantial AI-genera
 
 ## Latest Lean-checked finite bound
 
-**Window 1248 (December 29, 2026): approximately 2.3889815475477236 × 10^3482.** The exact cutoff is `w1248U = 13590 * ((2 * 652057519^395 - 1) / 5000)` with natural-number division. The theorem excludes every hypothetical counterexample whose largest denominator is at most this cutoff, without assuming an earlier range.
+**Window 1249 (December 29, 2026): approximately 2.6739622782162995 × 10^3482.** The exact cutoff is `w1249U = 13590 * ((10 * 1221183486773^288) / 5000)` with natural-number division. The theorem excludes every hypothetical counterexample whose largest denominator is at most this cutoff, without assuming an earlier range.
 
-- [Latest theorem](https://github.com/mmayasaurus/erdos-287-lean/blob/main/experiments/W1248.lean) and [replay note](https://github.com/mmayasaurus/erdos-287-lean/blob/main/experiments/W1243-replay.md).
+- [Latest theorem](https://github.com/mmayasaurus/erdos-287-lean/blob/main/experiments/W1249.lean) and [replay note](https://github.com/mmayasaurus/erdos-287-lean/blob/main/experiments/W1243-replay.md).
 - Lean 4.37.1 checks the joined theorem using only standard axioms; this is project verification backed by an existing checked dependency chain, not an independent replay or peer-review verdict.
 - Earlier computational certificate: [@sloan111 / Open Math Agents](https://github.com/lefttosolve2/open-math-agents/pull/333331). The project formalized and extended that certificate, then developed additional prime-power windows. The conjecture remains open; the cutoff is finite.
 
@@ -199,7 +199,7 @@ Window 1244 passed staged Lean verification, as did [the complete larger grid](e
 
 Windows 1245–1246 passed staged Lean verification. A [replacement baseline](experiments/MultiPoleRepairData.lean) preserves the upper-half arithmetic test while targeting 13 singleton lower prime carriers; the geometry and full grid transfer now passed, excluding every multiple of all 13 primes while preserving 21,078 exact grid values. The target bracket is still checking. [Grid proof](experiments/MultiPoleRepairOmissions.lean).
 
-Window 1248 passed staged Lean verification. Rebuilding the lower-prime grid jointly with seven additional prime omissions yielded a candidate 10,378-point grid on [350,1600]. The new baseline high arithmetic is Lean-checked ([proof](experiments/RebuiltGridHigh.lean)); full grid and target bracket verification remain pending.
+Window 1248 passed staged Lean verification. Rebuilding the lower-prime grid jointly with seven additional prime omissions yielded a candidate 10,378-point grid on [350,1600]. The new baseline high arithmetic is Lean-checked ([proof](experiments/RebuiltGridHigh.lean)); the geometry and protected sites also passed Lean. The full grid and target bracket remain pending.
 
 The following sections preserve earlier milestones and structural experiments.
 
