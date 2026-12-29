@@ -183,6 +183,8 @@ W1228 crosses 10^3479. The [mixed packet bridge](experiments/MixedPacketBridgeCa
 
 W1229–W1230 extend the verified bound. [Exact grid target](experiments/ProtectedPacketMassBracket.lean) verifies the arithmetic membership and interval-bracketing condition needed to extract an exact correction. It does not assert that the target is on a supplied grid.
 
+The larger [mixed packet bridge](experiments/LargeMixedPacketBridge.lean) now verifies 503,955 consecutive exact correction points at spacing 1/43243200, fixed cardinality 1130, in [200,1400] with cutoff 1200. The proof avoids memory-intensive cleared sums by checking each retained denominator divides the smaller LCM, and splits geometry, arithmetic and packet checks. The exact target 1 and all-scale availability remain open; W1230 remains the continuous bound.
+
 The following sections preserve earlier milestones and structural experiments.
 
 [Uniform multiplier contact arithmetic](experiments/UniformMultiplierPrimeHits.lean), [prime-power unit-root budgets](experiments/CyclicPowerFiberBudget.lean), [Croot multiplier audit and scope](experiments/UniformMultiplierPrimeHits-REPLAY.md).

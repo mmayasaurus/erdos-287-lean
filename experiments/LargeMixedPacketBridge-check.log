@@ -1,0 +1,1 @@
+'Erdos287.lb_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
