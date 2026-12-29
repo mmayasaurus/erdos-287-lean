@@ -1,0 +1,2 @@
+'Erdos287.ap_geometry' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.ap_protected' depends on axioms: [propext, Classical.choice, Quot.sound]

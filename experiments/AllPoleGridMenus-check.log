@@ -1,0 +1,2 @@
+'Erdos287.ap_weights' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.ap_disjoint' depends on axioms: [propext, Classical.choice, Quot.sound]
