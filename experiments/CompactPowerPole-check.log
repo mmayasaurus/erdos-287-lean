@@ -1,0 +1,10 @@
+../../../../restore/sources/CompactPowerPole.lean:28:27: warning: Variable name `he` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _he
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+'Erdos287.CompactPole.power_contact_factor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.CompactPole.actual_power_pole_target' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.CompactPole.power_pole_small_numerator' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.CompactPole.power_pole_row' depends on axioms: [propext, Classical.choice, Quot.sound]
