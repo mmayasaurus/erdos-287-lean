@@ -1,0 +1,1 @@
+'Erdos287.eventual_lower_band_disjoint_menus_layer' depends on axioms: [propext, Classical.choice, Quot.sound]

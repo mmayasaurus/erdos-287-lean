@@ -4,7 +4,7 @@
 
 An Egyptian fraction is a sum of distinct fractions with numerator 1. For example, 1/2 + 1/3 + 1/6 = 1. In that example the denominators are 2, 3, and 6, so the consecutive differences are 1 and 3.
 
-[Erdős Problem #287](https://www.erdosproblems.com/287) asks whether this must always happen: if a finite, strictly increasing list of integers greater than 1 has reciprocals summing to exactly 1, must at least one pair of consecutive denominators differ by 3 or more?
+[Erdős Problem #287](https://www.erdosproblems.com/287) asks whether this must always happen: if a finite, strictly increasing list of integers greater than 1 has reciprocals summing to exactly 1, must at least one pair of consecutive denominators differ by 3 or more? Erdős stated this conjecture in [1950, printed p. 194](https://users.renyi.hu/~p_erdos/1950-02.pdf#page=3), crediting Kürschák for the known gap-of-at-least-2 result.
 
 A counterexample would be a list that sums to exactly 1 while every gap is only 1 or 2. We are pursuing two complementary goals: rule out counterexamples up to an explicitly certified numerical cutoff, and develop an argument that works for every possible denominator, with no cutoff. The first is a partial result, however large the cutoff becomes; the second would solve the conjecture.
 
@@ -21,9 +21,9 @@ This project is directed and maintained by Maya Tobi, with substantial AI-genera
 
 ## Latest Lean-checked finite bound
 
-**Window 1205 (December 28, 2026): approximately 4.3452194724461227 × 10^3474.** The exact cutoff is `w1205U = 13590 * ((2 * 246076081^414 - 1) / 5000)` with natural-number division. The theorem excludes every hypothetical counterexample whose largest denominator is at most this cutoff, without assuming an earlier range.
+**Window 1206 (December 28, 2026): approximately 6.3376118866061831 × 10^3474.** The exact cutoff is `w1206U = 13590 * ((6 * 3109501^535) / 5000)` with natural-number division. The theorem excludes every hypothetical counterexample whose largest denominator is at most this cutoff, without assuming an earlier range.
 
-- [Latest theorem](https://github.com/mmayasaurus/erdos-287-lean/blob/main/experiments/W1205.lean) and [replay note](https://github.com/mmayasaurus/erdos-287-lean/blob/main/experiments/W1205-replay.md).
+- [Latest theorem](https://github.com/mmayasaurus/erdos-287-lean/blob/main/experiments/W1206.lean) and [replay note](https://github.com/mmayasaurus/erdos-287-lean/blob/main/experiments/W1206-replay.md).
 - Lean 4.37.1 checks the joined theorem using only standard axioms; this is project verification backed by an existing checked dependency chain, not an independent replay or peer-review verdict.
 - Earlier computational certificate: [@sloan111 / Open Math Agents](https://github.com/lefttosolve2/open-math-agents/pull/333331). The project formalized and extended that certificate, then developed additional prime-power windows. The conjecture remains open; the cutoff is finite.
 
@@ -150,6 +150,8 @@ W1198–W1199 extend the finite range. `SmallPrimeAmbientMenu.lean` and its depe
 **W1203 structural result:** [AllPrimeAmbientAvoid](experiments/AllPrimeAmbientAvoid.lean) establishes full next-digit menus avoiding any polynomially sized forbidden set on separated intermediate scales, with actual prime and multiplier supply, exact active valuation, and lower partners. Allocation across exponentially many rows remains open. [Replay notes](experiments/AllPrimeAmbientAvoid-REPLAY.md).
 
 **W1205 structural result:** [AllLowerBandMenus](experiments/AllLowerBandMenus.lean) verifies simultaneous disjoint protected menu allocation for all prime-power rows of a separated band below the square-root scale, using an exponential forbidden-site budget and a finite greedy allocation theorem. Upper layers, global digit repair and exact equality remain open. [Replay notes](experiments/AllLowerBandMenus-REPLAY.md).
+
+**W1206 structural result:** [AllLowerBandMenusLayer](experiments/AllLowerBandMenusLayer.lean) establishes exact active-layer uniqueness in the simultaneous lower-band menu allocation. [LayerPairTriangular](experiments/LayerPairTriangular.lean) verifies that strictly lower prime-power row switches preserve every higher digit. Starting orientations, upper rows and exact equality remain open. [Replay notes](experiments/AllLowerBandMenusLayer-REPLAY.md).
 
 The following sections preserve earlier milestones and structural experiments.
 
