@@ -1,0 +1,21 @@
+../../../../restore/sources/CompactMarkedPole.lean:5:27: warning: Variable name `he` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _he
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+../../../../restore/sources/CompactMarkedPole.lean:37:27: warning: Variable name `hkp` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hkp
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+../../../../restore/sources/CompactMarkedPole.lean:37:41: warning: Variable name `hkM` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hkM
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+'Erdos287.CompactPole.power_pole_row_marked' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.CompactPole.actual_power_pole_target_marked' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.CompactPole.marked_contact' depends on axioms: [propext, Classical.choice, Quot.sound]

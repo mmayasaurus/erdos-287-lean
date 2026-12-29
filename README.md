@@ -21,9 +21,9 @@ This project is directed and maintained by Maya Tobi, with substantial AI-genera
 
 ## Latest Lean-checked finite bound
 
-**Window 1270 (December 29, 2026): approximately 2.0497809092351726 × 10^3485.** The exact cutoff is `w1270U = 13590 * ((2 * 18177503^480 - 1) / 5000)` with natural-number division. The theorem excludes every hypothetical counterexample whose largest denominator is at most this cutoff, without assuming an earlier range.
+**Window 1272 (December 29, 2026): approximately 3.1024382224081509 × 10^3485.** The exact cutoff is `w1272U = 13590 * ((4 * 32036204763403^258) / 5000)` with natural-number division. The theorem excludes every hypothetical counterexample whose largest denominator is at most this cutoff, without assuming an earlier range.
 
-- [Latest theorem](https://github.com/mmayasaurus/erdos-287-lean/blob/main/experiments/W1270.lean) and [replay note](https://github.com/mmayasaurus/erdos-287-lean/blob/main/experiments/W1270-replay.md).
+- [Latest theorem](https://github.com/mmayasaurus/erdos-287-lean/blob/main/experiments/W1272.lean) and [replay note](https://github.com/mmayasaurus/erdos-287-lean/blob/main/experiments/W1272-replay.md).
 - Lean 4.37.1 checks the joined theorem using only standard axioms; this is project verification backed by an existing checked dependency chain, not an independent replay or peer-review verdict.
 - Earlier computational certificate: [@sloan111 / Open Math Agents](https://github.com/lefttosolve2/open-math-agents/pull/333331). The project formalized and extended that certificate, then developed additional prime-power windows. The conjecture remains open; the cutoff is finite.
 
@@ -212,6 +212,8 @@ The [generic grid contact logic](experiments/PrimeGridContactLogic.lean) transfe
 The [prime-disjoint contact product theorem](experiments/CompactPrimeFactorProduct.lean), inspired by Chen's exceptional-numerator prime-budget argument, now multiplies the smaller prime in each disjoint contact pair to lower-bound the reduced denominator. [The 47-contact fixture](experiments/Compact47ContactFixture.lean) is now verified: every gap-safe reciprocal sum spanning [350,1600] has reduced denominator at least 4.5179 × 10^123. This finite result uses 94 distinct primes.
 
 The following sections preserve earlier milestones and structural experiments.
+
+Windows 1271–1272 passed staged checks. The [marked-site pole criterion](experiments/CompactMarkedPole.lean) detects individual carriers that cannot participate in a zero-residue subset even if the row admits cancellation, using the actual interval cofactors. Nine new contacts passed in the [marked fixture](experiments/CompactMarkedFixture.lean); three independent edges improve the earlier bound by 3204841 to approximately 3.77759 × 10^147 for [350,1600], inside existing coverage.
 
 Windows 1269–1270 passed staged checks. The [exact nonzero-residue pole test](experiments/CompactExactPowerPole.lean) replaces the sufficient cofactor budget with the exact nonempty-subset condition. The [contact fixture](experiments/CompactExactContactFixture.lean) strengthens the previously checked bound for [350,1600] by a factor of 1562168827 to approximately 1.1787140321168206 × 10^141. This remains within existing finite coverage.
 
