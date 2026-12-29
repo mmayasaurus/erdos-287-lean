@@ -1,0 +1,1 @@
+'Erdos287.grid_contact_logic' depends on axioms: [propext, Classical.choice, Quot.sound]
