@@ -1,0 +1,1 @@
+'Erdos287.CompactPole.prime_grid_contact' depends on axioms: [propext, Classical.choice, Quot.sound]

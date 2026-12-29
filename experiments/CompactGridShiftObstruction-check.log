@@ -1,0 +1,1 @@
+'Erdos287.CompactPole.interval_grid_shift_obstruction' depends on axioms: [propext, Classical.choice, Quot.sound]
