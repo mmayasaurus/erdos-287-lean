@@ -1,0 +1,1 @@
+'Erdos287.FreeLayerLift.wider_full_repair' depends on axioms: [propext, Classical.choice, Quot.sound]

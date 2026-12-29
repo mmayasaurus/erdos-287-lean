@@ -21,9 +21,9 @@ This project is directed and maintained by Maya Tobi, with substantial AI-genera
 
 ## Latest Lean-checked finite bound
 
-**Window 1287 (December 29, 2026): approximately 2.6406276190368731 × 10^3488.** The exact cutoff is `w1287U = 13590 * ((4 * 3159288154453^279) / 5000)` with natural-number division. The theorem excludes every hypothetical counterexample whose largest denominator is at most this cutoff, without assuming an earlier range.
+**Window 1288 (December 29, 2026): approximately 3.7604113711347189 × 10^3488.** The exact cutoff is `w1288U = 13590 * ((4 * 3122381^537 - 1) / 5000)` with natural-number division. The theorem excludes every hypothetical counterexample whose largest denominator is at most this cutoff, without assuming an earlier range.
 
-- [Latest theorem](https://github.com/mmayasaurus/erdos-287-lean/blob/main/experiments/W1287.lean) and [replay note](https://github.com/mmayasaurus/erdos-287-lean/blob/main/experiments/W1287-replay.md).
+- [Latest theorem](https://github.com/mmayasaurus/erdos-287-lean/blob/main/experiments/W1288.lean) and [replay note](https://github.com/mmayasaurus/erdos-287-lean/blob/main/experiments/W1288-replay.md).
 - Lean 4.37.1 checks the joined theorem using only standard axioms; this is project verification backed by an existing checked dependency chain, not an independent replay or peer-review verdict.
 - Earlier computational certificate: [@sloan111 / Open Math Agents](https://github.com/lefttosolve2/open-math-agents/pull/333331). The project formalized and extended that certificate, then developed additional prime-power windows. The conjecture remains open; the cutoff is finite.
 
@@ -220,6 +220,8 @@ The [prime-disjoint contact product theorem](experiments/CompactPrimeFactorProdu
 **Top-digit repair and coupled menus (W1286).** [Full 13-square repair](experiments/CompactTopDigitRepair.lean) removes one initial divisibility assumption. [Single-edge geometry and coupled residue count](experiments/CompactCoupledTop.lean) show that a 26-site pool has one adjacency, leaving 144 of 169 independently possible pairs of top residues. [Replay](experiments/CompactTopDigitRepair-REPLAY.md).
 
 **Coupled digit lift (W1287).** [Conditional joint lift](experiments/CompactCoupledLift.lean) clears all three prime squares without an initial divisibility premise, given the actual feasible upper-digit pair and protected geometry. [Replay](experiments/CompactCoupledLift-REPLAY.md).
+
+**Full three-row modular coverage (W1288).** [33-site wider construction](experiments/CompactFullThreeRows.lean) removes the prior arithmetic assumptions for the three prime squares; [existence theorem](experiments/CompactFullThreeWitness.lean) starts from the full interval and preserves the gap rule. This is not an exact sum-one witness. [Replay](experiments/CompactFullThreeRows-REPLAY.md).
 
 The following sections preserve earlier milestones and structural experiments.
 

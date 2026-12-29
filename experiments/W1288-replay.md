@@ -1,0 +1,1 @@
+Lean 4.37.1 staged replay after W1287. Reverse prime 4*3122381^537-1, window, overlap and original gap theorem passed. w1288U=13590*((4*3122381^537-1)/5000), approximately 3.7604113711347189 × 10^3488. Standard axioms only.
