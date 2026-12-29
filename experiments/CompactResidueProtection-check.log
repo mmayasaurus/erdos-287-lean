@@ -1,0 +1,10 @@
+'Erdos287.FreeLayerLift.protected_neighbor_loss' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.FreeLayerLift.protected_neighbor_surplus' depends on axioms: [propext, Classical.choice, Quot.sound]
+../../../../restore/sources/CompactResidueProtection.lean:61:5: warning: Variable name `hp` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hp
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+'Erdos287.FreeLayerLift.prime_row_neighbor_loss' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.FreeLayerLift.aggregate_neighbor_loss' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,2 @@
+'Erdos287.FreeLayerLift.bigPrime_protected_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.FreeLayerLift.bigPrime_gap_lift' depends on axioms: [propext, Classical.choice, Quot.sound]
