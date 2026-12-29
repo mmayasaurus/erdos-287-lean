@@ -213,7 +213,7 @@ The [prime-disjoint contact product theorem](experiments/CompactPrimeFactorProdu
 
 The following sections preserve earlier milestones and structural experiments.
 
-Windows 1264–1265 passed staged checks. [Grouped contact-products](experiments/CompactCoverProduct.lean) verifies how independent groups of prime-contact constraints accumulate reduced-denominator factors even when edges share vertices. The larger concrete experiment is not yet certified.
+Windows 1264–1265 passed staged checks. [Grouped contact-products](experiments/CompactCoverProduct.lean) verifies how independent groups of prime-contact constraints accumulate reduced-denominator factors even when edges share vertices. The [concrete 35-component contact graph](experiments/CompactCoverFixture.lean) has now passed Lean: every gap-safe selection spanning [350,1600] has a reduced reciprocal sum denominator at least 2.2821532104199255 × 10^126, about 505 times the earlier disjoint-pair bound. This is within the existing finite coverage.
 
 [Uniform multiplier contact arithmetic](experiments/UniformMultiplierPrimeHits.lean), [prime-power unit-root budgets](experiments/CyclicPowerFiberBudget.lean), [Croot multiplier audit and scope](experiments/UniformMultiplierPrimeHits-REPLAY.md).
 
