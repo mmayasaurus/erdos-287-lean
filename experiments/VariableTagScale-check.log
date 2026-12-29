@@ -1,0 +1,2 @@
+'Erdos287.eventual_small_tag_geometry' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.eventual_wide_scale_pool' depends on axioms: [propext, Classical.choice, Quot.sound]

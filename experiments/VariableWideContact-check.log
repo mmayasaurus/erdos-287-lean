@@ -1,0 +1,1 @@
+'Erdos287.eventual_variable_tag_contact_loss_wide' depends on axioms: [propext, Classical.choice, Quot.sound]

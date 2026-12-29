@@ -1,0 +1,2 @@
+'Erdos287.rough_partner_ordinary_interval_loss' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.eventual_variable_tag_contact_loss' depends on axioms: [propext, Classical.choice, Quot.sound]
