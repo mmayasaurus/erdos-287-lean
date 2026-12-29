@@ -1,0 +1,8 @@
+../../../../restore/sources/LargePoleGridHighFast.lean:63:15: warning: This simp argument is unused:
+  List.contains_iff_mem
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [lpGood, hnot, lpGoodFactor] at h
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'Erdos287.lp_high' depends on axioms: [propext, Classical.choice, Quot.sound]

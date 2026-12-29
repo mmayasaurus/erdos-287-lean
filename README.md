@@ -21,9 +21,9 @@ This project is directed and maintained by Maya Tobi, with substantial AI-genera
 
 ## Latest Lean-checked finite bound
 
-**Window 1241 (December 29, 2026): approximately 5.2955108383941818 × 10^3480.** The exact cutoff is `w1241U = 13590 * ((4 * 2416739762743^281) / 5000)` with natural-number division. The theorem excludes every hypothetical counterexample whose largest denominator is at most this cutoff, without assuming an earlier range.
+**Window 1243 (December 29, 2026): approximately 1.3999916141994670 × 10^3481.** The exact cutoff is `w1243U = 13590 * ((4 * 73278968356903^251) / 5000)` with natural-number division. The theorem excludes every hypothetical counterexample whose largest denominator is at most this cutoff, without assuming an earlier range.
 
-- [Latest theorem](https://github.com/mmayasaurus/erdos-287-lean/blob/main/experiments/W1241.lean) and [replay note](https://github.com/mmayasaurus/erdos-287-lean/blob/main/experiments/W1241-replay.md).
+- [Latest theorem](https://github.com/mmayasaurus/erdos-287-lean/blob/main/experiments/W1243.lean) and [replay note](https://github.com/mmayasaurus/erdos-287-lean/blob/main/experiments/W1243-replay.md).
 - Lean 4.37.1 checks the joined theorem using only standard axioms; this is project verification backed by an existing checked dependency chain, not an independent replay or peer-review verdict.
 - Earlier computational certificate: [@sloan111 / Open Math Agents](https://github.com/lefttosolve2/open-math-agents/pull/333331). The project formalized and extended that certificate, then developed additional prime-power windows. The conjecture remains open; the cutoff is finite.
 
@@ -192,6 +192,8 @@ Windows 1233–1234 passed staged Lean 4.37.1. The [complete target-grid transfe
 Windows 1235–1236 passed staged Lean verification. The [prime-pole repair](experiments/TargetGridPoleRepairExact.lean) preserves the full 4,525-point gap-safe grid and target bracket while excluding all multiples of 367. Other prime obstructions remain; no claim of exact equality. [Replay](experiments/TargetGridPoleRepair-REPLAY.md).
 
 Windows 1237–1240 passed staged Lean verification. The [half-scale all-power grid](experiments/AllPoleGridStrength.lean) realizes 183 exact rational values bracketing 1 with every denominator's prime powers at most 365 in [150,730]. This removes every upper-half prime-power carrier but not lower prime obstructions. [Replay](experiments/AllPoleGrid-REPLAY.md).
+
+Windows 1242–1243 passed staged Lean verification. The larger [350,1600] half-scale target-grid experiment now has checked geometry and [high arithmetic](experiments/LargePoleGridHighFast.lean); final grid coverage is not yet claimed.
 
 The following sections preserve earlier milestones and structural experiments.
 
