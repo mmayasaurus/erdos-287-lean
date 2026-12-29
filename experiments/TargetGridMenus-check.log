@@ -1,0 +1,2 @@
+'Erdos287.tg_weights' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.tg_disjoint' depends on axioms: [propext, Classical.choice, Quot.sound]

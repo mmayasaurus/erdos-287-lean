@@ -1,0 +1,2 @@
+'Erdos287.tg_geometry' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.tg_protected' depends on axioms: [propext, Classical.choice, Quot.sound]
