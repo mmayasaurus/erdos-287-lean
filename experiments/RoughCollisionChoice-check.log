@@ -1,0 +1,12 @@
+../../../../restore/sources/RoughCollisionChoice.lean:10:14: warning: Variable name `he` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _he
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+../../../../restore/sources/RoughCollisionChoice.lean:80:70: warning: `dif_pos` has been deprecated: Use `dite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  d̵i̵f̵_̵p̵o̵s̵d̲i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+'Erdos287.rough_dyadic_partner_avoid' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.rough_column_quotient_avoid_family' depends on axioms: [propext, Classical.choice, Quot.sound]

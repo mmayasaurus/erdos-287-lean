@@ -1,0 +1,1 @@
+Window 1217: q=6*2330398702741^281+1, plus-family prime-power Pocklington, prior W1216. Generated from W1217-hit.json; staged Lean 4.37.1 verification, standard axioms only. Exact cutoff 13590 * ((6 * 2330398702741^281) / 5000).

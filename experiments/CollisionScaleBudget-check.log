@@ -1,0 +1,1 @@
+'Erdos287.eventual_collision_scale_budget' depends on axioms: [propext, Classical.choice, Quot.sound]

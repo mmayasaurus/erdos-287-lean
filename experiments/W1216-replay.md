@@ -1,0 +1,1 @@
+Window 1216: q=2*84976086431^318-1, minus-family CompanionPair, prior W1215. Generated from W1216-hit.json; staged Lean 4.37.1 verification, standard axioms only. Exact cutoff 13590 * ((2 * 84976086431^318 - 1) / 5000).

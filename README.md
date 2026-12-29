@@ -21,9 +21,9 @@ This project is directed and maintained by Maya Tobi, with substantial AI-genera
 
 ## Latest Lean-checked finite bound
 
-**Window 1215 (December 28, 2026): approximately 1.2084390152330930 × 10^3476.** The exact cutoff is `w1215U = 13590 * ((2 * 329615191^408 - 1) / 5000)` with natural-number division. The theorem excludes every hypothetical counterexample whose largest denominator is at most this cutoff, without assuming an earlier range.
+**Window 1217 (December 28, 2026): approximately 2.8859931365623125 × 10^3476.** The exact cutoff is `w1217U = 13590 * ((6 * 2330398702741^281) / 5000)` with natural-number division. The theorem excludes every hypothetical counterexample whose largest denominator is at most this cutoff, without assuming an earlier range.
 
-- [Latest theorem](https://github.com/mmayasaurus/erdos-287-lean/blob/main/experiments/W1215.lean) and [replay note](https://github.com/mmayasaurus/erdos-287-lean/blob/main/experiments/W1215-replay.md).
+- [Latest theorem](https://github.com/mmayasaurus/erdos-287-lean/blob/main/experiments/W1217.lean) and [replay note](https://github.com/mmayasaurus/erdos-287-lean/blob/main/experiments/W1217-replay.md).
 - Lean 4.37.1 checks the joined theorem using only standard axioms; this is project verification backed by an existing checked dependency chain, not an independent replay or peer-review verdict.
 - Earlier computational certificate: [@sloan111 / Open Math Agents](https://github.com/lefttosolve2/open-math-agents/pull/333331). The project formalized and extended that certificate, then developed additional prime-power windows. The conjecture remains open; the cutoff is finite.
 
@@ -164,6 +164,8 @@ W1198–W1199 extend the finite range. `SmallPrimeAmbientMenu.lean` and its depe
 Window 1214 also checks a packing obstruction for the square-root dyadic tag construction (above the two-thirds exponent) and a replacement composite-modulus proper-power contact bound, with vanishing relative loss under explicit exponential pool-size conditions. See [replay notes](experiments/CompositeContactAsymptotic-REPLAY.md). This removes a requirement for a large dyadic factor in that contact estimate, not the global matching or exact-sum problem.
 
 Window 1215 supplies actual smaller-tag protected pairs for every odd prime base, conditional on the stated separated scale and forbidden-site budget. The common tag is r+1 rather than the square-root tag, and complete next-digit coverage survives. Also formalized Li and Zhang's rational-grid addition lemma (arXiv:2612.04037, Lemma 4.1) for signed correction intervals. See [replay notes](experiments/AllOddPrimeSmallTagMenu-REPLAY.md). Global matching, initial compatibility and exact mass remain open.
+
+Window 1217 verifies simultaneous disjoint protected repair menus for all odd prime-power rows in any fixed power-separated intermediate band, no longer restricted below the square-root scale. Ascending rank allocation eliminates active collisions; wide rough quotient choices and divisor-incidence averaging handle partner collisions. [Replay notes](experiments/AllOddBandAscendingAllocation-REPLAY.md). The power-of-two rows, compatible initial pattern, and exact mass are not yet resolved.
 
 The following sections preserve earlier milestones and structural experiments.
 
