@@ -197,7 +197,7 @@ Windows 1242–1243 passed staged Lean verification. The larger [350,1600] half-
 
 Window 1244 passed staged Lean verification, as did [the complete larger grid](experiments/LargePoleGridStrength.lean): 21,078 consecutive exact rational sums from gap-safe subsets of [350,1600], each denominator's prime powers at most 800. The target bracket also passed Lean; no exact sum-one claim. [Replay](experiments/LargePoleGrid-REPLAY.md).
 
-Windows 1245–1246 passed staged Lean verification. A [replacement baseline](experiments/MultiPoleRepairData.lean) preserves the upper-half arithmetic test while targeting 13 singleton lower prime carriers; its geometry and full grid transfer are still being checked.
+Windows 1245–1246 passed staged Lean verification. A [replacement baseline](experiments/MultiPoleRepairData.lean) preserves the upper-half arithmetic test while targeting 13 singleton lower prime carriers; the geometry and full grid transfer now passed, excluding every multiple of all 13 primes while preserving 21,078 exact grid values. The target bracket is still checking. [Grid proof](experiments/MultiPoleRepairOmissions.lean).
 
 The following sections preserve earlier milestones and structural experiments.
 
