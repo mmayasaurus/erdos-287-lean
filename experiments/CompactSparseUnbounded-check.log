@@ -1,0 +1,2 @@
+'Erdos287.FreeLayerLift.sparse_append_exists' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.FreeLayerLift.arbitrarily_many_cleared_primes' depends on axioms: [propext, Classical.choice, Quot.sound]
