@@ -1,0 +1,1 @@
+Lean 4.37.1 checked the prime, interval overlap and joined exclusion theorem, standard axioms only. Exact cutoff 13590*((6*177448807^424)/5000), approximately 6.5976348817299205 × 10^3498. Staged replay against verified dependencies. Full conjecture open.
