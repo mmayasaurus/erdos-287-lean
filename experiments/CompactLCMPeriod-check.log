@@ -1,0 +1,1 @@
+'Erdos287.FreeLayerLift.anchor_period_lcm' depends on axioms: [propext, Classical.choice, Quot.sound]

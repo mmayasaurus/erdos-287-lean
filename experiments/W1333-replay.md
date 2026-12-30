@@ -1,0 +1,1 @@
+Lean 4.37.1 verified q=6*84127229^441−1, recursively certified base prime, companion primality, reverse prime-power window, overlap and full joined theorem. Exact cutoff 13590*(q/5000), approximately 1.2865728009890685 × 10^3496. Standard axioms only, staged checks from prior compiled checkpoint, not independent review. Full conjecture remains open.

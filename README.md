@@ -21,9 +21,9 @@ This project is directed and maintained by Maya Tobi, with substantial AI-genera
 
 ## Latest Lean-checked finite bound
 
-**Window 1332 (December 29, 2026): approximately 7.8904074303078125 × 10^3495.** The exact cutoff is `w1332U = 13590 * ((2 * 48047891^455) / 5000)` with natural-number division. The theorem excludes every hypothetical counterexample whose largest denominator is at most this cutoff, without assuming an earlier range.
+**Window 1333 (December 29, 2026): approximately 1.2865728009890685 × 10^3496.** The exact cutoff is `w1333U = 13590 * ((6 * 84127229^441 - 1) / 5000)` with natural-number division. The theorem excludes every hypothetical counterexample whose largest denominator is at most this cutoff, without assuming an earlier range.
 
-- [Latest theorem](https://github.com/mmayasaurus/erdos-287-lean/blob/main/experiments/W1332.lean) and [replay note](https://github.com/mmayasaurus/erdos-287-lean/blob/main/experiments/W1332-replay.md).
+- [Latest theorem](https://github.com/mmayasaurus/erdos-287-lean/blob/main/experiments/W1333.lean) and [replay note](https://github.com/mmayasaurus/erdos-287-lean/blob/main/experiments/W1333-replay.md).
 - Lean 4.37.1 checks the joined theorem using only standard axioms; this is project verification backed by an existing checked dependency chain, not an independent replay or peer-review verdict.
 - Earlier computational certificate: [@sloan111 / Open Math Agents](https://github.com/lefttosolve2/open-math-agents/pull/333331). The project formalized and extended that certificate, then developed additional prime-power windows. The conjecture remains open; the cutoff is finite.
 
@@ -276,6 +276,8 @@ Window 1329 extends the construction to [every rational target mass in [49/50, 6
 The latest structural proofs ([replay notes](experiments/CompactAllFiniteLogTrim-REPLAY.md)) substantially reduce the valuation and shallow-depth bounds in the finite-prime target construction. A disjoint-menu argument and the formal prime number theorem replace the deep product modulus by a fixed-width supply of five primes; the complete finite-target near-mass theorem checks again. Endpoint alignment and exact equality remain unresolved.
 
 The rowwise supply refinement ([replay notes](experiments/CompactAllFiniteRowwise-REPLAY.md)) removes the remaining product-modulus supply bound and proves a quadratic dyadic trim bound in the target cutoff H. The complete finite-target mass theorem checks again. Simultaneous endpoint alignment and exact equality remain open.
+
+The sparse-period refinement ([replay notes](experiments/CompactAllFiniteExplicit-REPLAY.md)) requires exponent congruences only for bases 3 and 5, and replaces the product of periods with their LCM. The full near-sum theorem now exposes an effective upper bound on the endpoint. A checked example at H=113 reduces the residue-coordinate state factor from more than 10^1352 to less than 10^32, not the least actual endpoint. Exact equality and uniform endpoint coverage remain open.
 
 The following sections preserve earlier milestones and structural experiments.
 

@@ -1,0 +1,15 @@
+../../../../restore/sources/CompactSparsePeriodRecurrence.lean:20:94: warning: This simp argument is unused:
+  Fintype.card_fun
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [Q, pow_two, Nat.mul_assoc]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+../../../../restore/sources/CompactSparsePeriodRecurrence.lean:20:119: warning: This simp argument is unused:
+  Nat.mul_assoc
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [Q, Fintype.card_fun, pow_two]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'CompactWideRecurrence.sparse_period_recurrence' depends on axioms: [propext, Classical.choice, Quot.sound]
