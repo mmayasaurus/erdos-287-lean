@@ -1,0 +1,2 @@
+'Erdos287.first_carry_failure_residual' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.first_carry_success_clears' depends on axioms: [propext, Classical.choice, Quot.sound]
