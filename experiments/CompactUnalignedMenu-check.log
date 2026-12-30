@@ -1,0 +1,2 @@
+'Erdos287.FreeLayerLift.unaligned_index_props' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.FreeLayerLift.unaligned_menu_props' depends on axioms: [propext, Classical.choice, Quot.sound]
