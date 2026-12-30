@@ -1,0 +1,2 @@
+# Window 1318
+Lean 4.37.1, staged replay on the checked W1317 dependency chain. Run the usual project check for W1318. The new prime is 6*1175628101^385+1. The exact new cutoff is 13590 * ((6*1175628101^385)/5000), about 1.8464379028861159 × 10^3493. The complete theorem excludes all counterexamples up to that cutoff; this is not a solution of the infinite conjecture. The printed axioms are propext, Classical.choice, Quot.sound.

@@ -21,9 +21,9 @@ This project is directed and maintained by Maya Tobi, with substantial AI-genera
 
 ## Latest Lean-checked finite bound
 
-**Window 1317 (December 29, 2026): approximately 8.2486353581985036 × 10^3492.** The exact cutoff is `w1317U = 13590 * ((6 * 55225217^451 - 1) / 5000)` with natural-number division. The theorem excludes every hypothetical counterexample whose largest denominator is at most this cutoff, without assuming an earlier range.
+**Window 1318 (December 29, 2026): approximately 1.8464379028861159 × 10^3493.** The exact cutoff is `w1318U = 13590 * ((6 * 1175628101^385) / 5000)` with natural-number division. The theorem excludes every hypothetical counterexample whose largest denominator is at most this cutoff, without assuming an earlier range.
 
-- [Latest theorem](https://github.com/mmayasaurus/erdos-287-lean/blob/main/experiments/W1317.lean) and [replay note](https://github.com/mmayasaurus/erdos-287-lean/blob/main/experiments/W1317-replay.md).
+- [Latest theorem](https://github.com/mmayasaurus/erdos-287-lean/blob/main/experiments/W1318.lean) and [replay note](https://github.com/mmayasaurus/erdos-287-lean/blob/main/experiments/W1318-replay.md).
 - Lean 4.37.1 checks the joined theorem using only standard axioms; this is project verification backed by an existing checked dependency chain, not an independent replay or peer-review verdict.
 - Earlier computational certificate: [@sloan111 / Open Math Agents](https://github.com/lefttosolve2/open-math-agents/pull/333331). The project formalized and extended that certificate, then developed additional prime-power windows. The conjecture remains open; the cutoff is finite.
 
@@ -258,6 +258,8 @@ Windows 1312–1313 passed staged Lean checks. The [descending-prime theorem](ex
 Windows 1314–1315 passed staged Lean checks. The [explicit dense menu theorem](experiments/CompactDenseExplicit.lean) gives complete inverse subset-sum coverage for every prime p≥2048 via two greedy majorities. Smaller-prime certificates are being checked separately.
 
 Windows 1316–1317 passed staged Lean checks. The [all-prime-from-13 theorem](experiments/CompactAllPrime13.lean) clears every prime 13≤p≤H for each fixed finite H while maintaining gap safety and arbitrarily small mass error at arbitrarily large denominator endpoints. The five smaller primes, endpoint-scale coverage and exact equality remain open.
+
+Window 1318 also extends [arbitrary finite prime targeting down to 7](experiments/CompactAllPrime7.lean), including every power of 7 and 11 at arbitrarily large aligned endpoints with reciprocal mass arbitrarily close to 1. See [replay notes](experiments/CompactAllPrime7-REPLAY.md). Exact equality and uniform coverage up to the endpoint remain unresolved.
 
 The following sections preserve earlier milestones and structural experiments.
 
