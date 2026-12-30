@@ -1,0 +1,3 @@
+'Erdos287.demand_neighbor_clause' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.rank_ten_neighbor_clause' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.demand_clause_cover_budget' depends on axioms: [propext, Classical.choice, Quot.sound]

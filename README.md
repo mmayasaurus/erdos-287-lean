@@ -333,6 +333,8 @@ Windows 1378–1379 passed staged verification. The [rescaled carry](experiments
 
 Windows 1380–1381 passed staged verification. The [unit-invariant carry](experiments/CompactCarryUnitInvariant.lean) and [supported-weight gap checker](experiments/CompactSupportedGapReach.lean) passed, together with [an end-to-end sum-one exclusion](experiments/CompactSupportedGapFull.lean) for endpoint-fixed gap-safe masks on [12,31] modulo 432. This illustrates a smaller exact computation, not an improved all-scale theorem.
 
+The [minimal demand obstruction](experiments/CompactDemandRank.lean) and [actual neighboring-site clause](experiments/CompactDemandRankContact.lean) are Lean-checked for a ten-site demand in the 17-row of [40,280]; every single deletion has a modular witness. The [general rank budget](experiments/CompactDemandRankBound.lean) bounds an infeasible demand with distinct residues by the number of complementary subsets. These are local arithmetic constraints, not a new continuous cutoff.
+
 The following sections preserve earlier milestones and structural experiments.
 
 Windows 1281–1282 passed staged checks. [Residue-specific neighbor budgets](experiments/CompactResidueProtection.lean) charge at most one free site per omitted neighbor and combine this with the CRT cap. The [23 protected sites](experiments/CompactResidueProtectionFixture.lean) on [350,1600] guarantee conditional 13² gap-safe repair when all omissions carry a prime factor at least 100 and the top-digit test passes. Global starting compatibility and exact unit sum remain open.

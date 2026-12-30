@@ -1,0 +1,1 @@
+'Erdos287.rank_ten_actual_contact_clause' depends on axioms: [propext, Classical.choice, Quot.sound]

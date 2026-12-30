@@ -1,0 +1,1 @@
+'Erdos287.minimal_demand_rank_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
