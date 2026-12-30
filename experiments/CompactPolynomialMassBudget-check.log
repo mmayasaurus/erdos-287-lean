@@ -1,0 +1,1 @@
+'Erdos287.FreeLayerLift.polynomial_mass_budget' depends on axioms: [propext, Classical.choice, Quot.sound]

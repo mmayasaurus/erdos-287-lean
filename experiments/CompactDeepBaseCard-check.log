@@ -1,0 +1,1 @@
+'Erdos287.FreeLayerLift.full_prime_pool_card_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
