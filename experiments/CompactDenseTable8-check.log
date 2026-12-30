@@ -1,0 +1,1 @@
+'Erdos287.FreeLayerLift.denseTable8' depends on axioms: [propext, Classical.choice, Quot.sound]
