@@ -1,0 +1,1 @@
+Lean 4.37.1 staged replay checked the prime, interval overlap and joined theorem; standard axioms only. Exact cutoff 13590*((4*7112124259^355)/5000), approximately 3.1338170850791842 × 10^3498. Full conjecture open.

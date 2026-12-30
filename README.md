@@ -21,9 +21,9 @@ This project is directed and maintained by Maya Tobi, with substantial AI-genera
 
 ## Latest Lean-checked finite bound
 
-**Window 1346 (December 30, 2026): approximately 1.2312828923673727 × 10^3498.** The exact cutoff is `w1346U = 13590 * ((8 * 31693989159331^259 - 1) / 5000)` with natural-number division. The theorem excludes every hypothetical counterexample whose largest denominator is at most this cutoff, without assuming an earlier range.
+**Window 1349 (December 30, 2026): approximately 3.1338170850791842 × 10^3498.** The exact cutoff is `w1349U = 13590 * ((4 * 7112124259^355) / 5000)` with natural-number division. The theorem excludes every hypothetical counterexample whose largest denominator is at most this cutoff, without assuming an earlier range.
 
-- [Latest theorem](https://github.com/mmayasaurus/erdos-287-lean/blob/main/experiments/W1346.lean) and [replay note](https://github.com/mmayasaurus/erdos-287-lean/blob/main/experiments/W1346-replay.md).
+- [Latest theorem](https://github.com/mmayasaurus/erdos-287-lean/blob/main/experiments/W1349.lean) and [replay note](https://github.com/mmayasaurus/erdos-287-lean/blob/main/experiments/W1349-replay.md).
 - Lean 4.37.1 checks the joined theorem using only standard axioms; this is project verification backed by an existing checked dependency chain, not an independent replay or peer-review verdict.
 - Earlier computational certificate: [@sloan111 / Open Math Agents](https://github.com/lefttosolve2/open-math-agents/pull/333331). The project formalized and extended that certificate, then developed additional prime-power windows. The conjecture remains open; the cutoff is finite.
 
@@ -294,6 +294,8 @@ The binary phase and logarithmic-step refinement ([replay notes](experiments/Com
 **W1344 structural continuation:** [complete alignment-free finite-prime target approximation](experiments/CompactAllPrimeTrimTarget-REPLAY.md), including the dyadic case and an endpoint bound singly exponential in the error parameter for fixed prime family. The full conjecture and exact equality remain open.
 
 Window 1346 extends the continuous exclusion through 1.2312828923673727 × 10^3498. The [quadratic finite-prime approximation theorem](experiments/CompactAllPrimeTrimQuadratic.lean) replaces the exponential accuracy dependence with B ≤ C(N+1)^2 for a fixed prime family, with standard axioms only. The constant is not uniform in that family; exact sum 1 remains open.
+
+Window 1349 extends the continuous exclusion to 3.1338170850791842 × 10^3498. The [log-linear pool budget](experiments/CompactLogLinearBudget.lean) is verified: A log₂(B) ≤ B if B ≥ 16(A+1)(log₂(A+1)+1). The complete near-linear endpoint theorem still needs checking.
 
 The following sections preserve earlier milestones and structural experiments.
 
