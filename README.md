@@ -265,6 +265,8 @@ Window 1320 also verifies [full local 3- and 5-row digit lifting](experiments/Co
 
 Window 1322 also proves [simultaneous full-precision coverage for every finite family of odd primes](experiments/CompactAllOddPrimes.lean), on arbitrarily large gap-safe denominator lists with reciprocal mass arbitrarily close to 1. See [replay notes](experiments/CompactAllOddPrimes-REPLAY.md). The dyadic constraint, uniform coverage up to the endpoint and exact equality remain unresolved.
 
+After Window 1322, the [dyadic trim and conditional joint repair](experiments/CompactDyadicFullConditional.lean) passed Lean. Deleting the upper dyadic valuation layers permits a singleton menu for each remaining digit; the conditional theorem preserves all targeted odd-prime checks and near-one mass. The compatible odd-row supply and joint separation still need construction. [Replay notes](experiments/CompactDyadicFullConditional-REPLAY.md).
+
 The following sections preserve earlier milestones and structural experiments.
 
 Windows 1281–1282 passed staged checks. [Residue-specific neighbor budgets](experiments/CompactResidueProtection.lean) charge at most one free site per omitted neighbor and combine this with the CRT cap. The [23 protected sites](experiments/CompactResidueProtectionFixture.lean) on [350,1600] guarantee conditional 13² gap-safe repair when all omissions carry a prime factor at least 100 and the top-digit test passes. Global starting compatibility and exact unit sum remain open.

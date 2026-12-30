@@ -1,0 +1,2 @@
+'Erdos287.FreeLayerLift.interval_progression_supply' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.FreeLayerLift.scaled_progression_avoid' depends on axioms: [propext, Classical.choice, Quot.sound]
