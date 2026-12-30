@@ -21,9 +21,9 @@ This project is directed and maintained by Maya Tobi, with substantial AI-genera
 
 ## Latest Lean-checked finite bound
 
-**Window 1320 (December 29, 2026): approximately 4.0625741798466389 × 10^3493.** The exact cutoff is `w1320U = 13590 * ((4 * 9358421^501 - 1) / 5000)` with natural-number division. The theorem excludes every hypothetical counterexample whose largest denominator is at most this cutoff, without assuming an earlier range.
+**Window 1322 (December 29, 2026): approximately 1.0532832168168167 × 10^3494.** The exact cutoff is `w1322U = 13590 * ((4 * 127167583^431) / 5000)` with natural-number division. The theorem excludes every hypothetical counterexample whose largest denominator is at most this cutoff, without assuming an earlier range.
 
-- [Latest theorem](https://github.com/mmayasaurus/erdos-287-lean/blob/main/experiments/W1320.lean) and [replay note](https://github.com/mmayasaurus/erdos-287-lean/blob/main/experiments/W1320-replay.md).
+- [Latest theorem](https://github.com/mmayasaurus/erdos-287-lean/blob/main/experiments/W1322.lean) and [replay note](https://github.com/mmayasaurus/erdos-287-lean/blob/main/experiments/W1322-replay.md).
 - Lean 4.37.1 checks the joined theorem using only standard axioms; this is project verification backed by an existing checked dependency chain, not an independent replay or peer-review verdict.
 - Earlier computational certificate: [@sloan111 / Open Math Agents](https://github.com/lefttosolve2/open-math-agents/pull/333331). The project formalized and extended that certificate, then developed additional prime-power windows. The conjecture remains open; the cutoff is finite.
 
@@ -262,6 +262,8 @@ Windows 1316–1317 passed staged Lean checks. The [all-prime-from-13 theorem](e
 Window 1318 also extends [arbitrary finite prime targeting down to 7](experiments/CompactAllPrime7.lean), including every power of 7 and 11 at arbitrarily large aligned endpoints with reciprocal mass arbitrarily close to 1. See [replay notes](experiments/CompactAllPrime7-REPLAY.md). Exact equality and uniform coverage up to the endpoint remain unresolved.
 
 Window 1320 also verifies [full local 3- and 5-row digit lifting](experiments/CompactTinyRowLift.lean), [mixed-parity protected-pool mass approximation](experiments/CompactMixedPoolNear.lean), and [period-aligned endpoints](experiments/CompactPeriodAlign.lean). This is not yet a joint all-prime construction or exact sum; see [replay notes](experiments/CompactTinyRowLift-REPLAY.md).
+
+Window 1322 also proves [simultaneous full-precision coverage for every finite family of odd primes](experiments/CompactAllOddPrimes.lean), on arbitrarily large gap-safe denominator lists with reciprocal mass arbitrarily close to 1. See [replay notes](experiments/CompactAllOddPrimes-REPLAY.md). The dyadic constraint, uniform coverage up to the endpoint and exact equality remain unresolved.
 
 The following sections preserve earlier milestones and structural experiments.
 
