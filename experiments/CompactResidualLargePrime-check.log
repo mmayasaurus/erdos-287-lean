@@ -1,0 +1,2 @@
+'Erdos287.FreeLayerLift.near_noninteger_den_has_large_prime' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.FreeLayerLift.strict_clear_residual' depends on axioms: [propext, Classical.choice, Quot.sound]
