@@ -1,0 +1,1 @@
+'Erdos287.FreeLayerLift.multi_rows_contact_card_local' depends on axioms: [propext, Classical.choice, Quot.sound]

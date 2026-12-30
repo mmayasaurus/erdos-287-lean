@@ -21,9 +21,9 @@ This project is directed and maintained by Maya Tobi, with substantial AI-genera
 
 ## Latest Lean-checked finite bound
 
-**Window 1358 (December 30, 2026): approximately 4.6739023740899967 × 10^3500.** The exact cutoff is `w1358U = 13590 * ((8 * 1719601292719^286 - 1) / 5000)` with natural-number division. The theorem excludes every hypothetical counterexample whose largest denominator is at most this cutoff, without assuming an earlier range.
+**Window 1359 (December 30, 2026): approximately 9.6273523509388767 × 10^3500.** The exact cutoff is `w1359U = 13590 * ((8 * 6768099931^356 - 1) / 5000)` with natural-number division. The theorem excludes every hypothetical counterexample whose largest denominator is at most this cutoff, without assuming an earlier range.
 
-- [Latest theorem](https://github.com/mmayasaurus/erdos-287-lean/blob/main/experiments/W1358.lean) and [replay note](https://github.com/mmayasaurus/erdos-287-lean/blob/main/experiments/W1358-replay.md).
+- [Latest theorem](https://github.com/mmayasaurus/erdos-287-lean/blob/main/experiments/W1359.lean) and [replay note](https://github.com/mmayasaurus/erdos-287-lean/blob/main/experiments/W1359-replay.md).
 - Lean 4.37.1 checks the joined theorem using only standard axioms; this is project verification backed by an existing checked dependency chain, not an independent replay or peer-review verdict.
 - Earlier computational certificate: [@sloan111 / Open Math Agents](https://github.com/lefttosolve2/open-math-agents/pull/333331). The project formalized and extended that certificate, then developed additional prime-power windows. The conjecture remains open; the cutoff is finite.
 
@@ -310,6 +310,8 @@ Window 1356 extends the continuous exclusion through 1.1804736195294668 × 10^35
 Window 1357 extends continuous exclusion through 2.4855576929128158 × 10^3500. [Uniform growing-prime target theorem](experiments/CompactUniformGrowingTargets.lean) controls all dependence on the prime cutoff via fixed constants and an explicit exponential polynomial separation factor. All finite target primes can be cleared near a prescribed mass; exact equality remains open. Six new structural modules passed Lean.
 
 Window 1358 extends the continuous exclusion through 4.6739023740899967 × 10^3500. [Unit-equation bridge](experiments/CompactUnitEquationBridge.lean) formally reduces initial-scale separation to an explicit rank-three unit-equation hypothesis (Beukers–Schlickewei), not yet formalized. The alternate separation count is not claimed to improve the total numerical bound. Exact equality remains unresolved.
+
+Window 1359 extends continuous exclusion through 9.6273523509388767 × 10^3500. [Unconditional local contact spacing](experiments/CompactLocalTrimContacts.lean) proves that fixed-cofactor signed contacts recur only at least quadratically separated carrier sizes. No external unit-equation hypothesis is required for this local statement. Global endpoint improvement and exact equality remain open.
 
 The following sections preserve earlier milestones and structural experiments.
 
