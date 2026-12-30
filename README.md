@@ -21,9 +21,9 @@ This project is directed and maintained by Maya Tobi, with substantial AI-genera
 
 ## Latest Lean-checked finite bound
 
-**Window 1370 (December 30, 2026): approximately 1.8152440222565228 × 10^3503.** The exact cutoff is `w1370U = 13590 * ((8 * 8884661713^352 - 1) / 5000)` with natural-number division. The theorem excludes every hypothetical counterexample whose largest denominator is at most this cutoff, without assuming an earlier range.
+**Window 1371 (December 30, 2026): approximately 4.0483790183537128 × 10^3503.** The exact cutoff is `w1371U = 13590 * ((6 * 6320723^515) / 5000)` with natural-number division. The theorem excludes every hypothetical counterexample whose largest denominator is at most this cutoff, without assuming an earlier range.
 
-- [Latest theorem](https://github.com/mmayasaurus/erdos-287-lean/blob/main/experiments/W1370.lean) and [replay note](https://github.com/mmayasaurus/erdos-287-lean/blob/main/experiments/W1370-replay.md).
+- [Latest theorem](https://github.com/mmayasaurus/erdos-287-lean/blob/main/experiments/W1371.lean) and [replay note](https://github.com/mmayasaurus/erdos-287-lean/blob/main/experiments/W1371-replay.md).
 - Lean 4.37.1 checks the joined theorem using only standard axioms; this is project verification backed by an existing checked dependency chain, not an independent replay or peer-review verdict.
 - Earlier computational certificate: [@sloan111 / Open Math Agents](https://github.com/lefttosolve2/open-math-agents/pull/333331). The project formalized and extended that certificate, then developed additional prime-power windows. The conjecture remains open; the cutoff is finite.
 
@@ -322,6 +322,8 @@ Windows 1365–1366 passed staged Lean verification. The [all-cofactor separatio
 Windows 1367–1368 passed staged Lean verification. The [quantitative prime-clearance theorem](experiments/CompactQuantitativePrimeClearExplicit.lean) now directly bounds the endpoint of a gap-safe reciprocal sum within `1/(H+1)` of one whose reduced denominator is coprime to every prime at most H. Exact equality is not asserted.
 
 Windows 1369–1370 passed staged Lean verification. The [strict residual endpoint theorem](experiments/CompactStrictResidualEndpoint.lean) ensures a sum strictly below one with positive error ≤3/(H+1) and all reduced-denominator prime factors exceeding H. A remaining prime factor is witnessed by an actual selected denominator. This is a quantitative near-miss theorem, not a solution.
+
+Window 1371 passed staged Lean verification. The [multilevel pole theorem](experiments/CompactMultiLevelPole.lean) incorporates partial cancellation: exact surviving prime valuations of reduced cofactor rows can be compared, and an integer sum requires any positive maximal reduced valuation to be tied by a different row. The full conjecture remains open.
 
 The following sections preserve earlier milestones and structural experiments.
 

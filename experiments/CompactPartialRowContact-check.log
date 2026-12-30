@@ -1,0 +1,2 @@
+'Erdos287.CompactPole.partial_row_dominance' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.CompactPole.partial_row_fixture' depends on axioms: [propext, Classical.choice, Quot.sound]
