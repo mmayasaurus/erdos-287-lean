@@ -1,0 +1,1 @@
+'Erdos287.FreeLayerLift.rank_three_to_global' depends on axioms: [propext, Classical.choice, Quot.sound]
