@@ -1,0 +1,1 @@
+Lean 4.37.1 checked prime, overlap and joined continuous exclusion, standard axioms only. Exact cutoff 13590*((4*138081388223^314)/5000), approximately 1.0933138784213315 × 10^3499. Staged replay, full conjecture open.

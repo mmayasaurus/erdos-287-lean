@@ -1,0 +1,1 @@
+Lean 4.37.1 verified strict one-sided approximation from above or below 1, with all prime powers for any prescribed finite prime family cleared, endpoints bounded quadratically in inverse error. Standard axioms only. Not exact equality.

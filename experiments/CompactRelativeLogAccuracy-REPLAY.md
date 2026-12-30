@@ -1,0 +1,1 @@
+Lean 4.37.1 checked the bound C(N+1)(log₂((10000K+1)(N+1))+1) for the endpoint with error ≤1/(N+1) and all powers of any fixed finite target prime family cleared. K is the sum of per-prime menu bounds and C depends on the family. Uses the verified relative interval theorem and log-linear budget. Standard axioms only; exact sum and uniformity in growing prime cutoff remain open.
