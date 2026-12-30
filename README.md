@@ -21,9 +21,9 @@ This project is directed and maintained by Maya Tobi, with substantial AI-genera
 
 ## Latest Lean-checked finite bound
 
-**Window 1330 (December 29, 2026): approximately 4.8143952523681870 × 10^3495.** The exact cutoff is `w1330U = 13590 * ((2 * 3048823^539 - 1) / 5000)` with natural-number division. The theorem excludes every hypothetical counterexample whose largest denominator is at most this cutoff, without assuming an earlier range.
+**Window 1332 (December 29, 2026): approximately 7.8904074303078125 × 10^3495.** The exact cutoff is `w1332U = 13590 * ((2 * 48047891^455) / 5000)` with natural-number division. The theorem excludes every hypothetical counterexample whose largest denominator is at most this cutoff, without assuming an earlier range.
 
-- [Latest theorem](https://github.com/mmayasaurus/erdos-287-lean/blob/main/experiments/W1330.lean) and [replay note](https://github.com/mmayasaurus/erdos-287-lean/blob/main/experiments/W1330-replay.md).
+- [Latest theorem](https://github.com/mmayasaurus/erdos-287-lean/blob/main/experiments/W1332.lean) and [replay note](https://github.com/mmayasaurus/erdos-287-lean/blob/main/experiments/W1332-replay.md).
 - Lean 4.37.1 checks the joined theorem using only standard axioms; this is project verification backed by an existing checked dependency chain, not an independent replay or peer-review verdict.
 - Earlier computational certificate: [@sloan111 / Open Math Agents](https://github.com/lefttosolve2/open-math-agents/pull/333331). The project formalized and extended that certificate, then developed additional prime-power windows. The conjecture remains open; the cutoff is finite.
 
@@ -274,6 +274,8 @@ Window 1327 also proves [unconditional simultaneous full prime-power coverage fo
 Window 1329 extends the construction to [every rational target mass in [49/50, 6/5]](experiments/CompactAllFiniteTargetMass.lean), including [strict near misses on both sides of one](experiments/CompactStrictNearBoth.lean). A [Bertrand-prime cofactor variant](experiments/CompactAllFiniteSmallTrim.lean) lowers the dyadic trim bound to max(8H, 2^(V+3)) with the stated valuation cap V. [Replay notes](experiments/CompactAllFiniteTargetMass-REPLAY.md). The full conjecture remains open.
 
 The latest structural proofs ([replay notes](experiments/CompactAllFiniteLogTrim-REPLAY.md)) substantially reduce the valuation and shallow-depth bounds in the finite-prime target construction. A disjoint-menu argument and the formal prime number theorem replace the deep product modulus by a fixed-width supply of five primes; the complete finite-target near-mass theorem checks again. Endpoint alignment and exact equality remain unresolved.
+
+The rowwise supply refinement ([replay notes](experiments/CompactAllFiniteRowwise-REPLAY.md)) removes the remaining product-modulus supply bound and proves a quadratic dyadic trim bound in the target cutoff H. The complete finite-target mass theorem checks again. Simultaneous endpoint alignment and exact equality remain open.
 
 The following sections preserve earlier milestones and structural experiments.
 

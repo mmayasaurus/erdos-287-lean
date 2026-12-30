@@ -1,0 +1,1 @@
+Lean 4.37.1 verified q=2*48047891^455+1, recursive prime base, forward prime-power window, overlap and full joined theorem. Cutoff 7.8904074303078125 × 10^3495. Standard axioms only. Staged checks using previous compiled checkpoint, not an independent review. Full conjecture remains open.

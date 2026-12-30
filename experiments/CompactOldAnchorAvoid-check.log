@@ -1,0 +1,3 @@
+'Erdos287.FreeLayerLift.AdaptedMenuFamily.old_row_avoids_anchors' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
