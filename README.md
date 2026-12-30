@@ -21,9 +21,9 @@ This project is directed and maintained by Maya Tobi, with substantial AI-genera
 
 ## Latest Lean-checked finite bound
 
-**Window 1382 (December 30, 2026): approximately 1.6965475357364904 × 10^3506.** The exact cutoff is `w1382U = 13590 * ((8 * 186101521909^311 - 1) / 5000)` with natural-number division. The theorem excludes every hypothetical counterexample whose largest denominator is at most this cutoff, without assuming an earlier range.
+**Window 1385 (December 30, 2026): approximately 7.6884600924509787 × 10^3506.** The exact cutoff is `w1385U = 13590 * ((2 * 10976477^498 - 1) / 5000)` with natural-number division. The theorem excludes every hypothetical counterexample whose largest denominator is at most this cutoff, without assuming an earlier range.
 
-- [Latest theorem](https://github.com/mmayasaurus/erdos-287-lean/blob/main/experiments/W1382.lean) and [replay note](https://github.com/mmayasaurus/erdos-287-lean/blob/main/experiments/W1382-replay.md).
+- [Latest theorem](https://github.com/mmayasaurus/erdos-287-lean/blob/main/experiments/W1385.lean) and [replay note](https://github.com/mmayasaurus/erdos-287-lean/blob/main/experiments/W1385-replay.md).
 - Lean 4.37.1 checks the joined theorem using only standard axioms; this is project verification backed by an existing checked dependency chain, not an independent replay or peer-review verdict.
 - Earlier computational certificate: [@sloan111 / Open Math Agents](https://github.com/lefttosolve2/open-math-agents/pull/333331). The project formalized and extended that certificate, then developed additional prime-power windows. The conjecture remains open; the cutoff is finite.
 
@@ -334,6 +334,8 @@ Windows 1378–1379 passed staged verification. The [rescaled carry](experiments
 Windows 1380–1381 passed staged verification. The [unit-invariant carry](experiments/CompactCarryUnitInvariant.lean) and [supported-weight gap checker](experiments/CompactSupportedGapReach.lean) passed, together with [an end-to-end sum-one exclusion](experiments/CompactSupportedGapFull.lean) for endpoint-fixed gap-safe masks on [12,31] modulo 432. This illustrates a smaller exact computation, not an improved all-scale theorem.
 
 The [minimal demand obstruction](experiments/CompactDemandRank.lean) and [actual neighboring-site clause](experiments/CompactDemandRankContact.lean) are Lean-checked for a ten-site demand in the 17-row of [40,280]; every single deletion has a modular witness. The [general rank budget](experiments/CompactDemandRankBound.lean) bounds an infeasible demand with distinct residues by the number of complementary subsets. These are local arithmetic constraints, not a new continuous cutoff.
+
+Windows 1383–1385 passed staged checks. The [reflected demand residue theorem](experiments/CompactDemandReflection.lean) bounds any minimal infeasible demand and its reflected residue image by the actual complement sumset; the [reflected cardinality limit](experiments/CompactDemandReflectionLimit.lean) excludes a second residue when the centre is nonzero. These are all-scale local constraints, not an all-scale exclusion of counterexamples.
 
 The following sections preserve earlier milestones and structural experiments.
 

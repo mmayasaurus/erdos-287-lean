@@ -1,0 +1,16 @@
+../../../../restore/sources/CompactDemandReflection.lean:12:38: warning: Variable name `hm` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hm
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+../../../../restore/sources/CompactDemandReflection.lean:53:15: warning: This simp argument is unused:
+  C
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [Finset.mem_union, Finset.mem_sdiff]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'Erdos287.shifted_reflect_mem' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.reflected_demand_rank_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.demand_reflected_zero_absent' depends on axioms: [propext, Classical.choice, Quot.sound]
