@@ -1,0 +1,19 @@
+../../../../restore/sources/CompactBoundedCarry.lean:59:12: warning: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+../../../../restore/sources/CompactBoundedCarry.lean:59:24: warning: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+../../../../restore/sources/CompactBoundedCarry.lean:61:12: warning: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+../../../../restore/sources/CompactBoundedCarry.lean:61:24: warning: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+'Erdos287.bounded_failure_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.bounded_failure_same' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.bounded_fixture' depends on axioms: [propext]

@@ -21,9 +21,9 @@ This project is directed and maintained by Maya Tobi, with substantial AI-genera
 
 ## Latest Lean-checked finite bound
 
-**Window 1377 (December 30, 2026): approximately 7.3969923280208320 × 10^3504.** The exact cutoff is `w1377U = 13590 * ((6 * 10169821^500) / 5000)` with natural-number division. The theorem excludes every hypothetical counterexample whose largest denominator is at most this cutoff, without assuming an earlier range.
+**Window 1379 (December 30, 2026): approximately 1.6740196207082435 × 10^3505.** The exact cutoff is `w1379U = 13590 * ((6 * 5160187^522 - 1) / 5000)` with natural-number division. The theorem excludes every hypothetical counterexample whose largest denominator is at most this cutoff, without assuming an earlier range.
 
-- [Latest theorem](https://github.com/mmayasaurus/erdos-287-lean/blob/main/experiments/W1377.lean) and [replay note](https://github.com/mmayasaurus/erdos-287-lean/blob/main/experiments/W1377-replay.md).
+- [Latest theorem](https://github.com/mmayasaurus/erdos-287-lean/blob/main/experiments/W1379.lean) and [replay note](https://github.com/mmayasaurus/erdos-287-lean/blob/main/experiments/W1379-replay.md).
 - Lean 4.37.1 checks the joined theorem using only standard axioms; this is project verification backed by an existing checked dependency chain, not an independent replay or peer-review verdict.
 - Earlier computational certificate: [@sloan111 / Open Math Agents](https://github.com/lefttosolve2/open-math-agents/pull/333331). The project formalized and extended that certificate, then developed additional prime-power windows. The conjecture remains open; the cutoff is finite.
 
@@ -328,6 +328,8 @@ Window 1371 passed staged Lean verification. The [multilevel pole theorem](exper
 Windows 1372–1374 passed staged Lean verification. The [tied-grid criterion](experiments/CompactManyTiedCriterion.lean) gives exact necessary and sufficient divisibility conditions for clearing any requested prime-power depth when reduced rows tie. Three [gap-safe fixtures](experiments/CompactTiedPoleFixtures.lean) demonstrate two, three, and four physical valuation layers cancelling jointly. The full conjecture remains open.
 
 Windows 1375–1377 passed staged Lean verification. The [first-failure carry decoder](experiments/CompactCarryFailureDecoder.lean) returns the exact residual prime-power depth of a weighted grid rational, including partial cancellation and complete clearance. The four-layer dyadic fixture and its perturbed version pass the decoder checks. The full conjecture remains open.
+
+Windows 1378–1379 passed staged verification. The [rescaled carry](experiments/CompactRescaledCarry.lean), [bounded carry](experiments/CompactBoundedCarry.lean), and [supported-grid](experiments/CompactSupportedGrid.lean) theorems certify local prime-free rescaling, shrinking modular precision, and reciprocal cofactor inverse weights without needing global clearing factors in the computation. They do not prove the infinite conjecture.
 
 The following sections preserve earlier milestones and structural experiments.
 

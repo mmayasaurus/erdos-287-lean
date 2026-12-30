@@ -1,0 +1,17 @@
+../../../../restore/sources/CompactRescaledCarry.lean:49:24: warning: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+../../../../restore/sources/CompactRescaledCarry.lean:77:24: warning: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+../../../../restore/sources/CompactRescaledCarry.lean:69:53: warning: Variable name `hp` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hp
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+'Erdos287.scaled_failure_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.scaled_success_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.rescaled_fixture' depends on axioms: [propext]
