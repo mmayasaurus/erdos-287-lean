@@ -1,0 +1,1 @@
+'CompactWideRecurrence.recurrence_indices_period' depends on axioms: [propext, Classical.choice, Quot.sound]
