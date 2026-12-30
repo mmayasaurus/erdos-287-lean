@@ -21,9 +21,9 @@ This project is directed and maintained by Maya Tobi, with substantial AI-genera
 
 ## Latest Lean-checked finite bound
 
-**Window 1355 (December 30, 2026): approximately 4.3841220986961666 × 10^3499.** The exact cutoff is `w1355U = 13590 * ((2 * 37214724929^331) / 5000)` with natural-number division. The theorem excludes every hypothetical counterexample whose largest denominator is at most this cutoff, without assuming an earlier range.
+**Window 1356 (December 30, 2026): approximately 1.1804736195294668 × 10^3500.** The exact cutoff is `w1356U = 13590 * ((6 * 28651840277407^260) / 5000)` with natural-number division. The theorem excludes every hypothetical counterexample whose largest denominator is at most this cutoff, without assuming an earlier range.
 
-- [Latest theorem](https://github.com/mmayasaurus/erdos-287-lean/blob/main/experiments/W1355.lean) and [replay note](https://github.com/mmayasaurus/erdos-287-lean/blob/main/experiments/W1355-replay.md).
+- [Latest theorem](https://github.com/mmayasaurus/erdos-287-lean/blob/main/experiments/W1356.lean) and [replay note](https://github.com/mmayasaurus/erdos-287-lean/blob/main/experiments/W1356-replay.md).
 - Lean 4.37.1 checks the joined theorem using only standard axioms; this is project verification backed by an existing checked dependency chain, not an independent replay or peer-review verdict.
 - Earlier computational certificate: [@sloan111 / Open Math Agents](https://github.com/lefttosolve2/open-math-agents/pull/333331). The project formalized and extended that certificate, then developed additional prime-power windows. The conjecture remains open; the cutoff is finite.
 
@@ -303,7 +303,9 @@ Window 1352 extends the continuous exclusion to 1.0933138784213315 × 10^3499. T
 
 Window 1353 extends the continuous exclusion through 2.5430733465468689 × 10^3499. The [uniform polynomial trim supply](experiments/CompactPolynomialTrimDepth.lean) replaces blocker-dependent prime-count thresholds with two fixed constants and explicitly polynomial tag budgets. Endpoint separation and exact equality remain unresolved.
 
-Window 1354 extends the continuous exclusion through 4.3786310143558316 × 10^3499. The explicit polynomial growth estimate for the repair supply remains under verification.
+Window 1354 extends the continuous exclusion through 4.3786310143558316 × 10^3499. The explicit polynomial growth estimate for the repair supply is now verified.
+
+Window 1356 extends the continuous exclusion through 1.1804736195294668 × 10^3500. [Uniform polynomial trim family](experiments/CompactPolyTrimFamily.lean) proves protected menus exist at every eligible endpoint B≥F(H+1)^15 with trimmed prime powers bounded by A(H+1)^4, for absolute A,F. Endpoint separation and exact equality remain open.
 
 The following sections preserve earlier milestones and structural experiments.
 
