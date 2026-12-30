@@ -1,0 +1,15 @@
+../../../../restore/sources/CompactBinaryRecurrence.lean:27:112: warning: This simp argument is unused:
+  Fintype.card_fun
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [Q, pow_two, Nat.mul_assoc]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+../../../../restore/sources/CompactBinaryRecurrence.lean:27:137: warning: This simp argument is unused:
+  Nat.mul_assoc
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [Q, Fintype.card_fun, pow_two]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'CompactWideRecurrence.binary_phase_recurrence' depends on axioms: [propext, Classical.choice, Quot.sound]
