@@ -1,0 +1,3 @@
+'Erdos287.CompactPole.tie_three_fixture' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.CompactPole.tie_four_fixture' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.CompactPole.tie_triple_fixture' depends on axioms: [propext, Classical.choice, Quot.sound]

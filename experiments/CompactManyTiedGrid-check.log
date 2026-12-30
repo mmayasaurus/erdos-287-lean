@@ -1,0 +1,1 @@
+'Erdos287.CompactPole.many_tied_grid_depth' depends on axioms: [propext, Classical.choice, Quot.sound]
