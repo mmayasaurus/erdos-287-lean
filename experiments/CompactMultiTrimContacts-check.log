@@ -1,0 +1,1 @@
+'Erdos287.FreeLayerLift.finite_multi_trim_contact_avoid' depends on axioms: [propext, Classical.choice, Quot.sound]
