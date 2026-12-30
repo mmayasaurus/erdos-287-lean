@@ -1,0 +1,1 @@
+'Erdos287.FreeLayerLift.AdaptedMenuFamily.zero_joint_target' depends on axioms: [propext, Classical.choice, Quot.sound]
