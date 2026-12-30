@@ -21,9 +21,9 @@ This project is directed and maintained by Maya Tobi, with substantial AI-genera
 
 ## Latest Lean-checked finite bound
 
-**Window 1327 (December 29, 2026): approximately 6.7227861838815454 × 10^3494.** The exact cutoff is `w1327U = 13590 * ((8 * 3958225903^364 - 1) / 5000)` with natural-number division. The theorem excludes every hypothetical counterexample whose largest denominator is at most this cutoff, without assuming an earlier range.
+**Window 1329 (December 29, 2026): approximately 2.1159399659430379 × 10^3495.** The exact cutoff is `w1329U = 13590 * ((4 * 58221997^450) / 5000)` with natural-number division. The theorem excludes every hypothetical counterexample whose largest denominator is at most this cutoff, without assuming an earlier range.
 
-- [Latest theorem](https://github.com/mmayasaurus/erdos-287-lean/blob/main/experiments/W1327.lean) and [replay note](https://github.com/mmayasaurus/erdos-287-lean/blob/main/experiments/W1327-replay.md).
+- [Latest theorem](https://github.com/mmayasaurus/erdos-287-lean/blob/main/experiments/W1329.lean) and [replay note](https://github.com/mmayasaurus/erdos-287-lean/blob/main/experiments/W1329-replay.md).
 - Lean 4.37.1 checks the joined theorem using only standard axioms; this is project verification backed by an existing checked dependency chain, not an independent replay or peer-review verdict.
 - Earlier computational certificate: [@sloan111 / Open Math Agents](https://github.com/lefttosolve2/open-math-agents/pull/333331). The project formalized and extended that certificate, then developed additional prime-power windows. The conjecture remains open; the cutoff is finite.
 
@@ -270,6 +270,8 @@ After Window 1322, the [dyadic trim and conditional joint repair](experiments/Co
 Window 1324 also verifies [bounded-valuation odd repair menus, protected anchor geometry and joint dyadic application](experiments/CompactAdaptedJointApply.lean). The final unconditional endpoint/mass assembly remains to be checked. See [replay notes](experiments/CompactAdaptedJointApply-REPLAY.md).
 
 Window 1327 also proves [unconditional simultaneous full prime-power coverage for any fixed finite cutoff, including 2](experiments/CompactAllFinitePrimeTargets.lean). A [diagonal theorem](experiments/CompactEveryPrimeDiagonal.lean) gives a single sequence of gap-safe reciprocal sums tending to 1 whose reduced denominators eventually avoid each fixed prime. [Replay notes](experiments/CompactAllFinitePrimeTargets-REPLAY.md). This does not assert that any sum equals 1 or that all primes up to the endpoint can be covered. The conjecture remains open.
+
+Window 1329 extends the construction to [every rational target mass in [49/50, 6/5]](experiments/CompactAllFiniteTargetMass.lean), including [strict near misses on both sides of one](experiments/CompactStrictNearBoth.lean). A [Bertrand-prime cofactor variant](experiments/CompactAllFiniteSmallTrim.lean) lowers the dyadic trim bound to max(8H, 2^(V+3)) with the stated valuation cap V. [Replay notes](experiments/CompactAllFiniteTargetMass-REPLAY.md). The full conjecture remains open.
 
 The following sections preserve earlier milestones and structural experiments.
 

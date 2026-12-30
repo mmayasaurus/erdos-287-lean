@@ -1,0 +1,2 @@
+'Erdos287.FreeLayerLift.strict_near_both' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.FreeLayerLift.strict_near_above' depends on axioms: [propext, Classical.choice, Quot.sound]
