@@ -1,0 +1,20 @@
+../../../../restore/sources/CompactSupportedGridFixture.lean:14:120: warning: This simp argument is unused:
+  List.map_append
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [fixtureDigits, List.range_succ, List.range_zero, List.reverse_append, List.reverse_cons,
+    List.reverse_nil, List.map_cons, List.map_nil, List.nil_append, List.append_nil, List.singleton_append,
+    digitCongruent]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+../../../../restore/sources/CompactSupportedGridFixture.lean:14:183: warning: This simp argument is unused:
+  List.append_nil
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [fixtureDigits, List.range_succ, List.range_zero, List.reverse_append, List.reverse_cons,
+    List.reverse_nil, List.map_append, List.map_cons, List.map_nil, List.nil_append, List.singleton_append,
+    digitCongruent]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'Erdos287.inverse_physical_four_fixture' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.rescaled_physical_four_fixture' depends on axioms: [propext, Classical.choice, Quot.sound]

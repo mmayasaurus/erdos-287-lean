@@ -1,0 +1,2 @@
+'Erdos287.fixture_weight_agreement' depends on axioms: [propext, Classical.choice]
+'Erdos287.supported_fixture_no_list' depends on axioms: [propext, Classical.choice, Quot.sound]

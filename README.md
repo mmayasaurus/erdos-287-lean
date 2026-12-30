@@ -21,9 +21,9 @@ This project is directed and maintained by Maya Tobi, with substantial AI-genera
 
 ## Latest Lean-checked finite bound
 
-**Window 1379 (December 30, 2026): approximately 1.6740196207082435 × 10^3505.** The exact cutoff is `w1379U = 13590 * ((6 * 5160187^522 - 1) / 5000)` with natural-number division. The theorem excludes every hypothetical counterexample whose largest denominator is at most this cutoff, without assuming an earlier range.
+**Window 1381 (December 30, 2026): approximately 6.8181876910428910 × 10^3505.** The exact cutoff is `w1381U = 13590 * ((8 * 913562629739^293) / 5000)` with natural-number division. The theorem excludes every hypothetical counterexample whose largest denominator is at most this cutoff, without assuming an earlier range.
 
-- [Latest theorem](https://github.com/mmayasaurus/erdos-287-lean/blob/main/experiments/W1379.lean) and [replay note](https://github.com/mmayasaurus/erdos-287-lean/blob/main/experiments/W1379-replay.md).
+- [Latest theorem](https://github.com/mmayasaurus/erdos-287-lean/blob/main/experiments/W1381.lean) and [replay note](https://github.com/mmayasaurus/erdos-287-lean/blob/main/experiments/W1381-replay.md).
 - Lean 4.37.1 checks the joined theorem using only standard axioms; this is project verification backed by an existing checked dependency chain, not an independent replay or peer-review verdict.
 - Earlier computational certificate: [@sloan111 / Open Math Agents](https://github.com/lefttosolve2/open-math-agents/pull/333331). The project formalized and extended that certificate, then developed additional prime-power windows. The conjecture remains open; the cutoff is finite.
 
@@ -330,6 +330,8 @@ Windows 1372–1374 passed staged Lean verification. The [tied-grid criterion](e
 Windows 1375–1377 passed staged Lean verification. The [first-failure carry decoder](experiments/CompactCarryFailureDecoder.lean) returns the exact residual prime-power depth of a weighted grid rational, including partial cancellation and complete clearance. The four-layer dyadic fixture and its perturbed version pass the decoder checks. The full conjecture remains open.
 
 Windows 1378–1379 passed staged verification. The [rescaled carry](experiments/CompactRescaledCarry.lean), [bounded carry](experiments/CompactBoundedCarry.lean), and [supported-grid](experiments/CompactSupportedGrid.lean) theorems certify local prime-free rescaling, shrinking modular precision, and reciprocal cofactor inverse weights without needing global clearing factors in the computation. They do not prove the infinite conjecture.
+
+Windows 1380–1381 passed staged verification. The [unit-invariant carry](experiments/CompactCarryUnitInvariant.lean) and [supported-weight gap checker](experiments/CompactSupportedGapReach.lean) passed, together with [an end-to-end sum-one exclusion](experiments/CompactSupportedGapFull.lean) for endpoint-fixed gap-safe masks on [12,31] modulo 432. This illustrates a smaller exact computation, not an improved all-scale theorem.
 
 The following sections preserve earlier milestones and structural experiments.
 

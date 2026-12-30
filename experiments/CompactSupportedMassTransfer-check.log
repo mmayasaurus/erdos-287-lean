@@ -1,0 +1,1 @@
+'Erdos287.supported_sumone_dvd' depends on axioms: [propext, Classical.choice, Quot.sound]
