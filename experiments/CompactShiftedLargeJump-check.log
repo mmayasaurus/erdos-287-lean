@@ -1,0 +1,1 @@
+'Erdos287.FreeLayerLift.shifted_endpoint_large_jump' depends on axioms: [propext, Classical.choice, Quot.sound]
