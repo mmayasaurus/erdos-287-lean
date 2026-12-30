@@ -1,0 +1,2 @@
+'Erdos287.inverse_pair_cross_mod' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.inverse_pair_wrap' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,1 @@
+'Erdos287.signed_factor_fiber_card' depends on axioms: [propext, Classical.choice, Quot.sound]
