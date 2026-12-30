@@ -1,0 +1,16 @@
+../../../../restore/sources/CompactPolynomialTrimDepth.lean:11:34: warning: Variable name `hH` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hH
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+../../../../restore/sources/CompactPolynomialTrimDepth.lean:11:43: warning: Variable name `hI` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hI
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+../../../../restore/sources/CompactPolynomialTrimDepth.lean:29:2: warning: Try this: intro H I hH hI L T R M L' T' Bmin B hB h5 p hp j hj hjn
+
+Note: This linter can be disabled with `set_option linter.tacticAnalysis.introMerge false`
+'Erdos287.FreeLayerLift.polynomial_trim_depth_selection' depends on axioms: [propext, Classical.choice, Quot.sound]
