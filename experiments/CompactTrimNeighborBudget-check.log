@@ -1,0 +1,8 @@
+../../../../restore/sources/CompactTrimNeighborBudget.lean:26:8: warning: Unused tactic linter: `change p ^ j ∣ q ^ e * k + 1` does not change the goal.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+../../../../restore/sources/CompactTrimNeighborBudget.lean:32:8: warning: Unused tactic linter: `change q ^ e * k > 0 ∧ p ^ j ∣ q ^ e * k - 1` does not change the goal.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+'Erdos287.FreeLayerLift.trim_neighbor_high_card' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.FreeLayerLift.all_trim_neighbor_high_card' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,16 @@
+../../../../restore/sources/CompactLowTrimNeighborBudget.lean:51:21: warning: `dif_pos` has been deprecated: Use `dite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  d̵i̵f̵_̵p̵o̵s̵d̲i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+../../../../restore/sources/CompactLowTrimNeighborBudget.lean:54:21: warning: `dif_pos` has been deprecated: Use `dite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  d̵i̵f̵_̵p̵o̵s̵d̲i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+../../../../restore/sources/CompactLowTrimNeighborBudget.lean:20:27: warning: Variable name `hj` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hj
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+'Erdos287.FreeLayerLift.all_trim_neighbor_card' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.FreeLayerLift.actual_protected_tag_menu_low' depends on axioms: [propext, Classical.choice, Quot.sound]
