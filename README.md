@@ -21,9 +21,9 @@ This project is directed and maintained by Maya Tobi, with substantial AI-genera
 
 ## Latest Lean-checked finite bound
 
-**Window 1337 (December 30, 2026): approximately 4.8470032374462800 × 10^3496.** The exact cutoff is `w1337U = 13590 * ((10 * 1242495693787^289) / 5000)` with natural-number division. The theorem excludes every hypothetical counterexample whose largest denominator is at most this cutoff, without assuming an earlier range.
+**Window 1338 (December 30, 2026): approximately 9.7357041399838941 × 10^3496.** The exact cutoff is `w1338U = 13590 * ((6 * 11925307^494 - 1) / 5000)` with natural-number division. The theorem excludes every hypothetical counterexample whose largest denominator is at most this cutoff, without assuming an earlier range.
 
-- [Latest theorem](https://github.com/mmayasaurus/erdos-287-lean/blob/main/experiments/W1337.lean) and [replay note](https://github.com/mmayasaurus/erdos-287-lean/blob/main/experiments/W1337-replay.md).
+- [Latest theorem](https://github.com/mmayasaurus/erdos-287-lean/blob/main/experiments/W1338.lean) and [replay note](https://github.com/mmayasaurus/erdos-287-lean/blob/main/experiments/W1338-replay.md).
 - Lean 4.37.1 checks the joined theorem using only standard axioms; this is project verification backed by an existing checked dependency chain, not an independent replay or peer-review verdict.
 - Earlier computational certificate: [@sloan111 / Open Math Agents](https://github.com/lefttosolve2/open-math-agents/pull/333331). The project formalized and extended that certificate, then developed additional prime-power windows. The conjecture remains open; the cutoff is finite.
 
@@ -284,6 +284,8 @@ The constant-period construction ([replay notes](experiments/CompactAllFiniteCon
 The binary phase and logarithmic-step refinement ([replay notes](experiments/CompactAllFiniteLogstep-REPLAY.md)) reduces the phase state factor to (201*(log₂ L+2))^|I| and the recurrence step to logarithmic in the supply threshold. The complete explicit finite-target near-sum theorem verifies these improvements. Exact equality and uniform endpoint coverage are still open.
 
 **W1337 structural continuation:** [phase-independent lower-digit menus and conditional whole-row repair](experiments/CompactUnalignedWholeRow-REPLAY.md). The top digit still needs a sufficiently tall cofactor menu; simultaneous starting compatibility and exact mass remain open.
+
+**W1338 structural continuation:** [top-carrier separation in explicit geometric endpoint blocks](experiments/CompactTrimAllScale-REPLAY.md). A finite tracked prime collection has arbitrarily large endpoints with no neighboring maximal-power carriers. Endpoint and repair-site protection, and exact mass, remain separate problems.
 
 The following sections preserve earlier milestones and structural experiments.
 

@@ -1,0 +1,3 @@
+'Erdos287.FreeLayerLift.odd_top_trim_divisor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.FreeLayerLift.odd_top_trim_card' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.FreeLayerLift.trimmed_unaligned_row_lift' depends on axioms: [propext, Classical.choice, Quot.sound]

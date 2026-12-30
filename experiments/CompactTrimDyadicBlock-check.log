@@ -1,0 +1,1 @@
+'Erdos287.FreeLayerLift.endpoint_log_block' depends on axioms: [propext, Classical.choice, Quot.sound]

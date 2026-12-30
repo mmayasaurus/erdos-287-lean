@@ -1,0 +1,2 @@
+'Erdos287.FreeLayerLift.contact_slot_card' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.FreeLayerLift.contact_slots_avoid' depends on axioms: [propext, Classical.choice, Quot.sound]
