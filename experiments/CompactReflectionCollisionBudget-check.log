@@ -1,0 +1,2 @@
+'Erdos287.inverse_collision_budget' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.reciprocal_interval_collision_budget' depends on axioms: [propext, Classical.choice, Quot.sound]

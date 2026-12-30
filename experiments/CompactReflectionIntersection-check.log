@@ -1,0 +1,2 @@
+'Erdos287.inverse_reflection_intersection' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.inverse_reflection_union_lower' depends on axioms: [propext, Classical.choice, Quot.sound]

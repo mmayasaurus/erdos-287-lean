@@ -21,9 +21,9 @@ This project is directed and maintained by Maya Tobi, with substantial AI-genera
 
 ## Latest Lean-checked finite bound
 
-**Window 1386 (December 30, 2026): approximately 9.0067335373907789 × 10^3506.** The exact cutoff is `w1386U = 13590 * ((2 * 159213010919^313) / 5000)` with natural-number division. The theorem excludes every hypothetical counterexample whose largest denominator is at most this cutoff, without assuming an earlier range.
+**Window 1388 (December 30, 2026): approximately 4.6387780931719752 × 10^3507.** The exact cutoff is `w1388U = 13590 * ((6 * 4556996665667^277 - 1) / 5000)` with natural-number division. The theorem excludes every hypothetical counterexample whose largest denominator is at most this cutoff, without assuming an earlier range.
 
-- [Latest theorem](https://github.com/mmayasaurus/erdos-287-lean/blob/main/experiments/W1386.lean) and [replay note](https://github.com/mmayasaurus/erdos-287-lean/blob/main/experiments/W1386-replay.md).
+- [Latest theorem](https://github.com/mmayasaurus/erdos-287-lean/blob/main/experiments/W1388.lean) and [replay note](https://github.com/mmayasaurus/erdos-287-lean/blob/main/experiments/W1388-replay.md).
 - Lean 4.37.1 checks the joined theorem using only standard axioms; this is project verification backed by an existing checked dependency chain, not an independent replay or peer-review verdict.
 - Earlier computational certificate: [@sloan111 / Open Math Agents](https://github.com/lefttosolve2/open-math-agents/pull/333331). The project formalized and extended that certificate, then developed additional prime-power windows. The conjecture remains open; the cutoff is finite.
 
@@ -336,6 +336,8 @@ Windows 1380–1381 passed staged verification. The [unit-invariant carry](exper
 The [minimal demand obstruction](experiments/CompactDemandRank.lean) and [actual neighboring-site clause](experiments/CompactDemandRankContact.lean) are Lean-checked for a ten-site demand in the 17-row of [40,280]; every single deletion has a modular witness. The [general rank budget](experiments/CompactDemandRankBound.lean) bounds an infeasible demand with distinct residues by the number of complementary subsets. These are local arithmetic constraints, not a new continuous cutoff.
 
 Windows 1383–1385 passed staged checks. The [reflected demand residue theorem](experiments/CompactDemandReflection.lean) bounds any minimal infeasible demand and its reflected residue image by the actual complement sumset; the [reflected cardinality limit](experiments/CompactDemandReflectionLimit.lean) excludes a second residue when the centre is nonzero. These are all-scale local constraints, not an all-scale exclusion of counterexamples.
+
+Windows 1387–1388 passed staged verification. The [reciprocal pair rigidity theorem](experiments/CompactReflectionPairRigidity.lean) transfers short-cofactor modular collisions to exact rational pair sums, and the [reflection intersection bound](experiments/CompactReflectionIntersection.lean) controls their count by divisors of a squared denominator. These estimates do not resolve the full conjecture.
 
 The following sections preserve earlier milestones and structural experiments.
 
