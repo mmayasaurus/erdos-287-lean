@@ -21,9 +21,9 @@ This project is directed and maintained by Maya Tobi, with substantial AI-genera
 
 ## Latest Lean-checked finite bound
 
-**Window 1362 (December 30, 2026): approximately 2.4472631820748211 × 10^3501.** The exact cutoff is `w1362U = 13590 * ((2 * 4521001^526 - 1) / 5000)` with natural-number division. The theorem excludes every hypothetical counterexample whose largest denominator is at most this cutoff, without assuming an earlier range.
+**Window 1364 (December 30, 2026): approximately 8.2478557720341156 × 10^3501.** The exact cutoff is `w1364U = 13590 * ((6 * 226413337^419 - 1) / 5000)` with natural-number division. The theorem excludes every hypothetical counterexample whose largest denominator is at most this cutoff, without assuming an earlier range.
 
-- [Latest theorem](https://github.com/mmayasaurus/erdos-287-lean/blob/main/experiments/W1362.lean) and [replay note](https://github.com/mmayasaurus/erdos-287-lean/blob/main/experiments/W1362-replay.md).
+- [Latest theorem](https://github.com/mmayasaurus/erdos-287-lean/blob/main/experiments/W1364.lean) and [replay note](https://github.com/mmayasaurus/erdos-287-lean/blob/main/experiments/W1364-replay.md).
 - Lean 4.37.1 checks the joined theorem using only standard axioms; this is project verification backed by an existing checked dependency chain, not an independent replay or peer-review verdict.
 - Earlier computational certificate: [@sloan111 / Open Math Agents](https://github.com/lefttosolve2/open-math-agents/pull/333331). The project formalized and extended that certificate, then developed additional prime-power windows. The conjecture remains open; the cutoff is finite.
 
@@ -314,6 +314,8 @@ Window 1358 extends the continuous exclusion through 4.6739023740899967 × 10^35
 Window 1359 extends continuous exclusion through 9.6273523509388767 × 10^3500. [Unconditional local contact spacing](experiments/CompactLocalTrimContacts.lean) proves that fixed-cofactor signed contacts recur only at least quadratically separated carrier sizes. No external unit-equation hypothesis is required for this local statement. Global endpoint improvement and exact equality remain open.
 
 Windows 1360–1362 passed staged Lean 4.37.1 verification. The [unconditional local separation theorem](experiments/CompactUniformGrowingLocal.lean) sharpens the uniform endpoint bound for finite prime targets using the contact-spacing lemma: the exponent loses a logarithmic factor in its dominant term, with no global unit-equation hypothesis. Exact equality and the full conjecture remain open.
+
+Windows 1363–1364 passed staged Lean verification. The [one-cofactor endpoint theorem](experiments/CompactUniformGrowingOneCofactor.lean) reduces the uniform candidate budget from `(2*A^2+1)*(H+1)^10` to `(2*A+1)*(H+1)^6` unconditionally by allowing the second cofactor to vary in the contact-spacing argument. Exact equality remains open.
 
 The following sections preserve earlier milestones and structural experiments.
 

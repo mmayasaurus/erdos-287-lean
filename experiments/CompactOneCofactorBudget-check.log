@@ -1,0 +1,1 @@
+'Erdos287.FreeLayerLift.one_cofactor_trim_budget' depends on axioms: [propext, Classical.choice, Quot.sound]
