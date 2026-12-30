@@ -21,9 +21,9 @@ This project is directed and maintained by Maya Tobi, with substantial AI-genera
 
 ## Latest Lean-checked finite bound
 
-**Window 1322 (December 29, 2026): approximately 1.0532832168168167 × 10^3494.** The exact cutoff is `w1322U = 13590 * ((4 * 127167583^431) / 5000)` with natural-number division. The theorem excludes every hypothetical counterexample whose largest denominator is at most this cutoff, without assuming an earlier range.
+**Window 1324 (December 29, 2026): approximately 1.8330738384452586 × 10^3494.** The exact cutoff is `w1324U = 13590 * ((2 * 3294397^536 - 1) / 5000)` with natural-number division. The theorem excludes every hypothetical counterexample whose largest denominator is at most this cutoff, without assuming an earlier range.
 
-- [Latest theorem](https://github.com/mmayasaurus/erdos-287-lean/blob/main/experiments/W1322.lean) and [replay note](https://github.com/mmayasaurus/erdos-287-lean/blob/main/experiments/W1322-replay.md).
+- [Latest theorem](https://github.com/mmayasaurus/erdos-287-lean/blob/main/experiments/W1324.lean) and [replay note](https://github.com/mmayasaurus/erdos-287-lean/blob/main/experiments/W1324-replay.md).
 - Lean 4.37.1 checks the joined theorem using only standard axioms; this is project verification backed by an existing checked dependency chain, not an independent replay or peer-review verdict.
 - Earlier computational certificate: [@sloan111 / Open Math Agents](https://github.com/lefttosolve2/open-math-agents/pull/333331). The project formalized and extended that certificate, then developed additional prime-power windows. The conjecture remains open; the cutoff is finite.
 
@@ -266,6 +266,8 @@ Window 1320 also verifies [full local 3- and 5-row digit lifting](experiments/Co
 Window 1322 also proves [simultaneous full-precision coverage for every finite family of odd primes](experiments/CompactAllOddPrimes.lean), on arbitrarily large gap-safe denominator lists with reciprocal mass arbitrarily close to 1. See [replay notes](experiments/CompactAllOddPrimes-REPLAY.md). The dyadic constraint, uniform coverage up to the endpoint and exact equality remain unresolved.
 
 After Window 1322, the [dyadic trim and conditional joint repair](experiments/CompactDyadicFullConditional.lean) passed Lean. Deleting the upper dyadic valuation layers permits a singleton menu for each remaining digit; the conditional theorem preserves all targeted odd-prime checks and near-one mass. The compatible odd-row supply and joint separation still need construction. [Replay notes](experiments/CompactDyadicFullConditional-REPLAY.md).
+
+Window 1324 also verifies [bounded-valuation odd repair menus, protected anchor geometry and joint dyadic application](experiments/CompactAdaptedJointApply.lean). The final unconditional endpoint/mass assembly remains to be checked. See [replay notes](experiments/CompactAdaptedJointApply-REPLAY.md).
 
 The following sections preserve earlier milestones and structural experiments.
 

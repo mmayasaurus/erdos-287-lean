@@ -1,0 +1,4 @@
+'Erdos287.FreeLayerLift.deepBase_full' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.FreeLayerLift.deepBase_props' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.FreeLayerLift.deep_scaled_geometry' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.FreeLayerLift.deep_interval_width' depends on axioms: [propext, Classical.choice, Quot.sound]
