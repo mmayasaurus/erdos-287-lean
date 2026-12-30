@@ -1,0 +1,2 @@
+'Erdos287.FreeLayerLift.trimmed_descending_join' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.FreeLayerLift.trimmed_descending_gap_lift' depends on axioms: [propext, Classical.choice, Quot.sound]

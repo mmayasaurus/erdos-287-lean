@@ -1,0 +1,2 @@
+'Erdos287.FreeLayerLift.actual_all_supply' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.FreeLayerLift.actual_all_supply_low' depends on axioms: [propext, Classical.choice, Quot.sound]

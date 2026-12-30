@@ -1,0 +1,2 @@
+'Erdos287.FreeLayerLift.TrimFamily.row_lift' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.FreeLayerLift.TrimFamily.cross_divisor' depends on axioms: [propext, Classical.choice, Quot.sound]

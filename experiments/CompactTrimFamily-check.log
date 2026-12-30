@@ -1,0 +1,7 @@
+../../../../restore/sources/CompactTrimFamily.lean:29:18: warning: `dif_pos` has been deprecated: Use `dite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  d̵i̵f̵_̵p̵o̵s̵d̲i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+'Erdos287.FreeLayerLift.trim_family_exists' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.FreeLayerLift.TrimFamily.row_geometry' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.FreeLayerLift.TrimFamily.row_card' depends on axioms: [propext, Classical.choice, Quot.sound]

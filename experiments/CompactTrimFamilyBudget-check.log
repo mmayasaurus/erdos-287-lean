@@ -1,0 +1,3 @@
+'Erdos287.FreeLayerLift.TrimFamily.pool_card' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.FreeLayerLift.TrimFamily.trim_union_card' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.FreeLayerLift.TrimFamily.eventual_log_budget' depends on axioms: [propext, Classical.choice, Quot.sound]
