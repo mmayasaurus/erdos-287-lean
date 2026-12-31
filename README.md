@@ -397,6 +397,8 @@ W1449–W1451 all passed staged Lean 4.37.1 checks after restoring the checked d
 
 W1452 and W1453 passed staged Lean 4.37.1 checks. The [actual finite frequency certificate](experiments/XingCarrierToyFrequency.lean) now proves the positive energy guarantee over all 22,503 integer frequencies of the 31-site toy example after any eight deletions, without assumed missing rows or error values. This is finite, not a proof of Xing's analytic estimates or the conjecture.
 
+The [combined cardinality–energy inequality](experiments/XingCarrierCombined.lean) now passes staged Lean 4.37.1 checks. It turns explicit base and carrier supply, multiplicity and deletion bounds into a quantitative exact squared-phase energy lower bound at any finite scale. This is the integer counting core of Xing’s large-frequency argument (credited), not a proof of its analytic supply assumptions or the original conjecture.
+
 The following sections preserve earlier milestones and structural experiments.
 
 Windows 1281–1282 passed staged checks. [Residue-specific neighbor budgets](experiments/CompactResidueProtection.lean) charge at most one free site per omitted neighbor and combine this with the CRT cap. The [23 protected sites](experiments/CompactResidueProtectionFixture.lean) on [350,1600] guarantee conditional 13² gap-safe repair when all omissions carry a prime factor at least 100 and the top-digit test passes. Global starting compatibility and exact unit sum remain open.

@@ -1,0 +1,3 @@
+# Quantitative missing-carrier count
+Inspired by Junlong Xing, *Reciprocal Sums with Denominator Gaps at Most Two*, DOI 10.20944/preprints202612.3473.v1, Lemma 4. Suppose every base has at least K carriers of each required power, with cofactor at most H and site multiplicity at most R. For any eligible integer frequency, the product of base count and K is bounded by R times the sum of the number deleted and the number of retained carriers whose phase distance is at least 1/(2H). The theorem is exact integer arithmetic under explicit local supply hypotheses; it does not establish the analytic carrier supply or the full conjecture.
+Lean 4.37.1 staged check; standard axioms only.
