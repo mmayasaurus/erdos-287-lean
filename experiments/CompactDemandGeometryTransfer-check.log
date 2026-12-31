@@ -1,0 +1,16 @@
+../../../../restore/sources/CompactDemandGeometryTransfer.lean:18:6: warning: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+../../../../restore/sources/CompactDemandGeometryTransfer.lean:22:8: warning: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+'Erdos287.exists_minimal_incompatible_demand' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.inverse_demand_contact_rank' depends on axioms: [propext, Classical.choice, Quot.sound]

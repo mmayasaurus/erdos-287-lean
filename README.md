@@ -347,6 +347,8 @@ W1390 and [signed wrap collision bound](experiments/CompactReflectionWrapBudget.
 
 W1391–W1392 and [balanced all-centre reflection bound](experiments/CompactReflectionZero.lean) passed staged Lean 4.37.1 verification. Explicit integer parameter choices give a uniform bound for p>2K, including zero centre. The asymptotic collision scaling is classical (Bourgain–Garaev, [Sumsets of reciprocals in prime fields and multilinear Kloosterman sums](https://arxiv.org/abs/1211.4184), Corollary 4); our contribution here is explicit formal bounds and their application to minimal incompatible demands, not a new asymptotic claim.
 
+[Actual short-prime-row contact rank theorem](experiments/CompactDemandActualContact.lean): four modules passed staged Lean 4.37.1 verification. Under explicit common-grid and weight-normalization hypotheses, an incompatible demand on a short prime row forces a neighbor choice through a minimal incompatible subdemand with the quantitative reflection-based rank bound. W1392 remains the numerical cutoff.
+
 The following sections preserve earlier milestones and structural experiments.
 
 Windows 1281–1282 passed staged checks. [Residue-specific neighbor budgets](experiments/CompactResidueProtection.lean) charge at most one free site per omitted neighbor and combine this with the CRT cap. The [23 protected sites](experiments/CompactResidueProtectionFixture.lean) on [350,1600] guarantee conditional 13² gap-safe repair when all omissions carry a prime factor at least 100 and the top-digit test passes. Global starting compatibility and exact unit sum remain open.
