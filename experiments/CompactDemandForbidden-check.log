@@ -1,0 +1,8 @@
+../../../../restore/sources/CompactDemandForbidden.lean:66:27: warning: Variable name `hE` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hE
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+'Erdos287.short_interval_selected_row_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.short_interval_forbidden_clause' depends on axioms: [propext, Classical.choice, Quot.sound]
