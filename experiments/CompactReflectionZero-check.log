@@ -1,0 +1,3 @@
+'Erdos287.inverse_pair_not_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.inverse_reflection_zero_disjoint' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.inverse_demand_balanced_all_centres' depends on axioms: [propext, Classical.choice, Quot.sound]

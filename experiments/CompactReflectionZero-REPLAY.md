@@ -1,0 +1,3 @@
+Lean 4.37.1 staged verification of CompactReflectionBalanced and CompactReflectionZero with standard axioms only. Taking L=floor(sqrt(floor(p/K))) and B=K L, W=4L gives the explicit integer bound for every k>0, p>2K>0, all reflection centres:
+(2|D|-|B_residues|)^k ≤ (2*(2*floor(6K/L)+1))^k * (k+1)^(k*2^k) * 25 K p.
+The zero-centre case has disjoint inverse and reflected images and needs no collision estimate. This is a formalized explicit version and application to minimal incompatible demands of the known asymptotic collision scaling of Bourgain and Garaev, Sumsets of reciprocals in prime fields and multilinear Kloosterman sums (2014), Corollary 4, https://arxiv.org/abs/1211.4184. No claim of a new asymptotic collision theorem. The full Erdős conjecture is still open.
