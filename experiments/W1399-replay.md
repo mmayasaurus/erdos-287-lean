@@ -1,0 +1,2 @@
+# Window 1399
+Lean 4.37.1 staged replay against checked W1398 and GeneralPowerWindow. The prime is 4·8328127^507+1. The exact cutoff is 13590*(4*8328127^507/5000), natural-number division, approximately 5.6729700188277363 × 10^3509. The joined theorem gap_at_least_three_w1399 checks with propext, Classical.choice, Quot.sound only. No independent clean replay is claimed. The full conjecture remains open.

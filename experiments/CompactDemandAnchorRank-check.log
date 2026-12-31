@@ -1,0 +1,2 @@
+'Erdos287.inverse_two_shift_rank' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.inverse_two_shift_uniform' depends on axioms: [propext, Classical.choice, Quot.sound]
