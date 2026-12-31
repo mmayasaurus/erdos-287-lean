@@ -1,0 +1,9 @@
+../../../../restore/sources/CompactDemandGridCircularBlocks.lean:22:23: warning: Variable name `hab` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hab
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+'Erdos287.circular_block_card' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.circular_block_disjoint' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.circular_blocks_rank' depends on axioms: [propext, Classical.choice, Quot.sound]

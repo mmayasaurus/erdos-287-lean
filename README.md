@@ -21,9 +21,9 @@ This project is directed and maintained by Maya Tobi, with substantial AI-genera
 
 ## Latest Lean-checked finite bound
 
-**Window 1420 (December 31, 2026): approximately 4.0741433916070664 × 10^3513.** The exact cutoff is `w1420U = 13590 * ((4 * 12476953^495) / 5000)` with natural-number division. The theorem excludes every hypothetical counterexample whose largest denominator is at most this cutoff, without assuming an earlier range.
+**Window 1422 (December 31, 2026): approximately 4.6945992827158681 × 10^3513.** The exact cutoff is `w1422U = 13590 * ((6 * 19974083257^341) / 5000)` with natural-number division. The theorem excludes every hypothetical counterexample whose largest denominator is at most this cutoff, without assuming an earlier range.
 
-- [Latest theorem](https://github.com/mmayasaurus/erdos-287-lean/blob/main/experiments/W1420.lean) and [replay note](https://github.com/mmayasaurus/erdos-287-lean/blob/main/experiments/W1420-replay.md).
+- [Latest theorem](https://github.com/mmayasaurus/erdos-287-lean/blob/main/experiments/W1422.lean) and [replay note](https://github.com/mmayasaurus/erdos-287-lean/blob/main/experiments/W1422-replay.md).
 - Lean 4.37.1 checks the joined theorem using only standard axioms; this is project verification backed by an existing checked dependency chain, not an independent replay or peer-review verdict.
 - Earlier computational certificate: [@sloan111 / Open Math Agents](https://github.com/lefttosolve2/open-math-agents/pull/333331). The project formalized and extended that certificate, then developed additional prime-power windows. The conjecture remains open; the cutoff is finite.
 
@@ -380,6 +380,8 @@ Windows 1415 and 1416 and the [narrow-grid and prime-331 fixture](experiments/Co
 Windows 1417 and 1418 and the [multi-anchor grid certificate](experiments/CompactDemandMultiGrid-REPLAY.md) passed staged verification. Ten explicit anchors and their reflected grids recover the complete 252-residue completion set of the prime-331 fixture.
 
 Windows 1419 and 1420 passed staged Lean verification with standard axioms.
+
+Windows 1421 and 1422 and the [circular gap counting identity](experiments/CompactDemandGridCircularFormula-REPLAY.md) passed staged verification. For a consecutive numerator grid the union cardinality equals the sum of truncated forward gaps, including the 210-residue example.
 
 The following sections preserve earlier milestones and structural experiments.
 
