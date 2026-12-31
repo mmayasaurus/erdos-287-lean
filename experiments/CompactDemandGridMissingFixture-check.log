@@ -1,0 +1,2 @@
+'Erdos287.variable_small_missing_11' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.variable_small_present_9' depends on axioms: [propext, Classical.choice, Quot.sound]
