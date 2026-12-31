@@ -1,0 +1,5 @@
+'Erdos287.multi_grid_subset' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.multi_grid_reflected_subset' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.grid331_multi_card' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.grid331_multi_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.grid331_multi_certificate' depends on axioms: [propext, Classical.choice, Quot.sound]
