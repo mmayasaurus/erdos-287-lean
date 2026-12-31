@@ -1,0 +1,2 @@
+# Window 1400
+Lean 4.37.1 checked against W1399 and GeneralPowerWindow. The prime is 4·39372497^462+1; the exact cutoff is 13590*(4*39372497^462/5000), natural-number division, approximately 1.0362303469879797 × 10^3510. The joined theorem gap_at_least_three_w1400 depends only on propext, Classical.choice, Quot.sound. Staged verification, not an independent clean replay. The full conjecture remains open.

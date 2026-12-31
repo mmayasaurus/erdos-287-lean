@@ -1,0 +1,2 @@
+# Window 1401
+Lean 4.37.1 checked against W1400, CompanionPair, and ReversePowerWindow. Prime 2·24167351629^338−1; cutoff 13590*((2*24167351629^338−1)/5000), natural division, approximately 1.8480004251802770 × 10^3510. The joined gap_at_least_three_w1401 theorem uses only propext, Classical.choice, Quot.sound. Staged verification, not an independent clean replay. The full conjecture remains open.

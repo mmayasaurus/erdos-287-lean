@@ -1,0 +1,2 @@
+'Erdos287.inverse_small_toggle_disjoint' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.inverse_small_toggle_rank' depends on axioms: [propext, Classical.choice, Quot.sound]

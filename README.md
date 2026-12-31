@@ -21,9 +21,9 @@ This project is directed and maintained by Maya Tobi, with substantial AI-genera
 
 ## Latest Lean-checked finite bound
 
-**Window 1399 (December 31, 2026): approximately 5.6729700188277363 × 10^3509.** The exact cutoff is `w1399U = 13590 * ((4 * 8328127^507) / 5000)` with natural-number division. The theorem excludes every hypothetical counterexample whose largest denominator is at most this cutoff, without assuming an earlier range.
+**Window 1401 (December 31, 2026): approximately 1.8480004251802770 × 10^3510.** The exact cutoff is `w1401U = 13590 * ((2 * 24167351629^338 - 1) / 5000)` with natural-number division. The theorem excludes every hypothetical counterexample whose largest denominator is at most this cutoff, without assuming an earlier range.
 
-- [Latest theorem](https://github.com/mmayasaurus/erdos-287-lean/blob/main/experiments/W1399.lean) and [replay note](https://github.com/mmayasaurus/erdos-287-lean/blob/main/experiments/W1399-replay.md).
+- [Latest theorem](https://github.com/mmayasaurus/erdos-287-lean/blob/main/experiments/W1401.lean) and [replay note](https://github.com/mmayasaurus/erdos-287-lean/blob/main/experiments/W1401-replay.md).
 - Lean 4.37.1 checks the joined theorem using only standard axioms; this is project verification backed by an existing checked dependency chain, not an independent replay or peer-review verdict.
 - Earlier computational certificate: [@sloan111 / Open Math Agents](https://github.com/lefttosolve2/open-math-agents/pull/333331). The project formalized and extended that certificate, then developed additional prime-power windows. The conjecture remains open; the cutoff is finite.
 
@@ -358,6 +358,8 @@ W1396–W1397 and [witness-toggle cube rank](experiments/CompactDemandToggleCube
 W1398 and [additive witness-cube rank theorem](experiments/CompactDemandCubeCauchy.lean) passed staged Lean 4.37.1 verification. Classical Cauchy–Davenport supplies a lower bound on completion-residue counts from anchor and optional-toggle menus without enumerating their cross product. The conjecture remains open.
 
 Window 1399 and the [singleton-toggle anchor rank lemmas](experiments/CompactDemandAnchorSingleton-REPLAY.md) passed staged Lean verification. The loss from merging two shifted inverse-weight images is bounded by the number of divisors of the square of the toggled cofactor, for prime p > 2K².
+
+Windows 1400 and 1401 and the [small-toggle exact-rank theorem](experiments/CompactDemandSmallToggle-REPLAY.md) passed staged verification. When the optional cofactor is no larger than all demanded cofactors, singleton removal preserves exact anchor cardinality under the quadratic prime bound.
 
 The following sections preserve earlier milestones and structural experiments.
 
