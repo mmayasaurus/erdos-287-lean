@@ -1,0 +1,3 @@
+'Erdos287.grid_separated_card' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.grid_separated_subfamily_property' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.grid_conflict_rank' depends on axioms: [propext, Classical.choice, Quot.sound]
