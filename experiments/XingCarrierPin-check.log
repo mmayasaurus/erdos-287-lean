@@ -1,0 +1,2 @@
+'Erdos287.nearest_carrier_pin' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.missing_power_error' depends on axioms: [propext, Classical.choice, Quot.sound]

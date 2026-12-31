@@ -1,0 +1,2 @@
+'Erdos287.carrier_charge_list' depends on axioms: [propext]
+'Erdos287.carrier_global_budget' depends on axioms: [propext, Classical.choice, Quot.sound]
