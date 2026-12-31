@@ -1,0 +1,3 @@
+# Actual frequency energy
+Inspired by Junlong Xing, *Reciprocal Sums with Denominator Gaps at Most Two*, DOI 10.20944/preprints202612.3473.v1, Lemma 4. The canonical nearest quotient and divisor cover ensure a missing prime-power row exists for each base. The weighted deletion budget applies to the actual integer nearest-multiple distance. The theorem retains explicit divisor-cover, carrier-supply, weight and scale assumptions; it does not prove the preprint's analytic asymptotics or the original conjecture.
+Lean 4.37.1 staged check: XingCarrierMissing, XingCarrierFrequency, standard axioms only.

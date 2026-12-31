@@ -391,6 +391,8 @@ W1445 and W1446 passed staged Lean 4.37.1 checks. `XingCarrierDeletion.lean` and
 
 W1447 and W1448 passed staged Lean 4.37.1 checks. `XingCarrierNearest.lean` proves the canonical nearest-multiple distance formula and missing-power error inequality, with attribution to Xing. The analytic carrier supply and full conjecture remain open.
 
+The [actual frequency energy theorem](experiments/XingCarrierFrequency.lean) and missing-power choice now pass staged Lean 4.37.1 checks: under explicit divisor-cover and carrier hypotheses, the deletion energy bound applies to actual nearest-multiple distances. This credits Xing's Lemma 4 and does not prove the analytic supply or full conjecture. W1448 remains the verified numerical range.
+
 The following sections preserve earlier milestones and structural experiments.
 
 Windows 1281–1282 passed staged checks. [Residue-specific neighbor budgets](experiments/CompactResidueProtection.lean) charge at most one free site per omitted neighbor and combine this with the CRT cap. The [23 protected sites](experiments/CompactResidueProtectionFixture.lean) on [350,1600] guarantee conditional 13² gap-safe repair when all omissions carry a prime factor at least 100 and the top-digit test passes. Global starting compatibility and exact unit sum remain open.
