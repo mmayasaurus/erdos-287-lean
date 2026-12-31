@@ -21,9 +21,9 @@ This project is directed and maintained by Maya Tobi, with substantial AI-genera
 
 ## Latest Lean-checked finite bound
 
-**Window 1444 (December 31, 2026): approximately 2.5424837536213976 × 10^3516.** The exact cutoff is `w1444U = 13590 * ((6 * 93531707^441) / 5000)` with natural-number division. The theorem excludes every hypothetical counterexample whose largest denominator is at most this cutoff, without assuming an earlier range.
+**Window 1446 (December 31, 2026): approximately 3.8724614754703200 × 10^3516.** The exact cutoff is `w1446U = 13590 * ((6 * 259153512011^308) / 5000)` with natural-number division. The theorem excludes every hypothetical counterexample whose largest denominator is at most this cutoff, without assuming an earlier range.
 
-- [Latest theorem](https://github.com/mmayasaurus/erdos-287-lean/blob/main/experiments/W1444.lean) and [replay note](https://github.com/mmayasaurus/erdos-287-lean/blob/main/experiments/W1444-replay.md).
+- [Latest theorem](https://github.com/mmayasaurus/erdos-287-lean/blob/main/experiments/W1446.lean) and [replay note](https://github.com/mmayasaurus/erdos-287-lean/blob/main/experiments/W1446-replay.md).
 - Lean 4.37.1 checks the joined theorem using only standard axioms; this is project verification backed by an existing checked dependency chain, not an independent replay or peer-review verdict.
 - Earlier computational certificate: [@sloan111 / Open Math Agents](https://github.com/lefttosolve2/open-math-agents/pull/333331). The project formalized and extended that certificate, then developed additional prime-power windows. The conjecture remains open; the cutoff is finite.
 
@@ -386,6 +386,8 @@ Windows 1421 and 1422 and the [circular gap counting identity](experiments/Compa
 Windows 1423 and 1424 passed staged Lean verification using only standard axioms.
 
 The circular-grid demand transfer and noncyclic bitset witness theorem are now formally checked, including a 35-site divisor grid with 293,508 consecutive attainable numerators. These are finite conditional tools, not a complete solution. A packed cardinality digit extends the witness checker: 94,236 consecutive numerator values are verified at both 17 and 18 terms; seven disjoint replacement packets give 128 selections at identical mass and eight term counts. The count-conditioned circular rank now transfers different-size anchors into a common fixed-size demand completion; the narrow grid supplies 2,012 shared values at every cardinality from 17 through 25. The exact circular union formula now supports differing interval lengths via the maximum preceding reach in each sector. The unequal-grid rank now transfers to fixed-cardinality demand completions, with anchor-specific lengths and offsets. The nearest-centre reach theorem also decides exact target membership in a constructed unequal-grid union without materializing it. A sorted-weight exact fixed-cardinality mass search now prunes by a verified prefix-weight bound; a restricted 70-term mandatory-odd family is excluded at the exact rational sum level. Three finite structural modules formalize local nearest-multiple pinning inspired by [Xing, Lemma 4](https://doi.org/10.20944/preprints202612.3473.v1), a telescoping weighted charge, and a global row/column budget. The analytic application remains open. W1443 and W1444 passed staged Lean 4.37.1 checks. The Xing-inspired finite phase accounting now includes disjoint-square segment bounds and adjustable prefix-feasible weights (`XingCarrierFinset.lean`, `XingCarrierPhase.lean`), with explicit local error hypotheses, not a full verification of the preprint's analytic estimates.
+
+W1445 and W1446 passed staged Lean 4.37.1 checks. `XingCarrierDeletion.lean` and `XingCarrierToy.lean` prove a common arbitrary deletion budget and a 31-site weighted energy bound tolerating eight deleted sites under explicit missing-row hypotheses, with attribution to Xing. This does not verify the full analytic preprint or the conjecture.
 
 The following sections preserve earlier milestones and structural experiments.
 

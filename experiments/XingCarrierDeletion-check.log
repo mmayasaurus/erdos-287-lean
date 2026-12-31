@@ -1,0 +1,8 @@
+../../../../restore/sources/XingCarrierDeletion.lean:46:21: warning: This simp argument is unused:
+  and_comm
+
+Hint: Omit it from the simp argument list.
+  [apply] simp
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'Erdos287.carrier_deletion_budget' depends on axioms: [propext, Classical.choice, Quot.sound]

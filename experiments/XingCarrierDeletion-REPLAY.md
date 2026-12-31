@@ -1,0 +1,3 @@
+# Robust weighted carrier energy
+Inspired by Junlong Xing, *Reciprocal Sums with Denominator Gaps at Most Two*, DOI 10.20944/preprints202612.3473.v1, Lemma 4. For prefix-feasible nonnegative weights, a common deletion budget is paid once per deleted carrier. The exact 31-site test (Q=45045) certifies scaled error energy at least 814651 under the stated local missing-row error hypotheses, for any eight or fewer deleted sites. The finite weighted bound is not a proof of the analytic supply estimates or the full conjecture, and does not itself certify exact subset-sum coverage.
+Lean 4.37.1 staged check: XingCarrierDeletion and XingCarrierToy, standard axioms only.
