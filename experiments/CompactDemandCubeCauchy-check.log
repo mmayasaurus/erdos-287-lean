@@ -1,0 +1,2 @@
+'Erdos287.demand_cube_cauchy_rank' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.demand_cube_cauchy_strict' depends on axioms: [propext, Classical.choice, Quot.sound]
