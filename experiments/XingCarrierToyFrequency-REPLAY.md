@@ -1,0 +1,3 @@
+# Actual finite frequency certificate
+Inspired by Junlong Xing, *Reciprocal Sums with Denominator Gaps at Most Two*, DOI 10.20944/preprints202612.3473.v1, Lemma 4. For Q=45045, the 31-site fixture has a rigorously positive scaled squared phase energy (at least 814651) for every integer frequency 20≤h≤22522, with any eight or fewer removed sites. The required divisor cover follows from coprimality of 9,5,7,11,13; no missing-row or local error assumptions remain in this finite theorem. It does not verify the general analytic asymptotics or original conjecture.
+Lean 4.37.1 staged check, standard axioms only.
