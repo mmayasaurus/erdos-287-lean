@@ -1,0 +1,2 @@
+'Erdos287.grid_inverse_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.inverse_grid_supplied_anchor_rank' depends on axioms: [propext, Classical.choice, Quot.sound]
