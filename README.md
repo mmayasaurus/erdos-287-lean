@@ -21,9 +21,9 @@ This project is directed and maintained by Maya Tobi, with substantial AI-genera
 
 ## Latest Lean-checked finite bound
 
-**Window 1454 (December 31, 2026): approximately 8.4113890936630081 × 10^3517.** The exact cutoff is `w1454U = 13590 * ((6 * 9805643^503 - 1) / 5000)` with natural-number division. The theorem excludes every hypothetical counterexample whose largest denominator is at most this cutoff, without assuming an earlier range.
+**Window 1455 (December 31, 2026): approximately 1.2157119481204931 × 10^3518.** The exact cutoff is `w1455U = 13590 * ((4 * 652616347^399) / 5000)` with natural-number division. The theorem excludes every hypothetical counterexample whose largest denominator is at most this cutoff, without assuming an earlier range.
 
-- [Latest theorem](https://github.com/mmayasaurus/erdos-287-lean/blob/main/experiments/W1454.lean) and [replay note](https://github.com/mmayasaurus/erdos-287-lean/blob/main/experiments/W1454-replay.md).
+- [Latest theorem](https://github.com/mmayasaurus/erdos-287-lean/blob/main/experiments/W1455.lean) and [replay note](https://github.com/mmayasaurus/erdos-287-lean/blob/main/experiments/W1455-replay.md).
 - Lean 4.37.1 checks the joined theorem using only standard axioms; this is project verification backed by an existing checked dependency chain, not an independent replay or peer-review verdict.
 - Earlier computational certificate: [@sloan111 / Open Math Agents](https://github.com/lefttosolve2/open-math-agents/pull/333331). The project formalized and extended that certificate, then developed additional prime-power windows. The conjecture remains open; the cutoff is finite.
 
@@ -398,6 +398,8 @@ W1449–W1451 all passed staged Lean 4.37.1 checks after restoring the checked d
 W1452 and W1453 passed staged Lean 4.37.1 checks. The [actual finite frequency certificate](experiments/XingCarrierToyFrequency.lean) now proves the positive energy guarantee over all 22,503 integer frequencies of the 31-site toy example after any eight deletions, without assumed missing rows or error values. This is finite, not a proof of Xing's analytic estimates or the conjecture.
 
 The [combined cardinality–energy inequality](experiments/XingCarrierCombined.lean) now passes staged Lean 4.37.1 checks. It turns explicit base and carrier supply, multiplicity and deletion bounds into a quantitative exact squared-phase energy lower bound at any finite scale. This is the integer counting core of Xing’s large-frequency argument (credited), not a proof of its analytic supply assumptions or the original conjecture.
+
+W1455 passed staged Lean 4.37.1 checks. The [effective divisor multiplicity theorem](experiments/XingCarrierMultiplicity.lean) removes the independent multiplicity assumption in the count-energy argument using the project's earlier divisor-power bound. The analytic supply and full conjecture remain open.
 
 The following sections preserve earlier milestones and structural experiments.
 

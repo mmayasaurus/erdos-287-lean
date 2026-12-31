@@ -1,0 +1,2 @@
+# Effective divisor multiplicity
+Inspired by Junlong Xing, *Reciprocal Sums with Denominator Gaps at Most Two*, DOI 10.20944/preprints202612.3473.v1, Lemma 4. By using the project's earlier elementary divisor-power bound, the multiplicity condition in the count-energy inequality now follows from an explicit integer bound depending only on the size of the denominators and chosen positive exponent. This removes that independent hypothesis; carrier supply remains to be established. Lean 4.37.1 staged check, standard axioms only.
