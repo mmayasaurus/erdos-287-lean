@@ -1,0 +1,1 @@
+Lean 4.37.1 verified primality, overlap and joined exclusion theorem, standard axioms only. Exact cutoff 13590*((2*6698434609^357−1)/5000) ≈4.0528024364597518 × 10^3508. Staged replay; full conjecture open.
