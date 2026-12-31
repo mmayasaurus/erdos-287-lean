@@ -1,0 +1,2 @@
+'Erdos287.signed_first_factor_fiber_card' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.inverse_grid_wrap_budget' depends on axioms: [propext, Classical.choice, Quot.sound]
