@@ -1,0 +1,3 @@
+# Weighted carrier phase bounds
+Inspired by Junlong Xing, *Reciprocal Sums with Denominator Gaps at Most Two*, DOI 10.20944/preprints202612.3473.v1, Lemma 4. The nearest-carrier pin and weighted incidence double count now combine with disjoint integer segments to bound the global phase energy, under explicit carrier and local error hypotheses. An arbitrary prefix-feasible weight assignment also controls every selected subset. These are finite deterministic lemmas, not a verification of Xing's analytic estimates or the conjecture.
+Lean 4.37.1 staged replay: XingCarrierFinset, XingCarrierPhase, standard axioms only.

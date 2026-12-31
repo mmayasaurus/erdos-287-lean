@@ -1,0 +1,2 @@
+'Erdos287.carrier_phase_budget' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.carrier_prefix_budget' depends on axioms: [propext, Classical.choice, Quot.sound]
