@@ -1,0 +1,2 @@
+'Erdos287.demand_cube_mono' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.demand_cube_exact_at_full' depends on axioms: [propext, Classical.choice, Quot.sound]

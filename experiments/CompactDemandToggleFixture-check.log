@@ -1,0 +1,4 @@
+'Erdos287.toggle_fixture_witnesses' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.toggle_fixture_card' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.toggle_fixture_rank' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.toggle_fixture_impossible' depends on axioms: [propext, Classical.choice, Quot.sound]
