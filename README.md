@@ -21,9 +21,9 @@ This project is directed and maintained by Maya Tobi, with substantial AI-genera
 
 ## Latest Lean-checked finite bound
 
-**Window 1404 (December 31, 2026): approximately 1.0716006397212041 × 10^3511.** The exact cutoff is `w1404U = 13590 * ((6 * 77131297^445) / 5000)` with natural-number division. The theorem excludes every hypothetical counterexample whose largest denominator is at most this cutoff, without assuming an earlier range.
+**Window 1406 (December 31, 2026): approximately 2.2020787297950621 × 10^3511.** The exact cutoff is `w1406U = 13590 * ((6 * 2612507^547 - 1) / 5000)` with natural-number division. The theorem excludes every hypothetical counterexample whose largest denominator is at most this cutoff, without assuming an earlier range.
 
-- [Latest theorem](https://github.com/mmayasaurus/erdos-287-lean/blob/main/experiments/W1404.lean) and [replay note](https://github.com/mmayasaurus/erdos-287-lean/blob/main/experiments/W1404-replay.md).
+- [Latest theorem](https://github.com/mmayasaurus/erdos-287-lean/blob/main/experiments/W1406.lean) and [replay note](https://github.com/mmayasaurus/erdos-287-lean/blob/main/experiments/W1406-replay.md).
 - Lean 4.37.1 checks the joined theorem using only standard axioms; this is project verification backed by an existing checked dependency chain, not an independent replay or peer-review verdict.
 - Earlier computational certificate: [@sloan111 / Open Math Agents](https://github.com/lefttosolve2/open-math-agents/pull/333331). The project formalized and extended that certificate, then developed additional prime-power windows. The conjecture remains open; the cutoff is finite.
 
@@ -364,6 +364,8 @@ Windows 1400 and 1401 and the [small-toggle exact-rank theorem](experiments/Comp
 Window 1402 and the [multiple-toggle grid rank](experiments/CompactDemandGridRank-REPLAY.md) passed staged checks, proving exact anchor cardinality for bounded common-grid offsets under explicit scale conditions.
 
 Windows 1403 and 1404 and the [common-divisor grid supply](experiments/CompactDemandGridSupply-REPLAY.md) passed staged checks. The latter constructs the toggle offsets directly from divisors of a common grid denominator.
+
+Windows 1405 and 1406 and the [product-grid residue bound](experiments/CompactDemandGridProduct-REPLAY.md) passed staged Lean checks. The new bound multiplies the demand count by the optional grid's distinct numerator count under explicit no-wrap conditions.
 
 The following sections preserve earlier milestones and structural experiments.
 

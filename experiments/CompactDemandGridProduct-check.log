@@ -1,0 +1,2 @@
+'Erdos287.inverse_grid_shift_rigidity_wide' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.inverse_grid_product_rank' depends on axioms: [propext, Classical.choice, Quot.sound]
