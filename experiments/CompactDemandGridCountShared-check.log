@@ -1,0 +1,1 @@
+'Erdos287.narrow_grid_shared_counts' depends on axioms: [propext, Classical.choice, Quot.sound]
