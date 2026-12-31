@@ -21,9 +21,9 @@ This project is directed and maintained by Maya Tobi, with substantial AI-genera
 
 ## Latest Lean-checked finite bound
 
-**Window 1414 (December 31, 2026): approximately 5.2227389148278600 × 10^3512.** The exact cutoff is `w1414U = 13590 * ((2 * 119897333137^317 - 1) / 5000)` with natural-number division. The theorem excludes every hypothetical counterexample whose largest denominator is at most this cutoff, without assuming an earlier range.
+**Window 1416 (December 31, 2026): approximately 1.3002105782238483 × 10^3513.** The exact cutoff is `w1416U = 13590 * ((6 * 77967523^445 - 1) / 5000)` with natural-number division. The theorem excludes every hypothetical counterexample whose largest denominator is at most this cutoff, without assuming an earlier range.
 
-- [Latest theorem](https://github.com/mmayasaurus/erdos-287-lean/blob/main/experiments/W1414.lean) and [replay note](https://github.com/mmayasaurus/erdos-287-lean/blob/main/experiments/W1414-replay.md).
+- [Latest theorem](https://github.com/mmayasaurus/erdos-287-lean/blob/main/experiments/W1416.lean) and [replay note](https://github.com/mmayasaurus/erdos-287-lean/blob/main/experiments/W1416-replay.md).
 - Lean 4.37.1 checks the joined theorem using only standard axioms; this is project verification backed by an existing checked dependency chain, not an independent replay or peer-review verdict.
 - Earlier computational certificate: [@sloan111 / Open Math Agents](https://github.com/lefttosolve2/open-math-agents/pull/333331). The project formalized and extended that certificate, then developed additional prime-power windows. The conjecture remains open; the cutoff is finite.
 
@@ -374,6 +374,8 @@ Windows 1409 and 1410 and the [filtered divisor collision bound](experiments/Com
 Windows 1411 and 1412 and the [modular separation product-rank proof](experiments/CompactDemandGridSeparated-REPLAY.md) passed staged verification. Modular separation suffices for exact product rank without the earlier no-wrap condition.
 
 Windows 1413 and 1414 and the [graph-based separated subfamily bound](experiments/CompactDemandGridGraph-REPLAY.md) passed staged verification. Deleting at most one row per conflicting pair preserves a product lower bound for the original demands.
+
+Windows 1415 and 1416 and the [narrow-grid and prime-331 fixture](experiments/CompactDemandGridFixture331-REPLAY.md) passed staged verification. The reflected witness cube contains 210 distinct completion residues while zero is absent.
 
 The following sections preserve earlier milestones and structural experiments.
 
