@@ -1,0 +1,18 @@
+../../../../restore/sources/CompactDemandAutoGrid.lean:77:10: warning: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+../../../../restore/sources/CompactDemandAutoGrid.lean:82:62: warning: `simp` already closes the goal
+
+Hint: Use `simp` instead of `simpa`:
+  [apply] simp [he]
+
+Note: This linter can be disabled with `set_option linter.unnecessarySimpa false`
+../../../../restore/sources/CompactDemandAutoGrid.lean:84:8: warning: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+'Erdos287.short_cofactor_properties' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.short_grid_properties' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.short_inverse_mod' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.short_grid_weights' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -349,6 +349,8 @@ W1391–W1392 and [balanced all-centre reflection bound](experiments/CompactRefl
 
 [Actual short-prime-row contact rank theorem](experiments/CompactDemandActualContact.lean): four modules passed staged Lean 4.37.1 verification. Under explicit common-grid and weight-normalization hypotheses, an incompatible demand on a short prime row forces a neighbor choice through a minimal incompatible subdemand with the quantitative reflection-based rank bound. W1392 remains the numerical cutoff.
 
+[Automatic prime-row grid and contact theorem](experiments/CompactDemandAutoContact.lean): three modules passed staged Lean 4.37.1 verification. For positive intervals with b<p², the common grid and weights are constructed automatically; the contact theorem applies directly to gap-two sum-one selections with p>2 floor(b/p). The example [7,50] is excluded by a singleton prime-43 row and a prime-11 demand. W1393 remains the numerical cutoff.
+
 The following sections preserve earlier milestones and structural experiments.
 
 Windows 1281–1282 passed staged checks. [Residue-specific neighbor budgets](experiments/CompactResidueProtection.lean) charge at most one free site per omitted neighbor and combine this with the CRT cap. The [23 protected sites](experiments/CompactResidueProtectionFixture.lean) on [350,1600] guarantee conditional 13² gap-safe repair when all omissions carry a prime factor at least 100 and the top-digit test passes. Global starting compatibility and exact unit sum remain open.
