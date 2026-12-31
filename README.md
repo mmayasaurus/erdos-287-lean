@@ -21,9 +21,9 @@ This project is directed and maintained by Maya Tobi, with substantial AI-genera
 
 ## Latest Lean-checked finite bound
 
-**Window 1448 (December 31, 2026): approximately 6.7056555886863100 × 10^3516.** The exact cutoff is `w1448U = 13590 * ((10 * 1773181867231^287) / 5000)` with natural-number division. The theorem excludes every hypothetical counterexample whose largest denominator is at most this cutoff, without assuming an earlier range.
+**Window 1451 (December 31, 2026): approximately 4.1161427057324226 × 10^3517.** The exact cutoff is `w1451U = 13590 * ((2 * 66247089541^325 - 1) / 5000)` with natural-number division. The theorem excludes every hypothetical counterexample whose largest denominator is at most this cutoff, without assuming an earlier range.
 
-- [Latest theorem](https://github.com/mmayasaurus/erdos-287-lean/blob/main/experiments/W1448.lean) and [replay note](https://github.com/mmayasaurus/erdos-287-lean/blob/main/experiments/W1448-replay.md).
+- [Latest theorem](https://github.com/mmayasaurus/erdos-287-lean/blob/main/experiments/W1451.lean) and [replay note](https://github.com/mmayasaurus/erdos-287-lean/blob/main/experiments/W1451-replay.md).
 - Lean 4.37.1 checks the joined theorem using only standard axioms; this is project verification backed by an existing checked dependency chain, not an independent replay or peer-review verdict.
 - Earlier computational certificate: [@sloan111 / Open Math Agents](https://github.com/lefttosolve2/open-math-agents/pull/333331). The project formalized and extended that certificate, then developed additional prime-power windows. The conjecture remains open; the cutoff is finite.
 
@@ -392,6 +392,8 @@ W1445 and W1446 passed staged Lean 4.37.1 checks. `XingCarrierDeletion.lean` and
 W1447 and W1448 passed staged Lean 4.37.1 checks. `XingCarrierNearest.lean` proves the canonical nearest-multiple distance formula and missing-power error inequality, with attribution to Xing. The analytic carrier supply and full conjecture remain open.
 
 The [actual frequency energy theorem](experiments/XingCarrierFrequency.lean) and missing-power choice now pass staged Lean 4.37.1 checks: under explicit divisor-cover and carrier hypotheses, the deletion energy bound applies to actual nearest-multiple distances. This credits Xing's Lemma 4 and does not prove the analytic supply or full conjecture. W1448 remains the verified numerical range.
+
+W1449–W1451 all passed staged Lean 4.37.1 checks after restoring the checked dependency chain from archives and reinstalling the pinned Lean/Mathlib versions. This is a staged replay, not an independent clean build. The full conjecture remains open.
 
 The following sections preserve earlier milestones and structural experiments.
 
