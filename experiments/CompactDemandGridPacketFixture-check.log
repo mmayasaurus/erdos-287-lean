@@ -1,0 +1,3 @@
+'Erdos287.count_packet_choices' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.count_packet_mass' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.count_packet_card_range' depends on axioms: [propext, Classical.choice, Quot.sound]

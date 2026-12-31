@@ -1,0 +1,1 @@
+'Erdos287.packed_grid_count_interval' depends on axioms: [propext, Classical.choice, Quot.sound]

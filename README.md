@@ -21,9 +21,9 @@ This project is directed and maintained by Maya Tobi, with substantial AI-genera
 
 ## Latest Lean-checked finite bound
 
-**Window 1426 (December 31, 2026): approximately 1.3069291917758724 × 10^3514.** The exact cutoff is `w1426U = 13590 * ((2 * 14796713^490 - 1) / 5000)` with natural-number division. The theorem excludes every hypothetical counterexample whose largest denominator is at most this cutoff, without assuming an earlier range.
+**Window 1428 (December 31, 2026): approximately 1.9082251118570404 × 10^3514.** The exact cutoff is `w1428U = 13590 * ((4 * 72378067^447) / 5000)` with natural-number division. The theorem excludes every hypothetical counterexample whose largest denominator is at most this cutoff, without assuming an earlier range.
 
-- [Latest theorem](https://github.com/mmayasaurus/erdos-287-lean/blob/main/experiments/W1426.lean) and [replay note](https://github.com/mmayasaurus/erdos-287-lean/blob/main/experiments/W1426-replay.md).
+- [Latest theorem](https://github.com/mmayasaurus/erdos-287-lean/blob/main/experiments/W1428.lean) and [replay note](https://github.com/mmayasaurus/erdos-287-lean/blob/main/experiments/W1428-replay.md).
 - Lean 4.37.1 checks the joined theorem using only standard axioms; this is project verification backed by an existing checked dependency chain, not an independent replay or peer-review verdict.
 - Earlier computational certificate: [@sloan111 / Open Math Agents](https://github.com/lefttosolve2/open-math-agents/pull/333331). The project formalized and extended that certificate, then developed additional prime-power windows. The conjecture remains open; the cutoff is finite.
 
@@ -385,7 +385,7 @@ Windows 1421 and 1422 and the [circular gap counting identity](experiments/Compa
 
 Windows 1423 and 1424 passed staged Lean verification using only standard axioms.
 
-The circular-grid demand transfer and noncyclic bitset witness theorem are now formally checked, including a 35-site divisor grid with 293,508 consecutive attainable numerators. These are finite conditional tools, not a complete solution. The following sections preserve earlier milestones and structural experiments.
+The circular-grid demand transfer and noncyclic bitset witness theorem are now formally checked, including a 35-site divisor grid with 293,508 consecutive attainable numerators. These are finite conditional tools, not a complete solution. A packed cardinality digit extends the witness checker: 94,236 consecutive numerator values are verified at both 17 and 18 terms; seven disjoint replacement packets give 128 selections at identical mass and eight term counts. The following sections preserve earlier milestones and structural experiments.
 
 Windows 1281–1282 passed staged checks. [Residue-specific neighbor budgets](experiments/CompactResidueProtection.lean) charge at most one free site per omitted neighbor and combine this with the CRT cap. The [23 protected sites](experiments/CompactResidueProtectionFixture.lean) on [350,1600] guarantee conditional 13² gap-safe repair when all omissions carry a prime factor at least 100 and the top-digit test passes. Global starting compatibility and exact unit sum remain open.
 
