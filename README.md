@@ -343,6 +343,8 @@ W1389 and [uniform inverse-reflection demand bound](experiments/CompactReflectio
 
 W1390 and [signed wrap collision bound](experiments/CompactReflectionWrapBudget.lean) passed staged Lean 4.37.1 verification. The collision theorem works for K<p, counting each modular wrap with its own signed divisor bound; the uniform asymptotic demand estimate remains to be assembled.
 
+[Smaller-coefficient reflection demand bound](experiments/CompactReflectionCoeffDemand.lean): five modules passed staged Lean 4.37.1 verification. An elementary pigeonhole construction gives adjustable signed coefficients and an explicit uniform divisor-power bound on the reflected inverse-weight demand excess for K<p, at nonzero reflection centre. W1390 remains the numerical cutoff.
+
 The following sections preserve earlier milestones and structural experiments.
 
 Windows 1281–1282 passed staged checks. [Residue-specific neighbor budgets](experiments/CompactResidueProtection.lean) charge at most one free site per omitted neighbor and combine this with the CRT cap. The [23 protected sites](experiments/CompactResidueProtectionFixture.lean) on [350,1600] guarantee conditional 13² gap-safe repair when all omissions carry a prime factor at least 100 and the top-digit test passes. Global starting compatibility and exact unit sum remain open.

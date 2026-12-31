@@ -1,0 +1,9 @@
+../../../../restore/sources/CompactReflectionCoeffUniform.lean:56:34: warning: This simp argument is unused:
+  Nat.mul_comm
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [Nat.mul_assoc, Nat.mul_left_comm]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'Erdos287.coeff_divisor_power_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.inverse_coeff_uniform' depends on axioms: [propext, Classical.choice, Quot.sound]
