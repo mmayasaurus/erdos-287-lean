@@ -1,0 +1,9 @@
+../../../../restore/sources/CompactDemandGridBits.lean:38:4: warning: This simp argument is unused:
+  decide_eq_true_eq
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [Nat.testBit_and, Nat.testBit_shiftRight, Nat.testBit_two_pow_sub_one] at h
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'Erdos287.positiveBits_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.grid_bits_interval' depends on axioms: [propext, Classical.choice, Quot.sound]
