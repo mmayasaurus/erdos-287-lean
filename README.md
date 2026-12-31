@@ -21,9 +21,9 @@ This project is directed and maintained by Maya Tobi, with substantial AI-genera
 
 ## Latest Lean-checked finite bound
 
-**Window 1418 (December 31, 2026): approximately 2.8122047384187882 × 10^3513.** The exact cutoff is `w1418U = 13590 * ((8 * 9497079601^352 - 1) / 5000)` with natural-number division. The theorem excludes every hypothetical counterexample whose largest denominator is at most this cutoff, without assuming an earlier range.
+**Window 1420 (December 31, 2026): approximately 4.0741433916070664 × 10^3513.** The exact cutoff is `w1420U = 13590 * ((4 * 12476953^495) / 5000)` with natural-number division. The theorem excludes every hypothetical counterexample whose largest denominator is at most this cutoff, without assuming an earlier range.
 
-- [Latest theorem](https://github.com/mmayasaurus/erdos-287-lean/blob/main/experiments/W1418.lean) and [replay note](https://github.com/mmayasaurus/erdos-287-lean/blob/main/experiments/W1418-replay.md).
+- [Latest theorem](https://github.com/mmayasaurus/erdos-287-lean/blob/main/experiments/W1420.lean) and [replay note](https://github.com/mmayasaurus/erdos-287-lean/blob/main/experiments/W1420-replay.md).
 - Lean 4.37.1 checks the joined theorem using only standard axioms; this is project verification backed by an existing checked dependency chain, not an independent replay or peer-review verdict.
 - Earlier computational certificate: [@sloan111 / Open Math Agents](https://github.com/lefttosolve2/open-math-agents/pull/333331). The project formalized and extended that certificate, then developed additional prime-power windows. The conjecture remains open; the cutoff is finite.
 
@@ -378,6 +378,8 @@ Windows 1413 and 1414 and the [graph-based separated subfamily bound](experiment
 Windows 1415 and 1416 and the [narrow-grid and prime-331 fixture](experiments/CompactDemandGridFixture331-REPLAY.md) passed staged verification. The reflected witness cube contains 210 distinct completion residues while zero is absent.
 
 Windows 1417 and 1418 and the [multi-anchor grid certificate](experiments/CompactDemandMultiGrid-REPLAY.md) passed staged verification. Ten explicit anchors and their reflected grids recover the complete 252-residue completion set of the prime-331 fixture.
+
+Windows 1419 and 1420 passed staged Lean verification with standard axioms.
 
 The following sections preserve earlier milestones and structural experiments.
 
