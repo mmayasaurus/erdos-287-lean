@@ -1,0 +1,2 @@
+# Canonical nearest-multiple carrier error
+Inspired by Junlong Xing, *Reciprocal Sums with Denominator Gaps at Most Two*, DOI 10.20944/preprints202612.3473.v1, Lemma 4. The integer nearest-distance formula and missing-power error inequality now use a canonical quotient rather than an assumed nearest integer. Lean 4.37.1 staged check, standard axioms only. The global divisor-cover and analytic supply steps remain separate.
