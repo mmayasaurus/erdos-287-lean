@@ -21,9 +21,9 @@ This project is directed and maintained by Maya Tobi, with substantial AI-genera
 
 ## Latest Lean-checked finite bound
 
-**Window 1523 (December 31, 2026): approximately 4.1392937679927163 × 10^3529.** The exact cutoff is `w1523U = 13590 * ((4 * 9114337^507) / 5000)` with natural-number division. The theorem excludes every hypothetical counterexample whose largest denominator is at most this cutoff, without assuming an earlier range.
+**Window 1525 (December 31, 2026): approximately 7.8697567032800361 × 10^3529.** The exact cutoff is `w1525U = 13590 * ((6 * 11047921^501) / 5000)` with natural-number division. The theorem excludes every hypothetical counterexample whose largest denominator is at most this cutoff, without assuming an earlier range.
 
-- [Latest theorem](https://github.com/mmayasaurus/erdos-287-lean/blob/main/experiments/W1523.lean) and [replay note](https://github.com/mmayasaurus/erdos-287-lean/blob/main/experiments/W1523-replay.md).
+- [Latest theorem](https://github.com/mmayasaurus/erdos-287-lean/blob/main/experiments/W1525.lean) and [replay note](https://github.com/mmayasaurus/erdos-287-lean/blob/main/experiments/W1525-replay.md).
 - Lean 4.37.1 checks the joined theorem using only standard axioms; this is project verification backed by an existing checked dependency chain, not an independent replay or peer-review verdict.
 - Earlier computational certificate: [@sloan111 / Open Math Agents](https://github.com/lefttosolve2/open-math-agents/pull/333331). The project formalized and extended that certificate, then developed additional prime-power windows. The conjecture remains open; the cutoff is finite.
 
@@ -454,6 +454,8 @@ The [quantitative tagged supply](experiments/XingTaggedAlignedSupply.lean) retai
 The [near-full tagged supply](experiments/XingTaggedNearFull.lean) removes the separate band-alignment assumption: at large scales it retains the original smoothness and cardinality exponent for polynomial logarithmic tag budgets and bases coprime to 3 and 5. [Replay note](experiments/XingTaggedNearFull-REPLAY.md). The full Fourier and starting-pattern conditions remain open.
 
 The [complementary tagged carrier theorem](experiments/XingComplementaryUniformContact.lean) now supplies actual smooth carriers for every odd target prime power, using three disjoint alternative tag pairs to avoid both the target and one prescribed contact prime, conditional on the fixed six-prime-free base and scale inequalities. See [replay note](experiments/XingComplementaryUniformContact-REPLAY.md). Uniform energy and the global starting-pattern step remain open.
+
+The [six-prime-free base pool](experiments/XingSixPrimeBasePool.lean) provides the needed bases for complementary tagged rows without asymptotic loss in the smooth-product count. See [replay note](experiments/XingSixPrimeBasePool-REPLAY.md). The global energy and gap-safe starting pattern remain open.
 
 The following sections preserve earlier milestones and structural experiments.
 

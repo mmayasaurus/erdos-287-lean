@@ -1,0 +1,1 @@
+'Erdos287.xing_fixed_avoid_log_supply' depends on axioms: [propext, Classical.choice, Quot.sound]

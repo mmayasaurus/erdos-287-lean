@@ -1,0 +1,1 @@
+'Erdos287.xing_six_prime_base_pool' depends on axioms: [propext, Classical.choice, Quot.sound]
