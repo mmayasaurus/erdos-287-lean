@@ -1,0 +1,1 @@
+Lean 4.37.1 pinned Mathlib v4.37.1, staged W1711 after W1710 with CompanionPair and ReversePowerWindow. Base 107383741 exponent444 cofactor2, Q=2*107383741^444-1, exact cutoff w1711U=13590*((2*107383741^444-1)/5000), natural division, approximately 2.9647401540850611 × 10^3566. Standard axioms only; no independent clean rebuild or all-scale theorem claimed.
