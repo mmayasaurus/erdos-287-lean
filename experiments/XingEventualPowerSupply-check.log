@@ -1,0 +1,1 @@
+'Erdos287.xing_eventual_power_supply' depends on axioms: [propext, Classical.choice, Quot.sound]
