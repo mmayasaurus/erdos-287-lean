@@ -1,0 +1,2 @@
+'Erdos287.xing_four_packet_wr_poly' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.xing_four_packet_wr_sign' depends on axioms: [propext, Classical.choice, Quot.sound]

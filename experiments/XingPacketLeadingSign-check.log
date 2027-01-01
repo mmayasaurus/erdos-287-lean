@@ -1,0 +1,1 @@
+'Erdos287.xing_packet_leading_sign' depends on axioms: [propext, Classical.choice, Quot.sound]

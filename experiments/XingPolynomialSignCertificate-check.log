@@ -1,0 +1,3 @@
+'Erdos287.xing_polynomial_positive_eval' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.xing_packet_wronskian_identity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.xing_packet_wronskian_positive' depends on axioms: [propext, Classical.choice, Quot.sound]
