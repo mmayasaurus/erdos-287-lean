@@ -1,0 +1,11 @@
+../../../../restore/sources/XingCarrierQuotientWidth.lean:10:44: warning: Variable name `hC` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hC
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+../../../../restore/sources/XingCarrierQuotientWidth.lean:44:2: warning: Unused tactic linter: `change v ≤ 2 * C * (v - u)` does not change the goal.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+'Erdos287.xing_quotient_width' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.xing_quotient_width_absorb' depends on axioms: [propext, Classical.choice, Quot.sound]

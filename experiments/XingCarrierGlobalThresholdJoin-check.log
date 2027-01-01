@@ -1,0 +1,1 @@
+'Erdos287.xing_carrier_global_threshold_join' depends on axioms: [propext, Classical.choice, Quot.sound]

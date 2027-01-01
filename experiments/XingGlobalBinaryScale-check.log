@@ -1,0 +1,8 @@
+../../../../restore/sources/XingGlobalBinaryScale.lean:9:36: warning: Variable name `n` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _n
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+'Erdos287.xing_quotient_binary_scale' depends on axioms: [propext]
+'Erdos287.xing_global_threshold' depends on axioms: [propext]
