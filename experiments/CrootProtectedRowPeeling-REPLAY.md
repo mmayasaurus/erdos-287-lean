@@ -1,0 +1,3 @@
+# Croot-style protected row trimming
+Audit of Croot (2003), On a coloring conjecture about unit fractions, Lemma 4 and Proposition 2, https://annals.math.princeton.edu/wp-content/uploads/annals-v157-n2-p04.pdf. Its low-mass row removal charges only the removed mass; unrestricted deletion does not preserve the gap-two geometry of #287. For interior-only deletions, Lean proves an exact necessary and sufficient retained-neighbor condition, and a bound on the mass of overlapping removable rows using their union. The result makes row trimming safe when the full set of removals is protected. Existence of enough such rows remains to be shown, and Croot's proof is not a proof of #287.
+Replay CrootProtectedTrimBudget, CrootProtectedRowPeeling, CrootProtectedThresholdStep.
