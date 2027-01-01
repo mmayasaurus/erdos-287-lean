@@ -1,0 +1,1 @@
+'Erdos287.xing_external_addition_budget' depends on axioms: [propext, choice, Quot.sound]
