@@ -1,0 +1,4 @@
+Lean 4.37.1 pinned Mathlib 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf.
+The finite half-scale exception transfer counts bad starts with multiplicity at most two. If primes occur in (n,n+h] and in ((n+h)/2,(n+h)/2+h], their carriers form an ordered opposite-parity pair within a block of length 3h+2. The dense-start packing and mass transfer give a logarithmic endpoint obstruction whenever the stated exceptional-set counts suffice. The prime supply itself is not established in these modules.
+References: Chaohua Jia, *Almost all short intervals containing prime numbers*, Acta Arithmetica 76 (1996), DOI 10.4064/aa-76-1-21-84; Junlong Xing, *Reciprocal Sums with Denominator Gaps at Most Two*, https://www.preprints.org/manuscript/202612.3473, related parity-wall estimate. No priority or full-conjecture claim.
+All two-scale and logarithmic edge theorems checked with only propext, Classical.choice, Quot.sound on restored checked dependencies.
