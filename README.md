@@ -21,9 +21,9 @@ This project is directed and maintained by Maya Tobi, with substantial AI-genera
 
 ## Latest Lean-checked finite bound
 
-**Window 1458 (December 31, 2026): approximately 2.4153634129229835 × 10^3518.** The exact cutoff is `w1458U = 13590 * ((6 * 5804831^520) / 5000)` with natural-number division. The theorem excludes every hypothetical counterexample whose largest denominator is at most this cutoff, without assuming an earlier range.
+**Window 1459 (December 31, 2026): approximately 2.5923685989363422 × 10^3518.** The exact cutoff is `w1459U = 13590 * ((6 * 3642782152973^280) / 5000)` with natural-number division. The theorem excludes every hypothetical counterexample whose largest denominator is at most this cutoff, without assuming an earlier range.
 
-- [Latest theorem](https://github.com/mmayasaurus/erdos-287-lean/blob/main/experiments/W1458.lean) and [replay note](https://github.com/mmayasaurus/erdos-287-lean/blob/main/experiments/W1458-replay.md).
+- [Latest theorem](https://github.com/mmayasaurus/erdos-287-lean/blob/main/experiments/W1459.lean) and [replay note](https://github.com/mmayasaurus/erdos-287-lean/blob/main/experiments/W1459-replay.md).
 - Lean 4.37.1 checks the joined theorem using only standard axioms; this is project verification backed by an existing checked dependency chain, not an independent replay or peer-review verdict.
 - Earlier computational certificate: [@sloan111 / Open Math Agents](https://github.com/lefttosolve2/open-math-agents/pull/333331). The project formalized and extended that certificate, then developed additional prime-power windows. The conjecture remains open; the cutoff is finite.
 
@@ -404,6 +404,8 @@ W1455 passed staged Lean 4.37.1 checks. The [effective divisor multiplicity theo
 W1456 and W1457 passed staged Lean 4.37.1 checks. The [carrier divisor-cover lemmas](experiments/XingCarrierDivisorCover.lean) verify the maximum-power cover and powersmooth construction from two small squarefree factors and a target prime power. Quantitative supply and the full conjecture remain open.
 
 Xing-inspired target-carrier and odd-LCM lemmas now verify the exact topped-up exponent, bounded prime powers, and the actual odd LCM containing each odd power-smooth carrier. The variable-smoothness supply is still open in this formalization. See [replay](experiments/XingOddLCM-REPLAY.md).
+
+The Xing-inspired explicit interval phase-energy theorem now constructs each carrier from actual smooth multiplier pools and controls divisor multiplicity and arbitrary deletions in normalized rational units. The quantitative variable-smoothness supply and analytic Fourier conclusion remain open. [Replay](experiments/XingIntervalEnergy-REPLAY.md).
 
 The following sections preserve earlier milestones and structural experiments.
 
