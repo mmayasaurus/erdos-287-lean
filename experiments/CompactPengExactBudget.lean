@@ -1,3 +1,4 @@
+/- CORRECTION (2027-01-01): the rendered Peng PDF Lemma 4.1 uses b_s + 4δ², not b_s + 4δ. The calculations below involving the linear-cost expression are hypothetical and establish no discrepancy in the paper. See CompactPengCorrectedLevel.lean. -/
 import CompactPengJointBudget
 namespace Erdos287.CompactPole
 set_option maxHeartbeats 0
