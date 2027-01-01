@@ -1,0 +1,9 @@
+../../../../restore/sources/XingTaggedUniformProduct.lean:26:73: warning: `Finset.prod_le_prod'` has been deprecated: Use `Finset.prod_le_prod` instead
+
+Hint: Replace the deprecated name:
+  Finset.prod_le_prod'̵
+../../../../restore/sources/XingTaggedUniformProduct.lean:27:73: warning: `Finset.prod_le_prod'` has been deprecated: Use `Finset.prod_le_prod` instead
+
+Hint: Replace the deprecated name:
+  Finset.prod_le_prod'̵
+'Erdos287.xing_tagged_uniform_product' depends on axioms: [propext, Classical.choice, Quot.sound]

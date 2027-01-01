@@ -1,0 +1,10 @@
+../../../../restore/sources/XingTaggedGridBarrier.lean:29:48: warning: Variable name `hG` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hG
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+'Erdos287.xing_tag_grid_weight_dvd' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.xing_tag_grid_sum_dvd' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.xing_tag_grid_target_impossible' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.xing_tag_grid_reduced_weight' depends on axioms: [propext, Classical.choice, Quot.sound]
