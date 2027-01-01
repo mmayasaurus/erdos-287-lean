@@ -1,0 +1,2 @@
+# Normalized width-119 finite search
+Lean kernel checked six separate stage transitions on lists of candidate label sets. Normalization fixes two high labels at 55 and 119 and checks the six lower valuation residue pools in [0,174]. All pairwise gcd compatibility tests and the span bound are imposed. Surviving state counts are 3,12,26,46,26,0. This checks the finite normalized search exactly; the general reduction from every width<120 eight-label clique to these states is not yet formalized. The explicit width120 example is already verified.

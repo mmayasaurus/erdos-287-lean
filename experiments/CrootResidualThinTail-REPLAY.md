@@ -1,0 +1,2 @@
+# Croot rotation
+Revisited Croot III, On Unit Fractions with Denominators in Short Intervals (arXiv:math/9904181), particularly the smooth-denominator residual tail. The new finite cardinality lemma uses disjoint adjacent pairs to obtain a necessary covering bound for a gap-safe tail restricted to an arithmetic reservoir. It is a simple geometry constraint, not a claim that Croot's tail is gap-safe or a new solution.
