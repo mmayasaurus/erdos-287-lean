@@ -1,0 +1,1 @@
+'Erdos287.residual_gap_mass_exclusion' depends on axioms: [propext, choice, Quot.sound]
