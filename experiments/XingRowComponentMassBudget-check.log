@@ -1,0 +1,1 @@
+'Erdos287.xing_component_external_mass' depends on axioms: [propext, choice, Quot.sound]

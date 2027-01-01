@@ -1,0 +1,1 @@
+'Erdos287.xing_terminal_component_budget' depends on axioms: [propext, choice, Quot.sound]
