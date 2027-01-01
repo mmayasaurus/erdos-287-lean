@@ -1,0 +1,2 @@
+'Erdos287.peng271_extend' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.peng271_finish' depends on axioms: [propext, Classical.choice, Quot.sound]
