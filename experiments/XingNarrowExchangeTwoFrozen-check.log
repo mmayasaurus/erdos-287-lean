@@ -1,0 +1,1 @@
+'Erdos287.xing_narrow_exchange_two_frozen' depends on axioms: [propext, choice, Quot.sound]
