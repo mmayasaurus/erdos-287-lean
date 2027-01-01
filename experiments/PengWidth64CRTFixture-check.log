@@ -1,0 +1,2 @@
+'Erdos287.width64_first_four_candidates' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.width64_last_color_fails' depends on axioms: [propext, Classical.choice, Quot.sound]
