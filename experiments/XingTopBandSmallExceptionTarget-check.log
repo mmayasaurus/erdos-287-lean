@@ -1,0 +1,7 @@
+../../../../restore/sources/XingTopBandSmallExceptionTarget.lean:23:74: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+../../../../restore/sources/XingTopBandSmallExceptionTarget.lean:23:74: warning: Unused tactic linter: `<;>` can be replaced with `;`.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+'Erdos287.xing_top_band_small_exception_target' depends on axioms: [propext, Classical.choice, Quot.sound]

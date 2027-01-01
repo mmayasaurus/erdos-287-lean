@@ -21,11 +21,13 @@ This project is directed and maintained by Maya Tobi, with substantial AI-genera
 
 ## Latest Lean-checked finite bound
 
-**Window 1591 (January 1, 2027): approximately 9.5531754308778671 × 10^3542.** The exact cutoff is `w1591U = 13590 * ((8 * 925090721^395) / 5000)` with natural-number division. The theorem excludes every hypothetical counterexample whose largest denominator is at most this cutoff, without assuming an earlier range.
+**Window 1593 (January 1, 2027): approximately 2.8524427822254953 × 10^3543.** The exact cutoff is `w1593U = 13590 * ((10 * 1015899478189^295) / 5000)` with natural-number division. The theorem excludes every hypothetical counterexample whose largest denominator is at most this cutoff, without assuming an earlier range.
 
-- [Latest theorem](https://github.com/mmayasaurus/erdos-287-lean/blob/main/experiments/W1591.lean) and [replay note](https://github.com/mmayasaurus/erdos-287-lean/blob/main/experiments/W1591-replay.md).
+- [Latest theorem](https://github.com/mmayasaurus/erdos-287-lean/blob/main/experiments/W1593.lean) and [replay note](https://github.com/mmayasaurus/erdos-287-lean/blob/main/experiments/W1593-replay.md).
 - Lean 4.37.1 checks the joined theorem using only standard axioms; this is project verification backed by an existing checked dependency chain, not an independent replay or peer-review verdict.
 - Earlier computational certificate: [@sloan111 / Open Math Agents](https://github.com/lefttosolve2/open-math-agents/pull/333331). The project formalized and extended that certificate, then developed additional prime-power windows. The conjecture remains open; the cutoff is finite.
+
+Windows 1592–1593 passed staged verification. [The exception-robust target cap](experiments/XingTopBandSmallExceptionTarget.lean) allows missing sites in the prime-double pool and preserves a loss of at least 1/(24 log M) under its exception budget, excluding monotone exact correction when the geometric slack is smaller.
 
 Windows 1590–1591 passed staged verification. [The top-band density loss](experiments/XingTopBandDensityRealLoss.lean) proves an unavailable mass of at least 1/(12 log M) for a monotone correction pool containing the prime-double band under the specified smooth-grid and interval assumptions.
 
