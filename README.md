@@ -21,11 +21,13 @@ This project is directed and maintained by Maya Tobi, with substantial AI-genera
 
 ## Latest Lean-checked finite bound
 
-**Window 1577 (January 1, 2027): approximately 2.3405931498788287 × 10^3540.** The exact cutoff is `w1577U = 13590 * ((6 * 10615496173^353) / 5000)` with natural-number division. The theorem excludes every hypothetical counterexample whose largest denominator is at most this cutoff, without assuming an earlier range.
+**Window 1579 (January 1, 2027): approximately 4.6952019103476043 × 10^3540.** The exact cutoff is `w1579U = 13590 * ((4 * 4770427^530) / 5000)` with natural-number division. The theorem excludes every hypothetical counterexample whose largest denominator is at most this cutoff, without assuming an earlier range.
 
-- [Latest theorem](https://github.com/mmayasaurus/erdos-287-lean/blob/main/experiments/W1577.lean) and [replay note](https://github.com/mmayasaurus/erdos-287-lean/blob/main/experiments/W1577-replay.md).
+- [Latest theorem](https://github.com/mmayasaurus/erdos-287-lean/blob/main/experiments/W1579.lean) and [replay note](https://github.com/mmayasaurus/erdos-287-lean/blob/main/experiments/W1579-replay.md).
 - Lean 4.37.1 checks the joined theorem using only standard axioms; this is project verification backed by an existing checked dependency chain, not an independent replay or peer-review verdict.
 - Earlier computational certificate: [@sloan111 / Open Math Agents](https://github.com/lefttosolve2/open-math-agents/pull/333331). The project formalized and extended that certificate, then developed additional prime-power windows. The conjecture remains open; the cutoff is finite.
+
+Windows 1578–1579 passed staged verification. [The exact directed-contact criterion](experiments/XingRestoreDirectedContacts.lean) and [actual row-exit theorem](experiments/XingActualLogRowExit.lean) prove that a changed logarithmic-height row in a minimum-support exact correction must have a directed dependency chain to a removed site outside the specified disjoint row family. This is a restriction on corrections under stated hypotheses, not a full conjecture proof.
 
 Windows 1576–1577 passed staged verification. [The closed logarithmic-row component theorem](experiments/XingActualClosedLogComponent.lean) proves that a minimum-support exact repair leaves an entire closed component of disjoint prime-power rows unchanged under the stated height and missing-digit hypotheses. Arbitrary internal contact cycles are covered; the exterior contact condition is essential.
 

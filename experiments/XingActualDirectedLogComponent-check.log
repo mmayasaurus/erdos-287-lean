@@ -1,0 +1,1 @@
+'Erdos287.xing_actual_directed_log_component' depends on axioms: [propext, choice, Quot.sound]

@@ -1,0 +1,1 @@
+'Erdos287.xing_restore_directed_contacts' depends on axioms: [propext, choice, Quot.sound]
