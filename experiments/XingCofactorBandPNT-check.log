@@ -1,0 +1,1 @@
+'Erdos287.xing_cofactor_band_pnt' depends on axioms: [propext, choice, Quot.sound]

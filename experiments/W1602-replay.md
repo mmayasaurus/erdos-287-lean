@@ -1,0 +1,4 @@
+# Window 1602
+Lean 4.37.1 staged checks of W1600–W1602 using previously checked W1599. Exact cutoff 13590*((2*43550027^464−1)/5000) ≈ 1.6823266189794328 × 10^3545. Standard axioms only; no independent clean replay or full conjecture claimed.
+
+Structural developments: PengExactContactFiber gives the uniqueness of fixed-gap contact cofactors and combines the divisor-power bound with Peng's coefficient-neighbor obstruction. XingVariableCofactorLoss and XingCofactorBandSum allow variable cofactor menus over disjoint prime bands. XingCofactorBandPNT derives the corresponding loss from ordinary PNT, and XingGrowingLossBands yields a conditional loss of N/(32 log M) for any fixed N, at sufficiently large M, with the stated small-grid and upper-half pool conditions. These do not guarantee a compatible starting pattern or exclude all exact sums. The threshold depends on N.
