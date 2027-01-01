@@ -1,0 +1,5 @@
+'Erdos287.cross_packet_sites_subset' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.cross_packet_card' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.cross_packet_mass' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.cross_packet_result' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.cross_row_packet_grid' depends on axioms: [propext, Classical.choice, Quot.sound]

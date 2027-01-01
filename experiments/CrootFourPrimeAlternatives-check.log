@@ -1,0 +1,6 @@
+'Erdos287.cross_four_mass' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.cross_four_geometry' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.cross_four_digits' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.cross_four_distinct' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.cross_four_reserve' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.cross_four_card' depends on axioms: [propext, Classical.choice, Quot.sound]
