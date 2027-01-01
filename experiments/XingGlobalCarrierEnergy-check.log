@@ -1,0 +1,1 @@
+'Erdos287.xing_global_carrier_energy' depends on axioms: [propext, Classical.choice, Quot.sound]
