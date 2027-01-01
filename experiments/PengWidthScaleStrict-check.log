@@ -1,0 +1,1 @@
+'Erdos287.peng_power_width_strict' depends on axioms: [propext, Classical.choice, Quot.sound]
