@@ -1,0 +1,1 @@
+'Erdos287.peng_finite_edge_translation_generic' depends on axioms: [propext, Classical.choice, Quot.sound]

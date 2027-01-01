@@ -1,0 +1,2 @@
+'Erdos287.peng_finset_modEq_lcm_generic' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.peng_finite_crt_generic' depends on axioms: [propext, Classical.choice, Quot.sound]
