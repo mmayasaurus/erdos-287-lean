@@ -1,0 +1,2 @@
+# Window 1615
+Lean 4.37.1 staged checks using previously checked W1611. W1612 was checked separately; W1614 overlaps W1611 directly; W1615 joins W1614, so the continuous bound does not depend on W1612. Exact cutoff 13590*((4*4508297^533−1)/5000) ≈ 4.2167909490732166 × 10^3547. Standard axioms only; no independent clean replay or full conjecture claimed. The unused W1613 candidate failed its overlap with W1611 and is not included.
