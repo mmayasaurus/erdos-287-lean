@@ -1,0 +1,1 @@
+Lean 4.37.1, pinned Mathlib v4.37.1. Base 1368885971, exponent 391, cofactor 8, Q=8*1368885971^391+1. Exact cutoff w1748U=13590*((8*1368885971^391)/5000), natural division, approximately 4.5388209236831156 × 10^3573. W1695–W1748 replayed on restored checked dependencies; standard axioms only. No independent clean rebuild or all-scale theorem claimed.
