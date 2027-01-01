@@ -1,0 +1,1 @@
+'Erdos287.peng_width_color_log' depends on axioms: [propext, Classical.choice, Quot.sound]
