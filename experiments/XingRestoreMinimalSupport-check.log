@@ -1,0 +1,10 @@
+../../../../restore/sources/XingRestoreMinimalSupport.lean:33:44: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+../../../../restore/sources/XingRestoreMinimalSupport.lean:33:40: warning: Unused tactic linter: `<;>` can be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+../../../../restore/sources/XingRestoreMinimalSupport.lean:33:44: warning: Unused tactic linter: `tauto` is never executed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+'Erdos287.xing_restore_minimal_support' depends on axioms: [propext, choice, Quot.sound]
