@@ -1,0 +1,1 @@
+'Erdos287.xing_signed_row_multidigit_exact' depends on axioms: [propext, choice, Quot.sound]

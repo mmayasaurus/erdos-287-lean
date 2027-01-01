@@ -1,0 +1,1 @@
+'Erdos287.xing_actual_lcm_digit_fixture' depends on axioms: [propext, choice, Quot.sound]
