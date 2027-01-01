@@ -1,0 +1,3 @@
+'Erdos287.xing_top_mod_dp_image' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.xing_top_mod_dp_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.xing_top_mod_dp_card' depends on axioms: [propext, Classical.choice, Quot.sound]

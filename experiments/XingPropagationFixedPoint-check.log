@@ -1,0 +1,2 @@
+'Erdos287.xing_propagate_monotone' depends on axioms: [propext, choice, Quot.sound]
+'Erdos287.xing_propagate_progress' depends on axioms: [propext, choice, Quot.sound]

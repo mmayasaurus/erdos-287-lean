@@ -1,0 +1,2 @@
+'Erdos287.xing_pinned_mod_fixture' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.xing_pinned_mod_interval_pass' does not depend on any axioms

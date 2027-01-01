@@ -1,0 +1,2 @@
+'Erdos287.xing_top_sum_dp_complete' depends on axioms: [propext, choice, Quot.sound]
+'Erdos287.xing_interval_reject_implies_mod' depends on axioms: [propext, choice, Quot.sound]

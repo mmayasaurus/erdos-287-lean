@@ -1,0 +1,3 @@
+'Erdos287.xing_executable_reject_5_15' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.xing_exec_reject_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.xing_executable_5_15_excluded' depends on axioms: [propext, Classical.choice, Quot.sound]

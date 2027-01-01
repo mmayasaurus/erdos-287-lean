@@ -1,0 +1,1 @@
+'Erdos287.xing_mod_reject_reduced' depends on axioms: [propext, choice, Quot.sound]

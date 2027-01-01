@@ -1,0 +1,1 @@
+'Erdos287.xing_mod_cap_reduction' depends on axioms: [propext, choice, Quot.sound]

@@ -1,0 +1,2 @@
+'Erdos287.xing_mod_domain_subset' depends on axioms: [propext, choice, Quot.sound]
+'Erdos287.xing_mod_pin_contains' depends on axioms: [propext, choice, Quot.sound]

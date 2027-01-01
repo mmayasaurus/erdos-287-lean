@@ -1,0 +1,1 @@
+'Erdos287.xing_executable_propagate_sound' depends on axioms: [propext, Classical.choice, Quot.sound]

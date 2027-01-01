@@ -1,0 +1,2 @@
+'Erdos287.xing_exec_iterate_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.xing_exec_conflict' depends on axioms: [propext, Classical.choice, Quot.sound]
