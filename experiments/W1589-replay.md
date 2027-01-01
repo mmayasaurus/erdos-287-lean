@@ -1,0 +1,4 @@
+# Window 1589
+Lean 4.37.1 staged check of W1589 after restoring W1588. Exact cutoff 13590*((4*832721957^397−1)/5000) ≈ 2.9841171274934400 × 10^3542. Standard axioms only; no independent clean replay or full conjecture claimed.
+
+XingTopBandReserveMassCap eliminates all missing top-third prime-power sites from a monotone correction without needing logarithmic height hypotheses. XingTopBandReserveFixture and XingTopBandTwoCarrierFixture verify two actual gap-safe families, 4–10 and 24–64, where the complete optional pool could cross 1, but omitting the frozen high-prime carriers drops the maximum below 1. The second has two carriers 31 and 62 for prime 31, not just a single uniquely occupied row. These examples lie inside previously verified coverage; the new cap is a reusable local obstruction, not a full conjecture resolution.
