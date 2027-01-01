@@ -1,0 +1,2 @@
+'Erdos287.peng_gcd_lcm_distribute' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.peng_gcd_finset_lcm' depends on axioms: [propext, Classical.choice, Quot.sound]
