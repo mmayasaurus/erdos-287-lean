@@ -1,0 +1,2 @@
+'Erdos287.croot_independent_row_union_guards' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.croot_parity_row_union_guards' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,18 @@
+../../../../restore/sources/XingHomogeneousInterval.lean:29:6: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+../../../../restore/sources/XingHomogeneousInterval.lean:29:2: warning: Unused tactic linter: `<;>` can be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+../../../../restore/sources/XingHomogeneousInterval.lean:29:6: warning: Unused tactic linter: `ring` is never executed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+../../../../restore/sources/XingHomogeneousInterval.lean:52:4: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+../../../../restore/sources/XingHomogeneousInterval.lean:52:4: warning: Unused tactic linter: `<;>` can be replaced with `;`.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+'Erdos287.xing_interval_homogeneous_eval' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.xing_interval_homogeneous_positive' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.xing_packet_homogeneous_sign' depends on axioms: [propext, Classical.choice, Quot.sound]

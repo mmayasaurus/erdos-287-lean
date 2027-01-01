@@ -1,0 +1,16 @@
+../../../../restore/sources/XingTriplePacketExactChart.lean:29:4: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+../../../../restore/sources/XingTriplePacketExactChart.lean:34:4: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+../../../../restore/sources/XingTriplePacketExactChart.lean:29:4: warning: Unused tactic linter: `<;>` can be replaced with `;`.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+../../../../restore/sources/XingTriplePacketExactChart.lean:34:4: warning: Unused tactic linter: `<;>` can be replaced with `;`.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+'Erdos287.xing_three_cross_poly_identity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.xing_three_cross_middle_positive' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.xing_three_cross_tail_negative' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.xing_three_cross_exact_integer_chart' depends on axioms: [propext, Classical.choice, Quot.sound]
