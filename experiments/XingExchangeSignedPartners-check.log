@@ -1,0 +1,13 @@
+../../../../restore/sources/XingExchangeSignedPartners.lean:12:20: warning: Variable name `hpn` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hpn
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+../../../../restore/sources/XingExchangeSignedPartners.lean:12:32: warning: Variable name `hpm` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hpm
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+'Erdos287.xing_two_carrier_signed_cancel' depends on axioms: [propext, choice, Quot.sound]

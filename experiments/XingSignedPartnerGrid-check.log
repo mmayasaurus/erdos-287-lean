@@ -1,0 +1,14 @@
+../../../../restore/sources/XingSignedPartnerGrid.lean:43:72: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+../../../../restore/sources/XingSignedPartnerGrid.lean:43:43: warning: Unused tactic linter: `push_cast` does not change the goal.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+../../../../restore/sources/XingSignedPartnerGrid.lean:43:68: warning: Unused tactic linter: `<;>` can be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+../../../../restore/sources/XingSignedPartnerGrid.lean:43:72: warning: Unused tactic linter: `ring` is never executed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+'Erdos287.xing_signed_fraction_power' depends on axioms: [propext, choice, Quot.sound]
+'Erdos287.xing_two_signed_cofactor_condition' depends on axioms: [propext, choice, Quot.sound]

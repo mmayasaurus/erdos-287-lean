@@ -1,0 +1,1 @@
+'Erdos287.xing_exchange_top_third_exclusion' depends on axioms: [propext, choice, Quot.sound]

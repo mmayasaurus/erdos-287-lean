@@ -1,0 +1,2 @@
+'Erdos287.xing_exchange_cross_block' depends on axioms: [propext, choice, Quot.sound]
+'Erdos287.xing_exchange_isolated_block_freeze' depends on axioms: [propext, choice, Quot.sound]

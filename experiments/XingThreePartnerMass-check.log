@@ -1,0 +1,1 @@
+'Erdos287.xing_exchange_two_partner_mass' depends on axioms: [propext, choice, Quot.sound]
