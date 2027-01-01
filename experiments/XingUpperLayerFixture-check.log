@@ -1,0 +1,2 @@
+'Erdos287.xing_joint_dyadic_4_9' depends on axioms: [propext, choice, Quot.sound]
+'Erdos287.xing_joint_dyadic_first_digit_accepts' depends on axioms: [propext, choice, Quot.sound]

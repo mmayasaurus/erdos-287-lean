@@ -1,0 +1,1 @@
+'Erdos287.xing_upper_layer_rescale' depends on axioms: [propext, choice, Quot.sound]
