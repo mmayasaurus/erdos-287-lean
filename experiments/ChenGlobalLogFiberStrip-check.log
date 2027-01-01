@@ -1,0 +1,8 @@
+../../../../restore/sources/ChenGlobalLogFiberStrip.lean:12:5: warning: Variable name `hF` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hF
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+'Erdos287.xing_global_log_fiber_strip' depends on axioms: [propext, choice, Quot.sound]
+'Erdos287.xing_gap_log_fiber_strip' depends on axioms: [propext, choice, Quot.sound]

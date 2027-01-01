@@ -1,0 +1,2 @@
+'Erdos287.cross_gap_iff_demands' depends on axioms: [propext, choice, Quot.sound]
+'Erdos287.row_gap_cross_demand_exact' depends on axioms: [propext, choice, Quot.sound]

@@ -1,0 +1,8 @@
+../../../../restore/sources/ChenGapFiberUpper.lean:29:27: warning: Variable name `hd` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hd
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+'Erdos287.gap_log_row_fiber_upper' depends on axioms: [propext, choice, Quot.sound]
+'Erdos287.xing_log_row_integer_fiber_remove' depends on axioms: [propext, choice, Quot.sound]

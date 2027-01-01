@@ -1,0 +1,1 @@
+'Erdos287.reciprocal_mass_local_filter_factor' depends on axioms: [propext, choice, Quot.sound]
