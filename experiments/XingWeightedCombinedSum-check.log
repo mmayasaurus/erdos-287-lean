@@ -1,0 +1,1 @@
+'Erdos287.xing_weighted_combined_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
