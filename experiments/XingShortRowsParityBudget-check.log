@@ -1,0 +1,1 @@
+'Erdos287.xing_short_rows_parity_budget' depends on axioms: [propext, Classical.choice, Quot.sound]

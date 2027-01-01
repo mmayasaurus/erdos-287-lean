@@ -1,0 +1,1 @@
+'Erdos287.xing_large_prime_double_contact' depends on axioms: [propext, Classical.choice, Quot.sound]
