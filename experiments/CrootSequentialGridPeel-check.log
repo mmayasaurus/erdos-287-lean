@@ -1,0 +1,2 @@
+'Erdos287.croot_grid_trace_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.croot_grid_trace_remove' depends on axioms: [propext, Classical.choice, Quot.sound]

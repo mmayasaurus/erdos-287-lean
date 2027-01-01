@@ -1,0 +1,4 @@
+'Erdos287.croot_high_fixture_mass' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.croot_high_fixture_small_grid' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.croot_high_fixture_gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.croot_high_fixture_transfer' depends on axioms: [propext, Classical.choice, Quot.sound]

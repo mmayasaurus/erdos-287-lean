@@ -1,0 +1,1 @@
+'Erdos287.croot_triple_union_grid_iff' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,6 @@
+'Erdos287.cross_row_packet_disjoint' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.cross_row_mass_equal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.cross_row_compensation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.cross_row_trim_geometry' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.cross_row_trim_digits' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.cross_row_trim_high' depends on axioms: [propext, Classical.choice, Quot.sound]

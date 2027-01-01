@@ -1,0 +1,3 @@
+# Cross-row reciprocal-mass compensation
+On the existing mrA interval [100,730], delete either A={232,248,290,348,406,496} or B={186,232,310,406,464,620}. Each removes exactly 997/52080 using six sites, with opposite changes 207669/49840560 between prime-29 and prime-31 row masses. Lean verifies gap safety, the two scaled-numerator divisibilities, existing high-layer divisibility, and disjointness from the reserved packet sites. Removing either leaves both primes cleared. The 87-mass composition is not yet verified; this is a local fixture, not a solution.
+Replay CrootCrossRowCompensation. Staged Lean 4.37.1, standard axioms only.
