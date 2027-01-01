@@ -1,0 +1,14 @@
+../../../../restore/sources/XingAdaptiveForbiddenSet.lean:17:33: warning: Variable name `hJ` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hJ
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+../../../../restore/sources/XingAdaptiveForbiddenSet.lean:31:24: warning: Variable name `hn` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hn
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+'Erdos287.xing_adaptive_forbidden_disjoint' depends on axioms: [propext, choice, Quot.sound]
+'Erdos287.xing_adaptive_forbidden_protection' depends on axioms: [propext, choice, Quot.sound]

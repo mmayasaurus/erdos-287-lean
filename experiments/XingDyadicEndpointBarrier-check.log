@@ -1,0 +1,7 @@
+../../../../restore/sources/XingDyadicEndpointBarrier.lean:23:6: warning: `simp` already closes the goal
+
+Hint: Use `simp` instead of `simpa`:
+  [apply] simp [hj0] at hl
+
+Note: This linter can be disabled with `set_option linter.unnecessarySimpa false`
+'Erdos287.xing_dyadic_endpoint_barrier' depends on axioms: [propext, Classical.choice, Quot.sound]

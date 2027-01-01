@@ -1,0 +1,1 @@
+'Erdos287.xing_short_subset_adaptive' depends on axioms: [propext, Classical.choice, Quot.sound]

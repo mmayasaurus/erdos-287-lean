@@ -1,0 +1,2 @@
+'Erdos287.xing_grid_union_compat' depends on axioms: [propext, choice, Quot.sound]
+'Erdos287.xing_grid_fill_clear' depends on axioms: [propext, choice, Quot.sound]

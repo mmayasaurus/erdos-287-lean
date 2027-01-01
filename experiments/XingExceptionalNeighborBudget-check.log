@@ -1,0 +1,4 @@
+../../../../restore/sources/XingExceptionalNeighborBudget.lean:28:4: warning: `push Not` made no progress at `h✝`
+../../../../restore/sources/XingExceptionalNeighborBudget.lean:33:4: warning: `push Not` made no progress at `h✝`
+'Erdos287.xing_neighbor_charge_card' depends on axioms: [propext, choice, Quot.sound]
+'Erdos287.xing_exceptional_neighbors_selected' depends on axioms: [propext, choice, Quot.sound]

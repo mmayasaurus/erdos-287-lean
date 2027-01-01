@@ -1,0 +1,1 @@
+'Erdos287.xing_adaptive_residual_join' depends on axioms: [propext, choice, Quot.sound]
