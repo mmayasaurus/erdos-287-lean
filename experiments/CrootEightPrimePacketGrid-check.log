@@ -1,0 +1,4 @@
+'Erdos287.eight_packet_reserve' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.eight_packet_result' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.eight_packet_distinct' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.eight_packet_grid' depends on axioms: [propext, Classical.choice, Quot.sound]

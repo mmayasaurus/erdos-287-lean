@@ -21,9 +21,9 @@ This project is directed and maintained by Maya Tobi, with substantial AI-genera
 
 ## Latest Lean-checked finite bound
 
-**Window 1696 (January 1, 2027): approximately 2.3465036163784754 × 10^3563.** The exact cutoff is `w1696U = 13590 * ((6 * 31570397^475 - 1) / 5000)` with natural-number division. The theorem excludes every hypothetical counterexample whose largest denominator is at most this cutoff, without assuming an earlier range.
+**Window 1701 (January 1, 2027): approximately 2.0727458374945381 × 10^3564.** The exact cutoff is `w1701U = 13590 * ((2 * 22220115745439^267) / 5000)` with natural-number division. The theorem excludes every hypothetical counterexample whose largest denominator is at most this cutoff, without assuming an earlier range.
 
-- [Latest theorem](https://github.com/mmayasaurus/erdos-287-lean/blob/main/experiments/W1696.lean) and [replay note](https://github.com/mmayasaurus/erdos-287-lean/blob/main/experiments/W1696-replay.md).
+- [Latest theorem](https://github.com/mmayasaurus/erdos-287-lean/blob/main/experiments/W1701.lean) and [replay note](https://github.com/mmayasaurus/erdos-287-lean/blob/main/experiments/W1701-replay.md).
 - Lean 4.37.1 checks the joined theorem using only standard axioms; this is project verification backed by an existing checked dependency chain, not an independent replay or peer-review verdict.
 - Earlier computational certificate: [@sloan111 / Open Math Agents](https://github.com/lefttosolve2/open-math-agents/pull/333331). The project formalized and extended that certificate, then developed additional prime-power windows. The conjecture remains open; the cutoff is finite.
 
