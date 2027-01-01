@@ -1,0 +1,1 @@
+Lean 4.37.1 pinned Mathlib v4.37.1, staged W1705 after W1704 with CompanionPair and ReversePowerWindow. Base 631242151 exponent405 cofactor2, Q=2*631242151^405-1, exact w1705U=13590*((2*631242151^405-1)/5000), natural division, approximately 6.5261315411978485 × 10^3564. Standard axioms only; no independent rebuild or all-scale result.
