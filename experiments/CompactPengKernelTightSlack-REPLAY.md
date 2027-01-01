@@ -1,0 +1,3 @@
+# Tighter kernel slack calculation
+
+For a candidate modification of Peng's Lemma 3.2, the mean budget changes from 0.9δ to 0.99δ and the cutoff to 0.995δ. Chebyshev's variance-to-distance-squared factor is exactly 39204/(log k)^2; the remaining rounding allowance works for log k > 800. The existing target moment budgets 2750 and 59000 are then reached at candidate log₂ k values 12.9 million and 86.4 billion. The rational variance and ratio bounds pass the original tolerance. Seven assertions checked in Lean 4.37.1 with the standard axioms. The modified kernel's integral and analytic estimates still require proof, and this is not a new final cutoff.
