@@ -1,0 +1,11 @@
+../../../../restore/sources/XingSmoothProducts.lean:70:10: warning: `Finset.prod_le_prod'` has been deprecated: Use `Finset.prod_le_prod` instead
+
+Hint: Replace the deprecated name:
+  Finset.prod_le_prod'̵
+../../../../restore/sources/XingSmoothProducts.lean:73:10: warning: `Finset.prod_le_prod'` has been deprecated: Use `Finset.prod_le_prod` instead
+
+Hint: Replace the deprecated name:
+  Finset.prod_le_prod'̵
+'Erdos287.xing_prime_subset_factorization' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.xing_prime_subset_inj' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.xing_squarefree_product_band' depends on axioms: [propext, Classical.choice, Quot.sound]
