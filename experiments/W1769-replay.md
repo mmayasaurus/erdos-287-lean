@@ -1,0 +1,1 @@
+Lean 4.37.1, pinned Mathlib v4.37.1. Exact cutoff w1769U=13590*(( 10*93107001000427^256)/5000), natural division, approximately 3.1169369431681726E+3577. W1695–W1769 replayed on restored checked dependencies. Standard axioms only. No independent clean rebuild or all-scale theorem claimed.
