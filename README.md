@@ -21,9 +21,9 @@ This project is directed and maintained by Maya Tobi, with substantial AI-genera
 
 ## Latest Lean-checked finite bound
 
-**Window 1510 (December 31, 2026): approximately 2.0865140856824341 × 10^3526.** The exact cutoff is `w1510U = 13590 * ((6 * 35351597^467 - 1) / 5000)` with natural-number division. The theorem excludes every hypothetical counterexample whose largest denominator is at most this cutoff, without assuming an earlier range.
+**Window 1514 (December 31, 2026): approximately 2.8102768508003228 × 10^3527.** The exact cutoff is `w1514U = 13590 * ((6 * 1043535637^391 - 1) / 5000)` with natural-number division. The theorem excludes every hypothetical counterexample whose largest denominator is at most this cutoff, without assuming an earlier range.
 
-- [Latest theorem](https://github.com/mmayasaurus/erdos-287-lean/blob/main/experiments/W1510.lean) and [replay note](https://github.com/mmayasaurus/erdos-287-lean/blob/main/experiments/W1510-replay.md).
+- [Latest theorem](https://github.com/mmayasaurus/erdos-287-lean/blob/main/experiments/W1514.lean) and [replay note](https://github.com/mmayasaurus/erdos-287-lean/blob/main/experiments/W1514-replay.md).
 - Lean 4.37.1 checks the joined theorem using only standard axioms; this is project verification backed by an existing checked dependency chain, not an independent replay or peer-review verdict.
 - Earlier computational certificate: [@sloan111 / Open Math Agents](https://github.com/lefttosolve2/open-math-agents/pull/333331). The project formalized and extended that certificate, then developed additional prime-power windows. The conjecture remains open; the cutoff is finite.
 
@@ -446,6 +446,8 @@ The [exact residual join](experiments/XingProtectedResidualJoin.lean) connects t
 The [short-row parity budget](experiments/XingShortRowsParityBudget.lean) shows why the sparse dyadic parity wall alone cannot satisfy the exact odd-grid residual: ordinary-prime doubles in the top third force a forbidden-even set of cardinality at least M/(12 log M) at large scales under the stated geometry. The exact quotient also excludes short prime rows and their adjacent forbidden contacts. See the [replay note](experiments/XingShortRowsParityBudget-REPLAY.md); no full conjecture proof is claimed.
 
 The [logarithmic short-row lemma](experiments/XingLogShortRow.lean) extends the exact odd-grid exclusion to every ordinary prime row with cofactor count bounded by K, provided 7K < log p and the displayed scale conditions hold. This uses the classical Chebyshev LCM estimate and further constrains the initial pattern; it does not settle the remaining full-grid compatibility.
+
+The [tagged carrier supply](experiments/XingTaggedActualCarrier.lean) uses CRT classes to protect both neighbors of a smooth carrier against short ordinary-prime contacts, with an explicit squarefree and target-prime-free count. The displayed width and smoothness conditions still need to be assembled uniformly into the full Fourier pool and starting pattern. See the [replay note](experiments/XingTaggedActualCarrier-REPLAY.md).
 
 The following sections preserve earlier milestones and structural experiments.
 

@@ -1,0 +1,17 @@
+../../../../restore/sources/XingTaggedNeighborProtection.lean:35:2: warning: Try this: 
+  haveI̵
+
+The goal is a proposition, so `have` is preferred over `haveI`.
+The difference between `have` and `haveI` is that `haveI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+../../../../restore/sources/XingTaggedNeighborProtection.lean:25:43: warning: Variable name `hA` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hA
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+'Erdos287.xing_tag_excludes_short_contact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.xing_double_tag_contact_free' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.xing_neighbor_tag_class' depends on axioms: [propext, Classical.choice, Quot.sound]

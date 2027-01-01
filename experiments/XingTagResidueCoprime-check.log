@@ -1,0 +1,1 @@
+'Erdos287.xing_odd_neighbor_tag_class' depends on axioms: [propext, Classical.choice, Quot.sound]
