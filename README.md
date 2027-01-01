@@ -21,9 +21,9 @@ This project is directed and maintained by Maya Tobi, with substantial AI-genera
 
 ## Latest Lean-checked finite bound
 
-**Window 1501 (December 31, 2026): approximately 5.4089576271686865 × 10^3524.** The exact cutoff is `w1501U = 13590 * ((2 * 1562298917843^289) / 5000)` with natural-number division. The theorem excludes every hypothetical counterexample whose largest denominator is at most this cutoff, without assuming an earlier range.
+**Window 1504 (December 31, 2026): approximately 1.3821753008739424 × 10^3525.** The exact cutoff is `w1504U = 13590 * ((2 * 40526808852821^259) / 5000)` with natural-number division. The theorem excludes every hypothetical counterexample whose largest denominator is at most this cutoff, without assuming an earlier range.
 
-- [Latest theorem](https://github.com/mmayasaurus/erdos-287-lean/blob/main/experiments/W1501.lean) and [replay note](https://github.com/mmayasaurus/erdos-287-lean/blob/main/experiments/W1501-replay.md).
+- [Latest theorem](https://github.com/mmayasaurus/erdos-287-lean/blob/main/experiments/W1504.lean) and [replay note](https://github.com/mmayasaurus/erdos-287-lean/blob/main/experiments/W1504-replay.md).
 - Lean 4.37.1 checks the joined theorem using only standard axioms; this is project verification backed by an existing checked dependency chain, not an independent replay or peer-review verdict.
 - Earlier computational certificate: [@sloan111 / Open Math Agents](https://github.com/lefttosolve2/open-math-agents/pull/333331). The project formalized and extended that certificate, then developed additional prime-power windows. The conjecture remains open; the cutoff is finite.
 
@@ -440,6 +440,8 @@ The actual cyclic weighted minor-arc norm is now bounded on both positive and ne
 The independent smooth-grid exact-target theorem now follows from relative Gaussian positivity in the central arcs and the previously proved cyclic minor-arc bound. Exact rational equality holds for a grid target that is the mean of probabilities in [1/4,3/4] when total pool mass is less than one. This does not yet impose the original gap condition or establish its required starting pattern. See [exact grid replay notes](experiments/XingDyadicExactGrid-REPLAY.md).
 
 The smooth-grid exact target theorem now covers protected gap-safe corrections, including scaling to an even reserve and a parity baseline that permits a sparse set of forced even omissions. The exact residual and initial compatibility remain assumptions. See [gap-safe correction replay notes](experiments/XingDyadicParityWall-REPLAY.md).
+
+The [exact residual join](experiments/XingProtectedResidualJoin.lean) connects the Xing-inspired protected reserve to the full scaled numerator: grid membership is equivalent to a precise LCM-quotient divisibility test, including all dyadic layers. A gap-safe initial pattern satisfying that test and the middle mass window gives an exact correction; jointly establishing these starting hypotheses remains open. See the [replay note](experiments/XingProtectedResidualJoin-REPLAY.md).
 
 The following sections preserve earlier milestones and structural experiments.
 
