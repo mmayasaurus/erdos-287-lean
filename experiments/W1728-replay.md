@@ -1,0 +1,1 @@
+Lean 4.37.1 pinned Mathlib v4.37.1, staged W1728 after W1727. Base 39330803 exponent 470 cofactor 4, Q=4*39330803^470+1, exact cutoff w1728U=13590*((4*39330803^470)/5000), natural division, approximately 3.6369028155975092 × 10^3570. W1695–W1728 replayed on restored checked dependencies, standard axioms only; no independent clean rebuild or all-scale theorem claimed.

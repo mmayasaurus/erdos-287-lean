@@ -1,0 +1,1 @@
+Lean 4.37.1 pinned Mathlib v4.37.1, staged W1731 after W1730. Base 9361237763 exponent 358 cofactor 6, Q=6*9361237763^358−1, exact cutoff w1731U=13590*((6*9361237763^358−1)/5000), natural division, approximately 8.9066312028191056 × 10^3570. W1695–W1731 replayed on restored checked dependencies, standard axioms only; no independent clean rebuild or all-scale theorem claimed.
