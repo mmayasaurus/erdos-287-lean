@@ -1,0 +1,1 @@
+'Erdos287.xing_local_full_cover_rigid' depends on axioms: [propext, choice, Quot.sound]
