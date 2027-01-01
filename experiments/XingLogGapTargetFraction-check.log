@@ -1,0 +1,1 @@
+'Erdos287.xing_log_gap_target_fraction' depends on axioms: [propext, choice, Quot.sound]
