@@ -21,11 +21,13 @@ This project is directed and maintained by Maya Tobi, with substantial AI-genera
 
 ## Latest Lean-checked finite bound
 
-**Window 1587 (January 1, 2027): approximately 2.5157316224177690 × 10^3542.** The exact cutoff is `w1587U = 13590 * ((6 * 1475814706231^291) / 5000)` with natural-number division. The theorem excludes every hypothetical counterexample whose largest denominator is at most this cutoff, without assuming an earlier range.
+**Window 1588 (January 1, 2027): approximately 2.7055281600981669 × 10^3542.** The exact cutoff is `w1588U = 13590 * ((2 * 22690240609^342 - 1) / 5000)` with natural-number division. The theorem excludes every hypothetical counterexample whose largest denominator is at most this cutoff, without assuming an earlier range.
 
-- [Latest theorem](https://github.com/mmayasaurus/erdos-287-lean/blob/main/experiments/W1587.lean) and [replay note](https://github.com/mmayasaurus/erdos-287-lean/blob/main/experiments/W1587-replay.md).
+- [Latest theorem](https://github.com/mmayasaurus/erdos-287-lean/blob/main/experiments/W1588.lean) and [replay note](https://github.com/mmayasaurus/erdos-287-lean/blob/main/experiments/W1588-replay.md).
 - Lean 4.37.1 checks the joined theorem using only standard axioms; this is project verification backed by an existing checked dependency chain, not an independent replay or peer-review verdict.
 - Earlier computational certificate: [@sloan111 / Open Math Agents](https://github.com/lefttosolve2/open-math-agents/pull/333331). The project formalized and extended that certificate, then developed additional prime-power windows. The conjecture remains open; the cutoff is finite.
+
+Window 1588 passed staged verification. [The monotone target cap](experiments/XingMonotoneReserveTargetCap.lean) excludes exact monotone grid corrections when the pool remaining after removing missing log-height rows cannot provide the required mass.
 
 Windows 1586–1587 passed staged verification after cloud restoration. [The monotone reserve support theorem](experiments/XingMonotoneReserveSupport.lean) excludes all missing logarithmic-height prime-power rows from a one-sided grid-preserving correction; [the signed change mass bound](experiments/XingDisjointRowChangeMass.lean) gives total absolute changed mass at least twice the number of changed disjoint equal-mass rows divided by M.
 
