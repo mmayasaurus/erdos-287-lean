@@ -1,0 +1,1 @@
+'Erdos287.xing_monotone_grid_frozen' depends on axioms: [propext, choice, Quot.sound]
