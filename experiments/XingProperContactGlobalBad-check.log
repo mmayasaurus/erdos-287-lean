@@ -1,0 +1,2 @@
+'Erdos287.xing_proper_contact_bad_card' depends on axioms: [propext, choice, Quot.sound]
+'Erdos287.xing_proper_contact_bad_contains' depends on axioms: [propext, choice, Quot.sound]

@@ -1,0 +1,8 @@
+../../../../restore/sources/XingForbiddenGeometry.lean:56:39: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+../../../../restore/sources/XingForbiddenGeometry.lean:56:39: warning: Unused tactic linter: `<;>` can be replaced with `;`.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+'Erdos287.xing_forbidden_geometry_iff' depends on axioms: [propext, choice, Quot.sound]
+'Erdos287.xing_forbidden_parity_cube' depends on axioms: [propext, choice, Quot.sound]

@@ -1,0 +1,1 @@
+'Erdos287.xing_short_forbidden_cube' depends on axioms: [propext, choice, Quot.sound]

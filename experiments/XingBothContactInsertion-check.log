@@ -1,0 +1,1 @@
+'Erdos287.xing_both_contact_insertion' depends on axioms: [propext, choice, Quot.sound]

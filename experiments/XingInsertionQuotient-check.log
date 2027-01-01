@@ -1,0 +1,1 @@
+'Erdos287.xing_insertion_quotient' depends on axioms: [propext, choice, Quot.sound]
