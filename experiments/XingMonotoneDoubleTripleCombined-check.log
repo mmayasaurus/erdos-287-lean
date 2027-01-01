@@ -1,0 +1,1 @@
+'Erdos287.xing_double_triple_combined' depends on axioms: [propext, choice, Quot.sound]

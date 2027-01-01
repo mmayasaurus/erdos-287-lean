@@ -1,0 +1,7 @@
+../../../../restore/sources/XingMonotoneFixedCofactorDensity.lean:11:37: warning: Variable name `hupper` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hupper
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+'Erdos287.xing_monotone_fixed_cofactor_density' depends on axioms: [propext, choice, Quot.sound]
