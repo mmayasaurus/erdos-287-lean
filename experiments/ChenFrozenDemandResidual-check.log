@@ -1,0 +1,1 @@
+'Erdos287.xing_frozen_demand_residual' depends on axioms: [propext, choice, Quot.sound]

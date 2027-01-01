@@ -1,0 +1,1 @@
+'Erdos287.frozen_demand_gap_exact' depends on axioms: [propext, choice, Quot.sound]
