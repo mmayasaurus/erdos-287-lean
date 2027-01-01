@@ -1,0 +1,1 @@
+'Erdos287.xing_integral_loglog_card' depends on axioms: [propext, choice, Quot.sound]

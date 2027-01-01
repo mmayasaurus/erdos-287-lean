@@ -1,0 +1,9 @@
+../../../../restore/sources/XingLogLogGapTwoCount.lean:79:10: warning: This simp argument is unused:
+  xs
+
+Hint: Omit it from the simp argument list.
+  [apply] simp
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'Erdos287.xing_gap_two_count_identity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.xing_loglog_gap_two_count' depends on axioms: [propext, Classical.choice, Quot.sound]

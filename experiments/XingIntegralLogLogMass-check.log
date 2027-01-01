@@ -1,0 +1,2 @@
+'Erdos287.xing_integral_frozen_mass' depends on axioms: [propext, choice, Quot.sound]
+'Erdos287.xing_integral_loglog_mass' depends on axioms: [propext, choice, Quot.sound]

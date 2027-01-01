@@ -1,0 +1,2 @@
+../../../../restore/sources/XingLogLogMarginPure.lean:31:62: warning: exponent 512 exceeds the threshold 256, exponentiation operation was not evaluated, use `set_option exponentiation.threshold <num>` to set a new threshold
+'Erdos287.xing_loglog_lower_clean' depends on axioms: [propext, Classical.choice, Quot.sound]
