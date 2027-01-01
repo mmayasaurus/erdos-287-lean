@@ -1,0 +1,5 @@
+'Erdos287.peng_width_three_sharp' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.peng_width_four_sharp' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.peng_width_five_sharp' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.peng_width_six_sharp' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.peng_width_six_optimal' depends on axioms: [propext, Classical.choice, Quot.sound]

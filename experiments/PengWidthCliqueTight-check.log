@@ -1,0 +1,1 @@
+'Erdos287.peng_width_clique_power_boundary' depends on axioms: [propext, Classical.choice, Quot.sound]
