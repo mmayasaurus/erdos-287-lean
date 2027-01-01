@@ -1,0 +1,1 @@
+'Erdos287.peng_width828_ten' depends on axioms: [propext, Classical.choice, Quot.sound]

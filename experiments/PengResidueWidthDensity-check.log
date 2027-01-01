@@ -1,0 +1,1 @@
+'Erdos287.peng_zero_residue_width_lower' depends on axioms: [propext, Classical.choice, Quot.sound]

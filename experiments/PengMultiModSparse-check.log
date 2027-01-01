@@ -1,0 +1,1 @@
+'Erdos287.peng_multi_mod_crt_width' depends on axioms: [propext, Classical.choice, Quot.sound]

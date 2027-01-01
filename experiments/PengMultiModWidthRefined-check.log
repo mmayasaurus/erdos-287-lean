@@ -1,0 +1,1 @@
+'Erdos287.peng_multi_mod_width_refined' depends on axioms: [propext, Classical.choice, Quot.sound]
