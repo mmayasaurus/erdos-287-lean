@@ -1,0 +1,1 @@
+'Erdos287.xing_local_sparse_row_frozen' depends on axioms: [propext, choice, Quot.sound]

@@ -1,0 +1,2 @@
+# Local arbitrary-cardinality signed row rigidity
+The earlier narrow reciprocal reconstruction transfers to arbitrary bounded-cardinality exchanges on prime-power rows, when each sign has scaled LCM weight below the prime. Common entries outside the modification span cancel exactly; the cofactor interval is derived from the actual support span. The conclusion freezes every site of the row. This remains conditional on the width, sign-count and exact grid conditions, and does not supply the missing compatible starting pattern.
