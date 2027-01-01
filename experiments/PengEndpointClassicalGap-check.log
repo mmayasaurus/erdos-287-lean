@@ -1,0 +1,2 @@
+'Erdos287.peng_half_level_endpoint_threshold' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.peng_small_endpoint_saving_insufficient' depends on axioms: [propext, Classical.choice, Quot.sound]
