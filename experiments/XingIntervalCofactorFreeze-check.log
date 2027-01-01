@@ -1,0 +1,2 @@
+'Erdos287.xing_interval_cofactor_row_unique' depends on axioms: [propext, choice, Quot.sound]
+'Erdos287.xing_interval_cofactor_freeze' depends on axioms: [propext, choice, Quot.sound]

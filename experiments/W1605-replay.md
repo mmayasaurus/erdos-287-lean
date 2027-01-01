@@ -1,0 +1,4 @@
+# Window 1605
+Lean 4.37.1 staged checks of W1603–W1605 using previously checked W1602. Exact cutoff 13590*((2*5850136249^363−1)/5000) ≈ 1.6463815983153768 × 10^3546. Standard axioms only; no independent clean replay or full conjecture claimed.
+
+Structural developments: a prime-power row missing from the grid is frozen under arbitrary signed changes if its available cofactor subset sums are injective and its logarithmic-height bound holds. The first five positive cofactors are injective. The restricted shell 3..11 is injective, but 3..12 has a collision. The physical-shell theorem uses the actual denominator lower endpoint. The global fiber bound now has at least M/(6 log M) frozen sites under the specified grid cutoff; a gap-safe family with at least M/(9 log M) even optional sites has pairwise distinct grid residues. This supplies stronger limitations for exact-grid constructions, not an exclusion of all counterexamples.
