@@ -1,0 +1,1 @@
+Lean 4.37.1 pinned Mathlib v4.37.1, staged W1710 after W1709. Base prime 4237153 exponent538 cofactor4, Q=4*4237153^538+1; exact continuous cutoff w1710U=13590*((4*4237153^538)/5000), natural division, approximately 2.5246440029765963 × 10^3566. Standard axioms only; no independent clean rebuild or all-scale theorem claimed.
