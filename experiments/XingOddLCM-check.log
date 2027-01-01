@@ -1,0 +1,11 @@
+../../../../restore/sources/XingOddLCM.lean:10:20: warning: This simp argument is unused:
+  Nat.lt_succ_iff
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [xingOddSet]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'Erdos287.xing_odd_lcm_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.xing_odd_lcm_contains' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.xing_odd_lcm_power_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.xing_odd_lcm_divisible' depends on axioms: [propext, Classical.choice, Quot.sound]
