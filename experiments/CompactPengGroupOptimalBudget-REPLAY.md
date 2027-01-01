@@ -1,0 +1,3 @@
+# Cyclic group parameter restriction
+
+The relaxed geometry bound G/d < 3.718282 covers Peng's required G/d < 1+e. Under that rational upper bound and the exact numerical expression in Proposition 3.1, at T=2750 the original 26-group sieve exponent permits only G=26, d=7, and at T=59000 the original 145-group sieve exponent permits only G=145, d=39. The proof bounds G first and checks the remaining denominator possibilities with integer arithmetic. This is a restriction on the stated moment bound, not optimality over all sieve weights or graph constructions. All four theorems passed Lean 4.37.1 with pinned Mathlib and standard axioms; no changed analytic cutoff asserted.
