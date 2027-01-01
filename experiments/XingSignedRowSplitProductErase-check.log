@@ -1,0 +1,7 @@
+../../../../restore/sources/XingSignedRowSplitProductErase.lean:11:18: warning: Variable name `hH1` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hH1
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+'Erdos287.xing_signed_row_split_product_erase' depends on axioms: [propext, choice, Quot.sound]
