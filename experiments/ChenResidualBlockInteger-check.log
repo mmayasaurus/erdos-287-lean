@@ -1,0 +1,1 @@
+'Erdos287.residual_block_integer_necessary' depends on axioms: [propext, choice, Quot.sound]

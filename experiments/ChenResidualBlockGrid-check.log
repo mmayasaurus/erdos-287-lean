@@ -1,0 +1,1 @@
+'Erdos287.residual_block_grid_iff' depends on axioms: [propext, choice, Quot.sound]
