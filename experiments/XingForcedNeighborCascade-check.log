@@ -1,0 +1,2 @@
+'Erdos287.xing_forced_neighbors_selected' depends on axioms: [propext, choice, Quot.sound]
+'Erdos287.xing_cascade_geometry_sound' depends on axioms: [propext, choice, Quot.sound]

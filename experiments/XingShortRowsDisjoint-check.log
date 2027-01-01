@@ -1,0 +1,1 @@
+'Erdos287.xing_short_rows_disjoint' depends on axioms: [propext, Classical.choice, Quot.sound]

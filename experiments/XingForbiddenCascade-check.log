@@ -1,0 +1,2 @@
+'Erdos287.xing_cascade_step_sound' depends on axioms: [propext, choice, Quot.sound]
+'Erdos287.xing_cascade_sound' depends on axioms: [propext, choice, Quot.sound]

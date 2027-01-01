@@ -1,0 +1,2 @@
+'Erdos287.xing_pinned_top_row' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.xing_cascade_pinned_top_row' depends on axioms: [propext, Classical.choice, Quot.sound]

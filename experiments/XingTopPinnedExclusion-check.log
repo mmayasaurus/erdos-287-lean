@@ -1,0 +1,2 @@
+'Erdos287.xing_top_pin_omit' depends on axioms: [propext, choice, Quot.sound]
+'Erdos287.xing_top_omit_pin' depends on axioms: [propext, choice, Quot.sound]

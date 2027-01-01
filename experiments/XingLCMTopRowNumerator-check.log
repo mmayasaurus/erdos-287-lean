@@ -1,0 +1,1 @@
+'Erdos287.xing_lcm_top_row_numerator' depends on axioms: [propext, Classical.choice, Quot.sound]

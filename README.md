@@ -21,9 +21,9 @@ This project is directed and maintained by Maya Tobi, with substantial AI-genera
 
 ## Latest Lean-checked finite bound
 
-**Window 1544 (December 31, 2026): approximately 6.9828791416577871 × 10^3533.** The exact cutoff is `w1544U = 13590 * ((6 * 4495627^531) / 5000)` with natural-number division. The theorem excludes every hypothetical counterexample whose largest denominator is at most this cutoff, without assuming an earlier range.
+**Window 1547 (December 31, 2026): approximately 3.0445324102209759 × 10^3534.** The exact cutoff is `w1547U = 13590 * ((2 * 13768459^495 - 1) / 5000)` with natural-number division. The theorem excludes every hypothetical counterexample whose largest denominator is at most this cutoff, without assuming an earlier range.
 
-- [Latest theorem](https://github.com/mmayasaurus/erdos-287-lean/blob/main/experiments/W1544.lean) and [replay note](https://github.com/mmayasaurus/erdos-287-lean/blob/main/experiments/W1544-replay.md).
+- [Latest theorem](https://github.com/mmayasaurus/erdos-287-lean/blob/main/experiments/W1547.lean) and [replay note](https://github.com/mmayasaurus/erdos-287-lean/blob/main/experiments/W1547-replay.md).
 - Lean 4.37.1 checks the joined theorem using only standard axioms; this is project verification backed by an existing checked dependency chain, not an independent replay or peer-review verdict.
 - Earlier computational certificate: [@sloan111 / Open Math Agents](https://github.com/lefttosolve2/open-math-agents/pull/333331). The project formalized and extended that certificate, then developed additional prime-power windows. The conjecture remains open; the cutoff is finite.
 
@@ -462,6 +462,8 @@ The [short-contact protected exact grid](experiments/XingShortContactResidualJoi
 **Protected maximal prime-power rows (W1538).** The Xing-inspired exact-grid construction now excludes both ordinary-prime and proper-power neighbor contacts. The top-row logarithmic cofactor bound yields a precise forbidden set; whenever a compatible seed exists, a canonical parity baseline avoids it and supports independent protected insertions attaining exact middle-grid masses. The baseline's full high-quotient compatibility and target-mass conditions are still open. See [the proof](experiments/XingShortForbiddenCube.lean) and [scope](experiments/XingShortForbiddenCube-replay.md).
 
 **Adaptive exceptional-neighbor correction (W1544).** A compatible seed can be filled on the smooth reserve without changing its high quotient. Each short maximal prime-power row now uses its own cofactor cap, including dyadic singletons, and only neighbors of exceptional omissions consume the arbitrary-deletion budget. Exact prime-power endpoints are ruled out, so the construction allows truncated endpoints with equivalent arithmetic conditions. See [conditional exact-sum theorem](experiments/XingAdaptiveResidualJoin.lean), [strict fixture](experiments/XingAdaptiveStrictFixture.lean), and [scope](experiments/XingAdaptiveResidualJoin-replay.md). Initial compatibility, exceptional neighbor budget and middle residual mass remain hypotheses.
+
+**Pinned maximal-row propagation (W1547).** Exact interval cofactor weights sharpen short-row exclusions. An omission-only cascade stabilizes in one round when short maximal rows are disjoint; a stronger, geometry-aware propagation checks each candidate pin and omission against a necessary integer interval and forces the opposite choice when impossible. Arbitrarily many rounds are sound; a concrete 108–112 example is excluded without enumerating its lists. See [general method](experiments/XingPinnedPropagation.lean), [fixture](experiments/XingPinnedPropagationFixture.lean), and [scope](experiments/XingPinnedPropagation-replay.md). This does not resolve every scale.
 
 The following sections preserve earlier milestones and structural experiments.
 
