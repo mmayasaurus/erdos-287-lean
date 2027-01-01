@@ -1,0 +1,9 @@
+../../../../restore/sources/ChenResidualBlockCheck.lean:10:38: warning: Variable name `hT` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hT
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+'Erdos287.residual_block_grid_allowed' depends on axioms: [propext, choice, Quot.sound]
+'Erdos287.residual_block_grid_forces' depends on axioms: [propext, choice, Quot.sound]
+'Erdos287.residual_block_grid_excludes' depends on axioms: [propext, choice, Quot.sound]
