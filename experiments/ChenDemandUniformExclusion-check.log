@@ -1,0 +1,1 @@
+'Erdos287.cross_residual_uniform_exclusion' depends on axioms: [propext, choice, Quot.sound]
