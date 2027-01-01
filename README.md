@@ -21,9 +21,9 @@ This project is directed and maintained by Maya Tobi, with substantial AI-genera
 
 ## Latest Lean-checked finite bound
 
-**Window 1489 (December 31, 2026): approximately 7.2781202519034763 × 10^3522.** The exact cutoff is `w1489U = 13590 * ((6 * 306127747^415 - 1) / 5000)` with natural-number division. The theorem excludes every hypothetical counterexample whose largest denominator is at most this cutoff, without assuming an earlier range.
+**Window 1497 (December 31, 2026): approximately 8.4898388312450399 × 10^3523.** The exact cutoff is `w1497U = 13590 * ((2 * 45267782942951^258 - 1) / 5000)` with natural-number division. The theorem excludes every hypothetical counterexample whose largest denominator is at most this cutoff, without assuming an earlier range.
 
-- [Latest theorem](https://github.com/mmayasaurus/erdos-287-lean/blob/main/experiments/W1489.lean) and [replay note](https://github.com/mmayasaurus/erdos-287-lean/blob/main/experiments/W1489-replay.md).
+- [Latest theorem](https://github.com/mmayasaurus/erdos-287-lean/blob/main/experiments/W1497.lean) and [replay note](https://github.com/mmayasaurus/erdos-287-lean/blob/main/experiments/W1497-replay.md).
 - Lean 4.37.1 checks the joined theorem using only standard axioms; this is project verification backed by an existing checked dependency chain, not an independent replay or peer-review verdict.
 - Earlier computational certificate: [@sloan111 / Open Math Agents](https://github.com/lefttosolve2/open-math-agents/pull/333331). The project formalized and extended that certificate, then developed additional prime-power windows. The conjecture remains open; the cutoff is finite.
 
@@ -436,6 +436,8 @@ The combined Xing-inspired estimate constructs a full near-power-size smooth poo
 The combined centered-distance frequency estimate now permits arbitrary deletion of up to M^(5/6) sites and nonuniform Bernoulli probabilities in [1/4,3/4]. The signed phase transfer, smallest frequencies and gap-safe exact target remain open. See [weighted frequency replay notes](experiments/XingWeightedCombinedSum-REPLAY.md).
 
 The actual cyclic weighted minor-arc norm is now bounded on both positive and negative frequencies by twice the previous exponential error bound. The central arcs, gap-safe geometry and exact target remain open. See [cyclic tail replay notes](experiments/XingCyclicFullTail-REPLAY.md).
+
+The independent smooth-grid exact-target theorem now follows from relative Gaussian positivity in the central arcs and the previously proved cyclic minor-arc bound. Exact rational equality holds for a grid target that is the mean of probabilities in [1/4,3/4] when total pool mass is less than one. This does not yet impose the original gap condition or establish its required starting pattern. See [exact grid replay notes](experiments/XingDyadicExactGrid-REPLAY.md).
 
 The following sections preserve earlier milestones and structural experiments.
 

@@ -1,0 +1,1 @@
+'Erdos287.xing_central_phase_positive' depends on axioms: [propext, Classical.choice, Quot.sound]

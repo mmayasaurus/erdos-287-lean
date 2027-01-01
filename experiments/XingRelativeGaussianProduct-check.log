@@ -1,0 +1,2 @@
+'Erdos287.xing_relative_gaussian_product' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.xing_relative_gaussian_positive' depends on axioms: [propext, Classical.choice, Quot.sound]

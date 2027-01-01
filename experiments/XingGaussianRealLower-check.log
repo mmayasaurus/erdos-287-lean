@@ -1,0 +1,1 @@
+'Erdos287.xing_gaussian_real_lower' depends on axioms: [propext, Classical.choice, Quot.sound]

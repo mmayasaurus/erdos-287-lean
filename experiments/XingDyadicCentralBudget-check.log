@@ -1,0 +1,1 @@
+'Erdos287.xing_dyadic_central_budget' depends on axioms: [propext, Classical.choice, Quot.sound]
