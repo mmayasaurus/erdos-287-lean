@@ -21,9 +21,9 @@ This project is directed and maintained by Maya Tobi, with substantial AI-genera
 
 ## Latest Lean-checked finite bound
 
-**Window 1475 (December 31, 2026): approximately 3.2341864141116548 × 10^3520.** The exact cutoff is `w1475U = 13590 * ((2 * 13788023^493) / 5000)` with natural-number division. The theorem excludes every hypothetical counterexample whose largest denominator is at most this cutoff, without assuming an earlier range.
+**Window 1478 (December 31, 2026): approximately 8.0866174546859094 × 10^3520.** The exact cutoff is `w1478U = 13590 * ((4 * 246132954709^309) / 5000)` with natural-number division. The theorem excludes every hypothetical counterexample whose largest denominator is at most this cutoff, without assuming an earlier range.
 
-- [Latest theorem](https://github.com/mmayasaurus/erdos-287-lean/blob/main/experiments/W1475.lean) and [replay note](https://github.com/mmayasaurus/erdos-287-lean/blob/main/experiments/W1475-replay.md).
+- [Latest theorem](https://github.com/mmayasaurus/erdos-287-lean/blob/main/experiments/W1478.lean) and [replay note](https://github.com/mmayasaurus/erdos-287-lean/blob/main/experiments/W1478-replay.md).
 - Lean 4.37.1 checks the joined theorem using only standard axioms; this is project verification backed by an existing checked dependency chain, not an independent replay or peer-review verdict.
 - Earlier computational certificate: [@sloan111 / Open Math Agents](https://github.com/lefttosolve2/open-math-agents/pull/333331). The project formalized and extended that certificate, then developed additional prime-power windows. The conjecture remains open; the cutoff is finite.
 
@@ -430,6 +430,8 @@ A single global binary-scale window and explicit threshold now suffice to obtain
 The actual global base-and-carrier energy theorem now constructs both pools and normalizes their aggregate energy, including arbitrary deletions and divisor multiplicity, from explicit global scale conditions rather than independent cardinality assumptions. The global parameter and Fourier-to-sum transfer remain open. [Replay](experiments/XingGlobalEnergyActual-REPLAY.md).
 
 The Xing-inspired dyadic phase energy benchmark now proves high-frequency energy at least 2^(floor(h/2)) for odd LCM divisors in [M/2,M], M=2^(3h), despite arbitrary deletion of up to M^(2/3) sites. The associated cosine product decays exponentially in that energy. This is not a full weighted Fourier proof or an exact-sum construction. See [replay notes](experiments/XingDyadicPhaseEnergy-REPLAY.md).
+
+The combined Xing-inspired estimate constructs a full near-power-size smooth pool and bounds the total centered cosine products over the frequency range from 2^(floor(7h/4)) to Q/2. The smallest frequencies and gap-safe structured deletions are still open. See [combined frequency replay notes](experiments/XingCombinedFrequencySum-REPLAY.md).
 
 The following sections preserve earlier milestones and structural experiments.
 
