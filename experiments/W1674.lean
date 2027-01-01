@@ -1,0 +1,63 @@
+module
+public import W1673
+public import CompanionPair
+public import ReversePowerWindow
+@[expose] public section
+namespace Erdos287
+set_option maxRecDepth 1000000
+set_option maxHeartbeats 0
+set_option exponentiation.threshold 20000
+def w1674P : Nat := 796965207133
+def w1674H : Nat := w1674P^299
+def w1674N : Nat := 2*w1674H
+def w1674Q : Nat := w1674N-1
+def w1674U : Nat := 13590*(w1674Q/5000)
+private theorem w1674BasePrime2 : Nat.Prime 2 := by norm_num
+private theorem w1674BasePrime3 : Nat.Prime 3 := by norm_num
+private theorem w1674BasePrime97 : Nat.Prime 97 := by norm_num
+private theorem w1674BasePrime5 : Nat.Prime 5 := by norm_num
+private theorem w1674BasePrime114113 : Nat.Prime 114113 := by norm_num
+private theorem w1674BasePrime57056501 : Nat.Prime 57056501 := by
+  apply Mathlib.Tactic.Primality.prime_of_lucasCheck (a:=2) (factorization:=[(2,2),(5,3),(114113,1)])
+  · intro f hf
+    simp at hf
+    rcases hf with rfl|rfl|rfl <;> first | exact w1674BasePrime2 | exact w1674BasePrime5 | exact w1674BasePrime114113
+  · decide +kernel
+private theorem w1674BasePrime684678013 : Nat.Prime 684678013 := by
+  apply Mathlib.Tactic.Primality.prime_of_lucasCheck (a:=5) (factorization:=[(2,2),(3,1),(57056501,1)])
+  · intro f hf
+    simp at hf
+    rcases hf with rfl|rfl|rfl <;> first | exact w1674BasePrime2 | exact w1674BasePrime3 | exact w1674BasePrime57056501
+  · decide +kernel
+private theorem w1674BasePrime796965207133 : Nat.Prime 796965207133 := by
+  apply Mathlib.Tactic.Primality.prime_of_lucasCheck (a:=2) (factorization:=[(2,2),(3,1),(97,1),(684678013,1)])
+  · intro f hf
+    simp at hf
+    rcases hf with rfl|rfl|rfl|rfl <;> first | exact w1674BasePrime2 | exact w1674BasePrime3 | exact w1674BasePrime97 | exact w1674BasePrime684678013
+  · decide +kernel
+theorem w1674PrimeP : w1674P.Prime := w1674BasePrime796965207133
+theorem w1674PrimeQ : w1674Q.Prime :=
+  companion_pair_pocklington w1674P 299 w1674Q w1674N 3 11824 w1674PrimeP
+    (by decide) (by decide) (by decide +kernel) (by decide +kernel) (by decide +kernel)
+    (by decide +kernel) (by decide +kernel) (by decide +kernel) (by decide +kernel)
+theorem w1674Window : intervalExcluded (w1674Q+1) w1674U :=
+  prime_power_adjacent_window_both w1674Q 0 w1674P 298 w1674Q w1674U 2 5
+    w1674PrimeQ w1674PrimeP (by decide +kernel) (by decide +kernel)
+    (by decide +kernel) (by decide +kernel) (by decide +kernel) (by decide +kernel)
+    (by decide +kernel) (by rfl)
+theorem w1674Complete : intervalExcluded 2 w1674U :=
+  intervalExcluded_join _ _ _ _ w1673Complete w1674Window (by decide +kernel)
+theorem gap_at_least_three_w1674 (xs : List Nat) (M : Nat)
+    (hm : xs.max? = some M) (hhi : M ≤ w1674U) (hlen : 2 ≤ xs.length)
+    (ho : xs.Pairwise (· < ·)) (hpos : ∀ d ∈ xs, 1 < d) (he : unitSum xs = 1) :
+    ∃ (pre post : List Nat) (a b : Nat), xs = pre ++ a :: b :: post ∧ a+3 ≤ b := by
+  apply adjacent_large_gap_of_not_small xs ho
+  intro hg
+  obtain ⟨hmem,hmax⟩ := List.max?_eq_some_iff.mp hm
+  exact w1674Complete xs M
+    ⟨hlen,hpos,hg,(unitSum_one_iff _ (fun d hd => by have := hpos d hd; omega)).mp he⟩
+    hmem hmax (hpos M hmem) hhi
+#print axioms w1674PrimeQ
+#print axioms w1674Window
+#print axioms gap_at_least_three_w1674
+end Erdos287

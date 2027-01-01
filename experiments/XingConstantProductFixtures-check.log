@@ -1,0 +1,14 @@
+../../../../restore/sources/XingConstantProductFixtures.lean:17:34: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+../../../../restore/sources/XingConstantProductFixtures.lean:17:34: warning: Unused tactic linter: `<;>` can be replaced with `;`.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+../../../../restore/sources/XingConstantProductFixtures.lean:27:34: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+../../../../restore/sources/XingConstantProductFixtures.lean:27:34: warning: Unused tactic linter: `<;>` can be replaced with `;`.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+'Erdos287.xing_prime197_constant_difference' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.xing_three_constant_difference' depends on axioms: [propext, Classical.choice, Quot.sound]
