@@ -1,0 +1,1 @@
+'Erdos287.xing_tagged_prime_band_general' depends on axioms: [propext, Classical.choice, Quot.sound]

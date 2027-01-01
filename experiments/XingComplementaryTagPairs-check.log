@@ -1,0 +1,2 @@
+'Erdos287.xing_three_tag_pair_choice' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.xing_tag_pair_base_choice' depends on axioms: [propext, Classical.choice, Quot.sound]
