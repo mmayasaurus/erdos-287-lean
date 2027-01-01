@@ -1,0 +1,1 @@
+'Erdos287.xing_complementary_strict' depends on axioms: [propext, Classical.choice, Quot.sound]

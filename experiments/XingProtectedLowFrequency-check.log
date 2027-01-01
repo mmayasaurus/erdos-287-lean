@@ -1,0 +1,1 @@
+'Erdos287.xing_protected_low_frequency' depends on axioms: [propext, choice, Quot.sound]

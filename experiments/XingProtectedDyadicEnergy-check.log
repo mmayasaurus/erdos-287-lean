@@ -1,0 +1,4 @@
+../../../../restore/sources/XingProtectedDyadicEnergy.lean:50:45: warning: Unused tactic linter: `norm_num` does not change the goal.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+'Erdos287.xing_protected_dyadic_energy' depends on axioms: [propext, choice, Quot.sound]

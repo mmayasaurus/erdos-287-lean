@@ -1,0 +1,2 @@
+'Erdos287.xing_large_neighbor_not_small_prime' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.xing_complementary_all_short_contacts' depends on axioms: [propext, Classical.choice, Quot.sound]
