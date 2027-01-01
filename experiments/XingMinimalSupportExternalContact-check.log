@@ -1,0 +1,1 @@
+'Erdos287.xing_minimal_support_external_contact' depends on axioms: [propext, choice, Quot.sound]
