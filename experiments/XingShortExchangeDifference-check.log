@@ -1,0 +1,8 @@
+../../../../restore/sources/XingShortExchangeDifference.lean:34:5: warning: Variable name `hF` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hF
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+'Erdos287.xing_signed_symmdiff_mass' depends on axioms: [propext, choice, Quot.sound]
+'Erdos287.xing_short_grid_exchange_agreement' depends on axioms: [propext, choice, Quot.sound]

@@ -1,0 +1,14 @@
+../../../../restore/sources/XingShortExchangeMassBound.lean:11:5: warning: Variable name `hF` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hF
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+../../../../restore/sources/XingShortExchangeMassBound.lean:27:30: warning: This simp argument is unused:
+  h
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [neg_div]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'Erdos287.xing_short_exchange_mass_budget' depends on axioms: [propext, choice, Quot.sound]

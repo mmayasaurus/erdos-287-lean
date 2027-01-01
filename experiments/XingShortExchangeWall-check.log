@@ -1,0 +1,1 @@
+'Erdos287.xing_short_exchange_frozen_neighbors' depends on axioms: [propext, choice, Quot.sound]

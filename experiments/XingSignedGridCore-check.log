@@ -1,0 +1,5 @@
+../../../../restore/sources/XingSignedGridCore.lean:12:34: warning: `if_false` has been deprecated: Use `ite_false` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵f̵a̵l̵s̵e̵i̲t̲e̲_̲f̲a̲l̲s̲e̲
+'Erdos287.xing_signed_unique_power_survives' depends on axioms: [propext, choice, Quot.sound]

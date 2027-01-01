@@ -21,9 +21,9 @@ This project is directed and maintained by Maya Tobi, with substantial AI-genera
 
 ## Latest Lean-checked finite bound
 
-**Window 1560 (January 1, 2027): approximately 2.5837185443337124 × 10^3537.** The exact cutoff is `w1560U = 13590 * ((6 * 65172863461^327) / 5000)` with natural-number division. The theorem excludes every hypothetical counterexample whose largest denominator is at most this cutoff, without assuming an earlier range.
+**Window 1564 (January 1, 2027): approximately 2.3016763397371545 × 10^3538.** The exact cutoff is `w1564U = 13590 * ((2 * 277346893^419 - 1) / 5000)` with natural-number division. The theorem excludes every hypothetical counterexample whose largest denominator is at most this cutoff, without assuming an earlier range.
 
-- [Latest theorem](https://github.com/mmayasaurus/erdos-287-lean/blob/main/experiments/W1560.lean) and [replay note](https://github.com/mmayasaurus/erdos-287-lean/blob/main/experiments/W1560-replay.md).
+- [Latest theorem](https://github.com/mmayasaurus/erdos-287-lean/blob/main/experiments/W1564.lean) and [replay note](https://github.com/mmayasaurus/erdos-287-lean/blob/main/experiments/W1564-replay.md).
 - Lean 4.37.1 checks the joined theorem using only standard axioms; this is project verification backed by an existing checked dependency chain, not an independent replay or peer-review verdict.
 - Earlier computational certificate: [@sloan111 / Open Math Agents](https://github.com/lefttosolve2/open-math-agents/pull/333331). The project formalized and extended that certificate, then developed additional prime-power windows. The conjecture remains open; the cutoff is finite.
 
@@ -468,6 +468,8 @@ The [short-contact protected exact grid](experiments/XingShortContactResidualJoi
 **Executable exact maximal-row propagation (W1555).** The stronger modular dynamic program uses at most p states for a prime p, subsumes the interval test, and is exact for its isolated row. Only one maximal power and minimal cofactor cap per prime need testing. A finite Boolean checker and its arbitrary propagation iterations are sound, with a concrete strict-improvement fixture. See [proof](experiments/XingExecIteration.lean) and [scope](experiments/XingExecIteration-replay.md). These necessary arithmetic checks are not a global solution.
 
 **Joint upper-layer residue certificates (W1560).** Exact modular DP retains carries across any permitted number of upper prime-power layers, using a reduced cofactor clearing grid. The dyadic two-digit fixture fails despite first-digit acceptance. A bounded executable propagation and explicit failing-row replay are sound. See [proof](experiments/XingUpperLayerCertificate.lean) and [scope](experiments/XingUpperLayerCertificate-replay.md). These are necessary checks, not a sufficient global proof.
+
+**Local exchange rigidity (W1564).** Motivated by [Wang's short-interval large-prime-factor preprint for Problem 295](https://aixiv.online/pdf/2612.13287v1), a signed local correction cannot change a denominator divisible by a prime power exceeding its span if that power is absent from the correction grid. This bounds the available reciprocal mass and forces neighboring sites of frozen omissions. See [Lean theorem](experiments/XingShortExchangeWall.lean), [fixture](experiments/XingShortExchangeFixture.lean), and [scope](experiments/XingShortExchangeFixture-replay.md). No unverified analytic estimate from the preprint is assumed; cross-interval compensation remains open.
 
 The following sections preserve earlier milestones and structural experiments.
 
