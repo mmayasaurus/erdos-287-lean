@@ -21,11 +21,13 @@ This project is directed and maintained by Maya Tobi, with substantial AI-genera
 
 ## Latest Lean-checked finite bound
 
-**Window 1579 (January 1, 2027): approximately 4.6952019103476043 × 10^3540.** The exact cutoff is `w1579U = 13590 * ((4 * 4770427^530) / 5000)` with natural-number division. The theorem excludes every hypothetical counterexample whose largest denominator is at most this cutoff, without assuming an earlier range.
+**Window 1581 (January 1, 2027): approximately 2.3939010791773118 × 10^3541.** The exact cutoff is `w1581U = 13590 * ((2 * 12874387^498 - 1) / 5000)` with natural-number division. The theorem excludes every hypothetical counterexample whose largest denominator is at most this cutoff, without assuming an earlier range.
 
-- [Latest theorem](https://github.com/mmayasaurus/erdos-287-lean/blob/main/experiments/W1579.lean) and [replay note](https://github.com/mmayasaurus/erdos-287-lean/blob/main/experiments/W1579-replay.md).
+- [Latest theorem](https://github.com/mmayasaurus/erdos-287-lean/blob/main/experiments/W1581.lean) and [replay note](https://github.com/mmayasaurus/erdos-287-lean/blob/main/experiments/W1581-replay.md).
 - Lean 4.37.1 checks the joined theorem using only standard axioms; this is project verification backed by an existing checked dependency chain, not an independent replay or peer-review verdict.
 - Earlier computational certificate: [@sloan111 / Open Math Agents](https://github.com/lefttosolve2/open-math-agents/pull/333331). The project formalized and extended that certificate, then developed additional prime-power windows. The conjecture remains open; the cutoff is finite.
+
+Windows 1580–1581 passed staged verification. [The isolated row budget](experiments/XingIsolatedRowBudget.lean) bounds the number of changed disjoint equal-mass rows by twice the number of external removed denominators, under the minimality and no-cross-reachability hypotheses. This is a conditional bound, not a full conjecture proof.
 
 Windows 1578–1579 passed staged verification. [The exact directed-contact criterion](experiments/XingRestoreDirectedContacts.lean) and [actual row-exit theorem](experiments/XingActualLogRowExit.lean) prove that a changed logarithmic-height row in a minimum-support exact correction must have a directed dependency chain to a removed site outside the specified disjoint row family. This is a restriction on corrections under stated hypotheses, not a full conjecture proof.
 

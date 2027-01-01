@@ -1,0 +1,2 @@
+'Erdos287.xing_arrow_reflexive_of_no_cross' depends on axioms: [propext, choice, Quot.sound]
+'Erdos287.xing_no_cross_direct_exit' depends on axioms: [propext, choice, Quot.sound]
