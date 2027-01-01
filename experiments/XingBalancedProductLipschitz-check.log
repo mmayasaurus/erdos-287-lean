@@ -1,0 +1,1 @@
+'Erdos287.xing_nat_pow_spread' depends on axioms: [propext, choice, Quot.sound]

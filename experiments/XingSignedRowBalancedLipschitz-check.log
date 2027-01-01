@@ -1,0 +1,1 @@
+'Erdos287.xing_signed_row_balanced_lipschitz' depends on axioms: [propext, choice, Quot.sound]
