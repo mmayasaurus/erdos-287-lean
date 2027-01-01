@@ -1,0 +1,1 @@
+'Erdos287.peng_width_high_tail' depends on axioms: [propext, Classical.choice, Quot.sound]
