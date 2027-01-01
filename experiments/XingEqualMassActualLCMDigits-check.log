@@ -1,0 +1,7 @@
+../../../../restore/sources/XingEqualMassActualLCMDigits.lean:9:68: warning: Variable name `H` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _H
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+'Erdos287.xing_equal_mass_actual_lcm_digits' depends on axioms: [propext, choice, Quot.sound]

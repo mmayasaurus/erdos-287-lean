@@ -1,0 +1,1 @@
+'Erdos287.xing_local_sparse_row_actual_lcm_digits' depends on axioms: [propext, choice, Quot.sound]

@@ -1,0 +1,3 @@
+# Actual LCM multi-digit local rigidity
+The earlier multi-digit actual cofactor LCM criterion now implies equal row mass for signed exchanges and exact equality of selections on narrow cofactor intervals. It permits arbitrary common entries of the two masks outside the local repair span; they cancel. It retains the finite-cardinality assumptions, the width condition, and the exact signed grid hypothesis. This is a sufficient local obstruction, not a universal exclusion of all repairs or counterexamples.
+Replay: XingEqualMassActualLCMDigits, XingNarrowExchangeActualLCMDigits, XingSparseRowActualLCMDigitsLocal.
