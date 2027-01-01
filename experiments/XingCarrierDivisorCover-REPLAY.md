@@ -1,0 +1,3 @@
+# Carrier divisor-cover construction
+Inspired by Junlong Xing, *Reciprocal Sums with Denominator Gaps at Most Two*, DOI 10.20944/preprints202612.3473.v1, Lemma 4. The maximum prime powers of any positive Q form a complete divisor cover. Every integer with prime powers bounded by Y divides an integer containing all those powers. Two squarefree factors avoiding a target prime and with remaining prime squares ≤Y can be multiplied by the target prime power ≤Y and remain powersmooth. These lemmas reduce arithmetic carrier supply to quantitative counting and contact exclusion; no general supply bound or original conjecture is claimed.
+Lean 4.37.1 staged check, standard axioms only.
