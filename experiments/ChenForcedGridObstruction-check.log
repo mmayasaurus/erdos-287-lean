@@ -1,0 +1,1 @@
+'Erdos287.forced_residual_den_dvd' depends on axioms: [propext, choice, Quot.sound]
