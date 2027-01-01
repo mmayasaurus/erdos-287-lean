@@ -1,0 +1,1 @@
+'Erdos287.xing_cyclic_reciprocal_phase' depends on axioms: [propext, Classical.choice, Quot.sound]

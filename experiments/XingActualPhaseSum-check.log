@@ -1,0 +1,1 @@
+'Erdos287.xing_actual_phase_sum' depends on axioms: [propext, Classical.choice, Quot.sound]

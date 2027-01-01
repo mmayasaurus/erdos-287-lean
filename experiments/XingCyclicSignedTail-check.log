@@ -1,0 +1,22 @@
+../../../../restore/sources/XingCyclicSignedTail.lean:26:59: warning: This simp argument is unused:
+  map_add
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [map_sub, map_mul]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+../../../../restore/sources/XingCyclicSignedTail.lean:26:67: warning: This simp argument is unused:
+  map_sub
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [map_add, map_mul]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+../../../../restore/sources/XingCyclicSignedTail.lean:26:75: warning: This simp argument is unused:
+  map_mul
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [map_add, map_sub]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'Erdos287.xing_cyclic_weighted_neg' depends on axioms: [propext, Classical.choice, Quot.sound]
