@@ -1,0 +1,2 @@
+'Erdos287.peng_edge_translation_unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.peng_edge_translation_bounded_unique' depends on axioms: [propext, Classical.choice, Quot.sound]

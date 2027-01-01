@@ -1,0 +1,1 @@
+'Erdos287.peng_edge_translation_iff_modEq' depends on axioms: [propext, Classical.choice, Quot.sound]
