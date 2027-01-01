@@ -21,11 +21,13 @@ This project is directed and maintained by Maya Tobi, with substantial AI-genera
 
 ## Latest Lean-checked finite bound
 
-**Window 1570 (January 1, 2027): approximately 1.6517850774903786 × 10^3539.** The exact cutoff is `w1570U = 13590 * ((2 * 12746381^498 - 1) / 5000)` with natural-number division. The theorem excludes every hypothetical counterexample whose largest denominator is at most this cutoff, without assuming an earlier range.
+**Window 1572 (January 1, 2027): approximately 6.0424801861852647 × 10^3539.** The exact cutoff is `w1572U = 13590 * ((4 * 6014573^522) / 5000)` with natural-number division. The theorem excludes every hypothetical counterexample whose largest denominator is at most this cutoff, without assuming an earlier range.
 
-- [Latest theorem](https://github.com/mmayasaurus/erdos-287-lean/blob/main/experiments/W1570.lean) and [replay note](https://github.com/mmayasaurus/erdos-287-lean/blob/main/experiments/W1570-replay.md).
+- [Latest theorem](https://github.com/mmayasaurus/erdos-287-lean/blob/main/experiments/W1572.lean) and [replay note](https://github.com/mmayasaurus/erdos-287-lean/blob/main/experiments/W1572-replay.md).
 - Lean 4.37.1 checks the joined theorem using only standard axioms; this is project verification backed by an existing checked dependency chain, not an independent replay or peer-review verdict.
 - Earlier computational certificate: [@sloan111 / Open Math Agents](https://github.com/lefttosolve2/open-math-agents/pull/333331). The project formalized and extended that certificate, then developed additional prime-power windows. The conjecture remains open; the cutoff is finite.
+
+Windows 1571 and 1572 passed staged verification. [The frozen-target fraction theorem](experiments/XingFrozenGapTargetUniformFraction.lean) bounds the proportion of gap-safe patterns with smooth-grid mass by 2^(-F.card), where F.card·log M≥M/12 at large scales under the stated geometry and grid hypotheses. [The signed logarithmic-row theorem](experiments/XingSignedLogRow.lean) proves the change in mass of a missing prime-power row vanishes exactly under its cofactor-height bound. Neither theorem establishes nonexistence of sum-one patterns.
 
 Windows 1565–1570 passed staged verification. [The global signed-exchange bound](experiments/XingExchangeTopBandBudget.lean) uses ordinary prime density to show that at least M/(12 log M) even sites are frozen under grid-preserving exchanges for sufficiently large M, a≤2M/3, and grids with prime factors at most M/3. This constrains local and global correction methods but does not exclude all gap-two representations.
 

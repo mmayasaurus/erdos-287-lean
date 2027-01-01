@@ -1,0 +1,1 @@
+'Erdos287.xing_signed_row_zero' depends on axioms: [propext, Classical.choice, Quot.sound]

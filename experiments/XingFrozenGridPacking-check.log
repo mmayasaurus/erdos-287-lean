@@ -1,0 +1,1 @@
+'Erdos287.xing_frozen_grid_packing' depends on axioms: [propext, choice, Quot.sound]

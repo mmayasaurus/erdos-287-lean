@@ -1,0 +1,1 @@
+'Erdos287.xing_frozen_gap_large_cube' depends on axioms: [propext, Classical.choice, Quot.sound]
