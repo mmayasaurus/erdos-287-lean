@@ -1,0 +1,6 @@
+# Combined conditional weighted-sieve transfer (Jan 1, 2027)
+Lean 4.37.1 / Mathlib 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf.
+The theorem packages the fixed-form divisor envelope, positive occupation weight, bounded contact incidence, and asymptotic absorption. It assumes the actual weighted sieve lower bound, Peng's occupation moment, and the arithmetic contact construction. It does not establish these analytic inputs, a numerical cutoff for their validity, or the full conjecture.
+Source: Xuyang Peng, *Denominator gaps in Egyptian fractions: a finite reduction for Erdős Problem #287*, https://hexagonmath.org/pdf/2612.00039v1 (26-group weighted moment).
+Two separate finite lemmas, CompactParityStartPack and CompactParityPackDebt, transfer dense good starts to disjoint parity blocks and an explicit reduced-denominator / unit-gap tradeoff. Related analytic inputs: Chaohua Jia, *Almost all short intervals containing prime numbers*, Acta Arithmetica 76 (1996), DOI 10.4064/aa-76-1-21-84; Junlong Xing, *Reciprocal Sums with Denominator Gaps at Most Two*, https://www.preprints.org/manuscript/202612.3473. The analytic prime supply is not formalized by these finite lemmas.
+All three modules checked with only propext, Classical.choice and Quot.sound, using restored checked dependencies; not an independent clean full-repository replay.
