@@ -1,0 +1,2 @@
+# Sparse signed exchanges
+The signed row vanishes whenever the positive and negative scaled weights are separately less than the missing prime, even if their sum is larger. The LCM count version depends on each sign's count rather than the full row height. Two masks with a common arithmetic grid must have equal mass on such a row; if at most one denominator is removed and one added there, the masks agree throughout the row. This is a refinement of the Xing-inspired signed exchange approach, not an all-scale compatibility theorem for the required starting pattern.
