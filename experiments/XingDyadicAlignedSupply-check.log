@@ -1,0 +1,1 @@
+'Erdos287.xing_aligned_scale' depends on axioms: [propext, Classical.choice, Quot.sound]

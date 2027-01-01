@@ -21,9 +21,9 @@ This project is directed and maintained by Maya Tobi, with substantial AI-genera
 
 ## Latest Lean-checked finite bound
 
-**Window 1464 (December 31, 2026): approximately 9.7976364705475159 × 10^3518.** The exact cutoff is `w1464U = 13590 * ((2 * 2275429631^376 - 1) / 5000)` with natural-number division. The theorem excludes every hypothetical counterexample whose largest denominator is at most this cutoff, without assuming an earlier range.
+**Window 1465 (December 31, 2026): approximately 1.0524438260874742 × 10^3519.** The exact cutoff is `w1465U = 13590 * ((2 * 84402807487^322 - 1) / 5000)` with natural-number division. The theorem excludes every hypothetical counterexample whose largest denominator is at most this cutoff, without assuming an earlier range.
 
-- [Latest theorem](https://github.com/mmayasaurus/erdos-287-lean/blob/main/experiments/W1464.lean) and [replay note](https://github.com/mmayasaurus/erdos-287-lean/blob/main/experiments/W1464-replay.md).
+- [Latest theorem](https://github.com/mmayasaurus/erdos-287-lean/blob/main/experiments/W1465.lean) and [replay note](https://github.com/mmayasaurus/erdos-287-lean/blob/main/experiments/W1465-replay.md).
 - Lean 4.37.1 checks the joined theorem using only standard axioms; this is project verification backed by an existing checked dependency chain, not an independent replay or peer-review verdict.
 - Earlier computational certificate: [@sloan111 / Open Math Agents](https://github.com/lefttosolve2/open-math-agents/pull/333331). The project formalized and extended that certificate, then developed additional prime-power windows. The conjecture remains open; the cutoff is finite.
 
@@ -414,6 +414,8 @@ Odd squarefree cofactors now have an explicit interval count with a square-root 
 An explicit uniform smooth-product supply gives at least K·choose(card P,r) odd squarefree products in a target interval under two band inequalities. Variable-scale parameter selection and prime supply remain open. [Replay](experiments/XingUniformProductSupply-REPLAY.md).
 
 The audit of OpenAI's *Short Egyptian fractions* (Erdős #304) verifies its exact remainder reduction and shifted-divisor predecessor bound, plus the positive-tail obstruction for bounded denominators. This distinguishes the unrestricted construction from the gap condition in #287. [Replay and attribution](experiments/OAIRemainderBarrier-REPLAY.md).
+
+The actual dyadic smooth-product supply constructs the prime pool from ordinary PNT and aligns a variable-length prime band with the target interval under explicit separation inequalities. The remaining work is the specific smoothness/count asymptotic and arbitrary endpoints. [Replay](experiments/XingDyadicActualSupply-REPLAY.md).
 
 The following sections preserve earlier milestones and structural experiments.
 
