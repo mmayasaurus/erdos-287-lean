@@ -1,0 +1,1 @@
+Lean 4.37.1 pinned Mathlib v4.37.1, staged W1708 after W1707. Base 8485735537 exponent359 cofactor6, Q=6*8485735537^359+1, exact w1708U=13590*((6*8485735537^359)/5000), natural division, approximately 4.0919332867729509 × 10^3565. Standard axioms only; no independent rebuild or all-scale theorem claimed.
