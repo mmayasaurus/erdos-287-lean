@@ -1,0 +1,1 @@
+'Erdos287.peng_width_scaled256' depends on axioms: [propext, Classical.choice, Quot.sound]
