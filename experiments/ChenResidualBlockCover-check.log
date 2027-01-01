@@ -1,0 +1,30 @@
+../../../../restore/sources/ChenResidualBlockCover.lean:25:2: warning: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+../../../../restore/sources/ChenResidualBlockCover.lean:29:58: warning: `Finsupp.zero_apply` has been deprecated: Use `zero_apply` instead
+
+Note: The updated constant has a different type:
+  ∀ {F : Type u_1} {α : outParam (Type u_2)} {β : outParam (α → Type u_3)} {inst : DFunLike F α β}
+    {inst_1 : (a : α) → Zero (β a)} {inst_2 : Zero F} [self : IsZeroApply F] (x : α), 0 x = 0
+instead of
+  ∀ {α : Type u_1} {M : Type u_4} [inst : Zero M] {a : α}, 0 a = 0
+
+Note: The updated constant is in a different namespace. Dot notation may need to be changed (e.g., from `x.zero_apply` to `zero_apply x`).
+../../../../restore/sources/ChenResidualBlockCover.lean:10:20: warning: Variable name `hT` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hT
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+../../../../restore/sources/ChenResidualBlockCover.lean:29:58: warning: This simp argument is unused:
+  Finsupp.zero_apply
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [Nat.factorization_eq_zero_of_not_prime _ h] at hp
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'Erdos287.residual_useful_block_contains_carrier' depends on axioms: [propext, choice, Quot.sound]
