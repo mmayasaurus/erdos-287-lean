@@ -1,0 +1,1 @@
+'Erdos287.xing_variable_carrier_actual' depends on axioms: [propext, Classical.choice, Quot.sound]
