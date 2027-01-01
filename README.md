@@ -21,11 +21,13 @@ This project is directed and maintained by Maya Tobi, with substantial AI-genera
 
 ## Latest Lean-checked finite bound
 
-**Window 1589 (January 1, 2027): approximately 2.9841171274934400 × 10^3542.** The exact cutoff is `w1589U = 13590 * ((4 * 832721957^397 - 1) / 5000)` with natural-number division. The theorem excludes every hypothetical counterexample whose largest denominator is at most this cutoff, without assuming an earlier range.
+**Window 1591 (January 1, 2027): approximately 9.5531754308778671 × 10^3542.** The exact cutoff is `w1591U = 13590 * ((8 * 925090721^395) / 5000)` with natural-number division. The theorem excludes every hypothetical counterexample whose largest denominator is at most this cutoff, without assuming an earlier range.
 
-- [Latest theorem](https://github.com/mmayasaurus/erdos-287-lean/blob/main/experiments/W1589.lean) and [replay note](https://github.com/mmayasaurus/erdos-287-lean/blob/main/experiments/W1589-replay.md).
+- [Latest theorem](https://github.com/mmayasaurus/erdos-287-lean/blob/main/experiments/W1591.lean) and [replay note](https://github.com/mmayasaurus/erdos-287-lean/blob/main/experiments/W1591-replay.md).
 - Lean 4.37.1 checks the joined theorem using only standard axioms; this is project verification backed by an existing checked dependency chain, not an independent replay or peer-review verdict.
 - Earlier computational certificate: [@sloan111 / Open Math Agents](https://github.com/lefttosolve2/open-math-agents/pull/333331). The project formalized and extended that certificate, then developed additional prime-power windows. The conjecture remains open; the cutoff is finite.
+
+Windows 1590–1591 passed staged verification. [The top-band density loss](experiments/XingTopBandDensityRealLoss.lean) proves an unavailable mass of at least 1/(12 log M) for a monotone correction pool containing the prime-double band under the specified smooth-grid and interval assumptions.
 
 Window 1589 passed staged verification. [The top-band reserve cap](experiments/XingTopBandReserveMassCap.lean) needs no logarithmic-height assumption and [the two-carrier example](experiments/XingTopBandTwoCarrierFixture.lean) checks that the actual gap-safe 24–64 correction pool could cross 1 before excluding carriers 31 and 62, but cannot afterward.
 

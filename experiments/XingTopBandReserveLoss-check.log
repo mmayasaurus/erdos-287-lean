@@ -1,0 +1,7 @@
+../../../../restore/sources/XingTopBandReserveLoss.lean:9:5: warning: Variable name `hM` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hM
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+'Erdos287.xing_top_band_reserve_loss' depends on axioms: [propext, choice, Quot.sound]
