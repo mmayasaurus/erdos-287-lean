@@ -1,0 +1,5 @@
+# Alternative moment-budget candidates (January 1, 2027)
+
+Peng, *Denominator gaps in Egyptian fractions*, [v1](https://hexagonmath.org/pdf/2612.00039v1), Proposition 3.1 and Lemma 4.1, rendered pages 5 and 7. The exact level cost is 4δ². This is a parameter-arithmetic experiment, not a challenge to the published proof.
+
+With the original sieve exponents unchanged, the displayed moment bound works with T > 2750 rather than 3100 for 26 groups, and T > 59000 rather than 200000 for 145 groups. The lower numerical kernel budget 0.9δ log k then works with log₂ k at least 14,200,000 and 95,100,000,000 respectively. The alternative closer-to-the-level sieve exponents are also checked, giving candidate log₂ k budgets of 13,250,000 and 84,000,000,000. The Chebyshev variance and kernel ratio arithmetic fits the original error tolerance. All fifteen printed assertions passed Lean 4.37.1/Mathlib v4.37.1 on the restored checker with only standard axioms. No revised far-tail theorem: all analytic constants, template and distribution hypotheses must be revalidated for the modified k or sieve exponents. No independent mathematical review claimed.
