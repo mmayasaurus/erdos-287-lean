@@ -1,0 +1,4 @@
+'Erdos287.res_fixture_start_pass' depends on axioms: [propext, choice, Quot.sound]
+'Erdos287.res_fixture_one_step' depends on axioms: [propext, choice, Quot.sound]
+'Erdos287.res_fixture_grid_fails' depends on axioms: [propext, choice, Quot.sound]
+'Erdos287.res_fixture_excludes' depends on axioms: [propext, choice, Quot.sound]
