@@ -21,9 +21,9 @@ This project is directed and maintained by Maya Tobi, with substantial AI-genera
 
 ## Latest Lean-checked finite bound
 
-**Window 1473 (December 31, 2026): approximately 1.6833319951155510 × 10^3520.** The exact cutoff is `w1473U = 13590 * ((2 * 598115783^401) / 5000)` with natural-number division. The theorem excludes every hypothetical counterexample whose largest denominator is at most this cutoff, without assuming an earlier range.
+**Window 1475 (December 31, 2026): approximately 3.2341864141116548 × 10^3520.** The exact cutoff is `w1475U = 13590 * ((2 * 13788023^493) / 5000)` with natural-number division. The theorem excludes every hypothetical counterexample whose largest denominator is at most this cutoff, without assuming an earlier range.
 
-- [Latest theorem](https://github.com/mmayasaurus/erdos-287-lean/blob/main/experiments/W1473.lean) and [replay note](https://github.com/mmayasaurus/erdos-287-lean/blob/main/experiments/W1473-replay.md).
+- [Latest theorem](https://github.com/mmayasaurus/erdos-287-lean/blob/main/experiments/W1475.lean) and [replay note](https://github.com/mmayasaurus/erdos-287-lean/blob/main/experiments/W1475-replay.md).
 - Lean 4.37.1 checks the joined theorem using only standard axioms; this is project verification backed by an existing checked dependency chain, not an independent replay or peer-review verdict.
 - Earlier computational certificate: [@sloan111 / Open Math Agents](https://github.com/lefttosolve2/open-math-agents/pull/333331). The project formalized and extended that certificate, then developed additional prime-power windows. The conjecture remains open; the cutoff is finite.
 
@@ -428,6 +428,8 @@ The explicit shrinking smoothness bound now gives actual prime-power carriers, w
 A single global binary-scale window and explicit threshold now suffice to obtain all prime-power carrier rows, with inherited quotient interval widths. The exact global parameter choices and Fourier transfer remain unfinished. [Replay](experiments/XingCarrierGlobalThresholdJoin-REPLAY.md).
 
 The actual global base-and-carrier energy theorem now constructs both pools and normalizes their aggregate energy, including arbitrary deletions and divisor multiplicity, from explicit global scale conditions rather than independent cardinality assumptions. The global parameter and Fourier-to-sum transfer remain open. [Replay](experiments/XingGlobalEnergyActual-REPLAY.md).
+
+The Xing-inspired dyadic phase energy benchmark now proves high-frequency energy at least 2^(floor(h/2)) for odd LCM divisors in [M/2,M], M=2^(3h), despite arbitrary deletion of up to M^(2/3) sites. The associated cosine product decays exponentially in that energy. This is not a full weighted Fourier proof or an exact-sum construction. See [replay notes](experiments/XingDyadicPhaseEnergy-REPLAY.md).
 
 The following sections preserve earlier milestones and structural experiments.
 
