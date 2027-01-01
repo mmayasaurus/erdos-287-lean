@@ -1,0 +1,1 @@
+'Erdos287.peng_translated_color_spacing' depends on axioms: [propext, Classical.choice, Quot.sound]
