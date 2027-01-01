@@ -1,0 +1,1 @@
+'Erdos287.xing_odd_squarefree_interval' depends on axioms: [propext, Classical.choice, Quot.sound]

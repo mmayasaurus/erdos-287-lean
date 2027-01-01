@@ -21,9 +21,9 @@ This project is directed and maintained by Maya Tobi, with substantial AI-genera
 
 ## Latest Lean-checked finite bound
 
-**Window 1460 (December 31, 2026): approximately 2.8324998892622045 × 10^3518.** The exact cutoff is `w1460U = 13590 * ((2 * 10850101^500 - 1) / 5000)` with natural-number division. The theorem excludes every hypothetical counterexample whose largest denominator is at most this cutoff, without assuming an earlier range.
+**Window 1461 (December 31, 2026): approximately 3.6708585406833611 × 10^3518.** The exact cutoff is `w1461U = 13590 * ((4 * 6881689966867^274) / 5000)` with natural-number division. The theorem excludes every hypothetical counterexample whose largest denominator is at most this cutoff, without assuming an earlier range.
 
-- [Latest theorem](https://github.com/mmayasaurus/erdos-287-lean/blob/main/experiments/W1460.lean) and [replay note](https://github.com/mmayasaurus/erdos-287-lean/blob/main/experiments/W1460-replay.md).
+- [Latest theorem](https://github.com/mmayasaurus/erdos-287-lean/blob/main/experiments/W1461.lean) and [replay note](https://github.com/mmayasaurus/erdos-287-lean/blob/main/experiments/W1461-replay.md).
 - Lean 4.37.1 checks the joined theorem using only standard axioms; this is project verification backed by an existing checked dependency chain, not an independent replay or peer-review verdict.
 - Earlier computational certificate: [@sloan111 / Open Math Agents](https://github.com/lefttosolve2/open-math-agents/pull/333331). The project formalized and extended that certificate, then developed additional prime-power windows. The conjecture remains open; the cutoff is finite.
 
@@ -408,6 +408,8 @@ Xing-inspired target-carrier and odd-LCM lemmas now verify the exact topped-up e
 The Xing-inspired explicit interval phase-energy theorem now constructs each carrier from actual smooth multiplier pools and controls divisor multiplicity and arbitrary deletions in normalized rational units. The quantitative variable-smoothness supply and analytic Fourier conclusion remain open. [Replay](experiments/XingIntervalEnergy-REPLAY.md).
 
 Variable-length odd squarefree prime products now have an exact binomial count, with injective smaller-cofactor extensions and an explicit uniform count bound. This builds toward Xing's required smooth-number supply; short-interval asymptotics remain open. [Replay](experiments/XingSmoothCofactorCount-REPLAY.md).
+
+Odd squarefree cofactors now have an explicit interval count with a square-root error, and the exact product-count transfer retains smoothness and prime exclusion in a target interval. Quantitative variable-band placement remains open. [Replay](experiments/XingProductJoin-REPLAY.md).
 
 The following sections preserve earlier milestones and structural experiments.
 
