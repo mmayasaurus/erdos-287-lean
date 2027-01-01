@@ -1,0 +1,1 @@
+'Erdos287.xing_sparse_dyadic_omissions' depends on axioms: [propext, Classical.choice, Quot.sound]

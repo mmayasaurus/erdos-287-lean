@@ -1,0 +1,1 @@
+'Erdos287.xing_bad_set_exact_correction' depends on axioms: [propext, Classical.choice, Quot.sound]

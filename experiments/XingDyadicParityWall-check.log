@@ -1,0 +1,1 @@
+'Erdos287.xing_dyadic_parity_wall' depends on axioms: [propext, Classical.choice, Quot.sound]

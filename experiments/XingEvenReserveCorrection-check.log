@@ -1,0 +1,1 @@
+'Erdos287.xing_even_reserve_correction' depends on axioms: [propext, Classical.choice, Quot.sound]

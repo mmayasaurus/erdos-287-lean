@@ -1,0 +1,8 @@
+../../../../restore/sources/XingGapProtectedReserve.lean:11:28: warning: Variable name `hdis` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hdis
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+'Erdos287.xing_protected_reserve_gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.xing_protected_exact_correction' depends on axioms: [propext, Classical.choice, Quot.sound]

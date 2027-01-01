@@ -1,0 +1,2 @@
+'Erdos287.xing_uniform_mean' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.xing_middle_grid' depends on axioms: [propext, Classical.choice, Quot.sound]

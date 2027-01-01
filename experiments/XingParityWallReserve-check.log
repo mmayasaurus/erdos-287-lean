@@ -1,0 +1,8 @@
+../../../../restore/sources/XingParityWallReserve.lean:13:33: warning: Variable name `hF` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hF
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+'Erdos287.xing_parity_wall_gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos287.xing_parity_pool_disjoint' depends on axioms: [propext, Classical.choice, Quot.sound]
