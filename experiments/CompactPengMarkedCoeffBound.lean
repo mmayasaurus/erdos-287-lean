@@ -1,0 +1,64 @@
+import CompactPengPrimitiveMassBudget
+namespace Erdos287.CompactPole
+noncomputable section
+open MeasureTheory Set
+set_option maxHeartbeats 1000000
+
+/-- Absolute coefficient mass is bounded by one, uniformly in dimension. -/
+theorem compact_marked_coefficient_abs_le_one (n:ℕ) (u:ℝ→ℝ) (a h δ N:ℝ)
+    (ha:0<a) (hh:0<h) (hcap:(n+2:ℝ)*h≤1) (hN:1<N)
+    (hu:Antitone u) (h0:∀ x,0≤u x) (h1:∀ x,u x≤1)
+    (hs:∀ x≤0,u x=1) (he:∀ x≥1,u x=0) (hc:Continuous u)
+    (d:Fin (n+2)→ℕ) (hpos:∀ i,0<d i) :
+    |compactMarkedRealCoefficient (compactJointOrder n) u a h N (compactJointAdmissible n h δ) d|≤1:=by
+  classical
+  let e:=compactJointOrder n
+  let A:=compactJointAdmissible n h δ
+  let c:=e (.inl 0)
+  let b:=e (.inl 1)
+  let J:Fin (n+2)→ℝ:=fun j=>∫ x in (0:ℝ)..1,compactPhysicalCell u h j x
+  let w:(Fin (n+2)→Fin (n+2))→Fin (n+2)→ℝ:=fun j i=>
+    if i=c∨i=b then kernelExtPrimitive (compactPhysicalCell u h (j i)) u h 1 0
+    else (ArithmeticFunction.moebius (d i):ℝ)*kernelExtPrimitive (compactPhysicalCell u h (j i)) u h 1 (Real.log (d i)/Real.log N)
+  have hcap':((n+2:ℕ):ℝ)*h≤1:=by simpa only [Nat.cast_add,Nat.cast_ofNat] using hcap
+  have hJ(j:Fin (n+2)):0≤J j:=by
+    have h:=compact_primitive_mass_bounds u h 0 j hh hcap' le_rfl hu h0 hs he hc
+    exact h.1.trans h.2
+  have hlog(i:Fin (n+2)):0≤Real.log (d i)/Real.log N:=
+    div_nonneg (Real.log_nonneg (by exact_mod_cast (show 1≤d i from hpos i))) (Real.log_pos hN).le
+  have hmu(i:Fin (n+2)):|(ArithmeticFunction.moebius (d i):ℝ)|≤1:=by
+    exact_mod_cast ArithmeticFunction.abs_moebius_le_one (n:=d i)
+  have hw(j:Fin (n+2)→Fin (n+2))(i:Fin (n+2)):|w j i|≤J (j i):=by
+    unfold w
+    split_ifs with h'
+    · have hB:=compact_primitive_mass_bounds u h 0 (j i) hh hcap' le_rfl hu h0 hs he hc
+      rw [abs_of_nonneg hB.1]
+      exact hB.2
+    · have hB:=compact_primitive_mass_bounds u h _ (j i) hh hcap' (hlog i) hu h0 hs he hc
+      rw [abs_mul,abs_of_nonneg hB.1]
+      exact (mul_le_of_le_one_left hB.1 (hmu i)).trans hB.2
+  have hS:|∑ j∈A,∏ i,w j i|≤1:=by
+    calc
+      _≤∑ j∈A,|∏ i,w j i|:=Finset.abs_sum_le_sum_abs _ _
+      _≤∑ j∈A,∏ i,J (j i):=Finset.sum_le_sum fun j _=>by
+        rw [Finset.abs_prod]
+        exact Finset.prod_le_prod₀ (fun i _=>abs_nonneg _) (fun i _=>hw j i)
+      _≤∑ j:Fin (n+2)→Fin (n+2),∏ i,J (j i):=Finset.sum_le_sum_of_subset_of_nonneg (Finset.subset_univ _) (fun j _ _=>Finset.prod_nonneg (fun i _=>hJ _))
+      _=(∑ j:Fin (n+2),J j)^(n+2):=by
+        rw [←show (∏ i:Fin (n+2),∑ j:Fin (n+2),J j) = (∑ j:Fin (n+2)→Fin (n+2),∏ i,J (j i)) by simpa only [Fintype.piFinset_univ] using Finset.prod_univ_sum (fun _ : Fin (n+2)=>(Finset.univ:Finset (Fin (n+2)))) (fun _ j=>J j)]
+        simp
+      _≤1:=pow_le_one₀ (Finset.sum_nonneg (fun j _=>hJ j)) (compact_primitive_mass_sum u h hh hu h0 h1 hs he hc)
+  have haux:|compactSmallProfile u a (Real.log (d b)/Real.log N)|≤1:=by
+    unfold compactSmallProfile
+    rw [abs_mul,abs_of_nonneg (h0 _),abs_of_nonneg (h0 _)]
+    exact mul_le_one₀ (h1 _) (h0 _) (h1 _)
+  unfold compactMarkedRealCoefficient
+  split_ifs with hd
+  · change |((ArithmeticFunction.moebius (d b):ℝ)*compactSmallProfile u a (Real.log (d b)/Real.log N))*(∑ j∈A,∏ i,w j i)|≤1
+    rw [abs_mul,abs_mul]
+    apply mul_le_one₀ _ (abs_nonneg _) hS
+    exact mul_le_one₀ (hmu b) (abs_nonneg _) haux
+  · norm_num
+#print axioms compact_marked_coefficient_abs_le_one
+end
+end Erdos287.CompactPole
