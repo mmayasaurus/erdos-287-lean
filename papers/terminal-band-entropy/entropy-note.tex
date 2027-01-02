@@ -1,0 +1,97 @@
+\documentclass[11pt]{article}
+\usepackage[margin=1in]{geometry}
+\usepackage{amsmath,amssymb,amsthm}
+\usepackage[colorlinks=true,linkcolor=blue,urlcolor=blue,citecolor=blue]{hyperref}
+\newtheorem{theorem}{Theorem}
+\newtheorem{lemma}{Lemma}
+\title{A Lean formalization of a terminal-interval entropy deficit for reciprocal subset sums}
+\author{Maya Tobi\\Independent research project}
+\date{2 January 2027}
+\begin{document}
+\maketitle
+\begin{abstract}
+Let \(F(S)\) be the number of distinct rational sums of reciprocals of subsets of a finite set \(S\) of positive integers. For each fixed \(\alpha_0>0\), we prove that \(\log F((\alpha n,n]\cap\mathbb N)\) is eventually at most a fixed fraction strictly less than one of \(\log F([1,n]\cap\mathbb N)\), uniformly for \(\alpha\geq\alpha_0\). The result follows from Chen's earlier terminal-component abundance lemma. We give a direct recursive proof and its machine-checked formalization for arbitrary fixed positive relative lower endpoints. We describe a Lean formalization and its scope. The theorem is unconditional; it does not resolve Erd\H{o}s Problem 287.
+\end{abstract}
+\paragraph{Status.} This is a formalization note, not an independent novelty or priority claim. The pinned source was checked in the project's staged Lean 4.37.1 environment; a compact 22-module source package has now passed a fresh local replay; independent external review remains pending. The precise prior-art relationship is discussed below, rather than claiming worldwide priority.
+\section{Statement and context}
+For a finite set \(S\subseteq\mathbb N_{>0}\), let
+\[
+\mathcal V(S)=\left\{\sum_{d\in A}d^{-1}: A\subseteq S\right\},\qquad
+E(S)=\log|\mathcal V(S)|.
+\]
+The empty subset is included. These counts are of distinct rational \emph{values}, not representations. Put
+\[
+H(n)=E(\{1,\ldots,n\}),\quad B_\alpha(n)=\{d\in[1,n]\cap\mathbb N:d>\alpha n\}.
+\]
+All logarithms are natural. The cutoff is strict: the first possible denominator is \(\lfloor\alpha n\rfloor+1\).
+\begin{theorem}\label{thm:main}
+For every real \(\alpha_0>0\) there exist \(\delta\in(0,1)\) and \(N\in\mathbb N\) such that for all integers \(n\ge N\) and all reals \(\alpha\ge\alpha_0\),
+\[
+E(B_\alpha(n))\le(1-\delta)H(n).
+\]
+Equivalently, \(|\mathcal V(B_\alpha(n))|\le|\mathcal V([1,n])|^{1-\delta}\).
+\end{theorem}
+The full-pool distinct reciprocal-subset-sum problem has been studied by Bettin, Greni\'e, Molteni and Sanna \cite{bgms}, and by Chen \cite{chenrecursive}. Chen's exact recursive decomposition is the main input here. The fixed-leaf charging mechanism is already present in Chen's two-element terminal component estimate \cite[Lemma 9.2]{chenmatrix} and in his R\'enyi entropy comparison using six-element leaves \cite[proof of Theorem 1.1]{chenrenyi}. The present argument applies that mechanism to a leaf height depending on the relative cutoff. In fact, Chen's abundance lemma \cite[Lemma 2.2]{chenextraction} already implies the theorem. The contribution of this note is a formalization and a self-contained account of that consequence, not a previously unknown mathematical theorem.
+\paragraph{Direct consequence of Chen's abundance lemma.} Fix $J=\lceil 1/\alpha_0\rceil$ and use a sufficiently large fixed stopping height in Chen's exact recursive decomposition. By his Lemma 2.2 \cite{chenextraction}, the number of terminal blocks of height $J$ is bounded below by $c_J H(n)$ for a constant $c_J>0$ and all sufficiently large $n$. Each such block has denominators $w,2w,\ldots,Jw$ with $J=\lfloor n/w\rfloor$, so $w\le n/J\le\alpha_0 n$. Hence the strict terminal band omits $w$. Removing the smallest denominator from the block reduces the distinct-value count by at least one, since adding its positive reciprocal to the maximum of the remaining sums creates a new maximum. Thus each block loses at least $\log(1+2^{-(J-1)})$ units of entropy. Exact component factorization and monotonicity on all other components give the stated uniform proportional saving (reducing the saving constant if necessary). The following proof instead performs the same charge at each recursive node, as in the Lean development.
+\section{Exact decomposition}
+Fix \(\alpha>0\), and write \(\Delta(n)=H(n)-E(B_\alpha(n))\ge0\). For sufficiently large \(n\), put
+\[
+Y=\lfloor4n/\log n\rfloor,\qquad P=\{p\text{ prime}:Y<p\le n\}.
+\]
+Since \(Y>\sqrt n\), the rows \(R_p=\{p,2p,\ldots,k_pp\}\), where \(k_p=\lfloor n/p\rfloor\), are pairwise disjoint. The remainder \(C\) contains exactly the integers all of whose prime factors are at most \(Y\).
+\begin{lemma}\label{lem:decomp}
+For large \(n\) and every subset \(S\subseteq[1,n]\), \(E(S)=E(S\cap C)+\sum_{p\in P}E(S\cap R_p)\).
+\end{lemma}
+\begin{proof}
+Let \(D_p=\operatorname{lcm}(1,\ldots,k_p)\). By the prime number theorem in its Chebyshev-function formulation, \(\log\operatorname{lcm}(1,\dots,k)\le 2k\) for all sufficiently large \(k\). Increasing the constant threshold to accommodate smaller \(k\) gives \(\log D_p\le 2\max(k_p,B)\) for a fixed \(B\). Since \(p>4n/\log n\), \(k_p<\log n/4\); thus \(D_pk_p<p\) uniformly for sufficiently large \(n\).
+A difference of two distinct row values takes the form \(a/(pD_p)\) with \(0<|a|\le k_pD_p<p\). All complementary denominators are coprime to \(p\). If two selections of component values produce the same total, clearing denominators forces \(p\mid a\), contradicting the bound unless \(a=0\). Repeating for all marker rows forces equality of every row value and then of the core value. Consequently component-valued addition is injective as well as surjective. Taking logarithms proves the claim. This is Chen's restricted-pool factorization \cite[Lemma 2.1 and subsequent restriction identity]{chenrecursive}.
+\end{proof}
+Scaling an entire row by \(p\) leaves its distinct-value count unchanged. Its band intersection, scaled by \(p\), consists of cofactors \(j\le k_p\) with \(j>\alpha n/p\ge\alpha k_p\). Therefore it is contained in \(B_\alpha(k_p)\). Lemma \ref{lem:decomp} implies the exact full recursion and the deficit inequality
+\begin{align}
+H(n)&=E(C)+\sum_{p\in P}H(k_p),\
+\Delta(n)&\ge\sum_{p\in P}\Delta(k_p).\label{eq:defrec}
+\end{align}
+\section{A fixed-height deficit pays for local entropy}
+\begin{lemma}
+For sufficiently large \(n\), \(E(C)\le 11n/\log n\).
+\end{lemma}
+\begin{proof}
+The least common multiple \(L_C\) of the core denominators divides
+\[
+\operatorname{lcm}(1,\ldots,Y)
+\prod_{q\le\sqrt n,\ q\text{ prime}} q^{\lfloor\log n/\log q\rfloor}.
+\]
+Indeed every prime-power factor of \(L_C\) not already covered by \(\operatorname{lcm}(1,\dots,Y)\) has exponent at least two and prime base at most \(\sqrt n\). All core subset sums are integral multiples of \(1/L_C\) in \([0,n]\). Hence their entropy is at most \(\log L_C+\log(n+1)\). The prime number theorem gives \(\log\operatorname{lcm}(1,\dots,Y)\le2Y\) eventually; the product contributes at most \(\sqrt n\log n\). The claimed bound follows, since the latter term and \(\log(n+1)\) are \(o(n/\log n)\).
+\end{proof}
+Let \(J=\lceil1/\alpha\rceil\). Because \(\alpha J\ge1\), the strict band at height \(J\) excludes denominator 1. If \(r=|\mathcal V(B_\alpha(J))|\), then \(r\le2^{J-1}\). Adding denominator 1 adds at least one new value, the previous maximum plus 1. Thus
+\[
+\Delta(J)\ge\log(1+1/r)\ge\ell:=\log(1+2^{-(J-1)})>0.
+\]
+The primes with \(k_p=J\) are exactly those in \((n/(J+1),n/J]\) once all those primes exceed \(Y\). The ordinary prime number theorem shows their number is asymptotic to \(n/(J(J+1)\log n)\). In particular the number is at least \(c n/\log n\) eventually for \(c=1/(2J(J+1))\). Furthermore \(|P|\le2n/\log n\) eventually.
+\section{Proof of Theorem \ref{thm:main}}
+Choose an integer \(N_0\ge\max(J,2)\) large enough for all the preceding eventual estimates. Split the marker primes into \(T=\{p:k_p\le N_0\}\) and \(I=\{p:k_p>N_0\}\). The local entropy
+\[
+A(n)=E(C)+\sum_{p\in T}H(k_p)
+\]
+is at most \(K n/\log n\) for \(K=11+2N_0\log2\), since \(H(k_p)\le N_0\log2\) in the terminal set. All fixed-height \(J\) children belong to \(T\), so
+\[
+\sum_{p\in T}\Delta(k_p)\ge\ell c\frac n{\log n}\ge\frac{\ell c}{K}A(n).
+\]
+Take \(\delta'=\ell c/K>0\). For \(n>N_0\) use strong induction: every inner child has \(N_0<k_p<n\), so its deficit is at least \(\delta'H(k_p)\). Combining these bounds with \eqref{eq:defrec},
+\[
+\Delta(n)\ge\delta' A(n)+\delta'\sum_{p\in I}H(k_p)=\delta'H(n).
+\]
+Apply the argument with \(\alpha=\alpha_0\); replace \(\delta'\) by \(\min(\delta',1/2)\) and use \(B_\alpha(n)\subseteq B_{\alpha_0}(n)\) for every \(\alpha\ge\alpha_0\). This proves the theorem with \(N=N_0+1\). \qed
+\section{Relation to Erd\H{o}s Problem 287}
+In a denominator interval with a fixed positive lower-to-upper endpoint ratio, high-prime rows have cofactor subsets restricted to a terminal band. Bounding the number of distinct row values can sharpen estimates for exceptional primes whose mod-prime obstruction vanishes. The project gives finite transfer and numerator-factor budget lemmas in \texttt{BandEntropyExceptionTransfer} and \texttt{BandHeightNumeratorBudget}; their further asymptotic application uses additional results of Chen and has not been completely formalized. An adjacent-contact lower bound sufficient to finish the conjecture remains missing. Theorem \ref{thm:main} alone neither excludes the specific target sum 1 nor imposes a gap constraint.
+\section{Formalization and reproducibility}
+Pinned source: \href{https://github.com/mmayasaurus/erdos-287-lean/commit/d6f7cfdb143bde42ba1519f16f71b779abc0b29c}{W1016 checkpoint}, module \texttt{experiments/StrictBandEntropy.lean}, namespace \texttt{Erdos287}, theorem \texttt{uniform\_strict\_band\_entropy}. The staged proof uses Lean 4.37.1 and reports only the standard axioms (propositional extensionality, classical choice and quotient soundness). Core dependencies include \texttt{EventualMarkerRecursion}, \texttt{TerminalEntropyChargeBounds}, and \texttt{ActualBandDeficitRecursion}. We extracted a compact 22-module package (approximately 80 KB of Lean source) that removes unrelated imports while leaving the final theorem source byte-identical. All 22 modules rebuilt using fresh project objects with Mathlib v4.37.1, commit 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf. The final theorem again reports only the three standard axioms. The accompanying package contains source, a replay script, pinned dependency information, hashes and the clean-build log. No assertion of independent outside verification is made.
+\paragraph{Attribution and disclosures.} Maya Tobi initiated and directed the project and maintains the public repository. OpenAI ChatGPT (Gustav) carried out the mathematical reconstruction, coding, verification workflow, literature comparison, and preparation of this note. The preceding mathematical result is attributable to Chen's established terminal-component method; no claim of mathematical priority or independent peer review is made.
+\begin{thebibliography}{9}
+\bibitem{chenrecursive} Chen, \emph{Recursive Entropy and Optimal Modular Coverage of Harmonic Subset Sums}, preprint, \href{https://hexagonmath.org/pdf/2611.01291v1}{2611.01291v1}.
+\bibitem{chenmatrix} Chen, \emph{Arithmetic Concentration and Random Matrix Structure of Reciprocal Subset Sums}, preprint, \href{https://hexagonmath.org/pdf/2611.01300v2}{2611.01300v2}.
+\bibitem{chenrenyi} Chen, \emph{R\'enyi Entropies of Reciprocal Subset Sums}, preprint, \href{https://hexagonmath.org/pdf/2611.01227v1}{2611.01227v1}.
+\bibitem{chenextraction} Pengcheng Chen, \emph{Optimal Entropy Extraction and Exact Absorption Capacities of Rational Sumsets}, preprint, Lemma 2.2 and Section 3, \href{https://hexagonmath.org/pdf/2611.01299v1}{2611.01299v1}.
+\bibitem{bgms} Sandro Bettin, Lo\"ic Greni\'e, Giuseppe Molteni and Carlo Sanna, \emph{A lower bound for the number of Egyptian fractions}, \href{https://arxiv.org/abs/2509.10030}{arXiv:2509.10030}. (September 2025).
+\end{thebibliography}
+\end{document}
