@@ -1,0 +1,1 @@
+High27 p=3920153, e=777, c=6 plus, witness2. Exact cutoff 13590*((6*3920153^777)/5000) ≈1.6175036760164578903 × 10^5124. Both Lean 4.37.1 modules passed standard axioms; continuous finite theorem incorporates credited Sloan/Wandy work. Full conjecture remains open.
