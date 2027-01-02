@@ -1,0 +1,1 @@
+High22 p=1460143, e=831, c=2 minus, witness 3. Exact cutoff 13590*((2*1460143^831-1)/5000), natural division, approximately 2.2276613643367940734 × 10^5123. Both Lean 4.37.1 modules passed with standard axioms; continuous finite theorem uses Sloan/Wandy certificates with credit. Full conjecture remains open.
