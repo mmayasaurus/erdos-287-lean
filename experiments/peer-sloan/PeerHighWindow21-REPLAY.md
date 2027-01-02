@@ -1,0 +1,1 @@
+High21 p=87437951, e=645, c=2 plus, witness 2. Exact endpoint 13590*((2*87437951^645)/5000), natural division, approximately 1.3544448578552891047 × 10^5123. Both modules passed Lean 4.37.1 with standard axioms. Continuous finite exclusion incorporates credited Sloan/Wandy certificates; the full conjecture remains open.
