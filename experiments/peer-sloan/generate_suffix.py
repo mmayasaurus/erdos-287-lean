@@ -44,7 +44,8 @@ for i in range(0,len(data),12):
   terms.append((f'(2^{h+1}-1)',f'(Chain.row {site} {left} {right} den pos (by decide +kernel))'))
  lo=f'2^{batch[0][0]}';hi=terms[-1][0]
  s+=f'theorem {name} : Chain ({lo}) {hi} :=\n'+join(terms)+'\n#print axioms '+name+'\n'
- (out/(name+'.lean')).write_text(s)
+ f=out/(name+'.lean')
+ if not f.exists() or f.read_text()!=s:f.write_text(s)
  blocks.append((hi,name,lo))
 # incremental grouped joins so even an interrupted replay is useful
 for i in range(0,len(blocks),10):
@@ -55,6 +56,7 @@ for i in range(0,len(blocks),10):
   terms=[(blocks[i-1][0],prev)]+[(hi,nm) for hi,nm,_ in group]
  else: terms=[(hi,nm) for hi,nm,_ in group]
  s+=f'theorem {name} : Chain (2^11893) {group[-1][0]} :=\n'+join(terms)+'\n#print axioms '+name+'\n'
- (out/(name+'.lean')).write_text(s)
+ f=out/(name+'.lean')
+ if not f.exists() or f.read_text()!=s:f.write_text(s)
 print(len(blocks),'blocks',len(data),'rows',[x[1] for x in blocks[:3]])
 print('first',blocks[0], 'last',blocks[-1])
