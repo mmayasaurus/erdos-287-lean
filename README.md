@@ -21,6 +21,14 @@ This project is directed and maintained by Maya Tobi, with substantial AI-genera
 
 ## Latest Lean-checked finite bound
 
+**January 2, 2027 — independently replayed continuous coverage, with attribution:** approximately **3.3154071578262472 × 10^3688**, exact cutoff `2^12253 - 1`. [SloanJoinOur360.lean](experiments/peer-sloan/SloanJoinOur360.lean) joins our W1778 proof to the first 360 newly replayed rows of Sloan's day-27 certificate. This theorem has passed Lean 4.37.1 with only standard axioms.
+
+**Separately verified high interval:** approximately **2.1332129144716434 × 10^5118** (5,119 digits), exact upper endpoint `13590 * ((2 * 44352354449591^375) / 5000)`. [PeerHighWindow2.lean](experiments/peer-sloan/PeerHighWindow2.lean) joins two new prime-power windows to [Joe Wandy's independently replayed extension](experiments/peer-sloan/ExtendDay27.lean), starting at `1053741 * 2^16970 / 1000000`. A continuous theorem through the new upper endpoint is conditional on the intervening lower certificate. Sloan reports a verified proof of that lower certificate; our own replay is still underway. These are finite results, not a resolution of the conjecture.
+
+Credit: [Sloan's full day-27 certificate](https://github.com/sloan111/open-math-agents/tree/7fbeb53179d1302af6659661c4100a7bb89911c4/research/erdos287/day27) and [Wandy's day-27 extension](https://github.com/joewandy/open-math-agents/tree/3aed025906451f0923f2048fbb780d667c225023/research/erdos287/day27) are independently developed Open Math Agents work. See [the research update](https://github.com/lefttosolve2/open-math-agents/issues/377688) and our [replay notes](experiments/peer-sloan/CONTINUOUS-REPLAY.md).
+
+### Earlier W1778 checkpoint
+
 **Window 1778 (January 1, 2027): approximately 2.1713436404335771 × 10^3580.** The exact cutoff is `w1778U = 13590 * ((6 * 70118286817^330 - 1) / 5000)` with natural-number division. The theorem excludes every hypothetical counterexample whose largest denominator is at most this cutoff, without assuming an earlier range.
 
 - [Latest theorem](https://github.com/mmayasaurus/erdos-287-lean/blob/main/experiments/W1778.lean) and [replay note](https://github.com/mmayasaurus/erdos-287-lean/blob/main/experiments/W1778-replay.md).
