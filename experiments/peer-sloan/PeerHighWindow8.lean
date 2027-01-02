@@ -10,7 +10,25 @@ def peerHigh8H : Nat := peerHigh8P^465
 def peerHigh8N : Nat := 4*peerHigh8H
 def peerHigh8Q : Nat := peerHigh8N-1
 def peerHigh8U : Nat := 13590*(peerHigh8Q/5000)
-theorem peerHigh8PrimeP : peerHigh8P.Prime := by norm_num [peerHigh8P]
+private theorem peerHigh8BasePrime2 : Nat.Prime 2 := by norm_num
+private theorem peerHigh8BasePrime17 : Nat.Prime 17 := by norm_num
+private theorem peerHigh8BasePrime23 : Nat.Prime 23 := by norm_num
+private theorem peerHigh8BasePrime3 : Nat.Prime 3 := by norm_num
+private theorem peerHigh8BasePrime181 : Nat.Prime 181 := by norm_num
+private theorem peerHigh8BasePrime4999 : Nat.Prime 4999 := by norm_num
+private theorem peerHigh8BasePrime65146969 : Nat.Prime 65146969 := by
+  apply Mathlib.Tactic.Primality.prime_of_lucasCheck (a:=11) (factorization:=[(2,3),(3,2),(181,1),(4999,1)])
+  · intro f hf
+    simp at hf
+    rcases hf with rfl|rfl|rfl|rfl <;> first | exact peerHigh8BasePrime2 | exact peerHigh8BasePrime3 | exact peerHigh8BasePrime181 | exact peerHigh8BasePrime4999
+  · decide +kernel
+private theorem peerHigh8BasePrime101889859517 : Nat.Prime 101889859517 := by
+  apply Mathlib.Tactic.Primality.prime_of_lucasCheck (a:=2) (factorization:=[(2,2),(17,1),(23,1),(65146969,1)])
+  · intro f hf
+    simp at hf
+    rcases hf with rfl|rfl|rfl|rfl <;> first | exact peerHigh8BasePrime2 | exact peerHigh8BasePrime17 | exact peerHigh8BasePrime23 | exact peerHigh8BasePrime65146969
+  · decide +kernel
+theorem peerHigh8PrimeP : peerHigh8P.Prime := peerHigh8BasePrime101889859517
 theorem peerHigh8PrimeQ : peerHigh8Q.Prime :=
   companion_pair_pocklington peerHigh8P 465 peerHigh8Q peerHigh8N 3 17008 peerHigh8PrimeP
     (by decide) (by decide) (by decide +kernel) (by decide +kernel) (by decide +kernel)
