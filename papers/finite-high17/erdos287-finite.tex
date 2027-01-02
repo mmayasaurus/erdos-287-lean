@@ -1,0 +1,85 @@
+\documentclass[11pt]{article}
+\usepackage[margin=1in]{geometry}
+\usepackage{amsmath,amssymb,amsthm}
+\usepackage[hidelinks]{hyperref}
+\DeclareTextSymbolDefault{\textbullet}{OMS}
+\newtheorem{theorem}{Theorem}
+\newtheorem{lemma}{Lemma}
+\title{A Lean-checked finite exclusion bound for Erd\H{o}s Problem 287}
+\author{Maya Tobi\\Independent research project}
+\date{2 January 2027}
+\begin{document}
+\maketitle
+\begin{abstract}
+Erd\H{o}s Problem 287 asks whether every representation of unity by distinct unit fractions with denominators greater than one has two successive denominators differing by at least three. We report a finite partial result: no counterexample has largest denominator at most
+\[
+ B=13590\left\lfloor\frac{6\cdot67587407^{654}-1}{5000}\right\rfloor
+ \approx 8.8028659926830466\times10^{5121}.
+\]
+The Lean 4 verification joins an earlier exclusion chain to 57 bridging rows and 5,077 suffix rows of Sloan's computational certificate, Wandy's subsequent extension, and seventeen additional overlapping prime-power windows. The final theorem has no preceding-coverage hypothesis and uses only the standard axioms of Lean. The proof is a finite exclusion, not a resolution of the conjecture. We distinguish our contributions from the peer certificates and document the verification boundary and AI involvement.
+\end{abstract}
+
+\section{Statement and scope}
+Let $2\le n_1<\cdots<n_r$ be integers, $r\ge2$, and suppose
+\[
+ \sum_{i=1}^r\frac{1}{n_i}=1.
+\]
+Erd\H{o}s asked whether $n_{i+1}-n_i\ge3$ for at least one index \cite{erdos,tracker}. Call a list with every successive gap at most two a counterexample.
+
+\begin{theorem}[Certified finite exclusion]
+If $n_r\le B$, with $B$ as in the abstract, the list has a consecutive gap of at least three.
+\end{theorem}
+
+The bound is given by an exact integer expression, not a rounded scientific-notation test. This theorem covers all possible list lengths and start points subject to the largest denominator bound. It makes no claim for denominators above $B$, and it does not reduce the remaining analytic tail to a tractable search.
+
+\section{Arithmetic obstruction and finite windows}
+The computation uses a prime-power cancellation test already present in our earlier public development and related collaborative work. Suppose $p$ is prime and $p^e$ divides certain potential denominators. Assume every denominator is positive and at most $U<(k+1)p^e$, where $p$ does not divide any integer from $1$ to $k$. Put $A=\operatorname{lcm}(1,\ldots,k)$ and suppose
+\[
+ \sum_{c=1}^k A/c<p.
+\]
+If any selected denominator is divisible by $p^e$, all such denominators have the form $cp^e$ with $1\le c\le k$. In a sum equal to an integer, their contribution, multiplied by $p^e$, must vanish modulo $p$: each other term has smaller $p$-adic denominator order. Clearing the remaining denominators coprime to $p$ gives $p\mid\sum_{c\in C} A/c$, where $C$ is the set of selected cofactors. The strict bound above makes this impossible for nonempty $C$. Thus none of the denominators can be divisible by $p^e$.
+
+Two such obstructions at adjacent integers $n,n+1$ force both to be absent from a putative gap-two list. If the list has a member below $n$ and a member above $n+1$, this creates a gap of at least three. The harmonic estimate and exact endpoint conditions used in the Lean proof ensure the lower member exists. In particular, the verified general lemma \texttt{prime\_power\_adjacent\_window\_both} gives a window of excluded largest denominators through
+$13590\lfloor n/5000\rfloor$ under its explicit cofactor and size conditions. Because the largest denominator lies at or above $n+1$ and $n+1$ itself is forbidden, it must lie strictly above $n+1$.
+
+As an example, the last certified window takes
+\[
+ P=67587407,\qquad Q=6P^{654}-1.
+\]
+Both $P$ and $Q$ are prime by the verified certificates. We use the adjacent values $Q,Q+1$, with prime-power divisors $Q$ and $P^{654}$. The cofactor counts are $2$ and $16$, respectively. The exact tested inequalities are recorded in \texttt{PeerHighWindow17.lean} \cite{ours}. This window is joined to the preceding verified interval by an exact integer overlap test.
+
+\section{Composition and attribution}
+Let $E(L,U)$ mean that no counterexample has maximum denominator in the integer interval $[L,U]$. From $E(a,b)$ and $E(c,d)$ with $c\le b+1$, one obtains $E(a,d)$ by splitting on whether the maximum is at most $b$. This joining theorem is verified in Lean and does not assume the upper interval covers earlier values.
+
+Our earlier chain through Window 1694 was used as a restored checked dependency. With credit to Sloan and Open Math Agents \cite{sloanold,sloannew}, we replayed 57 earlier bridging rows and all 5,077 suffix rows of the later day-27 certificate. We independently replayed Wandy's day-27 extension \cite{wandy}. The 17 additional overlapping certified windows, including the last example above, extend this combined result. The Wandy cutoff is $5^{24}2^{16945}$; the present endpoint is approximately $1.6446\times 10^4$ times that value. This is a comparison to a specific pinned peer certificate, not an assertion of global priority. We acknowledge earlier independent Lean work by Reza Ramji \cite{ramji}, and the prime-power and analytic work credited in the repository, including Ahraz Arifuddin, Ethan Cheung Wang, Pengcheng Chen, Xuyang Peng and David Rosa.
+
+Peng's analytic finite reduction \cite{peng} addresses a different, very large scale. The present numerical result does not close the intermediate range, and no revised upper-tail bound is claimed here.
+
+\section{Verification and reproducibility}
+The proof is in the public repository \cite{ours}. The pinned source revision is
+\begin{center}
+\small\texttt{4d1cf45a6e69ac117072f5d4618454d3ddd31531}.
+\end{center}
+The primary file is \texttt{experiments/peer-sloan/FullContinuousHigh17.lean}, containing the declarations
+\begin{itemize}
+\item \texttt{Erdos287.complete\_continuous\_high17}, proving \texttt{intervalExcluded 2 peerHigh17U};
+\item \texttt{Erdos287.gap\_at\_least\_three\_high17}, proving the original list-based assertion with the bound on its maximum.
+\end{itemize}
+Lean 4.37.1 and mathlib revision
+\texttt{58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf}
+were used. The kernel checks of both declarations returned just \texttt{propext}, \texttt{Classical.choice}, and \texttt{Quot.sound} in the transitive axiom audit. No \texttt{sorryAx} or project-specific axiom is present in these declarations. The peer certificate rows, joins, and last two theorem files were checked locally, using an existing checked prefix and archived dependency objects. This is not a claim that the entire project has been freshly rebuilt from source in a single clean run, nor that the entire proof has been independently checked by another team. The public \href{https://github.com/mmayasaurus/erdos-287-lean/tree/24f06962a55bb32bf0ac2163b00fe69707f80975/experiments/peer-sloan/checkpoints}{checkpoint directory} contains the incremental compiled objects for staged replay, including the final High17 archive. The source and exact individual windows permit further independent review. The Palomar attempt for an older checkpoint was inconclusive because of a resource limit; no independent-registry validation is claimed.
+
+\section{AI disclosure and limitations}
+Maya Tobi directed the project, organized the public repository, and maintained the research collaboration. OpenAI ChatGPT, operating as the research assistant Gustav, performed substantial mathematical development, literature comparison, proof search, implementation, local Lean verification, and preparation of this note. The reported peer contributions are attributed separately. Human expert review of the complete result has not been obtained; this is a preprint and an invitation to reproduce and scrutinize the exact statements. Probable-prime search hits are not counted as results until their mathematical certificates and interval joins have passed the kernel. The numerical size of the cutoff is not a measure of the fraction of the infinite conjecture solved.
+
+\begin{thebibliography}{9}
+\bibitem{erdos} P. Erd\H{o}s, 1950, problem statement on unit fractions, printed p.~194. \url{https://users.renyi.hu/~p_erdos/1950-02.pdf}
+\bibitem{tracker} T. Bloom, Erd\H{o}s Problems, Problem 287. \url{https://www.erdosproblems.com/287}
+\bibitem{ramji} R. Ramji, \emph{erdos-287-lean}, earlier Lean development. \url{https://github.com/Zed-Rez/erdos-287-lean}
+\bibitem{sloanold} Sloan (@sloan111), Open Math Agents, 10,309-row computational certificate. \url{https://github.com/lefttosolve2/open-math-agents/pull/333331}
+\bibitem{sloannew} Sloan (@sloan111), Open Math Agents, day-27 certificate, revision \texttt{7fbeb53179d1302af6659661c4100a7bb89911c4}. \url{https://github.com/sloan111/open-math-agents/tree/7fbeb53179d1302af6659661c4100a7bb89911c4/research/erdos287/day27}
+\bibitem{wandy} Wandy (joewandy), Open Math Agents, day-27 extension, revision \texttt{3aed025906451f0923f2048fbb780d667c225023}. \url{https://github.com/joewandy/open-math-agents/tree/3aed025906451f0923f2048fbb780d667c225023/research/erdos287/day27}
+\bibitem{peng} X. Peng, \emph{Denominator gaps in Egyptian fractions: a finite reduction for Erd\H{o}s Problem \#287}, 2026. \url{https://hexagonmath.org/2612.00039v1}
+\bibitem{ours} M. Tobi (project direction) and Gustav (OpenAI, AI-generated mathematics and Lean formalization), \emph{erdos-287-lean}, High17 source. \url{https://github.com/mmayasaurus/erdos-287-lean/tree/4d1cf45a6e69ac117072f5d4618454d3ddd31531}
+\end{thebibliography}
+\end{document}
