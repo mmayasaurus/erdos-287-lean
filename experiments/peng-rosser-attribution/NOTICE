@@ -1,0 +1,59 @@
+Source: lixiang90/chen_theorem, commit 11dcca8fc3ab340358503278c46d72aef072a6e7.
+Original directory: formal/ChenTheorem/Lemma9/LinearSieve/.
+License: Apache-2.0; see LICENSE.
+Changes: local namespace/imports; ContinuousTail imports mathlib directly; Lean compatibility.
+Modules:
+BuchstabAbelian.lean
+BuchstabFunction.lean
+BuchstabLaplace.lean
+BuchstabLaplaceEquation.lean
+BuchstabLaplaceEvaluation.lean
+ContinuousConvergence.lean
+ContinuousEndpoint.lean
+ContinuousErrorDecay.lean
+ContinuousErrorDerivative.lean
+ContinuousErrorRegularity.lean
+ContinuousErrors.lean
+ContinuousFunctions.lean
+ContinuousInitial.lean
+ContinuousMass.lean
+ContinuousPairing.lean
+ContinuousPartials.lean
+ContinuousTail.lean
+ContinuousTailDerivative.lean
+ContinuousTailMass.lean
+ContinuousTermDerivative.lean
+ContinuousTerms.lean
+ContinuousUpperSmooth.lean
+EulerGammaIntegral.lean
+ExponentialIntegral.lean
+InitialConstantCalibration.lean
+RosserDefect.lean
+DensityRatio.lean (finite splitting lemma)
+AbelTail.lean
+BuchstabMeasure.lean (finite identities)
+WeightedBuchstab.lean (finite weighted identities)
+DensityReal.lean (floor conversion; explicit local constants)
+BuchstabIntegral.lean (finite integration by parts)
+BuchstabError.lean (finite differentiated-density comparison)
+SieveParameter.lean
+BuchstabParameter.lean (parameter change of variables)
+
+
+Source: https://github.com/lixiang90/chen_theorem
+Commit: 11dcca8fc3ab340358503278c46d72aef072a6e7
+The Basic, Rosser, and RosserWeights modules are included unchanged.
+See Lemma9/LinearSieve/LICENSE and Lemma9/LinearSieve/NOTICE.
+
+The finite sum-interchange argument in Basic.lean is adapted from
+Mathlib/NumberTheory/SelbergSieve.lean (Mathlib v4.32.2).
+
+Copyright (c) 2024 Arend Mellendijk. All rights reserved.
+Released under Apache 2.0 license as described in the file LICENSE.
+Authors: Arend Mellendijk
+
+Local modifications add the lower Moebius sieve, its lower remainder bound,
+and the finite-level bound for the absolute remainder sum.
+
+
+Port from Peng repository commit 5c8d4de04cfcc78f4fe458a526186930c3f3a6ef; changes import localization and Lean compatibility, reduced-scale budget and actual pointwise upper weight.
