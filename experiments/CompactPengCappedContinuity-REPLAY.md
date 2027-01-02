@@ -1,0 +1,1 @@
+Lean 4.37.1, pinned Mathlib. The actual capped Euler frequency function is measurable using countable finite-support expansion, injection into integer tuples and continuity of every finite state term. Standard axioms only. This discharges the measurability premise in CompactPengActualCappedTail when the frequency maps are measurable.
