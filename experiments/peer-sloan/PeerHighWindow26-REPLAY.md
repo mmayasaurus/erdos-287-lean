@@ -1,0 +1,1 @@
+High26 p=4414621, e=771, c=2 minus, witness15. Exact cutoff 13590*((2*4414621^771-1)/5000) ≈8.8738077688553426419 × 10^5123. Both Lean 4.37.1 modules passed standard axioms; complete finite theorem incorporates credited Sloan/Wandy work. Full conjecture remains open.
