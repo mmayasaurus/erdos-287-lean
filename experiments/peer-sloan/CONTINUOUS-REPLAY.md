@@ -1,5 +1,10 @@
-# Joined local replay
+# Joined local replay — January 2, 2027
 
-Our W1778 prefix has now been replayed; SloanJoinOur360.lean joins it to the first 360 separately checked Sloan rows using the exact overlap. Lean 4.37.1 confirms `intervalExcluded 2 (2^12253-1)` with only standard axioms, approximately 3.3154071578262472e3688. This extends our independently joined proof, and credits Sloan's arithmetic certificate. The remaining rows to Sloan's endpoint beyond this cutoff are not yet locally checked.
+The latest continuous theorem is [FullContinuousHigh16.lean](https://github.com/mmayasaurus/erdos-287-lean/blob/edc9b7acb3e3afb10b22e08d1b3e2cc9503fb59c/experiments/peer-sloan/FullContinuousHigh16.lean). Its exact endpoint is the natural number
+`13590 * ((12 * 1733064500167333^336 - 1) / 5000)`, approximately 5.6908710512322212 × 10^5121. The statement excludes counterexamples whose largest denominator is at most this endpoint, including the original list-based conclusion; it imposes no prior interval-coverage hypothesis.
 
-The Wandy high interval and our further extension are separately verified; the continuous high-end join remains conditional on the intervening certificate.
+Lean 4.37.1 checked the joined theorem with only the standard axioms `propext`, `Classical.choice`, and `Quot.sound`. The checked objects for the latest join are in [high16-complete-verified.zip](checkpoints/high16-complete-verified.zip); previous incremental row archives are retained in [checkpoints](checkpoints/). The local replay combined the restored W1694 proof chain, 57 earlier Sloan rows, all 5,077 suffix rows, Wandy's extension, and sixteen new overlapping windows. It is a local replay of the peer certificate and the joined theorem using the existing verified prefix, not a clean rebuild from scratch or an external review of the entire project.
+
+Credit: [Sloan's day-27 arithmetic certificate](https://github.com/sloan111/open-math-agents/tree/7fbeb53179d1302af6659661c4100a7bb89911c4/research/erdos287/day27), [Wandy's independent extension](https://github.com/joewandy/open-math-agents/tree/3aed025906451f0923f2048fbb780d667c225023/research/erdos287/day27), both Open Math Agents, and [their research update](https://github.com/lefttosolve2/open-math-agents/issues/377688). The project integrated and extended these results with explicit attribution. The finite theorem does not resolve the full conjecture.
+
+Historical checkpoint: the 360-row W1778 join `SloanJoinOur360.lean` proved coverage through `2^12253-1`. That earlier snapshot's high continuation was conditional; the High16 complete theorem supersedes it.
