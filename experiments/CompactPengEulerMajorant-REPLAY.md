@@ -1,0 +1,1 @@
+Lean 4.37.1 / Mathlib 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf. Dimension-independent normalized scalar and injective-decoration majorant transfer, corresponding to Peng's MarkedCappedEuler and SmallJointHighFrequency. The actual local decoration bounds and coordinate majorant series remain inputs, not newly proved here. Standard axioms only.

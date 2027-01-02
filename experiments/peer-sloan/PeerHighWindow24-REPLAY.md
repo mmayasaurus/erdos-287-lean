@@ -1,0 +1,1 @@
+High24 p=4501109, e=770, c=2 minus, witness5. Exact cutoff 13590*((2*4501109^770-1)/5000) ≈6.1846850388184221770 × 10^5123. Both Lean 4.37.1 modules passed standard axioms; complete finite proof incorporates credited Sloan/Wandy certificates. Full conjecture remains open.
